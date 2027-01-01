@@ -1,0 +1,19 @@
+{
+  "dimensions": { "widthFt": 14.2, "lengthFt": 11.8, "wallHeightFt": 8.0 },
+  "surfaces": [
+    { "kind": "wall", "widthFt": 14.2, "heightFt": 8.0 },
+    { "kind": "wall", "widthFt": 11.8, "heightFt": 8.0 },
+    { "kind": "window", "widthFt": 3.0, "heightFt": 4.0 },
+    { "kind": "door", "widthFt": 3.0, "heightFt": 6.8 }
+  ],
+  "objects": [
+    { "category": "sofa", "widthFt": 7.2, "lengthFt": 3.1, "heightFt": 2.8, "confidence": "high" },
+    {
+      "category": "table",
+      "widthFt": 4.0,
+      "lengthFt": 2.5,
+      "heightFt": 1.5,
+      "confidence": "medium"
+    }
+  ]
+}

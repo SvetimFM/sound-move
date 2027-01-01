@@ -1,0 +1,10 @@
+{
+  "vendorRole": "carrier",
+  "quoteType": "hourly",
+  "valuation": "released_value",
+  "totalCents": null,
+  "pickupEarliestOn": "2026-10-20",
+  "deliveryEarliestOn": "2026-10-20",
+  "pickupLatestOn": "2026-10-20",
+  "deliveryLatestOn": "2026-10-20"
+}

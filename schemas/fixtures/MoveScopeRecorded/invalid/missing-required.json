@@ -1,0 +1,27 @@
+{
+  "type": "move.scope_recorded",
+  "offerId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "counts": [
+    {
+      "itemId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+      "quantity": 1
+    }
+  ],
+  "quotedBoxes": 18,
+  "boxBasis": "manual",
+  "plannedBoxes": 34,
+  "terms": [
+    {
+      "service": "stairs",
+      "treatment": "extra",
+      "low": {
+        "amountCents": 12000,
+        "currency": "USD"
+      },
+      "high": {
+        "amountCents": 18000,
+        "currency": "USD"
+      }
+    }
+  ]
+}

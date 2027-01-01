@@ -1,0 +1,53 @@
+{
+  "id": "a4a5a6a7-b8b9-4c0c-8d1d-9e9e9e9e9ea3",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "document",
+  "streamId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "hlc": "001790867044000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "quote.analyzed",
+    "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "analysis": {
+      "inventoryComparison": null,
+      "flags": [],
+      "checkNotes": [],
+      "costRange": {
+        "low": { "amountCents": 245000, "currency": "USD" },
+        "high": { "amountCents": 269500, "currency": "USD" },
+        "confidence": 0.8,
+        "method": "binding_plus_10pct"
+      }
+    }
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "system",
+    "id": null,
+    "displayName": null
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "derived",
+        "id": "quote_analysis",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "rule",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    }
+  ],
+  "proposalId": null,
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-11-02T15:12:05.000Z",
+  "recordedAt": null,
+  "custodyLink": null
+}

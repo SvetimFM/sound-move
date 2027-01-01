@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleGuide.schema.json",
+  "title": "SeattleGuide",
+  "description": "Portable guide version 2 encloses a complete, unchanged version 1 move. File identifiers never name household records.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Open file version.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/2$"
+    },
+    "move": {
+      "description": "Core itinerary and ledger.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Supplementary records.",
+      "$ref": "../common/SeattleWorksheets.schema.json"
+    }
+  },
+  "required": ["format", "move", "worksheets"]
+}

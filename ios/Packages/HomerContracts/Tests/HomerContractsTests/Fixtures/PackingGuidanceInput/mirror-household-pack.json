@@ -1,0 +1,21 @@
+{
+  "item": {
+    "label": "Framed mirror",
+    "category": "decor",
+    "quantity": 1,
+    "quantityIsEstimate": false,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": { "lowIn": 36, "highIn": 48, "confidence": 0.7, "method": "measured" },
+    "volume": { "lowCuFt": 2, "highCuFt": 4, "confidence": 0.6, "method": "category_prior" },
+    "weight": { "lowLb": 10, "highLb": 25, "confidence": 0.6, "method": "category_prior" },
+    "photo": null
+  },
+  "roomKind": "living",
+  "whoPacks": "household",
+  "moveDateWindow": {
+    "earliestOn": "2026-11-03",
+    "latestOn": "2026-11-05",
+    "flexibility": "flexible"
+  }
+}

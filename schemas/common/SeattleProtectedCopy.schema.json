@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleProtectedCopy.schema.json",
+  "title": "SeattleProtectedCopy",
+  "description": "A portable copy protected by a user-entered password. The version selects fixed platform cryptography parameters. Never send the password or the file to the gateway.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Fixed protection format and authenticated label for the encrypted contents.",
+      "type": "string",
+      "minLength": 22,
+      "maxLength": 22,
+      "pattern": "^homer[.]seattle/locked/1$"
+    },
+    "salt": {
+      "description": "Sixteen fresh random bytes in padded standard base64 for password-based key derivation.",
+      "type": "string",
+      "minLength": 24,
+      "maxLength": 24,
+      "pattern": "^[A-Za-z0-9+/]{22}==$"
+    },
+    "nonce": {
+      "description": "Twelve fresh random bytes in standard base64 for AES-GCM.",
+      "type": "string",
+      "minLength": 16,
+      "maxLength": 16,
+      "pattern": "^[A-Za-z0-9+/]{16}$"
+    },
+    "sealed": {
+      "description": "Ciphertext followed by a sixteen-byte authentication tag in a single standard base64 encoding. The recovered UTF-8 JSON must pass the ordinary portable file checks.",
+      "type": "string",
+      "minLength": 24,
+      "maxLength": 4194328,
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    }
+  },
+  "required": ["format", "salt", "nonce", "sealed"]
+}

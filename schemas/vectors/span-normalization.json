@@ -1,0 +1,75 @@
+{
+  "description": "Shared input/expected corpus for the span-matching text normalization pipeline (security review H1 / docs/architecture/ai-layer.md, 'Structured outputs and verification'). Both packages/ai's normalizeSpanText (packages/ai/src/page-markers.ts) and the eventual Swift implementation must produce exactly `expected` for each `input`. Steps, in order: NFKC; curly quotes/apostrophes -> ASCII; en/em dashes -> '-'; NBSP -> space; drop soft hyphens; join line-wrap hyphenation; collapse whitespace and trim. Case is preserved throughout.",
+  "cases": [
+    {
+      "name": "nfkc-ligature",
+      "input": "ﬁsh",
+      "expected": "fish"
+    },
+    {
+      "name": "curly-single-quote-apostrophe",
+      "input": "it’s a deal",
+      "expected": "it's a deal"
+    },
+    {
+      "name": "curly-single-quote-opening-and-closing",
+      "input": "‘quoted’",
+      "expected": "'quoted'"
+    },
+    {
+      "name": "curly-double-quotes",
+      "input": "“Total”",
+      "expected": "\"Total\""
+    },
+    {
+      "name": "en-dash",
+      "input": "2026–2027",
+      "expected": "2026-2027"
+    },
+    {
+      "name": "em-dash",
+      "input": "Total—due",
+      "expected": "Total-due"
+    },
+    {
+      "name": "nbsp-to-space",
+      "input": "Total: $300",
+      "expected": "Total: $300"
+    },
+    {
+      "name": "soft-hyphen-dropped",
+      "input": "ware­house",
+      "expected": "warehouse"
+    },
+    {
+      "name": "line-wrap-hyphenation",
+      "input": "ware-\nhouse",
+      "expected": "warehouse"
+    },
+    {
+      "name": "line-wrap-hyphenation-with-indentation",
+      "input": "ware-\n  house",
+      "expected": "warehouse"
+    },
+    {
+      "name": "real-hyphen-preserved-when-not-line-wrapped",
+      "input": "well-known mover",
+      "expected": "well-known mover"
+    },
+    {
+      "name": "whitespace-collapse-and-trim",
+      "input": "  Total:\n\t$2,450.00  ",
+      "expected": "Total: $2,450.00"
+    },
+    {
+      "name": "case-preserved",
+      "input": "TOTAL Due",
+      "expected": "TOTAL Due"
+    },
+    {
+      "name": "combined-quotes-nbsp-and-line-wrap",
+      "input": "“Ware-\nhouse” is here",
+      "expected": "\"Warehouse\" is here"
+    }
+  ]
+}

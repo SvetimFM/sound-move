@@ -1,0 +1,9 @@
+{
+  "point": "delivery",
+  "tally": {
+    "expected": 6,
+    "present": 3,
+    "damaged": 1,
+    "missing": 2
+  }
+}

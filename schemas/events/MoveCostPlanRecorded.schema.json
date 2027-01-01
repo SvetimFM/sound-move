@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveCostPlanRecorded.schema.json",
+  "title": "MoveCostPlanRecorded",
+  "description": "Resident-saved alternative, separate from bookings and the payment ledger. Corrections preserve the previous worksheet and require review of competing versions.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.cost_plan_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "seriesId": {
+      "description": "First worksheet stream in this option. Null on creation.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "previousIds": {
+      "description": "All current worksheet versions reviewed by the household for this revision.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "sheet": {
+      "description": "Proposed costs and coverage.",
+      "$ref": "../common/MoveCostSheet.schema.json"
+    },
+    "reviewed": {
+      "description": "Move inputs used for this version.",
+      "$ref": "../common/MoveCostContext.schema.json"
+    }
+  },
+  "required": ["type", "moveId", "seriesId", "previousIds", "sheet", "reviewed"]
+}

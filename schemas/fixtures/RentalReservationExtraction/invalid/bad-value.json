@@ -1,0 +1,39 @@
+{
+  "vendor": {
+    "value": "Sample Truck Rental",
+    "span": {
+      "page": 1,
+      "quote": "Vendor: Sample Truck Rental"
+    }
+  },
+  "kind": {
+    "value": "truck",
+    "span": {
+      "page": 1,
+      "quote": "Service: truck"
+    }
+  },
+  "equipment": null,
+  "fromCity": {
+    "value": "Seattle",
+    "span": {
+      "page": 1,
+      "quote": "Pickup city: Seattle"
+    }
+  },
+  "toCity": null,
+  "startWindow": null,
+  "endWindow": null,
+  "coverage": null,
+  "hours": null,
+  "total": {
+    "value": {
+      "currency": "USD",
+      "amountCents": 35525
+    },
+    "span": {
+      "page": 1,
+      "quote": "Total: $355.25"
+    }
+  }
+}

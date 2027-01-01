@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattlePriorDate.schema.json",
+  "title": "SeattlePriorDate",
+  "description": "Earlier dates that the household replaced. Latest values live on the profile.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "kind": {
+      "description": "Which date changed.",
+      "type": "string",
+      "enum": ["pickup", "delivery"]
+    },
+    "previousOn": {
+      "type": "string",
+      "format": "date",
+      "description": "Former day."
+    }
+  },
+  "required": ["id", "occurredAt", "kind", "previousOn"]
+}

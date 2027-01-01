@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/DocumentKind.schema.json",
+  "title": "DocumentKind",
+  "description": "The kind of ingested document (docs/glossary.md: Document). Used by classify_document's output and anywhere code branches on what a document is.",
+  "type": "string",
+  "enum": [
+    "quote",
+    "estimate",
+    "order_for_service",
+    "bill_of_lading",
+    "inventory",
+    "invoice",
+    "receipt",
+    "email",
+    "message",
+    "rental_reservation",
+    "labor_booking",
+    "insurance",
+    "warranty",
+    "other"
+  ]
+}

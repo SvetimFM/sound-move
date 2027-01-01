@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Ping.schema.json",
+  "title": "Ping",
+  "description": "Test fixture: one member of a dotted-discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"signal.ping\".",
+      "const": "signal.ping"
+    },
+    "sequence": {
+      "description": "A sequence number. Non-negative, to exercise validate()'s minimum check when Ping is recursed into through the Signal union.",
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": ["type", "sequence"]
+}

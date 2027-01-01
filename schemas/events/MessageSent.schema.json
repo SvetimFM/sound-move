@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MessageSent.schema.json",
+  "title": "MessageSent",
+  "description": "A drafted \"Questions to send this mover\" email was actually sent (docs/briefs/phase-2c-questions-to-send.md). Committed only once the user's own mail app reports the message as sent - Homer never sends mail itself, so this event exists only to record that it happened, not to cause it. Lives on the same quote document stream as the message.drafted event it refers to, keyed by the same messageId.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"message.sent\".",
+      "const": "message.sent"
+    },
+    "messageId": {
+      "description": "The id of the message.drafted event this records the sending of.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "documentId": {
+      "description": "The quote document this message belongs to, the same as its message.drafted event's own documentId.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "sentAt": {
+      "description": "When the mail composer reported the message as sent, from the device's own clock.",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["type", "messageId", "documentId", "sentAt"]
+}

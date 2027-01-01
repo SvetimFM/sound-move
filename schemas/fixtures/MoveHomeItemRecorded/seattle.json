@@ -1,0 +1,21 @@
+{
+  "type": "move.home_item_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "itemId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+  "roomLabel": "Pantry",
+  "manufacturer": "Example",
+  "model": "Sample 101",
+  "serial": null,
+  "purchasedOn": "2026-06-11",
+  "paid": {
+    "amountCents": 5100,
+    "currency": "USD"
+  },
+  "receipt": "Binder A",
+  "warrantyEndsOn": "2027-06-11",
+  "careOn": "2027-06-01",
+  "careNote": "Clean filter",
+  "seriesId": null,
+  "previousIds": [],
+  "intervalMonths": 6
+}

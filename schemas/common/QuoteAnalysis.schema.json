@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysis.schema.json",
+  "title": "QuoteAnalysis",
+  "description": "A quote's full analysis against the household's own inventory, the risk rules and the realistic cost range (docs/briefs/phase-1d-diff-and-risk.md), committed as a quote.analyzed event's payload. Deterministic and idempotent to recompute: the same quote, items and vendor registration always produce the same QuoteAnalysis, so the app only ever commits a new quote.analyzed when this value actually differs from the last one.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "inventoryComparison": {
+      "description": "The household's items matched against the quote's listed inventory. Null when the household has no items yet ('no inventory yet' - the UI says 'Scan your home to compare').",
+      "anyOf": [{ "$ref": "./QuoteAnalysisInventoryComparison.schema.json" }, { "type": "null" }]
+    },
+    "flags": {
+      "description": "Every risk rule that fired, ranked in the risk-rule table's own order.",
+      "type": "array",
+      "items": { "$ref": "./QuoteAnalysisFlag.schema.json" },
+      "maxItems": 20
+    },
+    "checkNotes": {
+      "description": "Every risk rule that couldn't yet decide because a fact it needs hasn't verified.",
+      "type": "array",
+      "items": { "$ref": "./QuoteAnalysisCheckNote.schema.json" },
+      "maxItems": 20
+    },
+    "costRange": {
+      "description": "The realistic cost range next to the quoted total. Null when the quote states no total at all - there is nothing to range yet.",
+      "anyOf": [{ "$ref": "./QuoteAnalysisCostRange.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["inventoryComparison", "flags", "checkNotes", "costRange"]
+}

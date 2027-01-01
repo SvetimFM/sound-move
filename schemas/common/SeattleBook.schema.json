@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleBook.schema.json",
+  "title": "SeattleBook",
+  "description": "User-carried offline Seattle guide copy. Check all references and review with a person before importing into a new move.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Version for this open file format.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/1$"
+    },
+    "demo": {
+      "description": "Fictional demonstration, excluded from household import.",
+      "type": "boolean"
+    },
+    "profile": {
+      "description": "City and date choices.",
+      "$ref": "../common/SeattleProfile.schema.json"
+    },
+    "stage": {
+      "description": "Current phase.",
+      "type": "string",
+      "enum": ["planning", "pickup", "transit", "delivery", "closed"]
+    },
+    "selected": {
+      "description": "Chosen reference offer within the file.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "offers": {
+      "description": "Offers and revisions in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleOffer.schema.json"
+      },
+      "maxItems": 40
+    },
+    "checks": {
+      "description": "Personal checks in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleCheck.schema.json"
+      },
+      "maxItems": 240
+    },
+    "bookings": {
+      "description": "Reservations and reminders in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleBooking.schema.json"
+      },
+      "maxItems": 300
+    },
+    "done": {
+      "description": "Checked tasks. References are local to the file.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 90,
+        "pattern": "^[a-z0-9_-]+$"
+      },
+      "maxItems": 500,
+      "uniqueItems": true
+    },
+    "items": {
+      "description": "Tagged pieces, including excluded ones.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattlePiece.schema.json"
+      },
+      "maxItems": 1000
+    },
+    "journal": {
+      "description": "Timed notes from pickup and delivery.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleJournal.schema.json"
+      },
+      "maxItems": 500
+    },
+    "entries": {
+      "description": "All ledger entries in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleCharge.schema.json"
+      },
+      "maxItems": 1000
+    },
+    "conditions": {
+      "description": "Custody observations in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleObservation.schema.json"
+      },
+      "maxItems": 3000
+    },
+    "updates": {
+      "description": "Reported outcomes in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleOutcome.schema.json"
+      },
+      "maxItems": 1500
+    }
+  },
+  "required": [
+    "format",
+    "demo",
+    "profile",
+    "stage",
+    "selected",
+    "offers",
+    "checks",
+    "bookings",
+    "done",
+    "items",
+    "journal",
+    "entries",
+    "conditions",
+    "updates"
+  ]
+}

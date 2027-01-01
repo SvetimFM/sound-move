@@ -1,0 +1,6 @@
+{
+  "rule": "broker_only",
+  "severity": "high",
+  "explanation": "This company is a broker: it arranges your move but hands your shipment to another carrier to actually transport, so another company will have your stuff.",
+  "sourceFactPaths": ["vendor.role"]
+}

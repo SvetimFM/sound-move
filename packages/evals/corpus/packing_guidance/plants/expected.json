@@ -1,0 +1,5 @@
+{
+  "requiredWarningKeywords": ["plant"],
+  "hazardExpected": true,
+  "disassemblyExpected": false
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/FactSpanCheck.schema.json",
+  "title": "FactSpanCheck",
+  "description": "Whether one extracted fact's source span checked out against the document text, as part of a VerificationReport. One of these exists for every fact-bearing field in the task's output, whether or not that fact carried a span at all.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "factPath": {
+      "description": "Which field in the task's output this check covers, as a short dotted/bracketed path (for example \"vendor.name\" or \"lineItems[2]\").",
+      "type": "string"
+    },
+    "page": {
+      "description": "The page number the fact's span claimed, if it had one. Null when the fact had no span.",
+      "type": ["integer", "null"]
+    },
+    "quote": {
+      "description": "The verbatim quote the fact's span claimed, if it had one. Null when the fact had no span.",
+      "type": ["string", "null"]
+    },
+    "verified": {
+      "description": "True only when a span was given and `quote` was found, whitespace-normalized, on the stated page of the source document.",
+      "type": "boolean"
+    },
+    "reason": {
+      "description": "Why `verified` is false (for example \"no span provided\" or \"quote not found on the stated page\"). Null when `verified` is true.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["factPath", "page", "quote", "verified", "reason"]
+}

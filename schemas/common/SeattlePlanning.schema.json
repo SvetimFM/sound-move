@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattlePlanning.schema.json",
+  "title": "SeattlePlanning",
+  "description": "Additional household working records. Keep only the current option, group membership and sticker assignment.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "costs": {
+      "description": "Current working option. Linked amounts belong to the records that describe them, never to a new payment.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleCost.schema.json"
+      },
+      "maxItems": 24
+    },
+    "groups": {
+      "description": "A loose inventory line with more than one piece. Its recorded volume and weight are totals for the whole group.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleGroup.schema.json"
+      },
+      "maxItems": 1000
+    },
+    "counts": {
+      "description": "Exact custody counts for a grouped line at pickup or delivery.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleCount.schema.json"
+      },
+      "maxItems": 3000
+    },
+    "stickers": {
+      "description": "Canonical printed sticker numbers, separate from contact details and warehouse access credentials.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleStickers.schema.json"
+      },
+      "maxItems": 1000
+    },
+    "leads": {
+      "description": "Business details only. This is a prospective provider and does not carry operating authority or identity verification.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleLead.schema.json"
+      },
+      "maxItems": 100
+    },
+    "contacts": {
+      "description": "Manual follow-up log. No sent message, receipt, phone number, request text or authority claim.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleContact.schema.json"
+      },
+      "maxItems": 500
+    }
+  },
+  "required": ["costs", "groups", "counts", "stickers", "leads", "contacts"]
+}

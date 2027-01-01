@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveErased.schema.json",
+  "title": "MoveErased",
+  "description": "Content-free removal of one move and its exclusive home records. The move stream retains only identifiers to reject late events. See docs/architecture/move-removal.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.erased"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "originHomeId": {
+      "description": "Private home identity used as the origin of this move.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "destinationHomeId": {
+      "description": "Separate private home identity used as the destination of this move.",
+      "type": "string",
+      "format": "uuid"
+    }
+  },
+  "required": ["type", "moveId", "originHomeId", "destinationHomeId"]
+}

@@ -1,0 +1,8 @@
+{
+  "checkId": "a0300000-5254-427a-8230-000000000003",
+  "inquiry": {
+    "authority": "broker_active",
+    "phone": "same",
+    "callback": "confirmed"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MoveCostSheet.schema.json",
+  "title": "MoveCostSheet",
+  "description": "A resident's separate working budget. No commitments, transfers or deposits are made by saving a worksheet.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "description": "Short name for this option. No personal details.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "method": {
+      "description": "How the household would move under this option.",
+      "type": "string",
+      "enum": ["professional", "container", "rental", "self_move"]
+    },
+    "offerId": {
+      "description": "One written price, when selected. The amount lives on the source.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "reservationIds": {
+      "description": "Specific versions of active service reservations to include exactly once.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 30,
+      "uniqueItems": true
+    },
+    "lines": {
+      "description": "Additional entered rates only. Do not repeat the prices already included in selected sources.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/MoveCostLine.schema.json"
+      },
+      "maxItems": 30
+    },
+    "checked": {
+      "description": "Cost areas the household explicitly reviewed, including bundled and inapplicable costs.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/MoveCostCategory.schema.json"
+      },
+      "maxItems": 8,
+      "uniqueItems": true
+    },
+    "aligned": {
+      "type": "boolean",
+      "description": "Household checked that the work covers the move as planned, without duplicating a charge."
+    }
+  },
+  "required": ["title", "method", "offerId", "reservationIds", "lines", "checked", "aligned"]
+}

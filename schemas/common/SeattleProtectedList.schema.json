@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleProtectedList.schema.json",
+  "title": "SeattleProtectedList",
+  "description": "An explicitly reviewed inventory list for a separate move. The fixed authenticated label selects the list reader. This file never represents the entire move or goes to the gateway.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Fixed protection format and authenticated label for the encrypted contents.",
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 20,
+      "pattern": "^homer[.]seattle/list/1$"
+    },
+    "salt": {
+      "description": "Sixteen fresh random bytes in padded standard base64 for password-based key derivation.",
+      "type": "string",
+      "minLength": 24,
+      "maxLength": 24,
+      "pattern": "^[A-Za-z0-9+/]{22}==$"
+    },
+    "nonce": {
+      "description": "Twelve fresh random bytes in standard base64 for AES-GCM.",
+      "type": "string",
+      "minLength": 16,
+      "maxLength": 16,
+      "pattern": "^[A-Za-z0-9+/]{16}$"
+    },
+    "sealed": {
+      "description": "A canonical, six-column UTF-8 room list up to 128 KiB. Ciphertext followed by a sixteen-byte authentication tag in one padded standard base64 string. Verify the opened size, room list grammar and canonical representation before review.",
+      "type": "string",
+      "minLength": 24,
+      "maxLength": 174784,
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    }
+  },
+  "required": ["format", "salt", "nonce", "sealed"]
+}

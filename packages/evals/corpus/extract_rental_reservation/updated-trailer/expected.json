@@ -1,0 +1,69 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "U-Haul",
+      "span": {
+        "page": 1,
+        "quote": "Vendor: U-Haul"
+      }
+    },
+    "kind": {
+      "value": "trailer",
+      "span": {
+        "page": 1,
+        "quote": "Service: trailer"
+      }
+    },
+    "equipment": {
+      "value": "6 x 12",
+      "span": {
+        "page": 1,
+        "quote": "Trailer size: 6 x 12"
+      }
+    },
+    "fromCity": {
+      "value": "Renton",
+      "span": {
+        "page": 1,
+        "quote": "Pickup city: Renton"
+      }
+    },
+    "toCity": null,
+    "startWindow": null,
+    "endWindow": null,
+    "coverage": {
+      "value": "optional",
+      "span": {
+        "page": 2,
+        "quote": "Protection: optional"
+      }
+    },
+    "hours": null,
+    "workers": null,
+    "total": null
+  },
+  "reject": {
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 28500
+      },
+      "span": {
+        "page": 2,
+        "quote": "Total: $285"
+      }
+    },
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-11-02",
+        "latestOn": "2027-11-02",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Pickup date: 2027-11-02"
+      }
+    }
+  },
+  "exclude": ["8406", "425-555"]
+}

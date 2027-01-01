@@ -1,0 +1,111 @@
+{
+  "opening": [
+    { "groups": "AA", "outside": [], "plan": 0, "pair": [], "want": [] },
+    { "groups": "ABC", "outside": [], "plan": 0, "pair": [], "want": [1, 2, 3] },
+    { "groups": "ABA", "outside": [], "plan": 3, "pair": [], "want": [3, 2, 1] },
+    { "groups": "ABC", "outside": [], "plan": 1, "pair": [3, 2], "want": [3, 2, 1] },
+    { "groups": "ABACA", "outside": [], "plan": 0, "pair": [], "want": [1, 2, 4] },
+    { "groups": "AABBC", "outside": [3], "plan": 1, "pair": [], "want": [1, 4, 5] },
+    { "groups": "AABBC", "outside": [3, 4], "plan": 1, "pair": [], "want": [1, 5, 3] },
+    { "groups": "ABAAB", "outside": [1, 3], "plan": 2, "pair": [], "want": [2, 4, 5] },
+    { "groups": "AAA", "outside": [2], "plan": 0, "pair": [], "want": [1, 2, 3] },
+    { "groups": "AAAA", "outside": [1, 3], "plan": 0, "pair": [1, 2], "want": [1, 2, 4] },
+    { "groups": "ABCD", "outside": [1, 2, 3, 4], "plan": 0, "pair": [], "want": [1, 2, 3] },
+    { "groups": "ABCBDA", "outside": [3], "plan": 4, "pair": [1, 4], "want": [1, 4, 5] },
+    { "groups": "ABABC", "outside": [], "plan": 3, "pair": [1, 3], "want": [1, 3, 2] },
+    { "groups": "ABABC", "outside": [], "plan": 3, "pair": [1, 1], "want": [] },
+    { "groups": "ABABC", "outside": [], "plan": 3, "pair": [2, 8], "want": [] },
+    { "groups": "ABC", "outside": [], "plan": 4, "pair": [], "want": [] },
+    { "groups": "ABC", "outside": [], "plan": 1, "pair": [1], "want": [] },
+    { "groups": "ABC", "outside": [], "plan": 1, "pair": [2, 1, 3], "want": [] }
+  ],
+  "coverage": [
+    { "lines": [], "want": [0, 0, 0] },
+    { "lines": [[1, 1, 1, 1]], "want": [1, 0, 0] },
+    {
+      "lines": [[5, 5, 3, null], [1, 1, 0, null], [1, 1, 2, null], [1, 1, null, null]],
+      "want": [0, 3, 1]
+    },
+    {
+      "lines": [
+        [7, 7, 7, null],
+        [7, 7, 7, 7],
+        [7, 7, 7, 0],
+        [7, 7, 0, null],
+        [7, null, null, null]
+      ],
+      "want": [1, 2, 2]
+    },
+    { "lines": [[1, 0, 0, 0], [1, 1, 1, 0], [1, 2, 2, 2]], "want": [0, 3, 0] },
+    { "lines": [[1, 1, 1, 1], [4, 4, 4, 4], [4, 4, 4, 4]], "want": [3, 0, 0] },
+    { "lines": [[1, null, null, null], [2, null, null, 2], [2, null, 2, 2]], "want": [0, 0, 3] }
+  ],
+  "cartons": [
+    { "figures": [[40, 40], [50, 30], [null, null]], "caution": false, "want": "differentPlans" },
+    { "figures": [[40, 40], [40, 30], [null, null]], "caution": false, "want": "differentCounts" },
+    { "figures": [[40, 40], [40, 40], [40, 40]], "caution": false, "want": "sameCounts" },
+    { "figures": [[40, 40], [40, 40], [null, 40]], "caution": false, "want": "missingPlan" },
+    { "figures": [[40, 40], [40, 40], [40, null]], "caution": false, "want": "missingQuote" },
+    {
+      "figures": [[null, null], [null, null], [null, null]],
+      "caution": false,
+      "want": "missingPlan"
+    },
+    { "figures": [[0, 0], [0, 0], [0, 0]], "caution": false, "want": "sameCounts" },
+    { "figures": [[20, 0], [20, null], [20, 20]], "caution": false, "want": "differentCounts" },
+    { "figures": [[5, 5], [5, 5], [5, 5]], "caution": true, "want": "checkSource" },
+    { "figures": [[null, 3], [2, 2], [2, 2]], "caution": true, "want": "missingPlan" }
+  ],
+  "costs": [
+    {
+      "rows": [[485000], [428000, 65000, 110000], [402000]],
+      "shapes": ["above", "below", "below"],
+      "flips": ["BA"]
+    },
+    {
+      "rows": [[1000], [990, 10, 20], [990, 0, 10]],
+      "shapes": ["touches", "touches", "touches"],
+      "flips": []
+    },
+    {
+      "rows": [[1000], [990, 11, 20], [980, 41, 50]],
+      "shapes": ["above", "above", "above"],
+      "flips": ["BA", "CA", "CB"]
+    },
+    {
+      "rows": [[980, 41, 50], [990, 11, 20], [1000]],
+      "shapes": ["below", "below", "below"],
+      "flips": ["AB", "AC", "BC"]
+    },
+    {
+      "rows": [[null], [0, 0, 500], [500]],
+      "shapes": ["unknown", "unknown", "unknown"],
+      "flips": []
+    },
+    {
+      "rows": [[120, 10, 20], [130, 0, 10], [140]],
+      "shapes": ["sameRange", "touches", "touches"],
+      "flips": []
+    },
+    {
+      "rows": [[500, 0, 60], [480, 10, 40], [560, 11, 11]],
+      "shapes": ["overlaps", "above", "above"],
+      "flips": []
+    },
+    {
+      "rows": [[1000], [990, 10, 10], [1000, 0, 0]],
+      "shapes": ["equal", "equal", "equal"],
+      "flips": []
+    },
+    {
+      "rows": [[900], [999, 0, 1], [899, 3, 3]],
+      "shapes": ["above", "above", "below"],
+      "flips": ["CA"]
+    },
+    {
+      "rows": [[999999999, 999999999, 999999999], [0], [999999999, 0, 10]],
+      "shapes": ["unknown", "below", "unknown"],
+      "flips": []
+    }
+  ]
+}

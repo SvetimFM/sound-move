@@ -1,0 +1,89 @@
+{
+  "output": {
+    "vendor": {
+      "value": "Sample Truck Rental",
+      "span": {
+        "page": 1,
+        "quote": "Vendor: Sample Truck Rental"
+      }
+    },
+    "kind": {
+      "value": "truck",
+      "span": {
+        "page": 1,
+        "quote": "Service: truck"
+      }
+    },
+    "equipment": null,
+    "fromCity": {
+      "value": "Seattle",
+      "span": {
+        "page": 1,
+        "quote": "Pickup city: Seattle"
+      }
+    },
+    "toCity": null,
+    "startWindow": null,
+    "endWindow": null,
+    "coverage": null,
+    "hours": null,
+    "workers": null,
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 35525
+      },
+      "span": {
+        "page": 1,
+        "quote": "Total: $355.25"
+      }
+    }
+  },
+  "verification": {
+    "spans": [
+      {
+        "factPath": "vendor",
+        "verified": true,
+        "reason": null,
+        "page": 1,
+        "quote": "Vendor: Sample Truck Rental"
+      },
+      {
+        "factPath": "kind",
+        "verified": true,
+        "reason": null,
+        "page": 1,
+        "quote": "Service: truck"
+      },
+      {
+        "factPath": "fromCity",
+        "verified": true,
+        "reason": null,
+        "page": 1,
+        "quote": "Pickup city: Seattle"
+      },
+      {
+        "factPath": "total",
+        "verified": true,
+        "reason": null,
+        "page": 1,
+        "quote": "Total: $355.25"
+      }
+    ],
+    "dates": [],
+    "arithmetic": []
+  },
+  "attempts": [
+    {
+      "task": "extract_rental_reservation",
+      "taskVersion": "1",
+      "adapter": "fake",
+      "model": "smoke-1",
+      "inputTokens": 400,
+      "outputTokens": 85,
+      "costMicroUsd": 0,
+      "latencyMs": 20,
+      "outcome": "valid"
+    }
+  ]
+}

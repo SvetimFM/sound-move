@@ -1,0 +1,67 @@
+{
+  "hazardCategories": [
+    {
+      "category": "Possible flammables and compressed gases",
+      "examples": [
+        "gasoline",
+        "propane cylinders",
+        "lighter fluid",
+        "paints and thinners",
+        "oxygen cylinders"
+      ],
+      "source": "FMCSA · Before requesting services, hazardous materials · https://www.fmcsa.dot.gov/protect-your-move/how-to/subpartB"
+    },
+    {
+      "category": "Possible explosives or separately restricted articles",
+      "examples": ["fireworks", "ammunition", "firearms"],
+      "source": "FMCSA · Before requesting services, hazardous materials · https://www.fmcsa.dot.gov/protect-your-move/how-to/subpartB / One carrier’s policy · Mayflower · https://www.mayflower.com/moving-tips/moving-checklists/moving-company-item-restrictions"
+    },
+    {
+      "category": "Possible corrosives or poisons",
+      "examples": ["lawn chemicals", "household cleaners", "automotive batteries"],
+      "source": "One carrier’s policy · Mayflower · https://www.mayflower.com/moving-tips/moving-checklists/moving-company-item-restrictions"
+    },
+    {
+      "category": "Perishables to discuss with the carrier",
+      "examples": ["food requiring refrigeration"],
+      "source": "FMCSA · Before requesting services, hazardous materials · https://www.fmcsa.dot.gov/protect-your-move/how-to/subpartB"
+    },
+    {
+      "category": "Plants and soil needing a destination check",
+      "examples": ["living plants", "potting soil"],
+      "source": "USDA APHIS · Moving plants and soil · https://www.aphis.usda.gov/plant-pests-diseases/hungry-pests/how-stop-them/think-you-move-plants-or-soil"
+    },
+    {
+      "category": "Separate animal travel planning",
+      "examples": ["pets"],
+      "source": "USDA APHIS · Interstate pet travel · https://www.aphis.usda.gov/pet-travel/state-to-state"
+    },
+    {
+      "category": "Personal custody planning for valuables and essentials",
+      "examples": ["jewelry", "passports", "family photos", "heirlooms", "important records"],
+      "source": "One carrier’s policy · Mayflower · https://www.mayflower.com/moving-tips/moving-checklists/moving-company-item-restrictions"
+    }
+  ],
+  "commonPackingPractices": [
+    {
+      "text": "Separate fragile pieces with individual wrapping to limit contact.",
+      "source": "UPS · Packaging guide, fragile items · https://www.ups.com/assets/resources/smallbusiness/media/packaging-delivery.pdf"
+    },
+    {
+      "text": "Choose a sturdy book carton for dense books. Check the real weight before moving the carton.",
+      "source": "U-Haul · Packing an office · https://www.uhaul.com/Tips/how-to-pack-an-office-for-moving/"
+    },
+    {
+      "text": "Choose suitable padding for the contents and fill gaps to limit movement.",
+      "source": "UPS · Packaging tips · https://www.ups.com/us/en/support/shipping-support/packaging-tips"
+    },
+    {
+      "text": "Use recognizable room codes. Keep private descriptions off visible labels.",
+      "source": "Homer · Helper handout and room marker design · docs/architecture/helper-handout.md"
+    },
+    {
+      "text": "Use a clearly labeled bag for loose hardware. Avoid tape on finished furniture.",
+      "source": "U-Haul · Packing an office · https://www.uhaul.com/Tips/how-to-pack-an-office-for-moving/ / U-Haul · Storing furniture · https://www.uhaul.com/Tips/how-to-store-furniture-in-self-storage-27074/"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "Seattle",
+      "fromState": "WA",
+      "toCity": "Bellevue",
+      "toState": "WA",
+      "pickupOn": "2027-01-10",
+      "deliveryOn": "2027-01-10",
+      "method": "rental"
+    },
+    "stage": "closed",
+    "selected": null,
+    "offers": [],
+    "checks": [],
+    "bookings": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000010",
+        "occurredAt": "2026-12-27T20:01:00.000Z",
+        "kind": "services_old",
+        "label": "Old home · utility date",
+        "startOn": "2027-01-12",
+        "endOn": "2027-01-12",
+        "supersedesId": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000011",
+        "occurredAt": "2026-12-27T20:01:01.000Z",
+        "kind": "services_new",
+        "label": "New home · utility date",
+        "startOn": "2027-01-08",
+        "endOn": "2027-01-08",
+        "supersedesId": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000012",
+        "occurredAt": "2026-12-27T20:01:02.000Z",
+        "kind": "services_old",
+        "label": "Old home · utility date",
+        "startOn": "2027-01-13",
+        "endOn": "2027-01-13",
+        "supersedesId": "a0300000-5254-427a-8230-000000000010"
+      }
+    ],
+    "done": ["services-new"],
+    "items": [
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000001",
+        "occurredAt": "2027-01-08T21:10:01.000Z",
+        "number": 1,
+        "label": "Camera",
+        "room": "Office",
+        "type": "item",
+        "fragile": true,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000002",
+        "occurredAt": "2027-01-08T21:10:02.000Z",
+        "number": 2,
+        "label": "Records",
+        "room": "Office",
+        "type": "box",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000003",
+        "occurredAt": "2027-01-08T21:10:03.000Z",
+        "number": 3,
+        "label": "Tea kettle",
+        "room": "Kitchen",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000004",
+        "occurredAt": "2027-01-08T21:10:04.000Z",
+        "number": 4,
+        "label": "Lamp",
+        "room": "Living room",
+        "type": "item",
+        "fragile": true,
+        "packed": false,
+        "disposition": "move"
+      }
+    ],
+    "journal": [],
+    "entries": [],
+    "conditions": [
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000011",
+        "occurredAt": "2027-01-10T21:10:11.000Z",
+        "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000012",
+        "occurredAt": "2027-01-10T21:10:12.000Z",
+        "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000002",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000013",
+        "occurredAt": "2027-01-10T21:10:13.000Z",
+        "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000003",
+        "status": "loaded",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000014",
+        "occurredAt": "2027-01-10T21:10:14.000Z",
+        "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000004",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "61c9a9c2-4b33-4af2-8e85-000000000015",
+        "occurredAt": "2027-01-10T21:10:15.000Z",
+        "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000003",
+        "status": "received",
+        "detail": null,
+        "offerId": null
+      }
+    ],
+    "updates": []
+  },
+  "worksheets": null,
+  "planning": null,
+  "choices": null,
+  "deliveryReports": null,
+  "shifts": [],
+  "walks": [
+    {
+      "id": "c6ad2000-b047-4827-ba6c-777718000046",
+      "occurredAt": "2026-12-27T03:00:01.000Z",
+      "walk": {
+        "home": "leaving",
+        "region": "seattle",
+        "deposit": "yes",
+        "checklist": "lost",
+        "keys": "waiting",
+        "room": "bedroom",
+        "number": 2,
+        "observedOn": "2026-12-26",
+        "areas": [
+          {
+            "part": "floor",
+            "condition": "concern",
+            "concerns": ["mark", "cleaning"],
+            "detail": "Gray line along the rug by the window",
+            "hasPhoto": true
+          },
+          {
+            "part": "walls",
+            "condition": "clear",
+            "concerns": [],
+            "detail": null,
+            "hasPhoto": false
+          },
+          {
+            "part": "counters",
+            "condition": "absent",
+            "concerns": [],
+            "detail": null,
+            "hasPhoto": false
+          },
+          {
+            "part": "windows",
+            "condition": "blocked",
+            "concerns": [],
+            "detail": "Behind the shelf",
+            "hasPhoto": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "c6ad2000-b047-4827-ba6c-777718000047",
+      "occurredAt": "2026-12-27T04:00:01.000Z",
+      "walk": {
+        "home": "entering",
+        "region": "washington",
+        "deposit": "unsure",
+        "checklist": "incomplete",
+        "keys": "receipt",
+        "room": "bedroom",
+        "number": 2,
+        "observedOn": null,
+        "areas": [
+          {
+            "part": "floor",
+            "condition": "concern",
+            "concerns": ["mark"],
+            "detail": "Marca pequeña cerca de la puerta",
+            "hasPhoto": false
+          }
+        ]
+      }
+    }
+  ],
+  "separate": [
+    {
+      "id": "61c9a9c2-4b33-4af2-8e85-000000000020",
+      "occurredAt": "2027-01-11T21:10:20.000Z",
+      "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+      "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000011",
+      "expected": 1,
+      "choice": "here"
+    },
+    {
+      "id": "61c9a9c2-4b33-4af2-8e85-000000000021",
+      "occurredAt": "2027-01-11T21:10:21.000Z",
+      "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+      "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000011",
+      "expected": 1,
+      "choice": "apart"
+    },
+    {
+      "id": "61c9a9c2-4b33-4af2-8e85-000000000022",
+      "occurredAt": "2027-01-11T21:10:22.000Z",
+      "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+      "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000011",
+      "expected": 1,
+      "choice": "here"
+    },
+    {
+      "id": "61c9a9c2-4b33-4af2-8e85-000000000023",
+      "occurredAt": "2027-01-11T21:10:23.000Z",
+      "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000004",
+      "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000014",
+      "expected": 1,
+      "choice": "shipment"
+    }
+  ]
+}

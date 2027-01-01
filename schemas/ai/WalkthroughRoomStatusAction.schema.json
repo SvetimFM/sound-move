@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughRoomStatusAction.schema.json",
+  "title": "WalkthroughRoomStatusAction",
+  "description": "The model's own read of how covered this room is, shown to the user as a coverage line (for example \"Mostly covered - still to check: closet, under the bed\"). At most one per step is meaningful; emit it whenever the picture has changed enough to be worth updating.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"room_status\".",
+      "const": "room_status"
+    },
+    "coverage": {
+      "description": "How covered this room looks so far, from \"just_started\" to \"complete\".",
+      "type": "string",
+      "enum": ["just_started", "partial", "mostly_covered", "complete"]
+    },
+    "remainingAreas": {
+      "description": "Areas that likely still need a look, in plain words (for example \"closet\", \"under the bed\"). Empty when coverage is \"complete\" or nothing specific remains.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 80 },
+      "maxItems": 8
+    },
+    "summary": {
+      "description": "A one-line summary of where things stand, in plain words the user will see.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": ["type", "coverage", "remainingAreas", "summary"]
+}

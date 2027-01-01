@@ -1,0 +1,28 @@
+{
+  "inventoryComparison": {
+    "matched": [
+      { "label": "Dresser", "category": "furniture", "householdQuantity": 1, "quotedQuantity": 1 }
+    ],
+    "missing": [
+      { "label": "Sofa", "category": "furniture", "householdQuantity": 1, "quotedQuantity": 0 }
+    ],
+    "extra": [],
+    "quotedBoxCount": 18,
+    "estimatedBoxCount": 34
+  },
+  "flags": [
+    {
+      "rule": "inventory_gaps",
+      "severity": "high",
+      "explanation": "We found items in your inventory this quote doesn't list: Sofa.",
+      "sourceFactPaths": []
+    }
+  ],
+  "checkNotes": [],
+  "costRange": {
+    "low": { "amountCents": 245000, "currency": "USD" },
+    "high": { "amountCents": 269500, "currency": "USD" },
+    "confidence": 0.8,
+    "method": "binding_plus_10pct"
+  }
+}

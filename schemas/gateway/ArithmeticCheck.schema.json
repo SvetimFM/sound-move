@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/ArithmeticCheck.schema.json",
+  "title": "ArithmeticCheck",
+  "description": "One arithmetic consistency check on a task's output (for example line items summing to the stated total), as part of a VerificationReport.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "A short human-readable label for what this check compares (for example \"line items vs total\").",
+      "type": "string"
+    },
+    "expectedCents": {
+      "description": "The value computed from the output's parts, in integer cents (for example the sum of the line items).",
+      "type": "integer"
+    },
+    "actualCents": {
+      "description": "The value stated directly in the output, in integer cents (for example the stated total).",
+      "type": "integer"
+    },
+    "toleranceCents": {
+      "description": "How many cents `expectedCents` and `actualCents` are allowed to differ by and still pass.",
+      "type": "integer"
+    },
+    "passed": {
+      "description": "True when `expectedCents` and `actualCents` differ by no more than `toleranceCents`.",
+      "type": "boolean"
+    }
+  },
+  "required": ["description", "expectedCents", "actualCents", "toleranceCents", "passed"]
+}

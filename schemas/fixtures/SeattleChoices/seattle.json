@@ -1,0 +1,13 @@
+{
+  "priority": "timing",
+  "packing": "shared",
+  "canDrive": false,
+  "vehicle": null,
+  "placement": null,
+  "hiredLoading": true,
+  "firmDays": true,
+  "budget": {
+    "amountCents": 245099,
+    "currency": "USD"
+  }
+}

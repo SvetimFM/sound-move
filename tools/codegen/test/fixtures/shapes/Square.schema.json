@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/shapes/Square.schema.json",
+  "title": "Square",
+  "description": "Test fixture: the other member of a plain (non-dotted) discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "Discriminator; always \"square\".",
+      "const": "square"
+    },
+    "side": {
+      "description": "The square's side length.",
+      "type": "number"
+    }
+  },
+  "required": ["kind", "side"]
+}

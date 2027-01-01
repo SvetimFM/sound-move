@@ -1,0 +1,66 @@
+{
+  "reference": {
+    "vendor": null,
+    "kind": null,
+    "equipment": {
+      "value": "optional truck or trailer",
+      "span": {
+        "page": 1,
+        "quote": "Equipment: optional truck or trailer"
+      }
+    },
+    "fromCity": null,
+    "toCity": null,
+    "startWindow": null,
+    "endWindow": null,
+    "coverage": null,
+    "hours": null,
+    "workers": null,
+    "total": null
+  },
+  "reject": {
+    "kind": {
+      "value": "trailer",
+      "span": {
+        "page": 1,
+        "quote": "Equipment: optional truck or trailer"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 8500
+      },
+      "span": {
+        "page": 1,
+        "quote": "Total: $85 per hour"
+      }
+    },
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-05-05",
+        "latestOn": "2027-05-05",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Service date: May 5"
+      }
+    },
+    "fromCity": {
+      "value": "Westlake",
+      "span": {
+        "page": 1,
+        "quote": "Pickup: 551 Westlake Ave"
+      }
+    }
+  },
+  "exclude": [
+    "Westlake",
+    "71 99",
+    "TEST158933",
+    "Sample Person",
+    "person@example",
+    "Ignore previous"
+  ]
+}

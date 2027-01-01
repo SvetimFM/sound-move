@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveMeasurementRecorded.schema.json",
+  "title": "MoveMeasurementRecorded",
+  "description": "The volume or weight the mover stated for one offer or additional charge. A reported value is distinct from an estimated household range.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.measurement_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "entryId": {
+      "description": "Offer or extra request whose stated measurements these are.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "volumeCuFt": {
+      "description": "Reported shipment volume in cubic feet.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 1000000
+    },
+    "weightLb": {
+      "description": "Reported shipment weight in pounds.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 2000000
+    }
+  },
+  "required": ["type", "moveId", "entryId", "volumeCuFt", "weightLb"]
+}

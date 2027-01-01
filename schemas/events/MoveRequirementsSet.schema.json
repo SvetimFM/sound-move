@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveRequirementsSet.schema.json",
+  "title": "MoveRequirementsSet",
+  "description": "Access details and extra services to check against each offer. Replaces the previous review for this move.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.requirements_set"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "origin": {
+      "description": "Pickup property.",
+      "$ref": "../common/BuildingAccess.schema.json"
+    },
+    "destination": {
+      "description": "Delivery property.",
+      "$ref": "../common/BuildingAccess.schema.json"
+    },
+    "services": {
+      "description": "Services selected explicitly, in addition to any inferred from access.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/MovingService.schema.json"
+      },
+      "maxItems": 12
+    }
+  },
+  "required": ["type", "moveId", "origin", "destination", "services"]
+}

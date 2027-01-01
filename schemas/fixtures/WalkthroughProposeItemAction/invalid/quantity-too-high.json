@@ -1,0 +1,19 @@
+{
+  "type": "propose_item",
+  "ref": "itm_boxes_1",
+  "label": "Moving boxes",
+  "category": "boxes",
+  "quantity": 501,
+  "quantityIsEstimate": true,
+  "volume": { "lowCuFt": 2, "highCuFt": 4, "confidence": 0.6, "method": "category_prior" },
+  "weight": { "lowLb": 10, "highLb": 50, "confidence": 0.6, "method": "category_prior" },
+  "dimensionRange": null,
+  "fragile": false,
+  "disassemblyNotes": null,
+  "confidence": 0.3,
+  "basis": "seen",
+  "basisReason": null,
+  "frameIndex": 0,
+  "boundingBox": null,
+  "refines": null
+}

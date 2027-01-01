@@ -1,0 +1,50 @@
+{
+  "id": "46b64008-33b2-48dd-a0c1-237cc2732237",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "move",
+  "streamId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+  "hlc": "001790867160000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "move.created",
+    "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+    "originHomeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+    "destinationHomeId": "6d26653a-0d52-4b10-9783-4e899e19580f",
+    "dateWindow": {
+      "earliestOn": "2026-11-01",
+      "latestOn": "2026-11-15",
+      "flexibility": "flexible"
+    },
+    "captureIntent": "scan_home"
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "user",
+    "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+    "displayName": "Jordan Rivera"
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "user_input",
+        "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "human",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    }
+  ],
+  "proposalId": null,
+  "causationId": "f6400151-b44f-409f-883a-10e4879fdf41",
+  "correlationId": "055d661e-7829-4e56-bee2-db894e39451b",
+  "occurredAt": "2026-10-01T15:06:00Z",
+  "recordedAt": "2026-10-01T15:06:01Z",
+  "custodyLink": null
+}

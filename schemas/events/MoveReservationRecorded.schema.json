@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveReservationRecorded.schema.json",
+  "title": "MoveReservationRecorded",
+  "description": "A reviewed equipment, storage or labor reservation. A new revision replaces the active commitment and leaves prior terms in history.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.reservation_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "supersedesId": {
+      "description": "Earlier reservation in this same move.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "documentId": {
+      "description": "The local source document if it is on file.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "terms": {
+      "description": "User-reviewed reservation.",
+      "$ref": "../common/ReservationTerms.schema.json"
+    }
+  },
+  "required": ["type", "moveId", "supersedesId", "documentId", "terms"]
+}

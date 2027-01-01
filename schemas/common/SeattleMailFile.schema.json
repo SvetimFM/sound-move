@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleMailFile.schema.json",
+  "title": "SeattleMailFile",
+  "description": "Portable version 10 preserves explicitly reviewed mail steps alongside the itinerary. It contains no individual sender or forwarding answers.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Portable guide version.",
+      "type": "string",
+      "minLength": 16,
+      "maxLength": 16,
+      "pattern": "^homer[.]seattle/10$"
+    },
+    "move": {
+      "description": "Version 1 itinerary, optionally including the utility dates and checks introduced in version 7.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Version 2 worksheets, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleWorksheets.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "planning": {
+      "description": "Version 3 planning, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattlePlanning.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "choices": {
+      "description": "Version 4 method choices, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleChoices.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deliveryReports": {
+      "description": "Delivery reports from version 5, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleDeliveryReports.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "shifts": {
+      "description": "Version 6 crew logs, if any.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleShift.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 30
+    },
+    "walks": {
+      "description": "Room checks for either home. Each has an independent identity.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleRental.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 100
+    },
+    "separate": {
+      "description": "Reviewed decisions linked to off-load pickup records.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleSeparate.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 3000
+    },
+    "mail": {
+      "description": "Reviewed steps in post, senders, records order. All three correspond to the whole address reminder.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "../common/MailReviewStep.schema.json"
+      }
+    }
+  },
+  "required": [
+    "format",
+    "move",
+    "worksheets",
+    "planning",
+    "choices",
+    "deliveryReports",
+    "shifts",
+    "walks",
+    "separate",
+    "mail"
+  ]
+}

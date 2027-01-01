@@ -1,0 +1,644 @@
+[
+  {
+    "value": "released_value",
+    "page": "Valuation: Released Value Protection.",
+    "quote": "Released Value Protection",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "released value protection",
+    "quote": "released value protection",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection is included at no extra charge.",
+    "quote": "Released Value Protection is included at no extra charge.",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection or Full Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "DECLINED: Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "The shipper waived Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "No Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Customer did not choose Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "I don’t want Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Available options: Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Reject Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Optional Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Not offered: Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Without Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "[ ] Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Choose one: Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Valuation not selected: Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Do not apply Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Cancelled Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Removed Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Excluding Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Do not use Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Is this Released Value Protection?",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection: no",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection: waived",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection (optional)",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection was declined",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection is not selected",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection is excluded.",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection may be available upon request",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection?",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection or other coverage",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection cancelled",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection was rejected",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection - unchecked",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection: [ ]",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection / Released Value Protection",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value Protection: N/A",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "xReleased Value Protection special",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released Value ProtectionAdded",
+    "quote": "Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Valuation: Full Value Protection.",
+    "quote": "Full Value Protection",
+    "expected": true
+  },
+  {
+    "value": "full_value",
+    "page": "full value protection",
+    "quote": "full value protection",
+    "expected": true
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection is included at no extra charge.",
+    "quote": "Full Value Protection is included at no extra charge.",
+    "expected": true
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection or Released Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "DECLINED: Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "The shipper waived Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "No Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Customer did not choose Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "I don’t want Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Available options: Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Reject Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Optional Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Not offered: Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Without Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "[ ] Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Choose one: Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Valuation not selected: Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Do not apply Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Cancelled Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Removed Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Excluding Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Do not use Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Is this Full Value Protection?",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection: no",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection: waived",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection (optional)",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection was declined",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection is not selected",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection is excluded.",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection may be available upon request",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection?",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection or other coverage",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection cancelled",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection was rejected",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection - unchecked",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection: [ ]",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection / Full Value Protection",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value Protection: N/A",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "xFull Value Protection special",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Full Value ProtectionAdded",
+    "quote": "Full Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "$0.60 per pound",
+    "quote": "$0.60 per pound",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Transport rate: $0.60 per pound",
+    "quote": "Transport rate: $0.60 per pound",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Freight $1.80 per lb",
+    "quote": "Freight $1.80 per lb",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Overage charge $2.00 per pound per article",
+    "quote": "Overage charge $2.00 per pound per article",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Bus weight, $11 per pound",
+    "quote": "Bus weight, $11 per pound",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Liability limit: $6.25 per pound of shipment",
+    "quote": "Liability limit: $6.25 per pound of shipment",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "$0.60 per lb per article",
+    "quote": "$0.60 per lb per article",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Basic value protection at $0.72 per pound per article",
+    "quote": "Basic value protection at $0.72 per pound per article",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Valuation coverage is provided at $1.80 per pound per article.",
+    "quote": "Valuation coverage is provided at $1.80 per pound per article.",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Declared value: $0.60 per pound of shipment",
+    "quote": "Declared value: $0.60 per pound of shipment",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Valuation $0.60 per pound per article. Freight price.",
+    "quote": "Valuation $0.60 per pound per article. Freight price.",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Full Value Protection, $0.60 per pound per article.",
+    "quote": "Full Value Protection, $0.60 per pound per article.",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Full Value waived, price $0.60 per lb",
+    "quote": "Full Value waived, price $0.60 per lb",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "we waived released value",
+    "quote": "we waived released value",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "not released value",
+    "quote": "not released value",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "No released value protection",
+    "quote": "No released value protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Do not select Released Value Protection",
+    "quote": "Do not select Released Value Protection",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Released value or full value",
+    "quote": "Released value or full value",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Would you like released value?",
+    "quote": "Would you like released value?",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Valuation coverage is provided at $0.60 per pound per article.",
+    "quote": "Valuation coverage is provided at $0.60 per pound per article.",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "Liability is limited to $0.60 per lb per article.",
+    "quote": "Liability is limited to $0.60 per lb per article.",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "Valuation coverage is provided at $0.60 per pound per article.",
+    "quote": "$0.60 per pound per article",
+    "expected": false
+  },
+  {
+    "value": "released_value",
+    "page": "Declined the other option. Released value",
+    "quote": "Released value",
+    "expected": true
+  },
+  {
+    "value": "full_value",
+    "page": "Released value and Full value are available.",
+    "quote": "Full value",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Decline: Full value",
+    "quote": "Full value",
+    "expected": false
+  },
+  {
+    "value": "full_value",
+    "page": "Valuation: Full value",
+    "quote": "Full value",
+    "expected": true
+  },
+  {
+    "value": "released_value",
+    "page": "Release declined: Released Value (no)",
+    "quote": "Released Value",
+    "expected": false
+  }
+]

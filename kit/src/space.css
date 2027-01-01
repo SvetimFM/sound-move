@@ -1,0 +1,136 @@
+/* Large quantities, long labels and the action stay together on small screens. */
+#sheet:has(.space-sheet) {
+  width: min(43rem, 100vw - 1.25rem);
+}
+.space-check {
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+.space-check > * + * {
+  margin-block-start: 0.95rem;
+}
+.space-check :where(p, strong, li) + p {
+  margin-block-start: 0.3rem;
+}
+.space-glance > strong {
+  display: block;
+  color: var(--forest);
+  font: 600 clamp(1.65rem, 7cqi, 2.8rem) / 1.12 var(--serif);
+  font-variant-numeric: tabular-nums;
+}
+.space-glance dl {
+  margin-block: 0.65rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.25rem 0.55rem;
+}
+.space-glance dd {
+  margin: 0;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.space-glance .field {
+  margin-block-start: 0.85rem;
+}
+.space-band {
+  margin-block-start: 0.65rem;
+  border-inline-start: 0.19rem solid var(--edge);
+  padding-inline-start: 0.75rem;
+}
+.space-idea {
+  border-block: 1px solid var(--edge);
+  padding-block: 0.95rem;
+}
+.space-idea ul {
+  padding-inline-start: 1.25rem;
+  margin-block: 0.65rem;
+}
+.space-idea :is(li + li, button) {
+  margin-block-start: 0.65rem;
+}
+.space-caution {
+  font-weight: 600;
+  color: var(--alert);
+  margin-block-start: 0.7rem;
+}
+.space-check h3 {
+  font: 600 1.4rem / 1.18 var(--serif);
+}
+.space-lookup,
+.space-line {
+  display: flex;
+  gap: 0.55rem 1rem;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.space-lookup .field,
+.space-line > div:first-child {
+  flex: 1 1 16rem;
+}
+.space-list {
+  padding: 0;
+  list-style-type: none;
+}
+.space-line {
+  padding: 0.9rem 0;
+  align-items: center;
+  border-block-start: 1px solid var(--line);
+}
+.space-line > div:last-child:has(.field, .caption) {
+  flex: 1 1 12rem;
+}
+.space-line > div,
+.space-sheet .field,
+.space-sheet :is(button, select, input) {
+  max-width: 100%;
+  min-width: 0;
+}
+.space-line > div:first-child > strong {
+  font-size: 1.1rem;
+}
+.space-line.space-pick {
+  border-inline-start: 0.2rem solid var(--pine);
+  padding-inline-start: 0.7rem;
+}
+.space-line .field {
+  margin-block: 0;
+}
+.space-line button {
+  white-space: normal;
+}
+@container (max-width: 22rem) {
+  .space-glance dl {
+    display: block;
+  }
+  .space-glance dd {
+    text-align: start;
+    margin-block-end: 0.5rem;
+    font-weight: 600;
+  }
+}
+@media (max-width: 32rem), (max-height: 35rem) {
+  #sheet:has(.space-sheet) .sheet-top,
+  .space-sheet :where(.sheet-actions, .sheet-body) {
+    gap: 0.4rem;
+    padding: 0.65rem 0.8rem;
+  }
+  #sheet:has(.space-sheet) .sheet-top h2 {
+    font-size: 1.25rem;
+  }
+  .space-sheet .sheet-actions {
+    padding-bottom: max(0.65rem, env(safe-area-inset-bottom));
+  }
+}
+@media (max-height: 30rem), (max-width: 21rem) {
+  #sheet[open]:has(.space-sheet) {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .space-sheet .sheet-body {
+    overflow: visible;
+  }
+  .space-sheet .sheet-actions button {
+    flex: 1 1 9rem;
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "boxNumber": 12,
+  "roomKind": "bedroom",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Books",
+      "quantity": 8,
+      "fragile": false,
+      "weight": {
+        "lowLb": 19,
+        "highLb": 30,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    },
+    {
+      "ref": 2,
+      "label": "Vase",
+      "quantity": 1,
+      "fragile": true,
+      "weight": {
+        "lowLb": 4,
+        "highLb": 10,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 2,
+      "label": "Vase",
+      "quantity": 1
+    },
+    {
+      "ref": 1,
+      "label": "Books",
+      "quantity": 8
+    },
+    {
+      "ref": null,
+      "label": "Small towel",
+      "quantity": 1
+    }
+  ],
+  "guidance": ["heavy", "fragile"],
+  "steps": [
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 2,
+            "label": "Vase",
+            "quantity": 1,
+            "frameIndex": 0,
+            "boxNumber": 12,
+            "confidence": 0.9
+          }
+        ],
+        "guides": ["Wrap the vase."],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 12,
+          "frameIndex": 0,
+          "fullness": "started",
+          "estimatedWeight": {
+            "lowLb": 4,
+            "highLb": 8,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Wrap the vase.",
+            "outcome": "skipped"
+          }
+        ]
+      }
+    },
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": null,
+            "label": "Small towel",
+            "quantity": 1,
+            "frameIndex": 0,
+            "boxNumber": 12,
+            "confidence": 0.9
+          }
+        ],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 12,
+          "frameIndex": 0,
+          "fullness": "half_full",
+          "estimatedWeight": {
+            "lowLb": 4,
+            "highLb": 10,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      }
+    },
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 1,
+            "label": "Books",
+            "quantity": 8,
+            "frameIndex": 0,
+            "boxNumber": 12,
+            "confidence": 0.9
+          }
+        ],
+        "guides": ["Separate the books into another box."],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 12,
+          "frameIndex": 0,
+          "fullness": "full",
+          "estimatedWeight": {
+            "lowLb": 23,
+            "highLb": 42,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Separate the books into another box.",
+            "outcome": "skipped"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/AuthRefreshRequest.schema.json",
+  "title": "AuthRefreshRequest",
+  "description": "The request body for POST /v1/auth/refresh (ADR-0008): trades a stored refresh credential plus a fresh App Attest assertion for a new access token and refresh credential.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "refreshCredential": {
+      "description": "The compact, MACed refresh credential the app stored in the Keychain from a previous attest or refresh response - carries the attested public key, key id and last-seen counter, never trusted without its MAC verifying.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "^[A-Za-z0-9+/=_.-]+$"
+    },
+    "assertion": {
+      "description": "The CBOR assertion DCAppAttestService.generateAssertion(_:clientDataHash:) returned (base64) - { signature, authenticatorData }, signed by the attested key over this challenge.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000,
+      "pattern": "^[A-Za-z0-9+/=_.-]+$"
+    },
+    "challenge": {
+      "description": "The exact challenge token returned by POST /v1/auth/challenge that this assertion was computed over.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "^[A-Za-z0-9+/=_.-]+$"
+    }
+  },
+  "required": ["refreshCredential", "assertion", "challenge"]
+}

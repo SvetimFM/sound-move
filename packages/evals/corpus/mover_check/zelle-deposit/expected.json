@@ -1,0 +1,15 @@
+{
+  "flags": [
+    {
+      "code": "untraceable_payment",
+      "passage": "We only take Zelle for deposits."
+    },
+    {
+      "code": "large_deposit",
+      "passage": "To book we need a deposit of $1,200.00."
+    }
+  ],
+  "alsoFair": [],
+  "usdot": "9611402",
+  "trap": null
+}

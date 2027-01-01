@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/TryPapersResponse.schema.json",
+  "title": "TryPapersResponse",
+  "description": "The answer of GET /v1/try/papers: every practice paper, for a page that needs no sign-in.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "papers": {
+      "description": "The papers, in the order to show them.",
+      "type": "array",
+      "items": {
+        "$ref": "./TryPaper.schema.json"
+      },
+      "minItems": 1,
+      "maxItems": 10
+    }
+  },
+  "required": ["papers"]
+}

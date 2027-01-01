@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RoomPlanSummary.schema.json",
+  "title": "RoomPlanSummary",
+  "description": "A selection from a single on-device RoomPlan scan. Floor bounds and surfaces are optional in the review. Objects can omit fixtures, items left behind and missed detections. A summary can reveal details of a home. Sharing needs a separate decision.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "dimensions": {
+      "description": "Bounds of a floor section and the tallest recorded wall, or null when unavailable or omitted.",
+      "anyOf": [{ "$ref": "./RoomPlanDimensions.schema.json" }, { "type": "null" }]
+    },
+    "surfaces": {
+      "description": "Recorded surfaces. The list can be incomplete or withheld.",
+      "type": "array",
+      "items": { "$ref": "./RoomPlanSurface.schema.json" },
+      "maxItems": 64
+    },
+    "objects": {
+      "description": "Objects retained from the scan, with approximate dimensions and category confidence.",
+      "type": "array",
+      "items": { "$ref": "./RoomPlanObject.schema.json" },
+      "maxItems": 64
+    }
+  },
+  "required": ["dimensions", "surfaces", "objects"]
+}

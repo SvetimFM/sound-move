@@ -1,0 +1,10 @@
+[[page 1]]
+Penske Truck Rental confirmation
+Service type: truck rental
+Vehicle: 22 ft truck
+Pickup: Renton
+Pickup date: June 17, 2027
+Return city: Portland, OR
+End date: 2027-06-20
+Customer email: person@example.test
+Estimated total $820.20

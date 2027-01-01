@@ -1,0 +1,16 @@
+[[page 1]]
+Vendor: U-Haul
+Service: moving truck
+Equipment: 15 ft truck
+Pickup city: Seattle
+Pickup address: 9331 Example Pl
+Pickup date: 04/12/2027
+PIN: 0847
+Return city: Bellevue, WA
+Return date: 2027-04-13
+
+[[page 2]]
+Protection: Safemove Plus declined
+Rental total: $285.70
+Deposit: $50
+Confirmation number: SYNTH62241

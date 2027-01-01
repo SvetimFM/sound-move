@@ -1,0 +1,6 @@
+{
+  "type": "materials",
+  "name": "Mirror/picture box",
+  "quantity": { "lowCount": 1, "highCount": 1, "confidence": 0.8, "method": "model_estimate" },
+  "reason": "Keeps the glass flat and upright so it can't flex or get struck edge-on."
+}

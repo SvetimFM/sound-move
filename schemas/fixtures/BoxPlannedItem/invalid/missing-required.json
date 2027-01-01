@@ -1,0 +1,11 @@
+{
+  "label": "Dinner plates",
+  "quantity": 4,
+  "fragile": true,
+  "weight": {
+    "lowLb": 2,
+    "highLb": 6,
+    "confidence": 0.5,
+    "method": "Inventory range"
+  }
+}

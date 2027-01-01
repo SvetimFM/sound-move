@@ -1,0 +1,161 @@
+name: iOS
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "ios/**"
+      - "schemas/**"
+      - "tools/codegen/**"
+      - ".github/workflows/ios.yml"
+  push:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - "schemas/**"
+      - "tools/codegen/**"
+      - ".github/workflows/ios.yml"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  packages:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Xcode version
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | head -n1 | sed -E 's/Xcode ([0-9]+).*/\1/')
+          if ! [[ "$major" =~ ^[0-9]+$ ]]; then
+            echo "::error::Could not parse an Xcode major version from 'xcodebuild -version' (got \"$major\"). Failing closed rather than skipping the version check."
+            exit 1
+          fi
+          if [ "$major" -lt 26 ]; then
+            echo "::error::Xcode $major is older than 26, which this project requires."
+            exit 1
+          fi
+
+      - name: Ensure xcodegen and xcbeautify are installed
+        run: |
+          command -v xcodegen >/dev/null 2>&1 || brew install xcodegen
+          command -v xcbeautify >/dev/null 2>&1 || brew install xcbeautify
+
+      - name: Swift package tests (every package in ios/Packages/)
+        run: |
+          for pkg in ios/Packages/*/; do
+            echo "::group::swift test --package-path $pkg"
+            # HomerData reads pages with Vision against real time limits. A thousand tests at once on
+            # the runner's few cores run those limits out.
+            args=()
+            if [[ "$pkg" == *HomerData/ ]]; then args+=(--no-parallel); fi
+            swift test --package-path "$pkg" ${args[@]+"${args[@]}"}
+            echo "::endgroup::"
+          done
+
+  app:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check Xcode version
+        run: |
+          xcodebuild -version
+          major=$(xcodebuild -version | head -n1 | sed -E 's/Xcode ([0-9]+).*/\1/')
+          if ! [[ "$major" =~ ^[0-9]+$ ]]; then
+            echo "::error::Could not parse an Xcode major version from 'xcodebuild -version' (got \"$major\"). Failing closed rather than skipping the version check."
+            exit 1
+          fi
+          if [ "$major" -lt 26 ]; then
+            echo "::error::Xcode $major is older than 26, which this project requires."
+            exit 1
+          fi
+
+      - name: Ensure xcodegen and xcbeautify are installed
+        run: |
+          command -v xcodegen >/dev/null 2>&1 || brew install xcodegen
+          command -v xcbeautify >/dev/null 2>&1 || brew install xcbeautify
+
+      - name: Create a local Secrets.xcconfig (no real token - CI has none to give it)
+        run: |
+          # Config/Secrets.xcconfig is gitignored (docs/briefs/phase-1b-ios-quote-flow.md: never
+          # committed, never a real token in CI) but xcodegen's Debug configFiles reference
+          # still needs *some* file to exist at generation time - the example's own placeholder
+          # value is never a real dev token, so this is safe to create unconditionally.
+          cp ios/Config/Secrets.example.xcconfig ios/Config/Secrets.xcconfig
+
+      - name: Generate the Xcode project
+        run: xcodegen generate --spec ios/project.yml
+
+      - name: Build for the iOS Simulator
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project ios/Homer.xcodeproj \
+            -scheme Homer \
+            -destination 'generic/platform=iOS Simulator' \
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO HOMER_CLOUDKIT_FLAG= 2>&1 | tee "$RUNNER_TEMP/build.log" | xcbeautify || {
+              # xcbeautify drops some compiler messages, a crash among them.
+              grep -nE "error:|Stack dump|^[0-9]+\.[[:space:]]|Assertion|signal" "$RUNNER_TEMP/build.log" | sort -u -t: -k2 | cut -c1-400 | tail -60
+              exit 1
+            }
+
+      - name: Release build must never carry a gateway dev token anywhere in its .app
+        run: |
+          set -o pipefail
+          xcodebuild build \
+            -project ios/Homer.xcodeproj \
+            -scheme Homer \
+            -configuration Release \
+            -destination 'generic/platform=iOS Simulator' \
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO HOMER_CLOUDKIT_FLAG= 2>&1 | tee "$RUNNER_TEMP/build.log" | xcbeautify || {
+              # xcbeautify drops some compiler messages, a crash among them.
+              grep -nE "error:|Stack dump|^[0-9]+\.[[:space:]]|Assertion|signal" "$RUNNER_TEMP/build.log" | sort -u -t: -k2 | cut -c1-400 | tail -60
+              exit 1
+            }
+
+          build_dir=$(xcodebuild -showBuildSettings \
+            -project ios/Homer.xcodeproj -scheme Homer -configuration Release \
+            -destination 'generic/platform=iOS Simulator' 2>/dev/null \
+            | grep -m1 'CONFIGURATION_BUILD_DIR =' | sed 's/.*= //')
+          app_path="$build_dir/Homer.app"
+          plist_path="$app_path/Info.plist"
+          if [ ! -f "$plist_path" ]; then
+            echo "::error::Release build product's Info.plist not found at $plist_path"
+            exit 1
+          fi
+
+          # Fix round 1 item 16, "fails closed": a key that is missing entirely (plutil -extract
+          # itself fails, a non-zero exit) must never be treated the same as a key that is
+          # present but empty - we can't confirm an absent key is safe, so failing to read it at
+          # all is itself a failure here, not silently ignored.
+          if ! token=$(plutil -extract HomerGatewayDevToken raw -o - "$plist_path" 2>/dev/null); then
+            echo "::error::HomerGatewayDevToken key is missing from the Release Info.plist at $plist_path - failing closed rather than assuming it's empty."
+            exit 1
+          fi
+          # Never interpolate $token into any output below - it could be a real secret on a
+          # local run with a genuine key configured, even though CI itself never has one.
+          if [ -n "$token" ]; then
+            echo "::error::Release build's Info.plist HomerGatewayDevToken is non-empty - a Release build must never carry a dev token (docs/briefs/phase-1b-ios-quote-flow.md)."
+            exit 1
+          fi
+          echo "Release Info.plist HomerGatewayDevToken is empty, as required."
+
+          # Defense in depth: search every file in the whole Release .app (not only the one
+          # plist key above) for CI's own known placeholder dev token
+          # (ios/Config/Secrets.example.xcconfig, copied to Secrets.xcconfig by an earlier step)
+          # - catches the token leaking into some other resource or a different plist, not just
+          # this one key.
+          placeholder_token=$(sed -nE 's/^[[:space:]]*HOMER_GATEWAY_DEV_TOKEN[[:space:]]*=[[:space:]]*//p' ios/Config/Secrets.example.xcconfig)
+          if [ -z "$placeholder_token" ]; then
+            echo "::error::Could not read the placeholder token from ios/Config/Secrets.example.xcconfig - failing closed."
+            exit 1
+          fi
+          if grep -r -l --binary-files=binary -F -- "$placeholder_token" "$app_path" > /dev/null; then
+            echo "::error::The gateway dev token placeholder was found somewhere inside the Release .app bundle (not only Info.plist) - a Release build must never carry it anywhere."
+            exit 1
+          fi
+          echo "No occurrence of the dev token placeholder found anywhere in the Release .app bundle."

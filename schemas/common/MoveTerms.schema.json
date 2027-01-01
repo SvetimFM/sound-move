@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MoveTerms.schema.json",
+  "title": "MoveTerms",
+  "description": "Terms entered or explicitly confirmed by a person. Unknown amounts and dates are null.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "vendor": {
+      "description": "Name on the offer.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "role": {
+      "description": "Role represented to the user.",
+      "$ref": "../ai/VendorRole.schema.json"
+    },
+    "carrier": {
+      "description": "The company expected to take custody.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "identifier": {
+      "description": "Permit, USDOT or MC printed on the offer.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "quoteType": {
+      "description": "How the mover priced this offer.",
+      "$ref": "../ai/QuoteType.schema.json"
+    },
+    "total": {
+      "description": "Written or represented total.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deposit": {
+      "description": "Requested deposit, separate from payments.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pickup": {
+      "description": "Pickup window.",
+      "anyOf": [
+        {
+          "$ref": "../common/DateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "delivery": {
+      "description": "Delivery window.",
+      "anyOf": [
+        {
+          "$ref": "../common/DateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "valuation": {
+      "description": "Stated loss and damage protection.",
+      "$ref": "../ai/ValuationType.schema.json"
+    },
+    "cancellationOn": {
+      "description": "Last stated cancellation date.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "terms": {
+      "description": "Notes about services, exclusions and cancellation.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "written": {
+      "description": "User has a written estimate.",
+      "type": "boolean"
+    },
+    "surveyed": {
+      "description": "The mover surveyed the belongings.",
+      "type": "boolean"
+    },
+    "cashOnly": {
+      "description": "Mover requires cash only.",
+      "type": "boolean"
+    },
+    "blankFields": {
+      "description": "User noticed blank fields in documents to sign.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "vendor",
+    "role",
+    "carrier",
+    "identifier",
+    "quoteType",
+    "total",
+    "deposit",
+    "pickup",
+    "delivery",
+    "valuation",
+    "cancellationOn",
+    "terms",
+    "written",
+    "surveyed",
+    "cashOnly",
+    "blankFields"
+  ]
+}

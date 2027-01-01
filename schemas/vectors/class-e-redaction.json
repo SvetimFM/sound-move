@@ -1,0 +1,380 @@
+{
+  "description": "Shared access-code redaction cases for HomerDomain, packages/ai and kit. Cases use fictional values. The guide rejects recognized codes when saving records or exporting text. Safe examples must remain unchanged.",
+  "cases": [
+    {
+      "name": "access-code-colon",
+      "input": "Access code: 4521",
+      "expected": "Access code: [REDACTED]"
+    },
+    {
+      "name": "gate-access-code-two-keywords",
+      "input": "Gate access code: 4521",
+      "expected": "Gate access code: [REDACTED]"
+    },
+    {
+      "name": "gate-code-label-crosses-newline",
+      "input": "Gate code:\n4521",
+      "expected": "Gate code:\n[REDACTED]"
+    },
+    {
+      "name": "gate-codes-comma-list",
+      "input": "gate codes: 1111, 2222",
+      "expected": "gate codes: [REDACTED], [REDACTED]"
+    },
+    {
+      "name": "alphanumeric-code-whole-token",
+      "input": "Gate code: A1B2C3",
+      "expected": "Gate code: [REDACTED]"
+    },
+    {
+      "name": "sixteen-digit-code",
+      "input": "Gate code: 1234567890123456",
+      "expected": "Gate code: [REDACTED]"
+    },
+    {
+      "name": "door-code-is",
+      "input": "Door code is 4521",
+      "expected": "Door code is [REDACTED]"
+    },
+    {
+      "name": "lockbox-code-hash-prefix",
+      "input": "Lockbox code #4521",
+      "expected": "Lockbox code [REDACTED]"
+    },
+    {
+      "name": "alarm-code-colon",
+      "input": "Alarm code: 4521",
+      "expected": "Alarm code: [REDACTED]"
+    },
+    {
+      "name": "garage-code-no-colon",
+      "input": "Garage code 4521",
+      "expected": "Garage code [REDACTED]"
+    },
+    {
+      "name": "keypad-code-colon",
+      "input": "Keypad code: 4521",
+      "expected": "Keypad code: [REDACTED]"
+    },
+    {
+      "name": "entry-code-colon",
+      "input": "Entry code: 4521",
+      "expected": "Entry code: [REDACTED]"
+    },
+    {
+      "name": "entry-pin-colon",
+      "input": "Entry PIN: 4521",
+      "expected": "Entry PIN: [REDACTED]"
+    },
+    {
+      "name": "entry-pin-lowercase-no-colon",
+      "input": "entry pin 4521",
+      "expected": "entry pin [REDACTED]"
+    },
+    {
+      "name": "lock-box-two-word-keyword",
+      "input": "Lock box code: 7788",
+      "expected": "Lock box code: [REDACTED]"
+    },
+    {
+      "name": "combo-self-labeling-no-code-word",
+      "input": "Combo: 9876",
+      "expected": "Combo: [REDACTED]"
+    },
+    {
+      "name": "passcode-self-labeling-no-code-word",
+      "input": "Passcode: 2468",
+      "expected": "Passcode: [REDACTED]"
+    },
+    {
+      "name": "combo-with-explicit-code-word",
+      "input": "Combo code: 1357",
+      "expected": "Combo code: [REDACTED]"
+    },
+    {
+      "name": "case-insensitive-upper",
+      "input": "GATE CODE: 9876",
+      "expected": "GATE CODE: [REDACTED]"
+    },
+    {
+      "name": "case-insensitive-mixed",
+      "input": "Lockbox Code 9876",
+      "expected": "Lockbox Code [REDACTED]"
+    },
+    {
+      "name": "no-over-redact-gap-stops-at-period-and-dollar",
+      "input": "Gate code: N/A. Deposit $500",
+      "expected": "Gate code: N/A. Deposit $500"
+    },
+    {
+      "name": "no-over-redact-unrelated-promo-code",
+      "input": "Promo code: SAVE20",
+      "expected": "Promo code: SAVE20"
+    },
+    {
+      "name": "no-over-redact-qr-code",
+      "input": "QR code printed on page 2",
+      "expected": "QR code printed on page 2"
+    },
+    {
+      "name": "no-over-redact-money-with-no-keyword",
+      "input": "Total: $4,020.00",
+      "expected": "Total: $4,020.00"
+    },
+    {
+      "name": "no-over-redact-usdot-with-no-keyword",
+      "input": "USDOT# 3301188",
+      "expected": "USDOT# 3301188"
+    },
+    {
+      "name": "no-over-redact-bare-keyword-no-code-word",
+      "input": "The garage is on the left side of the house",
+      "expected": "The garage is on the left side of the house"
+    },
+    {
+      "name": "no-op-nothing-to-redact",
+      "input": "Smith Movers LLC, USDOT# 1234567, binding estimate.",
+      "expected": "Smith Movers LLC, USDOT# 1234567, binding estimate."
+    },
+    {
+      "name": "fix-round-1-item-a3-token-swallows-trailing-symbol-not-just-first-digit-run",
+      "input": "Door code will be 4521#",
+      "expected": "Door code will be [REDACTED]"
+    },
+    {
+      "name": "fix-round-1-item-a3-gap-skips-an-ordinary-digit-free-word-to-reach-the-real-code",
+      "input": "Alarm code: please use 9876",
+      "expected": "Alarm code: please use [REDACTED]"
+    },
+    {
+      "name": "fix-round-1-item-a3-gap-skips-two-ordinary-words",
+      "input": "Access code for elevator 7788",
+      "expected": "Access code for elevator [REDACTED]"
+    },
+    {
+      "name": "fix-round-1-item-a3-gap-skips-a-parenthetical-aside",
+      "input": "Lockbox code (by the garage) 1234",
+      "expected": "Lockbox code (by the garage) [REDACTED]"
+    },
+    {
+      "name": "fix-round-1-item-a3-two-labels-each-redacted-independently",
+      "input": "Gate code 4521, door code 7788",
+      "expected": "Gate code [REDACTED], door code [REDACTED]"
+    },
+    {
+      "name": "fix-round-1-item-a3-gap-widened-to-forty-characters",
+      "input": "Gate code for the building is 4521",
+      "expected": "Gate code for the building is [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-hiding-inside-a-longer-word-outdoor-gate",
+      "input": "outdoor gate code 4521",
+      "expected": "outdoor gate code [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-hiding-inside-a-longer-word-indoor-alarm",
+      "input": "Indoor alarm code: 4521",
+      "expected": "Indoor alarm code: [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-hiding-inside-a-longer-word-backdoor-entry",
+      "input": "Backdoor entry code: 7777",
+      "expected": "Backdoor entry code: [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-hiding-inside-a-longer-word-outdoor-keypad",
+      "input": "outdoor keypad code 1234",
+      "expected": "outdoor keypad code [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-bare-keyword-colon-no-code-word",
+      "input": "Gate: 4521",
+      "expected": "Gate: [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-fused-to-code-word-with-a-hyphen",
+      "input": "gate-code 4521",
+      "expected": "gate-code [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-keyword-fused-to-code-word-with-no-separator",
+      "input": "Gatecode 4521",
+      "expected": "Gatecode [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-reverse-order-code-word-before-keyword",
+      "input": "code to the gate is 4521",
+      "expected": "code to the gate is [REDACTED]"
+    },
+    {
+      "name": "fix-round-2-item-2-value-is-digit-groups-separated-by-spaces",
+      "input": "Gate code: 12 34",
+      "expected": "Gate code: [REDACTED]"
+    },
+    {
+      "name": "entry-buzzer",
+      "input": "Buzzer #302",
+      "expected": "Buzzer [REDACTED]"
+    },
+    {
+      "name": "intercom",
+      "input": "Intercom: C4D2, 000#",
+      "expected": "Intercom: [REDACTED], [REDACTED]"
+    },
+    {
+      "name": "pins-spaced",
+      "input": "PIN: 1 2 3 4",
+      "expected": "PIN: [REDACTED]"
+    },
+    {
+      "name": "compat-and-narrow-space",
+      "input": "Gate code: １２ ３４",
+      "expected": "Gate code: [REDACTED]"
+    },
+    {
+      "name": "unicode-digits",
+      "input": "Access code: #٣٢٩٨*",
+      "expected": "Access code: [REDACTED]"
+    },
+    {
+      "name": "hidden-label",
+      "input": "Ga​tecode: 34⁠23",
+      "expected": "Gatecode: [REDACTED]"
+    },
+    {
+      "name": "extra-long-value",
+      "input": "Key pad code: #AX23X-01845B92386C*",
+      "expected": "Key pad code: [REDACTED]"
+    },
+    {
+      "name": "code-brackets",
+      "input": "Gate code [7743]",
+      "expected": "Gate code [[REDACTED]]"
+    },
+    {
+      "name": "multiple-newline",
+      "input": "Buzzer code 8679\nIntercom #43*",
+      "expected": "Buzzer code [REDACTED]\nIntercom [REDACTED]"
+    },
+    {
+      "name": "code-alternatives",
+      "input": "Entry code 1252 or 5232, 7531. Deposit $400",
+      "expected": "Entry code [REDACTED] or [REDACTED], [REDACTED]. Deposit $400"
+    },
+    {
+      "name": "single-price",
+      "input": "Gate code 7681. Access fee $60.",
+      "expected": "Gate code [REDACTED]. Access fee $60."
+    },
+    {
+      "name": "instruction-before",
+      "input": "Use 2 2 5 6 for the front gate",
+      "expected": "Use [REDACTED] for the front gate"
+    },
+    {
+      "name": "instruction-multiple",
+      "input": "Use #1234 at the keypad or enter 52A9 for the garage",
+      "expected": "Use [REDACTED] at the keypad or enter [REDACTED] for the garage"
+    },
+    {
+      "name": "already-hidden",
+      "input": "Access code [REDACTED], mover 999",
+      "expected": "Access code [REDACTED], mover 999"
+    },
+    {
+      "name": "keep-word",
+      "input": "Gatewood Moving, MC 10233",
+      "expected": "Gatewood Moving, MC 10233"
+    },
+    {
+      "name": "keep-phone-label",
+      "input": "Office contact is unconfirmed. Call later.",
+      "expected": "Office contact is unconfirmed. Call later."
+    },
+    {
+      "name": "keep-usdot",
+      "input": "USDOT 1234567. $1,449.15 quoted.",
+      "expected": "USDOT 1234567. $1,449.15 quoted."
+    },
+    {
+      "name": "keep-supplies",
+      "input": "QR code 1234 · 3 rolls, 12 books",
+      "expected": "QR code 1234 · 3 rolls, 12 books"
+    },
+    {
+      "name": "keep-unit-cost",
+      "input": "Mileage $0.99. Gate access $20.",
+      "expected": "Mileage $0.99. Gate access $20."
+    },
+    {
+      "name": "keep-postal",
+      "input": "Postal code 98101. Confirm the move.",
+      "expected": "Postal code 98101. Confirm the move."
+    },
+    {
+      "name": "keep-customer-typography",
+      "input": "Lámpara ② 〜 sofá 赤 🧑‍🔧",
+      "expected": "Lámpara ② 〜 sofá 赤 🧑‍🔧"
+    },
+    {
+      "name": "es-reverse",
+      "input": "Código de la puerta: P4539A",
+      "expected": "Código de la puerta: [REDACTED]"
+    },
+    {
+      "name": "es-money",
+      "input": "Clave del portón: *5280#. Anticipo $175.",
+      "expected": "Clave del portón: [REDACTED]. Anticipo $175."
+    },
+    {
+      "name": "es-no-accent",
+      "input": "El codigo de acceso es 82 14",
+      "expected": "El codigo de acceso es [REDACTED]"
+    },
+    {
+      "name": "es-garage",
+      "input": "Teclea ５２１５ para el garaje",
+      "expected": "Teclea [REDACTED] para el garaje"
+    },
+    {
+      "name": "es-keys",
+      "input": "Caja de llaves: B6C2",
+      "expected": "Caja de llaves: [REDACTED]"
+    },
+    {
+      "name": "es-alarm",
+      "input": "Alarma PIN: 002-889, 3022",
+      "expected": "Alarma PIN: [REDACTED], [REDACTED]"
+    },
+    {
+      "name": "es-zip",
+      "input": "Código postal 98101",
+      "expected": "Código postal 98101"
+    },
+    {
+      "name": "es-normal",
+      "input": "Código de promoción PRIMAVERA50",
+      "expected": "Código de promoción PRIMAVERA50"
+    },
+    {
+      "name": "es-entry-fees",
+      "input": "Acceso al ascensor. Depósito $300.",
+      "expected": "Acceso al ascensor. Depósito $300."
+    },
+    {
+      "name": "accepted-no-value",
+      "input": "No gate code needed. Arrive between 11 and 1.",
+      "expected": "No gate code needed. Arrive between 11 and 1."
+    },
+    {
+      "name": "key-safe",
+      "input": "Key safe: 4689",
+      "expected": "Key safe: [REDACTED]"
+    },
+    {
+      "name": "entry-alert",
+      "input": "One-time code is 991805",
+      "expected": "One-time code is [REDACTED]"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "checkId": "0b6f6a52-6f0d-4d0c-9d55-5b8c8f1b7a14",
+  "practice": false,
+  "record": null,
+  "recordStatus": "not_found",
+  "flags": [],
+  "steps": [
+    {
+      "request": {
+        "tool": "registration_lookup",
+        "to": "7654321",
+        "amountCents": null,
+        "payBy": null,
+        "text": null,
+        "because": {
+          "page": 1,
+          "quote": "USDOT 7654321"
+        }
+      },
+      "status": "done",
+      "ruleId": null,
+      "ruleSays": null
+    }
+  ],
+  "readBy": "deepseek-v4.1-flash-1017",
+  "alerted": false,
+  "checkedAt": "2026-12-31T08:30:04.000Z",
+  "attempts": []
+}

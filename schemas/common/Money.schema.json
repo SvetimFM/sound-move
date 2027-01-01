@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Money.schema.json",
+  "title": "Money",
+  "description": "An exact amount of currency. Always integer cents, never a floating-point amount, so arithmetic (summing line items, comparing totals) is exact.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "amountCents": {
+      "description": "The amount in minor units (cents for USD). Can be negative for a credit or refund.",
+      "type": "integer"
+    },
+    "currency": {
+      "description": "The ISO 4217 currency code, three uppercase letters (for example \"USD\").",
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    }
+  },
+  "required": ["amountCents", "currency"]
+}

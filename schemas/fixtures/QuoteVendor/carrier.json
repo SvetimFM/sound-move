@@ -1,0 +1,9 @@
+{
+  "name": { "value": "Smith Movers LLC", "span": { "page": 1, "quote": "Smith Movers LLC" } },
+  "usdot": { "value": "1234567", "span": { "page": 1, "quote": "USDOT# 1234567" } },
+  "mcNumber": { "value": "654321", "span": { "page": 1, "quote": "MC# 654321" } },
+  "role": {
+    "value": "carrier",
+    "span": { "page": 1, "quote": "We are the carrier for this shipment." }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisFlag.schema.json",
+  "title": "QuoteAnalysisFlag",
+  "description": "One risk flag committed as part of a QuoteAnalysis (docs/briefs/phase-1d-diff-and-risk.md deliverable 3): a severity, a plain-language explanation that assists rather than accuses, and which facts it rests on. Mirrors HomerDomain's own QuoteRiskFlag/QuoteRiskSource, flattened to a serializable shape: `sourceFactPaths` holds a quote fact path (for example \"vendor.role\") when the flag rests on one or more quote facts, a \"vendorRegistration.\" - prefixed field name when it rests on the FMCSA registration, and is empty when it rests on the household/quote inventory comparison as a whole (there is no single fact to point to).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rule": {
+      "description": "Which risk rule produced this flag.",
+      "$ref": "./QuoteAnalysisRiskRule.schema.json"
+    },
+    "severity": {
+      "description": "How urgently this flag needs the user's attention. `critical` is most urgent.",
+      "type": "string",
+      "enum": ["critical", "high", "medium"]
+    },
+    "explanation": {
+      "description": "Plain-language text shown to the user: what this means and why it matters, never an accusation.",
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceFactPaths": {
+      "description": "The fact path(s) this flag rests on, for \"tap to source\": a quote fact path, a \"vendorRegistration.\"-prefixed field name, or empty for the inventory comparison as a whole.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "maxItems": 20
+    }
+  },
+  "required": ["rule", "severity", "explanation", "sourceFactPaths"]
+}

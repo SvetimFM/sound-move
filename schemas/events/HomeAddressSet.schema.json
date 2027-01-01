@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/HomeAddressSet.schema.json",
+  "title": "HomeAddressSet",
+  "description": "A resident supplied or corrected a home location without changing its identity, rooms, size or linked moves.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "home.address_set"
+    },
+    "homeId": {
+      "description": "The existing home whose address is being set.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "address": {
+      "description": "Current household address. City and state can be the only known details. ZZ means the country is still unknown.",
+      "$ref": "../common/Address.schema.json"
+    }
+  },
+  "required": ["type", "homeId", "address"]
+}

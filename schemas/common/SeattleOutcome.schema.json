@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleOutcome.schema.json",
+  "title": "SeattleOutcome",
+  "description": "User-entered status or remedy for a request or problem.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "entryId": {
+      "description": "The disputed observation, charge or delivery report.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "state": {
+      "description": "State explicitly recorded.",
+      "type": "string",
+      "enum": ["open", "submitted", "resolved"]
+    },
+    "remedy": {
+      "description": "Desired remedy or recorded resolution.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "amount": {
+      "description": "Amount requested by the household.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["id", "occurredAt", "entryId", "state", "remedy", "amount"]
+}

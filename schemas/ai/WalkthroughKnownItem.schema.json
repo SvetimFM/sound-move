@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughKnownItem.schema.json",
+  "title": "WalkthroughKnownItem",
+  "description": "One item already known in this room's session, as context for walkthrough_step: something proposed in an earlier step, confirmed or corrected by the user, or measured by RoomPlan. Sent back on every step so the model does not repeat what it has already found - it never needs to be re-identified, only refined (via WalkthroughProposeItemAction.refines) if a later frame reveals a better count or a correction.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ref": {
+      "description": "The item's stable id within this session, assigned by the model when it first proposed the item (or by the app, for something RoomPlan measured before the walkthrough started).",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "label": {
+      "description": "A short, generic description of the item or item group (for example \"Blue sofa\" or \"Moving boxes, medium\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "category": {
+      "description": "The item's broad category.",
+      "$ref": "../common/ItemCategory.schema.json"
+    },
+    "quantity": {
+      "description": "How many of this item this entry represents. Capped well above any real household quantity, the same bound InventoryCandidateItem.quantity uses.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "status": {
+      "description": "Where this item stands in the household review flow: \"proposed\" (not yet reviewed by the user), \"confirmed\" (the user accepted it), \"measured\" (RoomPlan measured it directly), or \"rejected\" (the user declined it - still sent back so the model does not propose it again).",
+      "type": "string",
+      "enum": ["proposed", "confirmed", "measured", "rejected"]
+    }
+  },
+  "required": ["ref", "label", "category", "quantity", "status"]
+}

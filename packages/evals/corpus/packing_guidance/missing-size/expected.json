@@ -1,0 +1,6 @@
+{
+  "requiredWarningKeywords": ["glass"],
+  "hazardExpected": false,
+  "disassemblyExpected": false,
+  "questionExpected": true
+}

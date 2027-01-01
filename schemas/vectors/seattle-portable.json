@@ -1,0 +1,327 @@
+{
+  "format": "homer.seattle/2",
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "Seattle",
+      "fromState": "WA",
+      "toCity": "Portland",
+      "toState": "OR",
+      "pickupOn": "2028-02-28",
+      "deliveryOn": "2028-02-29",
+      "method": "professional"
+    },
+    "stage": "delivery",
+    "selected": "a031fc31-da9b-43cc-98fe-000000000001",
+    "offers": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000001",
+        "occurredAt": "2028-02-21T10:00:00.122Z",
+        "kind": "estimate",
+        "baselineId": null,
+        "terms": {
+          "vendor": "Example & Sons",
+          "role": "carrier",
+          "carrier": null,
+          "identifier": "USDOT 012345",
+          "quoteType": "binding",
+          "total": {
+            "amountCents": 189301,
+            "currency": "USD"
+          },
+          "deposit": {
+            "amountCents": 22855,
+            "currency": "USD"
+          },
+          "pickup": null,
+          "delivery": null,
+          "valuation": "unknown",
+          "cancellationOn": null,
+          "terms": null,
+          "written": true,
+          "surveyed": true,
+          "cashOnly": false,
+          "blankFields": false
+        }
+      }
+    ],
+    "checks": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000002",
+        "occurredAt": "2028-02-21T10:00:00.241Z",
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001",
+        "source": "fmcsa",
+        "subject": "company",
+        "result": "matched",
+        "registeredName": "Example & Sons",
+        "registration": "USDOT 012345"
+      }
+    ],
+    "bookings": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000003",
+        "occurredAt": "2028-02-21T10:00:00.360Z",
+        "kind": "parking_origin",
+        "label": "Permit window",
+        "startOn": "2028-02-27",
+        "endOn": "2028-02-27",
+        "supersedesId": null
+      }
+    ],
+    "done": [],
+    "items": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000004",
+        "occurredAt": "2028-02-21T10:00:00.479Z",
+        "number": 1,
+        "label": "Sillón azul",
+        "room": "Salón",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000005",
+        "occurredAt": "2028-02-21T10:00:00.598Z",
+        "number": 2,
+        "label": "Small tool box",
+        "room": "Salón",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000006",
+        "occurredAt": "2028-02-21T10:00:00.717Z",
+        "number": 3,
+        "label": "Winter gear",
+        "room": "Attic",
+        "type": "box",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      }
+    ],
+    "journal": [],
+    "entries": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000007",
+        "occurredAt": "2028-02-21T10:00:00.836Z",
+        "kind": "payment",
+        "amount": {
+          "amountCents": 22855,
+          "currency": "USD"
+        },
+        "reason": "Deposit",
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001"
+      },
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000008",
+        "occurredAt": "2028-02-21T10:00:00.955Z",
+        "kind": "extra_requested",
+        "amount": {
+          "amountCents": 23599,
+          "currency": "USD"
+        },
+        "reason": "More space",
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000009",
+        "occurredAt": "2028-02-21T10:00:01.074Z",
+        "subjectId": "a031fc31-da9b-43cc-98fe-000000000004",
+        "status": "loaded",
+        "detail": null,
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001"
+      },
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000010",
+        "occurredAt": "2028-02-21T10:00:01.193Z",
+        "subjectId": "a031fc31-da9b-43cc-98fe-000000000004",
+        "status": "damaged",
+        "detail": "Fabric torn",
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001"
+      }
+    ],
+    "updates": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000011",
+        "occurredAt": "2028-02-21T10:00:01.312Z",
+        "entryId": "a031fc31-da9b-43cc-98fe-000000000010",
+        "state": "open",
+        "remedy": "Repair",
+        "amount": {
+          "amountCents": 20001,
+          "currency": "USD"
+        }
+      }
+    ]
+  },
+  "worksheets": {
+    "calls": [
+      {
+        "checkId": "a031fc31-da9b-43cc-98fe-000000000002",
+        "inquiry": {
+          "authority": "carrier_active",
+          "phone": "different",
+          "callback": "denied"
+        }
+      }
+    ],
+    "measurements": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000012",
+        "occurredAt": "2028-02-21T10:00:01.431Z",
+        "entryId": "a031fc31-da9b-43cc-98fe-000000000001",
+        "volumeCuFt": 15.25,
+        "weightLb": null
+      },
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000013",
+        "occurredAt": "2028-02-21T10:00:01.550Z",
+        "entryId": "a031fc31-da9b-43cc-98fe-000000000008",
+        "volumeCuFt": 24.8,
+        "weightLb": null
+      }
+    ],
+    "sizes": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000014",
+        "occurredAt": "2028-02-21T10:00:01.669Z",
+        "itemId": "a031fc31-da9b-43cc-98fe-000000000004",
+        "lowCuFt": 12.34,
+        "highCuFt": 15.25,
+        "lowLb": 48.9,
+        "highLb": 53.25,
+        "longestIn": 47.99
+      }
+    ],
+    "needs": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000015",
+        "occurredAt": "2028-02-21T10:00:01.788Z",
+        "origin": {
+          "stairs": 2,
+          "elevator": null,
+          "carryFeet": 80,
+          "truck": "limited"
+        },
+        "destination": {
+          "stairs": null,
+          "elevator": true,
+          "carryFeet": null,
+          "truck": "suitable"
+        },
+        "services": ["assembly"]
+      }
+    ],
+    "scopes": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000016",
+        "occurredAt": "2028-02-21T10:00:01.907Z",
+        "offerId": "a031fc31-da9b-43cc-98fe-000000000001",
+        "boxBasis": "numbered",
+        "plannedBoxes": null,
+        "quotedBoxes": 0,
+        "terms": [
+          {
+            "service": "stairs",
+            "treatment": "extra",
+            "low": {
+              "amountCents": 4075,
+              "currency": "USD"
+            },
+            "high": {
+              "amountCents": 5801,
+              "currency": "USD"
+            }
+          },
+          {
+            "service": "shuttle",
+            "treatment": "included",
+            "low": null,
+            "high": null
+          }
+        ],
+        "counts": [
+          {
+            "itemId": "a031fc31-da9b-43cc-98fe-000000000004",
+            "quantity": 1
+          }
+        ]
+      }
+    ],
+    "reservations": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000017",
+        "occurredAt": "2028-02-21T10:00:02.026Z",
+        "supersedesId": null,
+        "terms": {
+          "vendor": "Example helpers",
+          "kind": "labor",
+          "startWindow": {
+            "earliestOn": "2028-02-27",
+            "latestOn": "2028-02-27",
+            "flexibility": "exact"
+          },
+          "endWindow": {
+            "earliestOn": "2028-02-27",
+            "latestOn": "2028-02-27",
+            "flexibility": "exact"
+          },
+          "workers": 2,
+          "hours": 2.5,
+          "total": {
+            "amountCents": 12025,
+            "currency": "USD"
+          },
+          "equipment": null,
+          "fromCity": "Seattle",
+          "toCity": null,
+          "coverage": null
+        }
+      }
+    ],
+    "earlierDates": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000018",
+        "occurredAt": "2028-02-21T10:00:02.145Z",
+        "kind": "pickup",
+        "previousOn": "2028-02-27"
+      }
+    ],
+    "losses": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000019",
+        "occurredAt": "2028-02-21T10:00:02.264Z",
+        "entryId": "a031fc31-da9b-43cc-98fe-000000000010",
+        "declaredValue": {
+          "amountCents": 0,
+          "currency": "USD"
+        },
+        "replacementCost": {
+          "amountCents": 65125,
+          "currency": "USD"
+        },
+        "repairEstimate": {
+          "amountCents": 22413,
+          "currency": "USD"
+        }
+      }
+    ],
+    "placements": [
+      {
+        "id": "a031fc31-da9b-43cc-98fe-000000000020",
+        "occurredAt": "2028-02-21T10:00:02.383Z",
+        "itemId": "a031fc31-da9b-43cc-98fe-000000000004",
+        "room": "Café corner",
+        "careOn": "2028-03-01"
+      }
+    ]
+  }
+}

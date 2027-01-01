@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PlanBoxAction.schema.json",
+  "title": "PlanBoxAction",
+  "description": "One box the model proposes packing - a planned box, not yet created. Nothing commits from this: the app holds it as an editable draft until the user taps \"Create these boxes\", which maps it to a real box.added event (ADR-0009: the model leads, the harness equips). One of PackingPlan's four parallel action lists, not a discriminated union member - packages/ai's structured-output bundler rejects `oneOf` for any model-facing schema, so the plan's actions are split by kind into separate arrays instead of one interleaved, type-tagged list.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ref": {
+      "description": "A short id this plan uses to refer to this box from an ask_user or note action (for example \"box-1\"). Scoped to this response only - never a real box id.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "roomIndex": {
+      "description": "The 0-based position, in PlanPackingInput.rooms, of the room this box is packed from.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 63
+    },
+    "boxType": {
+      "description": "The kind of box to use, from the reference hints given in context.",
+      "type": "string",
+      "enum": ["small", "medium", "large", "wardrobe", "dish_pack"]
+    },
+    "itemRefs": {
+      "description": "Ids of already-committed items (from this room's PackingInventoryItem list) going in this box.",
+      "type": "array",
+      "items": { "type": "string", "format": "uuid" },
+      "maxItems": 500
+    },
+    "looseDescriptions": {
+      "description": "Short descriptions of contents that are not a tracked item (for example \"kitchen utensils\" or \"loose cables\").",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 200 },
+      "maxItems": 50
+    },
+    "estimatedWeight": {
+      "description": "This box's estimated packed weight.",
+      "$ref": "../common/WeightRange.schema.json"
+    },
+    "fragile": {
+      "description": "True when this box holds fragile contents and should be flagged for careful handling.",
+      "type": "boolean"
+    },
+    "packingNotes": {
+      "description": "A short packing note for this box (for example \"wrap glasses individually\"). Null when there is nothing notable to add.",
+      "type": ["string", "null"],
+      "maxLength": 500
+    }
+  },
+  "required": [
+    "ref",
+    "roomIndex",
+    "boxType",
+    "itemRefs",
+    "looseDescriptions",
+    "estimatedWeight",
+    "fragile",
+    "packingNotes"
+  ]
+}

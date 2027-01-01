@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceTechniqueAction.schema.json",
+  "title": "GuidanceTechniqueAction",
+  "description": "Ordered, concrete packing steps for this item - for example how to box a mirror or wrap a lamp shade - grounded in the item's own facts (its material, size and fragility), not a generic packing tip.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"technique\".",
+      "const": "technique"
+    },
+    "steps": {
+      "description": "The packing steps, in the order to do them. At most 8 steps, each a short, actionable instruction.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 200 },
+      "minItems": 1,
+      "maxItems": 8
+    }
+  },
+  "required": ["type", "steps"]
+}

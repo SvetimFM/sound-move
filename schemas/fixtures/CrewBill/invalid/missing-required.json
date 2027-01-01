@@ -1,0 +1,16 @@
+{
+  "recording": "nearest",
+  "increment": null,
+  "minimum": 60,
+  "outside": 0,
+  "drive": "include",
+  "wait": "unknown",
+  "basis": "crew",
+  "rate": {
+    "amountCents": 18000,
+    "currency": "USD"
+  },
+  "workers": null,
+  "varies": false,
+  "chargedMinutes": 210
+}

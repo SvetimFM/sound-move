@@ -1,0 +1,284 @@
+[
+  {
+    "label": "Advance payment",
+    "row": "Advance payment: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "A deposit",
+    "row": "A deposit: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Price",
+    "row": "Price: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Your new price",
+    "row": "Your new price: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Price per hour",
+    "row": "Price per hour: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Balance due",
+    "row": "Balance due: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Prepayment",
+    "row": "Prepayment: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Downpayment",
+    "row": "Downpayment: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Depósito",
+    "row": "Depósito: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Depósito inicial",
+    "row": "Depósito inicial: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Descuento",
+    "row": "Descuento: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Descuento de verano",
+    "row": "Descuento de verano: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Crédito",
+    "row": "Crédito: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Reembolso",
+    "row": "Reembolso: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Saldo",
+    "row": "Saldo: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Anticipo",
+    "row": "Anticipo: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Adelanto",
+    "row": "Adelanto: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Tarifa por hora",
+    "row": "Tarifa por hora: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Total de cargos",
+    "row": "Total de cargos: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Precio",
+    "row": "Precio: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Importe total",
+    "row": "Importe total: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Pago inicial",
+    "row": "Pago inicial: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "PAGO",
+    "row": "PAGO: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "PRESUPUESTO",
+    "row": "PRESUPUESTO: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Nuevo precio",
+    "row": "Nuevo precio: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Cotización",
+    "row": "Cotización: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Valor declarado",
+    "row": "Valor declarado: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Opcional",
+    "row": "Opcional: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Sub total",
+    "row": "Sub total: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Seguro opcional",
+    "row": "Seguro opcional: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Precio por hora",
+    "row": "Precio por hora: $350",
+    "cents": 35000,
+    "expected": false
+  },
+  {
+    "label": "Transporte",
+    "row": "Transporte: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Combustible",
+    "row": "Combustible: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Embalaje",
+    "row": "Embalaje: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Cajas",
+    "row": "Cajas: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Estacionamiento",
+    "row": "Estacionamiento: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Fuel surcharge",
+    "row": "Fuel surcharge: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Packing",
+    "row": "Packing: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Packing & wrapping",
+    "row": "Packing & wrapping: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Stairs",
+    "row": "Stairs: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Boxes",
+    "row": "Boxes: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Side trip fee",
+    "row": "Side trip fee: $350",
+    "cents": 35000,
+    "expected": true
+  },
+  {
+    "label": "Crédito",
+    "row": "Crédito − $350",
+    "cents": -35000,
+    "expected": true
+  },
+  {
+    "label": "Descuento de verano",
+    "row": "Descuento de verano − $350",
+    "cents": -35000,
+    "expected": true
+  },
+  {
+    "label": "Reembolso",
+    "row": "Reembolso − $350",
+    "cents": -35000,
+    "expected": true
+  },
+  {
+    "label": "Bonificación",
+    "row": "Bonificación − $350",
+    "cents": -35000,
+    "expected": true
+  },
+  {
+    "label": "Fuel credit",
+    "row": "Fuel credit − $350",
+    "cents": -35000,
+    "expected": true
+  }
+]

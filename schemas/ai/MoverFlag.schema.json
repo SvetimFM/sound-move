@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/MoverFlag.schema.json",
+  "title": "MoverFlag",
+  "description": "One flagged passage in the paperwork, with the passage itself.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "description": "What kind of passage this is.",
+      "$ref": "./MoverFlagCode.schema.json"
+    },
+    "span": {
+      "description": "The exact passage in the paperwork that this flag rests on. A flag whose passage is not in the document is dropped by code.",
+      "$ref": "./Span.schema.json"
+    }
+  },
+  "required": ["code", "span"]
+}

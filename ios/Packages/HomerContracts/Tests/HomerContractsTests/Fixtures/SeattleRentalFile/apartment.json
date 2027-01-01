@@ -1,0 +1,129 @@
+{
+  "format": "homer.seattle/8",
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "Seattle",
+      "fromState": "WA",
+      "toCity": "Bellevue",
+      "toState": "WA",
+      "pickupOn": "2027-01-10",
+      "deliveryOn": "2027-01-10",
+      "method": "rental"
+    },
+    "stage": "planning",
+    "selected": null,
+    "offers": [],
+    "checks": [],
+    "bookings": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000010",
+        "occurredAt": "2026-12-27T20:01:00.000Z",
+        "kind": "services_old",
+        "label": "Old home · utility date",
+        "startOn": "2027-01-12",
+        "endOn": "2027-01-12",
+        "supersedesId": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000011",
+        "occurredAt": "2026-12-27T20:01:01.000Z",
+        "kind": "services_new",
+        "label": "New home · utility date",
+        "startOn": "2027-01-08",
+        "endOn": "2027-01-08",
+        "supersedesId": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000012",
+        "occurredAt": "2026-12-27T20:01:02.000Z",
+        "kind": "services_old",
+        "label": "Old home · utility date",
+        "startOn": "2027-01-13",
+        "endOn": "2027-01-13",
+        "supersedesId": "a0300000-5254-427a-8230-000000000010"
+      }
+    ],
+    "done": ["services-new"],
+    "items": [],
+    "journal": [],
+    "entries": [],
+    "conditions": [],
+    "updates": []
+  },
+  "worksheets": null,
+  "planning": null,
+  "choices": null,
+  "deliveryReports": null,
+  "shifts": [],
+  "walks": [
+    {
+      "id": "c6ad2000-b047-4827-ba6c-777718000046",
+      "occurredAt": "2026-12-27T03:00:01.000Z",
+      "walk": {
+        "home": "leaving",
+        "region": "seattle",
+        "deposit": "yes",
+        "checklist": "lost",
+        "keys": "waiting",
+        "room": "bedroom",
+        "number": 2,
+        "observedOn": "2026-12-26",
+        "areas": [
+          {
+            "part": "floor",
+            "condition": "concern",
+            "concerns": ["mark", "cleaning"],
+            "detail": "Gray line along the rug by the window",
+            "hasPhoto": true
+          },
+          {
+            "part": "walls",
+            "condition": "clear",
+            "concerns": [],
+            "detail": null,
+            "hasPhoto": false
+          },
+          {
+            "part": "counters",
+            "condition": "absent",
+            "concerns": [],
+            "detail": null,
+            "hasPhoto": false
+          },
+          {
+            "part": "windows",
+            "condition": "blocked",
+            "concerns": [],
+            "detail": "Behind the shelf",
+            "hasPhoto": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "c6ad2000-b047-4827-ba6c-777718000047",
+      "occurredAt": "2026-12-27T04:00:01.000Z",
+      "walk": {
+        "home": "entering",
+        "region": "washington",
+        "deposit": "unsure",
+        "checklist": "incomplete",
+        "keys": "receipt",
+        "room": "bedroom",
+        "number": 2,
+        "observedOn": null,
+        "areas": [
+          {
+            "part": "floor",
+            "condition": "concern",
+            "concerns": ["mark"],
+            "detail": "Marca pequeña cerca de la puerta",
+            "hasPhoto": false
+          }
+        ]
+      }
+    }
+  ]
+}

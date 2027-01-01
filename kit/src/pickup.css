@@ -1,0 +1,102 @@
+/* Share the same type and controls as the truck questions. Allow the time
+   labels, fields and result to take a whole row at larger zoom levels. */
+#truck-help .pickup-plan :is(h3, h4, textarea, button, summary) {
+  scroll-margin-block: 1.2rem;
+}
+#truck-help .pickup-plan :is(h3, h4):focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 4px;
+}
+#truck-help .pickup-plan .pickup-return,
+#truck-help .pickup-sources summary {
+  min-block-size: 48px;
+  line-height: 1.4;
+  margin-block-start: 0.65rem;
+  text-align: start;
+}
+#truck-help .pickup-sources summary {
+  padding-block: 0.7rem;
+  font-weight: 650;
+}
+#truck-help .pickup-fields {
+  min-width: 0;
+  margin: 1rem 0 0.45rem;
+  padding: 0;
+  border: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.9rem;
+}
+#truck-help .pickup-fields legend {
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 0.75rem;
+}
+#truck-help .pickup-fields label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 620;
+  color: var(--ink);
+}
+#truck-help .pickup-fields .caption {
+  margin: 0.22rem 0 0.36rem;
+}
+#truck-help .pickup-fields textarea {
+  display: block;
+  inline-size: min(100%, 11rem);
+  min-inline-size: 0;
+  min-block-size: max(48px, 3rem);
+  font: inherit;
+  font-size: max(1rem, 16px);
+  line-height: 1.45;
+  padding: 0.62rem;
+  font-variant-numeric: tabular-nums;
+  resize: vertical;
+}
+#truck-help .pickup-fields textarea[aria-invalid="true"] {
+  border-color: var(--alert);
+}
+#truck-help .pickup-fields .pickup-error:not(:empty) {
+  margin: 0.38rem 0 0;
+  font-weight: 600;
+  color: var(--alert);
+}
+#truck-help .pickup-fields .pickup-error:empty {
+  display: none;
+}
+#truck-help .pickup-fields .solid {
+  min-height: 48px;
+  line-height: 1.45;
+  white-space: normal;
+}
+#truck-help .pickup-plan .pickup-reading {
+  border-block: 2px solid var(--forest);
+  margin: 1rem 0;
+  padding-block: 0.95rem;
+}
+#truck-help .pickup-plan .pickup-reading h4 {
+  font: 600 1.45rem / 1.2 var(--serif);
+  margin-block: 0 0.6rem;
+}
+#truck-help .pickup-plan dl {
+  margin: 0.65rem 0;
+  font-size: 0.96rem;
+}
+#truck-help .pickup-plan dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3rem 0.85rem;
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.45rem;
+}
+#truck-help .pickup-plan dd {
+  margin: 0;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+@media (forced-colors: active) {
+  #truck-help .pickup-fields textarea[aria-invalid="true"] {
+    outline: 2px dashed CanvasText;
+  }
+}

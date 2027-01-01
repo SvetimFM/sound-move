@@ -1,0 +1,6 @@
+{
+  "lowLb": 4800,
+  "highLb": 5001,
+  "confidence": 0.2,
+  "method": "category_prior"
+}

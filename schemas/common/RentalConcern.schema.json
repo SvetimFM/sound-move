@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RentalConcern.schema.json",
+  "title": "RentalConcern",
+  "description": "One observation about a surface in a rental, without deciding cause or responsibility.",
+  "type": "string",
+  "enum": ["mark", "cleaning", "crack", "loose", "leak", "operation", "missing", "other"]
+}

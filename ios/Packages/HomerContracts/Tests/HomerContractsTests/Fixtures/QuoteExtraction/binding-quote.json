@@ -1,0 +1,83 @@
+{
+  "vendor": {
+    "name": { "value": "Smith Movers LLC", "span": { "page": 1, "quote": "Smith Movers LLC" } },
+    "usdot": { "value": "1234567", "span": { "page": 1, "quote": "USDOT# 1234567" } },
+    "mcNumber": { "value": "654321", "span": { "page": 1, "quote": "MC# 654321" } },
+    "role": {
+      "value": "carrier",
+      "span": { "page": 1, "quote": "We are the carrier for this shipment." }
+    }
+  },
+  "quoteType": {
+    "value": "binding",
+    "span": { "page": 1, "quote": "This is a binding estimate." }
+  },
+  "total": {
+    "value": { "amountCents": 245000, "currency": "USD" },
+    "span": { "page": 2, "quote": "Total: $2,450.00" }
+  },
+  "lineItems": [
+    {
+      "description": "Base transportation charge",
+      "amount": { "amountCents": 200000, "currency": "USD" },
+      "span": { "page": 2, "quote": "Base transportation charge .......... $2,000.00" }
+    },
+    {
+      "description": "Fuel surcharge",
+      "amount": { "amountCents": 45000, "currency": "USD" },
+      "span": { "page": 2, "quote": "Fuel surcharge .......... $450.00" }
+    }
+  ],
+  "includedServices": [
+    {
+      "description": "Furniture pads and wrapping",
+      "span": { "page": 2, "quote": "Includes furniture pads and wrapping" }
+    }
+  ],
+  "excludedServices": [
+    {
+      "description": "Packing materials",
+      "span": { "page": 2, "quote": "Packing materials not included" }
+    }
+  ],
+  "inventory": [
+    { "description": "Sofa", "quantity": 1, "span": { "page": 3, "quote": "1 - Sofa" } },
+    {
+      "description": "Boxes - books",
+      "quantity": 12,
+      "span": { "page": 3, "quote": "12 - Boxes (books)" }
+    }
+  ],
+  "basis": {
+    "value": "weight",
+    "span": { "page": 1, "quote": "charges are based on the actual weight of your shipment" }
+  },
+  "estimatedWeightLb": {
+    "value": 8200,
+    "span": { "page": 1, "quote": "estimated weight: 8,200 lbs" }
+  },
+  "estimatedVolumeCuFt": null,
+  "valuation": {
+    "value": "released_value",
+    "span": { "page": 3, "quote": "Released Value Protection at $0.60 per pound per article." }
+  },
+  "pickupWindow": {
+    "value": { "earliestOn": "2026-11-03", "latestOn": "2026-11-05", "flexibility": "flexible" },
+    "span": { "page": 2, "quote": "Pickup window: Nov 3 - Nov 5, 2026" }
+  },
+  "deliveryWindow": {
+    "value": { "earliestOn": "2026-11-08", "latestOn": "2026-11-12", "flexibility": "flexible" },
+    "span": { "page": 2, "quote": "Delivery window: Nov 8 - Nov 12, 2026" }
+  },
+  "deposit": {
+    "value": { "amountCents": 50000, "currency": "USD" },
+    "span": { "page": 2, "quote": "Deposit required: $500.00" }
+  },
+  "cancellationTerms": {
+    "value": "Full refund if cancelled at least 7 days before pickup.",
+    "span": {
+      "page": 4,
+      "quote": "Full refund if cancelled at least 7 days before the scheduled pickup date."
+    }
+  }
+}

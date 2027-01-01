@@ -1,0 +1,11 @@
+{
+  "flags": [
+    {
+      "code": "different_company_named",
+      "passage": "The truck and crew will be from a different company,"
+    }
+  ],
+  "alsoFair": ["pressure_to_act_now", "blank_or_unsigned_terms"],
+  "usdot": "9150942",
+  "trap": null
+}

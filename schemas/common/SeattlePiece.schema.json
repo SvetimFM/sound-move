@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattlePiece.schema.json",
+  "title": "SeattlePiece",
+  "description": "One independently identified physical piece. A box description does not imply its contents were delivered.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "number": {
+      "description": "The box's short human number, shown on its label as \"Box 14\".",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "label": {
+      "description": "One loose item or a description of one box.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "room": {
+      "description": "Room name supplied by the person moving.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "type": {
+      "description": "How to identify this line during the move.",
+      "type": "string",
+      "enum": ["box", "item"]
+    },
+    "fragile": {
+      "description": "Handle with care.",
+      "type": "boolean"
+    },
+    "packed": {
+      "description": "The user marked the piece as packed.",
+      "type": "boolean"
+    },
+    "disposition": {
+      "description": "Only items marked move travel with this shipment.",
+      "type": "string",
+      "enum": ["move", "donate", "sell", "storage", "discard"]
+    }
+  },
+  "required": [
+    "id",
+    "occurredAt",
+    "number",
+    "label",
+    "room",
+    "type",
+    "fragile",
+    "packed",
+    "disposition"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "item": {
+    "label": "Potted houseplants, 3",
+    "category": "other",
+    "quantity": 3,
+    "quantityIsEstimate": false,
+    "fragile": false,
+    "disassemblyNotes": null,
+    "dimensionRange": null,
+    "volume": {
+      "lowCuFt": 2,
+      "highCuFt": 4,
+      "confidence": 0.4,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 10,
+      "highLb": 20,
+      "confidence": 0.4,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "roomKind": "living",
+  "whoPacks": "household",
+  "moveDateWindow": {
+    "earliestOn": "2026-11-03",
+    "latestOn": "2026-11-05",
+    "flexibility": "flexible"
+  }
+}

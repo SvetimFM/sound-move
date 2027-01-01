@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleServiceFile.schema.json",
+  "title": "SeattleServiceFile",
+  "description": "Portable version 7 adds old and new utility date kinds and checks. Use only for copies with those records.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Portable guide version.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/7$"
+    },
+    "move": {
+      "description": "Version 1 itinerary with side-specific utility date kinds and task keys.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Version 2 worksheets, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleWorksheets.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "planning": {
+      "description": "Version 3 planning, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattlePlanning.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "choices": {
+      "description": "Version 4 method choices, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleChoices.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deliveryReports": {
+      "description": "Delivery reports from version 5, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleDeliveryReports.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "shifts": {
+      "description": "Version 6 crew logs, if any.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleShift.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 30
+    }
+  },
+  "required": ["format", "move", "worksheets", "planning", "choices", "deliveryReports", "shifts"]
+}

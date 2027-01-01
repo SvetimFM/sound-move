@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/ItemCategory.schema.json",
+  "title": "ItemCategory",
+  "description": "The broad kind of a household item, used to group inventory candidates and to look up plausibility priors (typical volume and weight ranges) by category. Pick the closest fit; use \"other\" only when nothing else is close.",
+  "type": "string",
+  "enum": [
+    "furniture",
+    "appliance",
+    "electronics",
+    "boxes",
+    "decor",
+    "kitchenware",
+    "books",
+    "clothing",
+    "outdoor",
+    "fitness",
+    "tools",
+    "other"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/QuoteFigureReviewed.schema.json",
+  "title": "QuoteFigureReviewed",
+  "description": "A household member records or omits one quote figure or checks the complete set of price lines against the original. A concurrent answer outside the reviewed history stays open until reviewed together.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "const": "quote.figure_reviewed",
+      "description": "The discriminator for a human decision on a figure from one quote."
+    },
+    "documentId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The document stream containing this reading."
+    },
+    "readingId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The exact quote.extracted event visible when the person reviewed the page."
+    },
+    "factPath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "A scalar path, a reading-specific charge or credit, or lineItems for a complete-list review."
+    },
+    "operation": {
+      "type": "string",
+      "enum": ["record", "omit", "check_list"],
+      "description": "Record a value, omit one figure or confirm the rows of the current itemization."
+    },
+    "value": {
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 300,
+      "description": "The household member's checked value for record. Null for omissions and whole-list reviews."
+    },
+    "basisIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "description": "The price decisions visible for this field. A complete-list review includes the line decisions for the document."
+    }
+  },
+  "required": ["type", "documentId", "readingId", "factPath", "operation", "value", "basisIds"]
+}

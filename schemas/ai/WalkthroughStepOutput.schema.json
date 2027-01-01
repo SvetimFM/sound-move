@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughStepOutput.schema.json",
+  "title": "WalkthroughStepOutput",
+  "description": "The output of one step of the walkthrough_step task: the actions the model chooses to take this step, in no particular order. The harness checks structure and safety only (schema, that frame/box references resolve, that an inferred item gives a reason, class E redaction) and never judgment - plausibility outliers become soft flags shown at review, not drops (ADR-0009).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "actions": {
+      "description": "The actions this step is taking, up to 40 of them.",
+      "type": "array",
+      "items": { "$ref": "./WalkthroughAction.schema.json" },
+      "maxItems": 40
+    }
+  },
+  "required": ["actions"]
+}

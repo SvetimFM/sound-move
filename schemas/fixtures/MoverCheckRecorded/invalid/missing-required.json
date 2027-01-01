@@ -1,0 +1,12 @@
+{
+  "type": "mover.check_recorded",
+  "offerId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "source": "wa_utc",
+  "result": "unresolved",
+  "registeredName": null,
+  "registration": null,
+  "subject": "company",
+  "inquiry": null,
+  "resolvedCheckIds": null,
+  "carrierNumberMatched": null
+}

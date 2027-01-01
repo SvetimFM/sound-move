@@ -1,0 +1,11 @@
+{
+  "task": "extract_quote",
+  "taskVersion": "1",
+  "adapter": "anthropic",
+  "model": "claude-sonnet-5",
+  "inputTokens": 1800,
+  "outputTokens": 650,
+  "costMicroUsd": 10100,
+  "latencyMs": 2200,
+  "outcome": "valid"
+}

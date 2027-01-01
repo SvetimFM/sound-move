@@ -1,0 +1,10 @@
+{
+  "type": "move.money_recorded",
+  "kind": "extra_requested",
+  "amount": {
+    "amountCents": 240000,
+    "currency": "USD"
+  },
+  "reason": "Long carry",
+  "offerId": null
+}

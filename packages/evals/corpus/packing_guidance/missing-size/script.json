@@ -1,0 +1,18 @@
+{
+  "actions": [
+    {
+      "type": "ask_user",
+      "id": "q1",
+      "question": "Can you measure the width with padding included?",
+      "options": ["Yes", "Need help"]
+    },
+    {
+      "type": "note",
+      "text": "Measure before selecting a carton. The frame size is still unknown."
+    },
+    {
+      "type": "warning",
+      "text": "Check the glass and protect the corners."
+    }
+  ]
+}

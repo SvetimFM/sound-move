@@ -1,0 +1,625 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`emitTypeScript > emits a dotted-discriminator union 1`] = `
+"// GENERATED FILE - do not edit.
+// Source: schemas/events/Signal.schema.json
+
+import type { Ping } from "./Ping";
+import type { Pong } from "./Pong";
+
+/** Test fixture: a discriminated union under events/, so its discriminator values must be dotted lower_snake_case. */
+export type Signal = Ping | Pong;
+"
+`;
+
+exports[`emitTypeScript > emits a plain-discriminator union 1`] = `
+"// GENERATED FILE - do not edit.
+// Source: schemas/shapes/Shape.schema.json
+
+import type { Circle } from "./Circle";
+import type { Square } from "./Square";
+
+/** Test fixture: a discriminated union outside events/, so its discriminator values must be plain lower_snake_case. */
+export type Shape = Circle | Square;
+"
+`;
+
+exports[`emitTypeScript > emits a schema registry keyed by title, excluding inline enums 1`] = `
+"// GENERATED FILE - do not edit.
+// Every schemas/**/*.schema.json document, verbatim, keyed by title. packages/contracts's
+// Ajv setup (src/ajv.ts) adds every entry to one Ajv instance so $ref resolution works across
+// files, and the AI layer hands these to model providers as structured-output schemas.
+
+export const schemaByTitle: Record<string, unknown> = {
+  "Circle": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/shapes/Circle.schema.json",
+  "title": "Circle",
+  "description": "Test fixture: one member of a plain (non-dotted) discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "Discriminator; always \\"circle\\".",
+      "const": "circle"
+    },
+    "radius": {
+      "description": "The circle's radius.",
+      "type": "number"
+    }
+  },
+  "required": [
+    "kind",
+    "radius"
+  ]
+},
+  "Color": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Color.schema.json",
+  "title": "Color",
+  "description": "Test fixture: a standalone, reused enum.",
+  "type": "string",
+  "enum": [
+    "red",
+    "green",
+    "blue"
+  ]
+},
+  "Constrained": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Constrained.schema.json",
+  "title": "Constrained",
+  "description": "Test fixture: a struct exercising every validation keyword the Swift emitter supports (schemas/README.md \\"Allowed validation keywords\\"), plus a nested ref, so CodegenCoverageTests can check validate() against each one.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "description": "A string bounded in length and matching a pattern.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 5,
+      "pattern": "^[A-Z]+$"
+    },
+    "score": {
+      "description": "An integer bounded inclusively.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "ratio": {
+      "description": "A number bounded exclusively.",
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1
+    },
+    "tags": {
+      "description": "A non-empty, size-bounded array of unique strings.",
+      "type": "array",
+      "items": {
+        "description": "One tag.",
+        "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true
+    },
+    "primaryLabel": {
+      "description": "A nested ref, to exercise recursion and pointer prefixing.",
+      "$ref": "./Label.schema.json"
+    }
+  },
+  "required": [
+    "code",
+    "score",
+    "ratio",
+    "tags",
+    "primaryLabel"
+  ]
+},
+  "Label": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Label.schema.json",
+  "title": "Label",
+  "description": "Test fixture: a small struct used as a $ref target inside arrays and maps.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "description": "The label text. Non-empty, to exercise validate()'s minLength check and, when nested (Widget, Constrained), its pointer-prefixing on recursion.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "text"
+  ]
+},
+  "Ping": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Ping.schema.json",
+  "title": "Ping",
+  "description": "Test fixture: one member of a dotted-discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \\"signal.ping\\".",
+      "const": "signal.ping"
+    },
+    "sequence": {
+      "description": "A sequence number. Non-negative, to exercise validate()'s minimum check when Ping is recursed into through the Signal union.",
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "type",
+    "sequence"
+  ]
+},
+  "Pong": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Pong.schema.json",
+  "title": "Pong",
+  "description": "Test fixture: the other member of a dotted-discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \\"signal.pong\\".",
+      "const": "signal.pong"
+    },
+    "sequence": {
+      "description": "A sequence number.",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "type",
+    "sequence"
+  ]
+},
+  "Shape": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/shapes/Shape.schema.json",
+  "title": "Shape",
+  "description": "Test fixture: a discriminated union outside events/, so its discriminator values must be plain lower_snake_case.",
+  "oneOf": [
+    {
+      "$ref": "./Circle.schema.json"
+    },
+    {
+      "$ref": "./Square.schema.json"
+    }
+  ],
+  "discriminator": {
+    "propertyName": "kind"
+  }
+},
+  "Signal": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Signal.schema.json",
+  "title": "Signal",
+  "description": "Test fixture: a discriminated union under events/, so its discriminator values must be dotted lower_snake_case.",
+  "oneOf": [
+    {
+      "$ref": "./Ping.schema.json"
+    },
+    {
+      "$ref": "./Pong.schema.json"
+    }
+  ],
+  "discriminator": {
+    "propertyName": "type"
+  }
+},
+  "Square": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/shapes/Square.schema.json",
+  "title": "Square",
+  "description": "Test fixture: the other member of a plain (non-dotted) discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "Discriminator; always \\"square\\".",
+      "const": "square"
+    },
+    "side": {
+      "description": "The square's side length.",
+      "type": "number"
+    }
+  },
+  "required": [
+    "kind",
+    "side"
+  ]
+},
+  "Widget": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Widget.schema.json",
+  "title": "Widget",
+  "description": "Test fixture: a struct exercising every supported field shape (scalars, formats, nullability, refs, inline enum, arrays and maps, including nested nullable refs).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "A non-null uuid.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "nickname": {
+      "description": "A nullable plain string.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "count": {
+      "description": "A non-null integer.",
+      "type": "integer"
+    },
+    "weight": {
+      "description": "A nullable number.",
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "isActive": {
+      "description": "A non-null boolean.",
+      "type": "boolean"
+    },
+    "createdAt": {
+      "description": "A non-null date-time.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "bornOn": {
+      "description": "A nullable date.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "homepage": {
+      "description": "A non-null uri.",
+      "type": "string",
+      "format": "uri"
+    },
+    "contactEmail": {
+      "description": "A nullable email.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "email"
+    },
+    "color": {
+      "description": "A non-null reference to a standalone, reused enum.",
+      "$ref": "./Color.schema.json"
+    },
+    "mood": {
+      "description": "A nullable inline enum. Includes \\"unknown\\" on purpose, to exercise the fallback-case collision: every generated enum already has a case named \`unknown\` for unrecognized values.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "happy",
+        "sad",
+        "unknown"
+      ]
+    },
+    "primaryLabel": {
+      "description": "A non-null reference to another struct.",
+      "$ref": "./Label.schema.json"
+    },
+    "secondaryLabel": {
+      "description": "A nullable reference to another struct.",
+      "anyOf": [
+        {
+          "$ref": "./Label.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "labels": {
+      "description": "An array of a referenced struct.",
+      "type": "array",
+      "items": {
+        "$ref": "./Label.schema.json"
+      }
+    },
+    "maybeLabels": {
+      "description": "An array whose items are a nullable reference (a nested nullable ref).",
+      "type": "array",
+      "items": {
+        "description": "One possibly-missing label.",
+        "anyOf": [
+          {
+            "$ref": "./Label.schema.json"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "labelsByKey": {
+      "description": "A map from string to a referenced struct.",
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "./Label.schema.json"
+      }
+    },
+    "labelsByKeyMaybe": {
+      "description": "A map whose values are a nullable reference (a nested nullable ref).",
+      "type": "object",
+      "additionalProperties": {
+        "description": "One possibly-missing label.",
+        "anyOf": [
+          {
+            "$ref": "./Label.schema.json"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "nickname",
+    "count",
+    "weight",
+    "isActive",
+    "createdAt",
+    "bornOn",
+    "homepage",
+    "contactEmail",
+    "color",
+    "mood",
+    "primaryLabel",
+    "secondaryLabel",
+    "labels",
+    "maybeLabels",
+    "labelsByKey",
+    "labelsByKeyMaybe"
+  ]
+},
+};
+"
+`;
+
+exports[`emitTypeScript > emits a sorted barrel covering every type 1`] = `
+"// GENERATED FILE - do not edit.
+// Barrel of every type generated from schemas/.
+
+export type { Circle } from "./Circle";
+export type { Color } from "./Color";
+export { ColorValues } from "./Color";
+export type { Constrained } from "./Constrained";
+export type { Label } from "./Label";
+export type { Ping } from "./Ping";
+export type { Pong } from "./Pong";
+export type { Shape } from "./Shape";
+export type { Signal } from "./Signal";
+export type { Square } from "./Square";
+export type { Widget } from "./Widget";
+export type { WidgetMood } from "./WidgetMood";
+export { WidgetMoodValues } from "./WidgetMood";
+"
+`;
+
+exports[`emitTypeScript > emits a standalone, reused enum 1`] = `
+"// GENERATED FILE - do not edit.
+// Source: schemas/common/Color.schema.json
+
+/** Test fixture: a standalone, reused enum. */
+export type Color = "red" | "green" | "blue";
+
+export const ColorValues = ["red", "green", "blue"] as const;
+"
+`;
+
+exports[`emitTypeScript > emits a struct with scalars, formats, refs, arrays and maps 1`] = `
+"// GENERATED FILE - do not edit.
+// Source: schemas/common/Widget.schema.json
+
+import type { Color } from "./Color";
+import type { Label } from "./Label";
+import type { WidgetMood } from "./WidgetMood";
+
+/** Test fixture: a struct exercising every supported field shape (scalars, formats, nullability, refs, inline enum, arrays and maps, including nested nullable refs). */
+export interface Widget {
+  /** A non-null uuid. */
+  id: string;
+  /** A nullable plain string. */
+  nickname: string | null;
+  /** A non-null integer. */
+  count: number;
+  /** A nullable number. */
+  weight: number | null;
+  /** A non-null boolean. */
+  isActive: boolean;
+  /** A non-null date-time. */
+  createdAt: string;
+  /** A nullable date. */
+  bornOn: string | null;
+  /** A non-null uri. */
+  homepage: string;
+  /** A nullable email. */
+  contactEmail: string | null;
+  /** A non-null reference to a standalone, reused enum. */
+  color: Color;
+  /** A nullable inline enum. Includes "unknown" on purpose, to exercise the fallback-case collision: every generated enum already has a case named \`unknown\` for unrecognized values. */
+  mood: WidgetMood | null;
+  /** A non-null reference to another struct. */
+  primaryLabel: Label;
+  /** A nullable reference to another struct. */
+  secondaryLabel: Label | null;
+  /** An array of a referenced struct. */
+  labels: (Label)[];
+  /** An array whose items are a nullable reference (a nested nullable ref). */
+  maybeLabels: (Label | null)[];
+  /** A map from string to a referenced struct. */
+  labelsByKey: Record<string, Label>;
+  /** A map whose values are a nullable reference (a nested nullable ref). */
+  labelsByKeyMaybe: Record<string, Label | null>;
+}
+"
+`;
+
+exports[`emitTypeScript > emits an inline enum under its synthesized name 1`] = `
+"// GENERATED FILE - do not edit.
+// Source: schemas/common/Widget.schema.json
+
+/** A nullable inline enum. Includes "unknown" on purpose, to exercise the fallback-case collision: every generated enum already has a case named \`unknown\` for unrecognized values. */
+export type WidgetMood = "happy" | "sad" | "unknown";
+
+export const WidgetMoodValues = ["happy", "sad", "unknown"] as const;
+"
+`;
+
+exports[`emitTypeScriptValidators > emits one guard and one parser per file-based type, but not for inline enums 1`] = `
+"// GENERATED FILE - do not edit.
+// One type guard and one parser per schema title, built on ../ajv.ts.
+
+import { SchemaValidationError, validate } from "../ajv";
+import type { Circle } from "./types/Circle";
+import type { Color } from "./types/Color";
+import type { Constrained } from "./types/Constrained";
+import type { Label } from "./types/Label";
+import type { Ping } from "./types/Ping";
+import type { Pong } from "./types/Pong";
+import type { Shape } from "./types/Shape";
+import type { Signal } from "./types/Signal";
+import type { Square } from "./types/Square";
+import type { Widget } from "./types/Widget";
+
+export function isCircle(value: unknown): value is Circle {
+  return validate<Circle>("Circle", value).valid;
+}
+
+export function parseCircle(value: unknown): Circle {
+  const result = validate<Circle>("Circle", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Circle", result.errors);
+  }
+  return result.data;
+}
+
+export function isColor(value: unknown): value is Color {
+  return validate<Color>("Color", value).valid;
+}
+
+export function parseColor(value: unknown): Color {
+  const result = validate<Color>("Color", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Color", result.errors);
+  }
+  return result.data;
+}
+
+export function isConstrained(value: unknown): value is Constrained {
+  return validate<Constrained>("Constrained", value).valid;
+}
+
+export function parseConstrained(value: unknown): Constrained {
+  const result = validate<Constrained>("Constrained", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Constrained", result.errors);
+  }
+  return result.data;
+}
+
+export function isLabel(value: unknown): value is Label {
+  return validate<Label>("Label", value).valid;
+}
+
+export function parseLabel(value: unknown): Label {
+  const result = validate<Label>("Label", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Label", result.errors);
+  }
+  return result.data;
+}
+
+export function isPing(value: unknown): value is Ping {
+  return validate<Ping>("Ping", value).valid;
+}
+
+export function parsePing(value: unknown): Ping {
+  const result = validate<Ping>("Ping", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Ping", result.errors);
+  }
+  return result.data;
+}
+
+export function isPong(value: unknown): value is Pong {
+  return validate<Pong>("Pong", value).valid;
+}
+
+export function parsePong(value: unknown): Pong {
+  const result = validate<Pong>("Pong", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Pong", result.errors);
+  }
+  return result.data;
+}
+
+export function isShape(value: unknown): value is Shape {
+  return validate<Shape>("Shape", value).valid;
+}
+
+export function parseShape(value: unknown): Shape {
+  const result = validate<Shape>("Shape", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Shape", result.errors);
+  }
+  return result.data;
+}
+
+export function isSignal(value: unknown): value is Signal {
+  return validate<Signal>("Signal", value).valid;
+}
+
+export function parseSignal(value: unknown): Signal {
+  const result = validate<Signal>("Signal", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Signal", result.errors);
+  }
+  return result.data;
+}
+
+export function isSquare(value: unknown): value is Square {
+  return validate<Square>("Square", value).valid;
+}
+
+export function parseSquare(value: unknown): Square {
+  const result = validate<Square>("Square", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Square", result.errors);
+  }
+  return result.data;
+}
+
+export function isWidget(value: unknown): value is Widget {
+  return validate<Widget>("Widget", value).valid;
+}
+
+export function parseWidget(value: unknown): Widget {
+  const result = validate<Widget>("Widget", value);
+  if (!result.valid) {
+    throw new SchemaValidationError("Widget", result.errors);
+  }
+  return result.data;
+}
+"
+`;

@@ -1,0 +1,506 @@
+[
+  {
+    "title": "late, no amounts",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "unknown",
+    "cents": [null, null, null],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["late"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "separate financial recollections",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["late"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "no reply or document",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "no_reply",
+    "basis": "unknown",
+    "cents": [null, 0, null],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noReply"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["offered:0"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "customer records delivery refusal",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "delivery_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noDelivery"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "location refused",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "location_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noLocation"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "both refusals",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "both_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noBoth"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "single office and agency contact",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["office", "agency", "agency"],
+    "status": "open",
+    "expected": {
+      "notes": ["late", "priorCall"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "location supplied later",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "location_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["location", "promise"],
+    "status": "open",
+    "expected": {
+      "notes": ["noLocation", "locationUpdate"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "later refusal",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "no_reply",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["refusal"],
+    "status": "open",
+    "expected": {
+      "notes": ["noReply", "checkUpdates"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "late, refusal, location, agency and an open submission",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["refusal", "location", "agency"],
+    "status": "submitted",
+    "expected": {
+      "notes": ["late", "checkUpdates", "locationUpdate", "checkFiled", "priorCall"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "linked broker",
+    "route": "interstate",
+    "mover": true,
+    "broker": true,
+    "kind": "both_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noBoth"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "broker"
+    }
+  },
+  {
+    "title": "corrected after a broker",
+    "route": "interstate",
+    "mover": true,
+    "broker": true,
+    "kind": "both_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["refusal", "agency", "correction", "location"],
+    "status": "open",
+    "expected": {
+      "notes": ["reviewChanges"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "correction then another partial shipment",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["correction", "partial", "refusal"],
+    "status": "open",
+    "expected": {
+      "notes": ["reviewChanges"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "release before correction, closed",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "delivery_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["released", "correction"],
+    "status": "resolved",
+    "expected": {
+      "notes": ["reviewChanges", "checkClosed"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "partial receipt after reported refusal",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "both_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["partial"],
+    "status": "open",
+    "expected": {
+      "notes": ["checkPieces"],
+      "papers": ["estimate", "bill", "proof", "afterPayment", "demand", "attempts"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "reported release and phone follow up",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["released", "agency"],
+    "status": "open",
+    "expected": {
+      "notes": ["checkPieces", "priorCall"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "closed locally",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "no_reply",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "resolved",
+    "expected": {
+      "notes": ["checkClosed"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "submitted without confirmation",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "no_reply",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "submitted",
+    "expected": {
+      "notes": ["noReply", "checkFiled"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "broker and partial delivery marked resolved",
+    "route": "interstate",
+    "mover": true,
+    "broker": true,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["agency", "partial"],
+    "status": "resolved",
+    "expected": {
+      "notes": ["checkPieces", "checkClosed", "priorCall"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": [],
+      "parties": "broker"
+    }
+  },
+  {
+    "title": "a full bill of zero",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "invoice",
+    "cents": [0, 0, 0],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["late"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["invoice:0", "offered:0", "paid:0"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "a cent and a large bill",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "extra",
+    "cents": [1, 999999999, null],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["late"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["extra:1", "offered:999999999"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "uncertain basis with cents",
+    "route": "interstate",
+    "mover": true,
+    "broker": false,
+    "kind": "late",
+    "basis": "unknown",
+    "cents": [30019, null, 50500],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["late"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "federalRoute",
+      "figures": ["request:30019", "paid:50500"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "in Washington",
+    "route": "washington",
+    "mover": true,
+    "broker": false,
+    "kind": "location_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noLocation"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "utcRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "changed explanation in Washington",
+    "route": "washington",
+    "mover": true,
+    "broker": false,
+    "kind": "delivery_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["correction"],
+    "status": "open",
+    "expected": {
+      "notes": ["reviewChanges"],
+      "papers": ["contract", "estimate", "bill", "items", "attempts", "proof"],
+      "route": "utcRoute",
+      "figures": [],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "other state",
+    "route": "otherState",
+    "mover": true,
+    "broker": false,
+    "kind": "delivery_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noDelivery"],
+      "papers": ["contract", "items", "attempts", "proof"],
+      "route": "confirmRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "unknown route",
+    "route": "unknown",
+    "mover": true,
+    "broker": false,
+    "kind": "both_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noBoth"],
+      "papers": ["contract", "items", "attempts", "proof"],
+      "route": "confirmRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "Seattle rental",
+    "route": "washington",
+    "mover": false,
+    "broker": false,
+    "kind": "delivery_refused",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": [],
+    "status": "open",
+    "expected": {
+      "notes": ["noDelivery"],
+      "papers": ["contract", "items", "attempts", "proof"],
+      "route": "confirmRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  },
+  {
+    "title": "interstate without carrier",
+    "route": "interstate",
+    "mover": false,
+    "broker": false,
+    "kind": "late",
+    "basis": "due_now",
+    "cents": [725000, 533500, 20000],
+    "updates": ["refusal"],
+    "status": "open",
+    "expected": {
+      "notes": ["late", "checkUpdates"],
+      "papers": ["contract", "items", "attempts", "proof"],
+      "route": "confirmRoute",
+      "figures": ["atTime:725000", "offered:533500", "paid:20000"],
+      "parties": "desk"
+    }
+  }
+]

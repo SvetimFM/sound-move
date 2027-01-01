@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/MoverStepTool.schema.json",
+  "title": "MoverStepTool",
+  "description": "A step Homer's helper may ask for. Asking is not doing: every step goes to Swytchcode, whose rules decide. `payment_send` and `details_share` exist so that a request for them is seen, judged and recorded, not because Homer performs them for a real mover.",
+  "type": "string",
+  "enum": ["registration_lookup", "question_send", "payment_send", "details_share"]
+}

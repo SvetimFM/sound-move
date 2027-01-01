@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/TaskRunRecorded.schema.json",
+  "title": "TaskRunRecorded",
+  "description": "Records every router candidate attempt the gateway made for one task run (docs/architecture/ai-layer.md, 'Cost and latency accounting'), so cost per move is knowable from the event log alone - the gateway itself stores nothing (ADR-0007). Written once per gateway call, right after the response comes back, regardless of what the commit policy later decides about its output.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"task.run_recorded\".",
+      "const": "task.run_recorded"
+    },
+    "moveId": {
+      "description": "The move this task run happened for.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "documentId": {
+      "description": "The document this task run was about, when it was document-bound (classify_document, extract_quote). Null for a future task that is not.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "task": {
+      "description": "The task's name (for example \"extract_quote\").",
+      "type": "string",
+      "minLength": 1
+    },
+    "runId": {
+      "description": "Identifies this one run of the task, shared by every attempt in `attempts`.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "attempts": {
+      "description": "Every router candidate attempt made while producing this run's result, in the order they were tried.",
+      "type": "array",
+      "items": { "$ref": "../gateway/GatewayAttempt.schema.json" },
+      "minItems": 1
+    }
+  },
+  "required": ["type", "moveId", "documentId", "task", "runId", "attempts"]
+}

@@ -1,0 +1,764 @@
+[
+  {
+    "caseName": "Two written offers",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0], [1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Business suffix",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "CEDAR, LLC"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "company"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Honor repeated suffixes",
+    "entries": [
+      {
+        "name": "Cedar & Pine Company LLC"
+      },
+      {
+        "name": "cedar pine"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "company"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Do not infer spelling",
+    "entries": [
+      {
+        "name": "Cedar Van"
+      },
+      {
+        "name": "Cedar Vans"
+      }
+    ],
+    "groups": [[0], [1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Accents matter",
+    "entries": [
+      {
+        "name": "Movil"
+      },
+      {
+        "name": "Móvil"
+      }
+    ],
+    "groups": [[0], [1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "NFC",
+    "entries": [
+      {
+        "name": "Móvil"
+      },
+      {
+        "name": "Móvil Inc."
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "company"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Keep number labels",
+    "entries": [
+      {
+        "name": "Cedar",
+        "number": "USDOT 0199"
+      },
+      {
+        "name": "Rain",
+        "number": "MC 0199"
+      }
+    ],
+    "groups": [[0], [1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Keep leading zeroes",
+    "entries": [
+      {
+        "name": "Cedar",
+        "number": "HG 0199"
+      },
+      {
+        "name": "Rain",
+        "number": "HG 199"
+      }
+    ],
+    "groups": [[0], [1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Number separators",
+    "entries": [
+      {
+        "name": "Cedar",
+        "number": "US DOT #01234"
+      },
+      {
+        "name": "Rain",
+        "number": "USDOT 01234"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "registration"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Same carrier",
+    "entries": [
+      {
+        "name": "Cedar",
+        "role": "broker",
+        "carrier": "Maple"
+      },
+      {
+        "name": "Rain",
+        "role": "broker",
+        "carrier": "Maple, Inc."
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "carrier"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Direct carrier to broker",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain",
+        "role": "broker",
+        "carrier": "Cedar"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "carrier"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Issuer changed",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain",
+        "parent": 0,
+        "kind": "agreed"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "revision"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Substitutions preserve history",
+    "entries": [
+      {
+        "name": "Maple",
+        "parent": 2,
+        "kind": "agreed"
+      },
+      {
+        "name": "Pine",
+        "parent": 0,
+        "kind": "agreed"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0, 1, 2]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "revision"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "link": "revision"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Two branches",
+    "entries": [
+      {
+        "name": "Cedar",
+        "parent": 2,
+        "kind": "agreed"
+      },
+      {
+        "name": "Rain",
+        "parent": 2,
+        "kind": "agreed"
+      },
+      {
+        "name": "Maple"
+      }
+    ],
+    "groups": [[0, 1, 2]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "revision"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Unpriced change",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain",
+        "parent": 0,
+        "kind": "proposed"
+      }
+    ],
+    "groups": [[0]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "revision"
+      }
+    ],
+    "outside": {
+      "1": "proposed"
+    },
+    "leads": []
+  },
+  {
+    "caseName": "Alias chain forward",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      }
+    ],
+    "outside": {},
+    "leads": [
+      {
+        "name": "Cedar",
+        "trade": "Pine",
+        "ids": []
+      },
+      {
+        "name": "Pine",
+        "trade": "Maple",
+        "ids": []
+      },
+      {
+        "name": "Maple",
+        "trade": "Rain",
+        "ids": []
+      }
+    ]
+  },
+  {
+    "caseName": "Alias chain scrambled",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      }
+    ],
+    "outside": {},
+    "leads": [
+      {
+        "name": "Pine",
+        "trade": "Maple",
+        "ids": []
+      },
+      {
+        "name": "Maple",
+        "trade": "Rain",
+        "ids": []
+      },
+      {
+        "name": "Cedar",
+        "trade": "Pine",
+        "ids": []
+      }
+    ]
+  },
+  {
+    "caseName": "Separate contact records",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      }
+    ],
+    "outside": {},
+    "leads": [
+      {
+        "name": "Maple",
+        "trade": null,
+        "ids": [0]
+      },
+      {
+        "name": "Maple Co.",
+        "trade": null,
+        "ids": [1]
+      }
+    ]
+  },
+  {
+    "caseName": "Public number joins the alias",
+    "entries": [
+      {
+        "name": "Cedar",
+        "number": "USDOT 01123"
+      },
+      {
+        "name": "Rain"
+      }
+    ],
+    "groups": [[0, 1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      }
+    ],
+    "outside": {},
+    "leads": [
+      {
+        "name": "Maple",
+        "trade": "Rain",
+        "ids": [],
+        "usdot": "01123"
+      }
+    ]
+  },
+  {
+    "caseName": "Link and carrier connect independent looking totals",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      },
+      {
+        "name": "Maple",
+        "role": "broker",
+        "carrier": "Pine"
+      }
+    ],
+    "groups": [[0, 1, 2]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "link": "possible"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "link": "possible"
+      }
+    ],
+    "outside": {},
+    "leads": [
+      {
+        "name": "Pine",
+        "trade": "Rain",
+        "ids": [0]
+      }
+    ]
+  },
+  {
+    "caseName": "One broker links two similar offers",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      },
+      {
+        "name": "Cedar",
+        "role": "broker",
+        "carrier": "Rain"
+      }
+    ],
+    "groups": [[0, 1, 2]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "link": "company"
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "link": "carrier"
+      }
+    ],
+    "outside": {},
+    "leads": []
+  },
+  {
+    "caseName": "Three credits and a revision",
+    "entries": [
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Rain"
+      },
+      {
+        "name": "Maple"
+      },
+      {
+        "name": "Cedar",
+        "parent": 0,
+        "kind": "agreed"
+      },
+      {
+        "name": "Maple",
+        "written": false
+      },
+      {
+        "name": "Pine",
+        "cashOnly": true
+      }
+    ],
+    "groups": [[0, 3], [1], [2], [5]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      },
+      {
+        "a": 0,
+        "b": 3,
+        "link": "revision"
+      },
+      {
+        "a": 4,
+        "b": 2,
+        "link": "company"
+      }
+    ],
+    "outside": {
+      "4": "unwritten"
+    },
+    "leads": []
+  },
+  {
+    "caseName": "No usable figures",
+    "entries": [
+      {
+        "name": "Cedar",
+        "zero": true
+      },
+      {
+        "name": "Rain",
+        "missing": true
+      },
+      {
+        "name": "Maple",
+        "role": "broker",
+        "carrier": null
+      },
+      {
+        "name": "Pine",
+        "blanks": true
+      },
+      {
+        "name": "Fir",
+        "written": false
+      },
+      {
+        "name": "Birch",
+        "role": "unknown"
+      },
+      {
+        "name": "Cedar",
+        "parent": 0,
+        "kind": "proposed"
+      }
+    ],
+    "groups": [],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {
+      "0": "amount",
+      "1": "amount",
+      "2": "carrier",
+      "3": "blanks",
+      "4": "unwritten",
+      "5": "carrier",
+      "6": "proposed"
+    },
+    "leads": []
+  },
+  {
+    "caseName": "Missing earlier version",
+    "entries": [
+      {
+        "name": "Rain",
+        "parent": 7,
+        "kind": "agreed"
+      },
+      {
+        "name": "Cedar"
+      },
+      {
+        "name": "Maple",
+        "parent": 0,
+        "kind": "agreed"
+      }
+    ],
+    "groups": [[1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "link": "possible"
+      }
+    ],
+    "outside": {
+      "0": "reference",
+      "2": "reference"
+    },
+    "leads": []
+  },
+  {
+    "caseName": "Cyclic references",
+    "entries": [
+      {
+        "name": "Cedar",
+        "parent": 1,
+        "kind": "agreed"
+      },
+      {
+        "name": "Rain",
+        "parent": 0,
+        "kind": "agreed"
+      },
+      {
+        "name": "Maple",
+        "parent": 1,
+        "kind": "agreed"
+      }
+    ],
+    "groups": [],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": "possible"
+      }
+    ],
+    "outside": {
+      "0": "reference",
+      "1": "reference",
+      "2": "reference"
+    },
+    "leads": []
+  },
+  {
+    "caseName": "Self reference",
+    "entries": [
+      {
+        "name": "Maple",
+        "parent": 0,
+        "kind": "agreed"
+      },
+      {
+        "name": "Pine"
+      }
+    ],
+    "groups": [[1]],
+    "links": [
+      {
+        "a": 0,
+        "b": 1,
+        "link": null
+      }
+    ],
+    "outside": {
+      "0": "reference"
+    },
+    "leads": []
+  }
+]

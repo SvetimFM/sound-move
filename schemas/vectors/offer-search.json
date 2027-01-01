@@ -1,0 +1,247 @@
+{
+  "offers": [
+    {
+      "vendor": "Café & Pine LLC",
+      "carrier": "Blue Sound Transit",
+      "identifier": "HG 00026"
+    },
+    {
+      "vendor": "Café & Pine LLC",
+      "carrier": "Green Ferry",
+      "identifier": "HG-00126"
+    },
+    {
+      "vendor": "South Sound",
+      "carrier": "Blue Sound Transit",
+      "identifier": "USDOT 009901"
+    },
+    {
+      "vendor": "Example North",
+      "carrier": "Ferry Company",
+      "identifier": "MC00092"
+    },
+    {
+      "vendor": "Σπίτι Μεταφορές",
+      "carrier": null,
+      "identifier": "CC 03210"
+    },
+    {
+      "vendor": "港運送",
+      "carrier": "東京 引越",
+      "identifier": "THG01101"
+    },
+    {
+      "vendor": "Café Moving",
+      "carrier": "Blue Sound Transit",
+      "identifier": "HG 000261"
+    },
+    {
+      "vendor": "River A. LLC",
+      "carrier": null,
+      "identifier": "DEMO-024"
+    },
+    {
+      "vendor": "South Sound",
+      "carrier": null,
+      "identifier": null
+    },
+    {
+      "vendor": "La Casa",
+      "carrier": "Mudanzas Luna",
+      "identifier": "HG04200"
+    },
+    {
+      "vendor": "Pine Ridge Co.",
+      "carrier": "Ferry Company",
+      "identifier": "HG 00026"
+    },
+    {
+      "vendor": "Ferry Company",
+      "carrier": "Delta",
+      "identifier": null
+    }
+  ],
+  "selected": 2,
+  "queries": [
+    {
+      "text": "2065550148",
+      "positions": []
+    },
+    {
+      "text": "#2",
+      "positions": [2]
+    },
+    {
+      "text": " #02 ",
+      "positions": [2]
+    },
+    {
+      "text": "#12",
+      "positions": [12]
+    },
+    {
+      "text": "offer #2",
+      "positions": [2]
+    },
+    {
+      "text": "#0",
+      "positions": []
+    },
+    {
+      "text": "#000",
+      "positions": []
+    },
+    {
+      "text": "#-2",
+      "positions": []
+    },
+    {
+      "text": "#2 #3",
+      "positions": []
+    },
+    {
+      "text": "#2pine",
+      "positions": []
+    },
+    {
+      "text": "#50000",
+      "positions": []
+    },
+    {
+      "text": "#9999999999999999999999",
+      "positions": []
+    },
+    {
+      "text": "# 2",
+      "positions": [2]
+    },
+    {
+      "text": "#012",
+      "positions": [12]
+    },
+    {
+      "text": "#",
+      "positions": []
+    },
+    {
+      "text": "cafe",
+      "positions": [2, 7, 1]
+    },
+    {
+      "text": "CAFÉ Pine",
+      "positions": [2, 1]
+    },
+    {
+      "text": " café  green",
+      "positions": [2]
+    },
+    {
+      "text": "green pine",
+      "positions": [2]
+    },
+    {
+      "text": "BLUE sound",
+      "positions": [7, 3, 1]
+    },
+    {
+      "text": "transit South",
+      "positions": [3]
+    },
+    {
+      "text": "Ferry",
+      "positions": [2, 12, 11, 4]
+    },
+    {
+      "text": "ferry company",
+      "positions": [12, 11, 4]
+    },
+    {
+      "text": "Café HG-00026",
+      "positions": [7, 1]
+    },
+    {
+      "text": "HG00026",
+      "positions": [11, 7, 1]
+    },
+    {
+      "text": "hg-00126",
+      "positions": [2]
+    },
+    {
+      "text": "#10",
+      "positions": [10]
+    },
+    {
+      "text": "USDOT009901",
+      "positions": [3]
+    },
+    {
+      "text": "MC 00092",
+      "positions": [4]
+    },
+    {
+      "text": "0099",
+      "positions": [3]
+    },
+    {
+      "text": "Μεταφορές",
+      "positions": [5]
+    },
+    {
+      "text": "東京",
+      "positions": [6]
+    },
+    {
+      "text": "港運送",
+      "positions": [6]
+    },
+    {
+      "text": "mudanzas",
+      "positions": [10]
+    },
+    {
+      "text": "LA LUNA",
+      "positions": [10]
+    },
+    {
+      "text": "River A.",
+      "positions": [8]
+    },
+    {
+      "text": "demo-024",
+      "positions": [8]
+    },
+    {
+      "text": "秘密",
+      "positions": []
+    },
+    {
+      "text": "<a>",
+      "positions": []
+    },
+    {
+      "text": "private note",
+      "positions": []
+    },
+    {
+      "text": "$250.00",
+      "positions": []
+    },
+    {
+      "text": "HG00026\u0000",
+      "positions": []
+    },
+    {
+      "text": "FERRY​",
+      "positions": []
+    },
+    {
+      "text": "#2\n",
+      "positions": []
+    },
+    {
+      "text": "9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+      "positions": []
+    }
+  ]
+}

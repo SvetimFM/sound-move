@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CompanyInquiry.schema.json",
+  "title": "CompanyInquiry",
+  "description": "A household member’s independent company check. Records observations only. It does not authenticate a mover.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "authority": {
+      "description": "Role and status the person saw for the relevant household goods service, on the detail page.",
+      "type": "string",
+      "enum": ["carrier_active", "broker_active", "restricted", "unclear"]
+    },
+    "phone": {
+      "description": "Local comparison of the offered number and the independently sourced number. The digits are never part of this record.",
+      "type": "string",
+      "enum": ["same", "different", "unknown"]
+    },
+    "callback": {
+      "description": "Whether a call to a number obtained independently confirmed this offer and who should receive payment.",
+      "type": "string",
+      "enum": ["confirmed", "denied", "unanswered"]
+    }
+  },
+  "required": ["authority", "phone", "callback"]
+}

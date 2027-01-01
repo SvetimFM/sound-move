@@ -1,0 +1,48 @@
+{
+  "id": "a1a2a3a4-b5b6-4c7c-8d8d-9e9e9e9e9e9e",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "document",
+  "streamId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "hlc": "001790867041000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "document.received",
+    "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+    "sha256": "7a8fcb9b1a0e9f0d2c3b4a5968778899aabbccddeeff00112233445566778899",
+    "pageCount": 3,
+    "byteCount": 184320,
+    "channel": "share_sheet",
+    "receivedAt": "2026-11-02T15:10:00.000Z"
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "user",
+    "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+    "displayName": "Jordan Rivera"
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "user_input",
+        "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "human",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    }
+  ],
+  "proposalId": null,
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-11-02T15:10:00.000Z",
+  "recordedAt": "2026-11-02T15:10:01.000Z",
+  "custodyLink": null
+}

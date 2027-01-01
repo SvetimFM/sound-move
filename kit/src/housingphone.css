@@ -1,0 +1,229 @@
+/* Phone, desktop and paper from the same file. Only the language has
+   a fragment. Native disclosures work without script or a connection. */
+:root {
+  color-scheme: light dark;
+  --paper: #faf7ef;
+  --sheet: #fffdf8;
+  --ink: #203b32;
+  --pine: #0f5945;
+  --secondary: #53635b;
+  --umber: #874416;
+  --line: #cdd1c3;
+  --edge: #929f92;
+  --wash: #e4ede2;
+  --ring: #116aa1;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, Arial, sans-serif;
+  font: 500 100% / 1.5 var(--sans);
+  background: var(--paper);
+  color: var(--ink);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+body {
+  border-top: 0.32rem solid var(--pine);
+}
+a {
+  color: var(--pine);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.18em;
+}
+.phone-view {
+  max-width: 58rem;
+  margin-inline: auto;
+  padding: 0 clamp(1rem, 5vw, 3rem) max(2rem, env(safe-area-inset-bottom));
+}
+.phone-view:focus {
+  outline: 0;
+}
+#es,
+.phone-view#es:target ~ #en {
+  display: none;
+}
+.phone-view#es:target {
+  display: block;
+}
+.rent-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem 1.5rem;
+  flex-wrap: wrap;
+  padding-block: 0.45rem;
+  margin-bottom: clamp(0.92rem, 3vw, 2rem);
+  border-bottom: 1px solid var(--edge);
+  font-weight: 650;
+  line-height: 1.2;
+}
+.rent-mast > a,
+.rent-bottom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rent-bottom {
+  margin-top: 1rem;
+}
+.rent-mast > a::after {
+  content: "";
+  width: 0.46rem;
+  height: 0.46rem;
+  border-block-start: 2px solid;
+  border-inline-end: 2px solid;
+  transform: rotate(45deg);
+}
+.phone-view h1,
+.phone-view h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.08;
+  text-wrap: balance;
+  letter-spacing: -0.023em;
+}
+.phone-view h1 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  margin-block: 0.28rem 0.68rem;
+}
+.phone-view h2 {
+  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  margin-bottom: 0.6rem;
+}
+.phone-view .rent-index {
+  margin-top: 1.7rem;
+  max-width: 44rem;
+}
+.phone-view details {
+  border-top: 1px solid var(--edge);
+}
+.phone-view details:last-of-type {
+  border-bottom: 1px solid var(--edge);
+}
+.phone-view summary {
+  list-style: none;
+}
+.phone-view summary::-webkit-details-marker {
+  display: none;
+}
+.phone-view summary::after {
+  content: "";
+  width: 0.64rem;
+  height: 0.64rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  flex: none;
+  margin-right: 0.5rem;
+}
+.phone-view details[open] summary::after {
+  transform: rotate(225deg);
+}
+.phone-view details[open] {
+  padding-bottom: 1rem;
+}
+.phone-view details[open] summary {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 0.95rem;
+}
+.rent-extra {
+  margin-block: 2.3rem 1.7rem;
+  max-width: 44rem;
+}
+.rent-download a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+.rent-download p {
+  color: var(--secondary);
+}
+.rent-extra .rent-call:last-of-type {
+  margin-bottom: 0.8rem;
+}
+.rent-extra .rent-call + p {
+  margin-top: 0.7rem;
+}
+.phone-view .rent-foot {
+  padding-top: 1.2rem;
+  border-top: 2px solid var(--ink);
+  max-width: 44rem;
+}
+@media screen and (min-width: 44rem) {
+  .phone-view .rent-now {
+    display: flex;
+    gap: 1.65rem;
+    margin: 1.5rem 0 2.2rem;
+  }
+  .phone-view .rent-now section {
+    padding-block: 1.35rem;
+  }
+  .phone-view .rent-now section + section {
+    border-top: 0;
+    border-left: 1px solid var(--edge);
+    padding-left: 1.6rem;
+  }
+  .phone-view .rent-now h2 {
+    font-size: 1.68em;
+  }
+  .phone-view .rent-index,
+  .phone-view .rent-extra,
+  .phone-view .rent-foot {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .phone-view .rent-bottom {
+    display: flex;
+    width: fit-content;
+    margin-inline: auto;
+  }
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --paper: #14221d;
+    --sheet: #192d25;
+    --ink: #f7f4e8;
+    --pine: #9be3c0;
+    --secondary: #c1cfc6;
+    --umber: #ffbe85;
+    --line: #41584b;
+    --edge: #82978b;
+    --wash: #22372d;
+    --ring: #8fcffc;
+  }
+}
+@page {
+  size: auto;
+  margin: 0.52in;
+}
+@media print {
+  :root {
+    background: white;
+    color: black;
+    color-scheme: light;
+  }
+  body {
+    border-top: 0;
+  }
+  main {
+    display: none;
+  }
+}

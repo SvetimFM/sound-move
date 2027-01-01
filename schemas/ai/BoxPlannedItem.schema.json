@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxPlannedItem.schema.json",
+  "title": "BoxPlannedItem",
+  "description": "One planned line in the selected box. References have meaning only during this session.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "ref": {
+      "description": "Session-local reference.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 80
+    },
+    "label": {
+      "description": "Reviewed item label.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "quantity": {
+      "description": "Planned quantity.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "fragile": {
+      "description": "User or inventory marks this as fragile.",
+      "type": "boolean"
+    },
+    "weight": {
+      "description": "Estimated total for this line.",
+      "$ref": "../common/WeightRange.schema.json"
+    }
+  },
+  "required": ["ref", "label", "quantity", "fragile", "weight"]
+}

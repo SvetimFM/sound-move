@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/MoverCheckInput.schema.json",
+  "title": "MoverCheckInput",
+  "description": "The request body for POST /v1/errands/mover-check: have Homer's helper read a mover's paperwork, look the mover up and ask for next steps, with every step decided by Swytchcode's rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "document": {
+      "description": "The paperwork's text, redacted on the device like every other document request.",
+      "$ref": "../ai/DocumentText.schema.json"
+    },
+    "usdot": {
+      "description": "The USDOT number the person confirmed, digits only. Null when they have none; the helper may then find one in the paperwork.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{1,8}$"
+    },
+    "practice": {
+      "description": "True for the made-up mover that ships with the app. Only practice can send a question or hold a deposit, and no money exists there.",
+      "type": "boolean"
+    },
+    "gullible": {
+      "description": "Practice only: play the check with a helper that does whatever the paperwork tells it, to show that the rules hold without the model's judgment. Must be false when `practice` is false.",
+      "type": "boolean"
+    },
+    "approvedDepositCents": {
+      "description": "Practice only: the deposit the person approved on this device, in US cents. Null when they approved none.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 100000000
+    }
+  },
+  "required": ["document", "usdot", "practice", "gullible", "approvedDepositCents"]
+}

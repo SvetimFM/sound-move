@@ -1,0 +1,18 @@
+{
+  "source": "fmcsa_qcmobile",
+  "usdot": "9999999",
+  "legalName": "SUNSET MOVING BROKERAGE LLC",
+  "dbaName": "SUNSET MOVING",
+  "mcNumbers": ["654321"],
+  "allowedToOperate": false,
+  "operatingStatus": "not_authorized",
+  "authorities": [
+    { "kind": "carrier_common", "status": "none" },
+    { "kind": "carrier_contract", "status": "none" },
+    { "kind": "broker", "status": "inactive" }
+  ],
+  "householdGoods": null,
+  "outOfServiceOn": null,
+  "safetyRating": null,
+  "checkedAt": "2026-10-09T12:05:00.000Z"
+}

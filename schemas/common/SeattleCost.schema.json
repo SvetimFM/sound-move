@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleCost.schema.json",
+  "title": "SeattleCost",
+  "description": "Current working option. Linked amounts belong to the records that describe them, never to a new payment.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Unique identity within this portable file.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Household-reported time to millisecond precision.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "sheet": {
+      "description": "The most recent version of this worksheet.",
+      "$ref": "../common/MoveCostSheet.schema.json"
+    },
+    "changed": {
+      "description": "Move changes since the last review. A new session always requires a fresh review before comparing.",
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "enum": ["trip", "load", "sources"]
+      }
+    }
+  },
+  "required": ["id", "occurredAt", "sheet", "changed"]
+}

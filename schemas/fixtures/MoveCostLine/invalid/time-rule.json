@@ -1,0 +1,23 @@
+{
+  "category": "labor",
+  "part": "pickup",
+  "basis": "unknown_time",
+  "rateLow": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "rateHigh": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "count": null,
+  "low": 61,
+  "high": 126,
+  "travelLow": 0,
+  "travelHigh": 15,
+  "minimum": 65,
+  "increment": 15,
+  "allowance": null,
+  "mpgLow": null,
+  "mpgHigh": null
+}

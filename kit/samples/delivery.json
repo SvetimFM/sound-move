@@ -1,0 +1,122 @@
+{
+  "format": "homer.seattle/1",
+  "demo": true,
+  "profile": {
+    "fromCity": "Seattle",
+    "fromState": "WA",
+    "toCity": "Bellevue",
+    "toState": "WA",
+    "pickupOn": "2026-12-26",
+    "deliveryOn": "2026-12-26",
+    "method": "professional"
+  },
+  "stage": "delivery",
+  "selected": "7141cfb7-d875-4bea-9a1e-6372ea3706ef",
+  "offers": [
+    {
+      "id": "9eeb81be-1ae2-4f7f-956f-9af318032276",
+      "occurredAt": "2026-12-03T19:15:00.000Z",
+      "kind": "estimate",
+      "terms": {
+        "vendor": "Fictional Ferry",
+        "role": "carrier",
+        "carrier": null,
+        "identifier": "HG00026",
+        "quoteType": "nonbinding",
+        "total": { "amountCents": 485000, "currency": "USD" },
+        "deposit": { "amountCents": 25000, "currency": "USD" },
+        "pickup": {
+          "earliestOn": "2026-12-26",
+          "latestOn": "2026-12-26",
+          "flexibility": "unknown"
+        },
+        "delivery": {
+          "earliestOn": "2026-12-26",
+          "latestOn": "2026-12-26",
+          "flexibility": "unknown"
+        },
+        "valuation": "full_value",
+        "cancellationOn": null,
+        "terms": null,
+        "written": true,
+        "surveyed": true,
+        "cashOnly": false,
+        "blankFields": false
+      },
+      "baselineId": null
+    },
+    {
+      "id": "7141cfb7-d875-4bea-9a1e-6372ea3706ef",
+      "occurredAt": "2026-12-04T20:00:00.000Z",
+      "kind": "agreed",
+      "terms": {
+        "vendor": "Fictional Ferry",
+        "role": "carrier",
+        "carrier": null,
+        "identifier": "HG00026",
+        "quoteType": "nonbinding",
+        "total": { "amountCents": 485000, "currency": "USD" },
+        "deposit": { "amountCents": 25000, "currency": "USD" },
+        "pickup": {
+          "earliestOn": "2026-12-26",
+          "latestOn": "2026-12-26",
+          "flexibility": "unknown"
+        },
+        "delivery": {
+          "earliestOn": "2026-12-26",
+          "latestOn": "2026-12-26",
+          "flexibility": "unknown"
+        },
+        "valuation": "full_value",
+        "cancellationOn": null,
+        "terms": null,
+        "written": true,
+        "surveyed": true,
+        "cashOnly": false,
+        "blankFields": false
+      },
+      "baselineId": "9eeb81be-1ae2-4f7f-956f-9af318032276"
+    }
+  ],
+  "checks": [],
+  "bookings": [],
+  "done": [],
+  "items": [],
+  "journal": [],
+  "entries": [
+    {
+      "id": "90083b28-2ad5-4e49-a2f6-f11d37bdc451",
+      "occurredAt": "2026-12-04T19:00:00.000Z",
+      "kind": "payment",
+      "amount": { "amountCents": 25000, "currency": "USD" },
+      "reason": "Deposit",
+      "offerId": "9eeb81be-1ae2-4f7f-956f-9af318032276"
+    },
+    {
+      "id": "2477a4ac-1db7-448b-856d-a2d3a6fbebdb",
+      "occurredAt": "2026-12-10T21:00:00.000Z",
+      "kind": "refund",
+      "amount": { "amountCents": 5000, "currency": "USD" },
+      "reason": "Partial deposit returned",
+      "offerId": "7141cfb7-d875-4bea-9a1e-6372ea3706ef"
+    },
+    {
+      "id": "4bd43627-7ef5-4da8-a486-a42fc94468f7",
+      "occurredAt": "2026-12-26T16:36:00.000Z",
+      "kind": "expense",
+      "amount": { "amountCents": 3450, "currency": "USD" },
+      "reason": "Supplies",
+      "offerId": null
+    },
+    {
+      "id": "2a8995f8-dc72-476a-b0af-677172e10568",
+      "occurredAt": "2026-12-26T19:00:00.000Z",
+      "kind": "extra_requested",
+      "amount": { "amountCents": 240000, "currency": "USD" },
+      "reason": "Unexplained price change at the truck",
+      "offerId": "7141cfb7-d875-4bea-9a1e-6372ea3706ef"
+    }
+  ],
+  "conditions": [],
+  "updates": []
+}

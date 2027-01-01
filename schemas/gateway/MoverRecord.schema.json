@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/MoverRecord.schema.json",
+  "title": "MoverRecord",
+  "description": "A mover's public federal record, read from FMCSA's open data through Swytchcode.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "usdot": {
+      "description": "USDOT number, digits only.",
+      "type": "string",
+      "pattern": "^[0-9]{1,8}$"
+    },
+    "legalName": {
+      "description": "Registered legal name.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "dbaName": {
+      "description": "Other name it does business under. Null when none is on file.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "active": {
+      "description": "Whether the registration is active.",
+      "type": "boolean"
+    },
+    "role": {
+      "description": "Whether the active authority is as a carrier, a broker or both. `none` means no active interstate authority was found.",
+      "type": "string",
+      "enum": ["carrier", "broker", "both", "none"]
+    },
+    "householdGoods": {
+      "description": "Whether it is authorized to carry household goods. Null when the record does not say.",
+      "type": ["boolean", "null"]
+    },
+    "insuranceOnFile": {
+      "description": "Whether liability insurance is on file. Null when the record does not say.",
+      "type": ["boolean", "null"]
+    },
+    "phone": {
+      "description": "The office phone number on the federal record, digits only with no country code. The only number Homer suggests calling.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "city": {
+      "description": "City and state of the office on record.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "powerUnits": {
+      "description": "Trucks and tractors reported. Null when not reported.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "registeredOn": {
+      "description": "When the registration was first added. Null when unknown.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "checkedAt": {
+      "description": "When this was looked up.",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "usdot",
+    "legalName",
+    "dbaName",
+    "active",
+    "role",
+    "householdGoods",
+    "insuranceOnFile",
+    "phone",
+    "city",
+    "powerUnits",
+    "registeredOn",
+    "checkedAt"
+  ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "home": "leaving",
+    "region": "seattle",
+    "deposit": "yes",
+    "checklist": "lost",
+    "keys": "waiting",
+    "steps": ["needFreeCopy", "leaveStep", "arrangeKeys"],
+    "script": "askLost"
+  },
+  {
+    "home": "entering",
+    "region": "washington",
+    "deposit": "unsure",
+    "checklist": "incomplete",
+    "keys": "receipt",
+    "steps": ["correct", "enterStep", "keepReceipt"],
+    "script": "askChange"
+  },
+  {
+    "home": "leaving",
+    "region": "washington",
+    "deposit": "yes",
+    "checklist": "signed",
+    "keys": "exchanged",
+    "steps": ["afterStep", "compareSheet", "askReceipt"],
+    "script": "askKeys"
+  },
+  {
+    "home": "leaving",
+    "region": "unsure",
+    "deposit": "unsure",
+    "checklist": "unsure",
+    "keys": "unsure",
+    "steps": ["findSheet", "leaveStep", "arrangeKeys"],
+    "script": "askOut"
+  },
+  {
+    "home": "entering",
+    "region": "seattle",
+    "deposit": "yes",
+    "checklist": "unsure",
+    "keys": "unsure",
+    "steps": ["beforeDeposit", "enterStep", "arrangeKeys"],
+    "script": "askIn"
+  },
+  {
+    "home": "leaving",
+    "region": "elsewhere",
+    "deposit": "yes",
+    "checklist": "lost",
+    "keys": "exchanged",
+    "steps": ["needCopy", "afterStep", "askReceipt"],
+    "script": "askLost"
+  },
+  {
+    "home": "entering",
+    "region": "unsure",
+    "deposit": "yes",
+    "checklist": "missing",
+    "keys": "waiting",
+    "steps": ["askOriginal", "enterStep", "arrangeKeys"],
+    "script": "askMissing"
+  },
+  {
+    "home": "leaving",
+    "region": "seattle",
+    "deposit": "no",
+    "checklist": "lost",
+    "keys": "receipt",
+    "steps": ["needCopy", "afterStep", "keepReceipt"],
+    "script": "askLost"
+  },
+  {
+    "home": "entering",
+    "region": "seattle",
+    "deposit": "no",
+    "checklist": "signed",
+    "keys": "exchanged",
+    "steps": ["enterStep", "compareSheet", "askReceipt"],
+    "script": "askKeys"
+  },
+  {
+    "home": "leaving",
+    "region": "washington",
+    "deposit": "yes",
+    "checklist": "signed",
+    "keys": "receipt",
+    "steps": ["afterStep", "compareSheet", "keepReceipt"],
+    "script": "askMail"
+  },
+  {
+    "home": "entering",
+    "region": "elsewhere",
+    "deposit": "unsure",
+    "checklist": "signed",
+    "keys": "waiting",
+    "steps": ["enterStep", "compareSheet", "arrangeKeys"],
+    "script": "askIn"
+  },
+  {
+    "home": "leaving",
+    "region": "seattle",
+    "deposit": "no",
+    "checklist": "signed",
+    "keys": "receipt",
+    "steps": ["afterStep", "compareSheet", "keepReceipt"],
+    "script": "askKeep"
+  },
+  {
+    "home": "leaving",
+    "region": "seattle",
+    "deposit": "yes",
+    "checklist": "missing",
+    "keys": "receipt",
+    "steps": ["askOriginal", "afterStep", "keepReceipt"],
+    "script": "askMissing"
+  },
+  {
+    "home": "entering",
+    "region": "seattle",
+    "deposit": "no",
+    "checklist": "unsure",
+    "keys": "unsure",
+    "steps": ["findSheet", "enterStep", "arrangeKeys"],
+    "script": "askIn"
+  },
+  {
+    "home": "leaving",
+    "region": "unsure",
+    "deposit": "yes",
+    "checklist": "incomplete",
+    "keys": "waiting",
+    "steps": ["correct", "leaveStep", "arrangeKeys"],
+    "script": "askChange"
+  },
+  {
+    "home": "entering",
+    "region": "washington",
+    "deposit": "yes",
+    "checklist": "lost",
+    "keys": "waiting",
+    "steps": ["needFreeCopy", "enterStep", "arrangeKeys"],
+    "script": "askLost"
+  }
+]

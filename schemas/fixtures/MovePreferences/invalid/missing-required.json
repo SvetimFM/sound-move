@@ -1,0 +1,11 @@
+{
+  "vehicle": null,
+  "placement": null,
+  "hiredLoading": true,
+  "firmDays": true,
+  "budget": {
+    "amountCents": 480000,
+    "currency": "USD"
+  },
+  "sites": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+}

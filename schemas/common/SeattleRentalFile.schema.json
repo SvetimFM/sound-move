@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleRentalFile.schema.json",
+  "title": "SeattleRentalFile",
+  "description": "Portable version 8 adds private rental room reports to a guide of any prior version.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Portable guide version.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/8$"
+    },
+    "move": {
+      "description": "Version 1 itinerary, optionally including the utility dates and checks introduced in version 7.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Version 2 worksheets, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleWorksheets.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "planning": {
+      "description": "Version 3 planning, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattlePlanning.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "choices": {
+      "description": "Version 4 method choices, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleChoices.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "deliveryReports": {
+      "description": "Delivery reports from version 5, when present.",
+      "anyOf": [
+        {
+          "$ref": "../common/SeattleDeliveryReports.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "shifts": {
+      "description": "Version 6 crew logs, if any.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleShift.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 30
+    },
+    "walks": {
+      "description": "Room checks for either home. Each has an independent identity.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleRental.schema.json"
+      },
+      "minItems": 1,
+      "maxItems": 100
+    }
+  },
+  "required": [
+    "format",
+    "move",
+    "worksheets",
+    "planning",
+    "choices",
+    "deliveryReports",
+    "shifts",
+    "walks"
+  ]
+}

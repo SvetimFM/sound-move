@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/SourcedReservationKind.schema.json",
+  "title": "SourcedReservationKind",
+  "description": "Type of equipment or work, with a supporting source line when available.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "value": {
+      "description": "One supported booking class.",
+      "type": "string",
+      "enum": ["truck", "trailer", "container", "labor", "storage", "other"]
+    },
+    "span": {
+      "description": "Source associated with this service.",
+      "anyOf": [
+        {
+          "$ref": "./Span.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["value", "span"]
+}

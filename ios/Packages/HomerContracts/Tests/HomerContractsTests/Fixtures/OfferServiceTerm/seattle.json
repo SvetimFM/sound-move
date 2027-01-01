@@ -1,0 +1,12 @@
+{
+  "service": "stairs",
+  "treatment": "extra",
+  "low": {
+    "amountCents": 12000,
+    "currency": "USD"
+  },
+  "high": {
+    "amountCents": 18000,
+    "currency": "USD"
+  }
+}

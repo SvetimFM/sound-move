@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/InventoryFromCaptureInput.schema.json",
+  "title": "InventoryFromCaptureInput",
+  "description": "The input to the inventory_from_capture task: photos of a single room, turned into candidate inventory items.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "roomKind": {
+      "description": "The kind of room these photos show.",
+      "$ref": "../common/RoomKind.schema.json"
+    },
+    "images": {
+      "description": "The room's photos, 1 to 10 of them. Every candidate item's `seenInImageIndex` must refer to one of these images' `index` values.",
+      "type": "array",
+      "items": { "$ref": "./InventoryFromCaptureImage.schema.json" },
+      "minItems": 1,
+      "maxItems": 10
+    },
+    "roomPlanSummary": {
+      "description": "A structured summary of an on-device RoomPlan scan of this room, when one is available: dimensions, walls/doors/windows/openings and measured objects. RoomPlan has already measured every object it lists here, so identify only what these objects don't cover - never re-report one of them. Null when no scan was taken.",
+      "anyOf": [{ "$ref": "../common/RoomPlanSummary.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["roomKind", "images", "roomPlanSummary"]
+}

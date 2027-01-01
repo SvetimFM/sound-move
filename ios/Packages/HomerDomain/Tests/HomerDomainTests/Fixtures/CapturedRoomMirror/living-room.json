@@ -1,0 +1,13 @@
+{
+  "floor": { "widthM": 4.2672, "lengthM": 3.5052 },
+  "surfaces": [
+    { "kind": "wall", "widthM": 4.2672, "heightM": 2.4384 },
+    { "kind": "wall", "widthM": 3.5052, "heightM": 2.4384 },
+    { "kind": "window", "widthM": 0.9144, "heightM": 1.2192 },
+    { "kind": "door", "widthM": 0.9144, "heightM": 2.0320 }
+  ],
+  "objects": [
+    { "category": "sofa", "widthM": 2.1946, "lengthM": 0.9449, "heightM": 0.8534, "confidence": "high" },
+    { "category": "table", "widthM": 1.2192, "lengthM": 0.7620, "heightM": 0.4572, "confidence": "medium" }
+  ]
+}

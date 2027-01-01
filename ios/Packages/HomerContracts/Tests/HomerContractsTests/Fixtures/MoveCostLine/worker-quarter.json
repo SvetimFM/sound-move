@@ -1,0 +1,23 @@
+{
+  "category": "labor",
+  "part": "pickup",
+  "basis": "worker_quarter",
+  "rateLow": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "rateHigh": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "count": 2,
+  "low": 61,
+  "high": 126,
+  "travelLow": 0,
+  "travelHigh": 15,
+  "minimum": 65,
+  "increment": 15,
+  "allowance": null,
+  "mpgLow": null,
+  "mpgHigh": null
+}

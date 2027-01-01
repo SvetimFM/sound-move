@@ -1,0 +1,9 @@
+[[page 1]]
+Pickup address: 330 Maple Street
+More at https://example.test/my-booking
+Gate entry code 5557
+Customer id: EXAMPLE-0201
+Total: -$199.50
+Loading city: ２１ Main St
+Start date: pending
+Reservation ID: REF66886

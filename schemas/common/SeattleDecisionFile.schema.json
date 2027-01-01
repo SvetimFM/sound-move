@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleDecisionFile.schema.json",
+  "title": "SeattleDecisionFile",
+  "description": "Portable version 4, adding reviewed method preferences. Earlier file formats remain readable.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Portable guide version.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/4$"
+    },
+    "move": {
+      "description": "Unchanged version 1 move.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Version 2 worksheets.",
+      "$ref": "../common/SeattleWorksheets.schema.json"
+    },
+    "planning": {
+      "description": "Options, group counts and follow-up.",
+      "$ref": "../common/SeattlePlanning.schema.json"
+    },
+    "choices": {
+      "description": "Answers confirmed on the method comparison.",
+      "$ref": "../common/SeattleChoices.schema.json"
+    }
+  },
+  "required": ["format", "move", "worksheets", "planning", "choices"]
+}

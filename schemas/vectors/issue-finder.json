@@ -1,0 +1,251 @@
+[
+  {
+    "query": " Report 7 ",
+    "type": "all",
+    "state": "all",
+    "labels": ["Report 7"]
+  },
+  {
+    "query": "report #07",
+    "type": "all",
+    "state": "all",
+    "labels": ["Report 7"]
+  },
+  {
+    "query": "REPORT7",
+    "type": "all",
+    "state": "all",
+    "labels": ["Report 7"]
+  },
+  {
+    "query": "2",
+    "type": "all",
+    "state": "all",
+    "labels": ["Report 2"]
+  },
+  {
+    "query": "00",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "Report 9",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "Report 70",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "Report 7.0",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "#08",
+    "type": "all",
+    "state": "all",
+    "labels": ["Report 8"]
+  },
+  {
+    "query": "cafe",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "café",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "bowls",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "BÖWLS    cafe",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "Caja #12",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "Box12",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "12",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "box #012",
+    "type": "item",
+    "state": "all",
+    "labels": ["Box 12"]
+  },
+  {
+    "query": "item 12",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "box 12",
+    "type": "release",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "extra charge",
+    "type": "all",
+    "state": "all",
+    "labels": ["Charge 1"]
+  },
+  {
+    "query": "14.20",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "Charge 1",
+    "type": "all",
+    "state": "all",
+    "labels": ["Charge 1"]
+  },
+  {
+    "query": "1",
+    "type": "all",
+    "state": "all",
+    "labels": ["Charge 1", "Report 1"]
+  },
+  {
+    "query": "1",
+    "type": "release",
+    "state": "all",
+    "labels": ["Report 1"]
+  },
+  {
+    "query": "1",
+    "type": "extra",
+    "state": "open",
+    "labels": ["Charge 1"]
+  },
+  {
+    "query": "",
+    "type": "release",
+    "state": "submitted",
+    "labels": ["Report 5"]
+  },
+  {
+    "query": "",
+    "type": "all",
+    "state": "resolved",
+    "labels": ["Report 6"]
+  },
+  {
+    "query": "report 6",
+    "type": "release",
+    "state": "open",
+    "labels": []
+  },
+  {
+    "query": "review correction",
+    "type": "release",
+    "state": "open",
+    "labels": ["Report 1", "Report 2", "Report 3", "Report 4", "Report 7", "Report 8"]
+  },
+  {
+    "query": "",
+    "type": "all",
+    "state": "open",
+    "labels": [
+      "Box 12",
+      "Charge 1",
+      "Report 1",
+      "Report 2",
+      "Report 3",
+      "Report 4",
+      "Report 7",
+      "Report 8"
+    ]
+  },
+  {
+    "query": "declined",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "FREIGHT",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "Private",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "window",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "987.54",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "waiting details",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "charge 11",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "#12b",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "[.*]",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  },
+  {
+    "query": "10000000000",
+    "type": "all",
+    "state": "all",
+    "labels": []
+  }
+]

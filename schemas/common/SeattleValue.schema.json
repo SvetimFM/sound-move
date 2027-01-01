@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleValue.schema.json",
+  "title": "SeattleValue",
+  "description": "Loss values and repair estimates, separate from a requested remedy.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "entryId": {
+      "description": "ID of the first incident report for this loss.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "declaredValue": {
+      "description": "Value the resident reports declaring for this item or group.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "replacementCost": {
+      "description": "What the resident estimates a replacement would cost.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "repairEstimate": {
+      "description": "Cost of repair according to the resident.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["id", "occurredAt", "entryId", "declaredValue", "replacementCost", "repairEstimate"]
+}

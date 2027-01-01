@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SourceRef.schema.json",
+  "title": "SourceRef",
+  "description": "The origin of a fact: what kind of source it came from, which instance of that source, and where in it. Every Provenance carries one.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "The category of source. `document` is an uploaded or forwarded file, `capture` is a photo, video frame or RoomPlan scan, `user_input` is something a member typed or chose, `external_api` is data fetched from a third-party service (for example FMCSA), and `derived` is a fact computed from other already-committed facts.",
+      "type": "string",
+      "enum": ["document", "capture", "user_input", "external_api", "derived"]
+    },
+    "id": {
+      "description": "The identifier of the source instance: a document id, capture id, external API call id, or the id of the derivation rule for `derived`.",
+      "type": "string"
+    },
+    "locator": {
+      "description": "Where inside the source the fact was found. Null when the source has no finer location than the id itself (for example a single-value user input).",
+      "anyOf": [{ "$ref": "./SourceLocator.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["kind", "id", "locator"]
+}

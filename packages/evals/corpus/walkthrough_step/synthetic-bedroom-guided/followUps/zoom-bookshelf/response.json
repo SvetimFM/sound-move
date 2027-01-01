@@ -1,0 +1,29 @@
+{
+  "actions": [
+    {
+      "type": "propose_item",
+      "ref": "itm_books",
+      "label": "Books",
+      "category": "books",
+      "quantity": 6,
+      "quantityIsEstimate": true,
+      "volume": { "lowCuFt": 0.2, "highCuFt": 0.7, "confidence": 0.6, "method": "category_prior" },
+      "weight": { "lowLb": 3, "highLb": 18, "confidence": 0.6, "method": "category_prior" },
+      "dimensionRange": null,
+      "fragile": false,
+      "disassemblyNotes": null,
+      "confidence": 0.7,
+      "basis": "seen",
+      "basisReason": null,
+      "frameIndex": 0,
+      "boundingBox": { "x": 0.55, "y": 0.15, "width": 0.35, "height": 0.3 },
+      "refines": null
+    },
+    {
+      "type": "room_status",
+      "coverage": "mostly_covered",
+      "remainingAreas": [],
+      "summary": "Mostly covered after checking the bookshelf"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "11111111-1111-4111-8111-111111111111",
+  "nickname": null,
+  "count": 3,
+  "weight": null,
+  "isActive": true,
+  "createdAt": "2026-01-01T00:00:00Z",
+  "bornOn": null,
+  "homepage": "https://example.com",
+  "contactEmail": null,
+  "color": "red",
+  "mood": "happy",
+  "primaryLabel": { "text": "hi" },
+  "secondaryLabel": null,
+  "labels": [{ "text": "a" }],
+  "maybeLabels": [null, { "text": "b" }],
+  "labelsByKey": { "x": { "text": "y" } },
+  "labelsByKeyMaybe": { "x": null }
+}

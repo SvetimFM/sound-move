@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoverLeadRecorded.schema.json",
+  "title": "MoverLeadRecorded",
+  "description": "An initial shortlist entry or a reviewed update to the company's public information. No offer, verification or contact is implied.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "mover.lead_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "leadId": {
+      "description": "Null for a new prospect, otherwise the original lead's entry id.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "previousIds": {
+      "description": "The current versions shown for this choice. Concurrent changes remain separate until reviewed together.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "profile": {
+      "description": "Public details confirmed by the resident.",
+      "$ref": "../common/MoverProfile.schema.json"
+    }
+  },
+  "required": ["type", "moveId", "leadId", "previousIds", "profile"]
+}

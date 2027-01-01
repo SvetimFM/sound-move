@@ -1,0 +1,19 @@
+{
+  "type": "propose_item",
+  "ref": "itm lockbox#1",
+  "label": "Blue sofa",
+  "category": "furniture",
+  "quantity": 1,
+  "quantityIsEstimate": false,
+  "volume": { "lowCuFt": 30, "highCuFt": 45, "confidence": 0.6, "method": "category_prior" },
+  "weight": { "lowLb": 100, "highLb": 180, "confidence": 0.6, "method": "category_prior" },
+  "dimensionRange": null,
+  "fragile": false,
+  "disassemblyNotes": null,
+  "confidence": 0.8,
+  "basis": "seen",
+  "basisReason": null,
+  "frameIndex": 0,
+  "boundingBox": { "x": 0.1, "y": 0.4, "width": 0.6, "height": 0.4 },
+  "refines": null
+}

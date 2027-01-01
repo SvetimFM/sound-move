@@ -1,0 +1,10 @@
+{
+  "operation": "record",
+  "window": {
+    "earliestOn": "2028-02-29",
+    "latestOn": "2028-03-01",
+    "flexibility": "flexible"
+  },
+  "page": 2,
+  "basisIds": ["1019212e-2ea3-435e-b790-85f1fe69f180", "1019212e-2ea3-435e-b790-85f1fe69f180"]
+}

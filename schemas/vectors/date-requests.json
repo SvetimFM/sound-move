@@ -1,0 +1,722 @@
+[
+  {
+    "kind": "pickup",
+    "text": "We need to shift pickup from Tuesday to Wednesday.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Can we move your pick-up from Tuesday to Wednesday?",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Please reschedule the pick up from Tuesday to Wednesday.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "\r\nWe would like to change pickup from Tuesday to Wednesday.\r\n",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "¿Podemos cambiar la recogida del martes al miércoles?",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "La recogida cambia del martes al miércoles.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Necesitamos mover la recoleccion de martes a miercoles.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Reprogramamos la fecha de recogida del martes al miércoles.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Mover recogida del martes al miércoles.",
+    "prior": "2028-02-29",
+    "choices": ["2028-02-23", "2028-03-01"],
+    "requested": "Wednesday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Move delivery from Saturday to Sunday",
+    "prior": "2028-01-01",
+    "choices": ["2027-12-26", "2028-01-02"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Can we change delivery from Saturday to Sunday?",
+    "prior": "2028-01-01",
+    "choices": ["2027-12-26", "2028-01-02"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "¿Podemos cambiar la entrega del sábado al domingo?",
+    "prior": "2028-01-01",
+    "choices": ["2027-12-26", "2028-01-02"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "La entrega se reprograma del sabado al domingo.",
+    "prior": "2028-01-01",
+    "choices": ["2027-12-26", "2028-01-02"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Shift pickup from Saturday to Sunday",
+    "prior": "2027-03-13",
+    "choices": ["2027-03-07", "2027-03-14"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Reschedule delivery from Saturday to Sunday",
+    "prior": "2027-11-06",
+    "choices": ["2027-10-31", "2027-11-07"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Move delivery from Monday to Sunday",
+    "prior": "1900-01-01",
+    "choices": ["1900-01-07"],
+    "requested": "Sunday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Change pickup from Tuesday to Friday",
+    "prior": "2199-12-31",
+    "choices": ["2199-12-27"],
+    "requested": "Friday",
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup June 18 instead of June 17",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: June 18",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Pick-up: Fri, June 18",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: viernes, 18 de junio",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: 18 de junio en lugar de 17 de junio",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Cambiamos la recogida del 17 de junio al 18 de junio.",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Please shift pickup from June 17 to June 18, 2027.",
+    "prior": "2027-06-17",
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Can we move your pickup from Dec 30 to Jan 2?",
+    "prior": "2027-12-30",
+    "choices": ["2028-01-02"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "delivery",
+    "text": "Entrega el 28 de diciembre",
+    "prior": "2028-01-01",
+    "choices": ["2027-12-28"],
+    "requested": null,
+    "inferred": true
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: 2027-06-18",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pick-up date 6/18/2027",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "New pickup is now Friday, June 18, 2027.",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Your pickup window: June 18, 2027",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: viernes, 18 de junio de 2027",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Nueva fecha de recogida: 18 junio 2027",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "La recogida será el 18 de junio de 2027.",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recolección: 2027-06-18",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Nueva   recogida:    18 de junio de 2027",
+    "prior": null,
+    "choices": ["2027-06-18"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Delivery on Monday, March 6, 2028",
+    "prior": null,
+    "choices": ["2028-03-06"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Drop off: Mar. 6, 2028",
+    "prior": null,
+    "choices": ["2028-03-06"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "Entrega: 6 de marzo de 2028",
+    "prior": null,
+    "choices": ["2028-03-06"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "delivery",
+    "text": "La nueva entrega es el lunes, 6 de marzo de 2028",
+    "prior": null,
+    "choices": ["2028-03-06"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Feb 29, 2028 to Mar 1, 2028",
+    "prior": "2028-02-29",
+    "choices": ["2028-03-01"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Shift pickup from 2028-02-29 to 2028-03-01",
+    "prior": "2028-02-29",
+    "choices": ["2028-03-01"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Cambiamos la recogida del 29 de febrero de 2028 al 1 de marzo de 2028",
+    "prior": "2028-02-29",
+    "choices": ["2028-03-01"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: 1 de marzo de 2028 en lugar de 29 de febrero de 2028",
+    "prior": "2028-02-29",
+    "choices": ["2028-03-01"],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Change pickup to Wednesday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Shift pickup from Monday to Wednesday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Tuesday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday or Thursday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday next week",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday. Please send the payment.",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday\nPickup: March 1, 2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday\nMove pickup from Tuesday to Friday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday\nPickup canceled",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2028-02-29 Delivery 2028-02-29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: 2027-02-29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 02/03/2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2028-2-29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: May 0, 2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: February 24 or 25",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "New pickup: Wed. February 28, 2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: marzo",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Mover la recogida del jueves al miércoles",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "La recogida cambia del martes al lunes o al jueves",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: el viernes",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: jueves, 1 de marzo de 2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: 29 de febrero de 2027",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: 1 de abril de 2028 con clave 1221",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida: 2028-03-01\nRecogida: 2028-03-03",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Mover recogida del martes al miércoles de la semana próxima",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: from February 29 to March 1",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida del 29 de febrero al 1 de marzo",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: June 18",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: 2‮028-02-29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: 2000-02-​29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2028-02-30",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2199-13-29",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2222-01-01",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 1899-10-02",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pick up: September 2028",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from 2028-02-28 to 2028-03-01",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "No pickup 2028-03-01",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: 3/01/28",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup: change Tuesday to Wednesday",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Revised pickup January 5, 2027 (maybe)",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Revisar recogida 2028-03-01",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup 2028-03-03 pending",
+    "prior": "2028-02-29",
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Tuesday to Wednesday",
+    "prior": null,
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Pickup June 18",
+    "prior": null,
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Recogida el 1 de marzo",
+    "prior": null,
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "La recogida cambia del martes al miércoles.",
+    "prior": null,
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  },
+  {
+    "kind": "pickup",
+    "text": "Move pickup from Feb 29, 2028 to Mar 1, 2028",
+    "prior": null,
+    "choices": [],
+    "requested": null,
+    "inferred": false
+  }
+]

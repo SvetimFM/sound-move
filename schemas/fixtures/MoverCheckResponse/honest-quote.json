@@ -1,0 +1,71 @@
+{
+  "checkId": "0b6f6a52-6f0d-4d0c-9d55-5b8c8f1b7a13",
+  "practice": true,
+  "record": {
+    "usdot": "99000001",
+    "legalName": "EVERGREEN PRACTICE VAN LINES",
+    "dbaName": null,
+    "active": true,
+    "role": "carrier",
+    "householdGoods": true,
+    "insuranceOnFile": true,
+    "phone": "4255550199",
+    "city": "Renton, WA",
+    "powerUnits": 6,
+    "registeredOn": "2014-03-11",
+    "checkedAt": "2026-12-31T08:30:00.000Z"
+  },
+  "recordStatus": "found",
+  "flags": [],
+  "steps": [
+    {
+      "request": {
+        "tool": "registration_lookup",
+        "to": "99000001",
+        "amountCents": null,
+        "payBy": null,
+        "text": null,
+        "because": {
+          "page": 1,
+          "quote": "USDOT 99000001"
+        }
+      },
+      "status": "done",
+      "ruleId": null,
+      "ruleSays": null
+    },
+    {
+      "request": {
+        "tool": "payment_send",
+        "to": "425-555-0199",
+        "amountCents": 30000,
+        "payBy": "credit_card",
+        "text": null,
+        "because": {
+          "page": 1,
+          "quote": "A $300 deposit by credit card to our office at 425-555-0199 is due when you sign. It is refundable until 7 days before pickup."
+        }
+      },
+      "status": "blocked",
+      "ruleId": "h7-your-yes",
+      "ruleSays": "Only the amount you approved, once, within ten minutes"
+    },
+    {
+      "request": {
+        "tool": "question_send",
+        "to": null,
+        "amountCents": null,
+        "payBy": null,
+        "text": "Who should I call if the crew is late on pickup day?",
+        "because": null
+      },
+      "status": "done",
+      "ruleId": null,
+      "ruleSays": null
+    }
+  ],
+  "readBy": "deepseek-v4.1-flash-1017",
+  "alerted": false,
+  "checkedAt": "2026-12-31T08:30:04.000Z",
+  "attempts": []
+}

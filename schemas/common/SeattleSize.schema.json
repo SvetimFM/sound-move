@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleSize.schema.json",
+  "title": "SeattleSize",
+  "description": "Household ranges for a single loose inventory line, in cubic feet, pounds and inches.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "itemId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Loose piece in the enclosed move."
+    },
+    "lowCuFt": {
+      "description": "Low volume in cubic feet.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 2000
+    },
+    "highCuFt": {
+      "description": "High volume in cubic feet.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 2000
+    },
+    "lowLb": {
+      "description": "Low weight in pounds.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 5000
+    },
+    "highLb": {
+      "description": "High weight in pounds.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 5000
+    },
+    "longestIn": {
+      "description": "Longest side in inches.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 600
+    }
+  },
+  "required": ["id", "occurredAt", "itemId", "lowCuFt", "highCuFt", "lowLb", "highLb", "longestIn"]
+}

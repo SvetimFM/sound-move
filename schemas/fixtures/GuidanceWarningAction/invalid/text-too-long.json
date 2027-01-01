@@ -1,0 +1,4 @@
+{
+  "type": "warning",
+  "text": "This warning text is deliberately far longer than the two hundred character limit the schema allows for a GuidanceWarningAction's text field, so Ajv validation must reject this fixture outright as invalid input."
+}

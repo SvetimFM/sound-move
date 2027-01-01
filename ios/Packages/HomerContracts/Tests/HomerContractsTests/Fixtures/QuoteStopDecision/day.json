@@ -1,0 +1,10 @@
+{
+  "operation": "record",
+  "window": {
+    "earliestOn": "2028-03-02",
+    "latestOn": "2028-03-02",
+    "flexibility": "exact"
+  },
+  "page": null,
+  "basisIds": []
+}

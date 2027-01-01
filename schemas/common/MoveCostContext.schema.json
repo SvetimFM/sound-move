@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MoveCostContext.schema.json",
+  "title": "MoveCostContext",
+  "description": "Change detection for the reviewed move. Opaque digests keep names, addresses and possessions out of the cost record.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "trip": {
+      "description": "Dates, route and access reviewed.",
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "load": {
+      "description": "Inventory reviewed.",
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sources": {
+      "description": "Versions of selected offers, scope, prices and reservations reviewed.",
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": ["trip", "load", "sources"]
+}

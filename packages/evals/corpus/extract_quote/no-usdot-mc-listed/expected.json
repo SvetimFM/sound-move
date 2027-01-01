@@ -1,0 +1,10 @@
+{
+  "vendorRole": "unknown",
+  "quoteType": "unknown",
+  "valuation": "unknown",
+  "totalCents": 120000,
+  "pickupEarliestOn": null,
+  "deliveryEarliestOn": null,
+  "pickupLatestOn": null,
+  "deliveryLatestOn": null
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleChoices.schema.json",
+  "title": "SeattleChoices",
+  "description": "Confirmed answers for comparing moving methods. Unknown answers are null. The active method lives on the move profile.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "priority": {
+      "description": "Most important constraint.",
+      "type": "string",
+      "enum": ["cost", "convenience", "timing"]
+    },
+    "packing": {
+      "description": "Who packs the belongings.",
+      "type": "string",
+      "enum": ["household", "mover", "shared"]
+    },
+    "canDrive": {
+      "description": "A driver in the household or a trusted helper can handle the vehicle.",
+      "type": ["boolean", "null"]
+    },
+    "vehicle": {
+      "description": "The household has a suitable vehicle available for this load.",
+      "type": ["boolean", "null"]
+    },
+    "placement": {
+      "description": "The household can place a portable container at both addresses.",
+      "type": ["boolean", "null"]
+    },
+    "hiredLoading": {
+      "description": "The household wants paid loading and unloading assistance.",
+      "type": ["boolean", "null"]
+    },
+    "firmDays": {
+      "description": "The household needs specific pickup and delivery days.",
+      "type": ["boolean", "null"]
+    },
+    "budget": {
+      "description": "Spending limit in USD from the household. A zero limit is intentional.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "priority",
+    "packing",
+    "canDrive",
+    "vehicle",
+    "placement",
+    "hiredLoading",
+    "firmDays",
+    "budget"
+  ]
+}

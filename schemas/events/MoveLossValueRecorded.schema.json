@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveLossValueRecorded.schema.json",
+  "title": "MoveLossValueRecorded",
+  "description": "Amounts entered by the resident for a specific missing or damaged item or box. These are separate from the requested remedy and do not imply payment or coverage.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.loss_value_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "entryId": {
+      "description": "ID of the first incident report for this loss.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "declaredValue": {
+      "description": "Value the resident reports declaring for this item or group.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "replacementCost": {
+      "description": "What the resident estimates a replacement would cost.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "repairEstimate": {
+      "description": "Cost of repair according to the resident.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["type", "moveId", "entryId", "declaredValue", "replacementCost", "repairEstimate"]
+}

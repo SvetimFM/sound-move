@@ -1,0 +1,280 @@
+{
+  "examples": [
+    {
+      "source": "The data is from 1/31/2026",
+      "kind": "dated",
+      "en": "January 31, 2026",
+      "es": "31 de enero de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 02/29/2000",
+      "kind": "dated",
+      "en": "February 29, 2000",
+      "es": "29 de febrero de 2000",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 3/4/2026",
+      "kind": "dated",
+      "en": "March 4, 2026",
+      "es": "4 de marzo de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 4/3/2026",
+      "kind": "dated",
+      "en": "April 3, 2026",
+      "es": "3 de abril de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 05/09/2026",
+      "kind": "dated",
+      "en": "May 9, 2026",
+      "es": "9 de mayo de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 6/30/2026",
+      "kind": "dated",
+      "en": "June 30, 2026",
+      "es": "30 de junio de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 07/31/2026",
+      "kind": "dated",
+      "en": "July 31, 2026",
+      "es": "31 de julio de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 8/31/2026",
+      "kind": "dated",
+      "en": "August 31, 2026",
+      "es": "31 de agosto de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 9/30/2026",
+      "kind": "dated",
+      "en": "September 30, 2026",
+      "es": "30 de septiembre de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 10/30/2026",
+      "kind": "dated",
+      "en": "October 30, 2026",
+      "es": "30 de octubre de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 11/27/2026",
+      "kind": "dated",
+      "en": "November 27, 2026",
+      "es": "27 de noviembre de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 12/29/2026",
+      "kind": "dated",
+      "en": "December 29, 2026",
+      "es": "29 de diciembre de 2026",
+      "note": "dataCurrent"
+    },
+    {
+      "source": "The data is from 12/30/2026",
+      "kind": "dated",
+      "en": "December 30, 2026",
+      "es": "30 de diciembre de 2026",
+      "note": "dataFuture"
+    },
+    {
+      "source": "The data is from 12/31/2026",
+      "kind": "dated",
+      "en": "December 31, 2026",
+      "es": "31 de diciembre de 2026",
+      "note": "dataFuture"
+    },
+    {
+      "source": "The data is from 1/1/2027",
+      "kind": "dated",
+      "en": "January 1, 2027",
+      "es": "1 de enero de 2027",
+      "note": "dataFuture"
+    },
+    {
+      "source": "The data is from 2/29/2028",
+      "kind": "dated",
+      "en": "February 29, 2028",
+      "es": "29 de febrero de 2028",
+      "note": "dataFuture"
+    },
+    {
+      "source": "The data is from 02/29/2400",
+      "kind": "dated",
+      "en": "February 29, 2400",
+      "es": "29 de febrero de 2400",
+      "note": "dataFuture"
+    },
+    {
+      "source": "",
+      "kind": "missing",
+      "note": "dataMissing"
+    },
+    {
+      "source": "The data is from 00/10/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 0/0/2020",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 1/00/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 2/29/2025",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 2/30/2024",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 02/29/1900",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 02/29/2100",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 02/28/0000",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 4/31/2025",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 06/31/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 9/31/2027",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 11/31/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 12/32/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 13/01/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 31/01/2026",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from 99/9/9999",
+      "kind": "impossible",
+      "note": "dataInvalid"
+    },
+    {
+      "source": "The data is from ",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3-4-2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 03/04/26",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 11/27/20266",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 2026-04-03",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from Mar 4, 2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/4/2026 11:00",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 003/04/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/４/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from ٣/٤/٢٠٢٦",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from \u202e3/4/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/4/2026\nThe data is from 3/4/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/4/2026\nThe data is from 9/5/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/4/2026 • CALL US",
+      "kind": "unreadable"
+    },
+    {
+      "source": "The data is from 3/4/2026\nExpires 1/1/2028",
+      "kind": "unreadable"
+    },
+    {
+      "source": "Current as of 3/4/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "the data is from 3/4/2026",
+      "kind": "unreadable"
+    },
+    {
+      "source": "Not updated before 3/4/2026",
+      "kind": "unreadable"
+    }
+  ]
+}

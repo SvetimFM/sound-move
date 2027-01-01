@@ -1,0 +1,404 @@
+[
+  {
+    "label": "The lower quote has the higher subtotal",
+    "a": {
+      "base": 485000,
+      "charges": []
+    },
+    "b": {
+      "base": 428000,
+      "charges": [[65000, 110000]]
+    },
+    "quoted": -57000,
+    "known": [8000, 53000],
+    "shape": "above",
+    "reverses": true
+  },
+  {
+    "label": "Reversal in the opposite direction",
+    "a": {
+      "base": 428000,
+      "charges": [[65000, 110000]]
+    },
+    "b": {
+      "base": 485000,
+      "charges": []
+    },
+    "quoted": 57000,
+    "known": [-53000, -8000],
+    "shape": "below",
+    "reverses": true
+  },
+  {
+    "label": "Two current services",
+    "a": {
+      "base": 485000,
+      "charges": [[26000, 45000], [0, 30]]
+    },
+    "b": {
+      "base": 428000,
+      "charges": [[65000, 110000]]
+    },
+    "quoted": -57000,
+    "known": [-37030, 27000],
+    "shape": "overlaps",
+    "reverses": false
+  },
+  {
+    "label": "The ranges meet",
+    "a": {
+      "base": 485000,
+      "charges": []
+    },
+    "b": {
+      "base": 428000,
+      "charges": [[57000, 85000]]
+    },
+    "quoted": -57000,
+    "known": [0, 28000],
+    "shape": "touches",
+    "reverses": false
+  },
+  {
+    "label": "A zero service is priced",
+    "a": {
+      "base": 120000,
+      "charges": [[200, 200]]
+    },
+    "b": {
+      "base": 120200,
+      "charges": [[0, 0]]
+    },
+    "quoted": 200,
+    "known": [0, 0],
+    "shape": "equal",
+    "reverses": false
+  },
+  {
+    "label": "Same interval from different inputs",
+    "a": {
+      "base": 100000,
+      "charges": [[10000, 20000]]
+    },
+    "b": {
+      "base": 80000,
+      "charges": [[30000, 40000]]
+    },
+    "quoted": -20000,
+    "known": [-10000, 10000],
+    "shape": "sameRange",
+    "reverses": false
+  },
+  {
+    "label": "One input is a point inside the other",
+    "a": {
+      "base": 151,
+      "charges": []
+    },
+    "b": {
+      "base": 150,
+      "charges": [[0, 2]]
+    },
+    "quoted": -1,
+    "known": [-1, 1],
+    "shape": "overlaps",
+    "reverses": false
+  },
+  {
+    "label": "One cent reverses it",
+    "a": {
+      "base": 101,
+      "charges": []
+    },
+    "b": {
+      "base": 100,
+      "charges": [[2, 2]]
+    },
+    "quoted": -1,
+    "known": [1, 1],
+    "shape": "above",
+    "reverses": true
+  },
+  {
+    "label": "One cent between ranges",
+    "a": {
+      "base": 100,
+      "charges": [[1, 5]]
+    },
+    "b": {
+      "base": 105,
+      "charges": [[1, 2]]
+    },
+    "quoted": 5,
+    "known": [1, 6],
+    "shape": "above",
+    "reverses": false
+  },
+  {
+    "label": "One cent less with the same base",
+    "a": {
+      "base": 5000,
+      "charges": [[1, 1]]
+    },
+    "b": {
+      "base": 5000,
+      "charges": []
+    },
+    "quoted": 0,
+    "known": [-1, -1],
+    "shape": "below",
+    "reverses": false
+  },
+  {
+    "label": "One cent at both edges",
+    "a": {
+      "base": 1,
+      "charges": [[1, 1]]
+    },
+    "b": {
+      "base": 1,
+      "charges": [[0, 2]]
+    },
+    "quoted": 0,
+    "known": [-1, 1],
+    "shape": "overlaps",
+    "reverses": false
+  },
+  {
+    "label": "Zero written total stays visible",
+    "a": {
+      "base": 0,
+      "charges": []
+    },
+    "b": {
+      "base": 428000,
+      "charges": [[65000, 110000]]
+    },
+    "quoted": null,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Quote with extras but no total",
+    "a": {
+      "base": 428000,
+      "charges": [[65000, 110000]]
+    },
+    "b": {
+      "base": null,
+      "charges": [[12500, 45000]]
+    },
+    "quoted": null,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Large dollars span two endpoints",
+    "a": {
+      "base": 999999999,
+      "charges": []
+    },
+    "b": {
+      "base": 999999999,
+      "charges": [[1, 999999999]]
+    },
+    "quoted": 0,
+    "known": [1, 999999999],
+    "shape": "above",
+    "reverses": false
+  },
+  {
+    "label": "All twelve possible extras",
+    "a": {
+      "base": 1,
+      "charges": []
+    },
+    "b": {
+      "base": 999999999,
+      "charges": [
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999]
+      ]
+    },
+    "quoted": 999999998,
+    "known": [12999999974, 12999999986],
+    "shape": "above",
+    "reverses": false
+  },
+  {
+    "label": "Unsupported extra count",
+    "a": {
+      "base": 1,
+      "charges": []
+    },
+    "b": {
+      "base": 100,
+      "charges": [
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [999999998, 999999999],
+        [0, 0]
+      ]
+    },
+    "quoted": 99,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Negative price",
+    "a": {
+      "base": -1,
+      "charges": []
+    },
+    "b": {
+      "base": 2,
+      "charges": []
+    },
+    "quoted": null,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Outside the USD contract",
+    "a": {
+      "base": 1000000000,
+      "charges": []
+    },
+    "b": {
+      "base": 2,
+      "charges": []
+    },
+    "quoted": null,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Outside the USD contract on one service",
+    "a": {
+      "base": 5,
+      "charges": [[0, 1000000000]]
+    },
+    "b": {
+      "base": 6,
+      "charges": []
+    },
+    "quoted": 1,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Reversed service price range",
+    "a": {
+      "base": 100,
+      "charges": [[300, 299]]
+    },
+    "b": {
+      "base": 5,
+      "charges": []
+    },
+    "quoted": -95,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Negative service price",
+    "a": {
+      "base": 4,
+      "charges": [[-1, 7]]
+    },
+    "b": {
+      "base": 2,
+      "charges": []
+    },
+    "quoted": -2,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Both bases missing",
+    "a": {
+      "base": null,
+      "charges": []
+    },
+    "b": {
+      "base": null,
+      "charges": []
+    },
+    "quoted": null,
+    "known": null,
+    "shape": "unknown",
+    "reverses": false
+  },
+  {
+    "label": "Both prices equal and no extras",
+    "a": {
+      "base": 485000,
+      "charges": []
+    },
+    "b": {
+      "base": 485000,
+      "charges": []
+    },
+    "quoted": 0,
+    "known": [0, 0],
+    "shape": "equal",
+    "reverses": false
+  },
+  {
+    "label": "Reverse point contact",
+    "a": {
+      "base": 100,
+      "charges": [[100, 200]]
+    },
+    "b": {
+      "base": 200,
+      "charges": []
+    },
+    "quoted": 100,
+    "known": [-100, 0],
+    "shape": "touches",
+    "reverses": false
+  },
+  {
+    "label": "Different limits with the same low",
+    "a": {
+      "base": 1,
+      "charges": [[1, 4]]
+    },
+    "b": {
+      "base": 1,
+      "charges": [[1, 7]]
+    },
+    "quoted": 0,
+    "known": [-3, 6],
+    "shape": "overlaps",
+    "reverses": false
+  }
+]

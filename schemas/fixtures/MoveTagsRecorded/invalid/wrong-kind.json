@@ -1,0 +1,9 @@
+{
+  "type": "move.tags_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "subjectId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+  "subject": "item",
+  "expected": 6,
+  "previousIds": [],
+  "codes": ["gate1234"]
+}

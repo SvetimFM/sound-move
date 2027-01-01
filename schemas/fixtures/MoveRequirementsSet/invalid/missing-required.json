@@ -1,0 +1,16 @@
+{
+  "type": "move.requirements_set",
+  "origin": {
+    "stairs": 1,
+    "elevator": true,
+    "carryFeet": 150,
+    "truck": "limited"
+  },
+  "destination": {
+    "stairs": null,
+    "elevator": null,
+    "carryFeet": null,
+    "truck": "unknown"
+  },
+  "services": ["packing", "assembly"]
+}

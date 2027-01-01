@@ -1,0 +1,22 @@
+{
+  "type": "vendor.verified",
+  "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "registration": {
+    "source": "fmcsa_qcmobile",
+    "usdot": "1234567",
+    "legalName": "SMITH MOVERS LLC",
+    "dbaName": null,
+    "mcNumbers": ["654321"],
+    "allowedToOperate": true,
+    "operatingStatus": "active",
+    "authorities": [
+      { "kind": "carrier_common", "status": "active" },
+      { "kind": "carrier_contract", "status": "none" },
+      { "kind": "broker", "status": "none" }
+    ],
+    "householdGoods": true,
+    "outOfServiceOn": null,
+    "safetyRating": "Satisfactory",
+    "checkedAt": "2026-10-09T12:00:00.000Z"
+  }
+}

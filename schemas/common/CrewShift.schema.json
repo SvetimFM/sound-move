@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CrewShift.schema.json",
+  "title": "CrewShift",
+  "description": "An independent, editable time log. Replaced and removed marks remain available for private review.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "part": {
+      "description": "Part of the job this log covers.",
+      "type": "string",
+      "enum": ["whole_move", "packing", "pickup", "delivery", "unpacking"]
+    },
+    "offerId": {
+      "description": "The reviewed, non-proposed offer version, when chosen.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "marks": {
+      "description": "One chronological list of starts and an optional finish.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/CrewStamp.schema.json"
+      },
+      "minItems": 1,
+      "maxItems": 64
+    },
+    "retired": {
+      "description": "Prior readings kept in correction order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/CrewStamp.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 64
+    },
+    "bill": {
+      "description": "Only terms and figures the resident entered.",
+      "$ref": "../common/CrewBill.schema.json"
+    }
+  },
+  "required": ["part", "offerId", "marks", "retired", "bill"]
+}

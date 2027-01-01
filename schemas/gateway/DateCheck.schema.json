@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/DateCheck.schema.json",
+  "title": "DateCheck",
+  "description": "One date consistency check on a task's output (for example a window's earliest date not being after its latest, or pickup not being after delivery), as part of a VerificationReport.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "A short human-readable label for what this check compares (for example \"pickup window is ordered\").",
+      "type": "string"
+    },
+    "passed": {
+      "description": "True when the dates involved are consistent.",
+      "type": "boolean"
+    },
+    "reason": {
+      "description": "Why `passed` is false, naming the dates involved. Null when `passed` is true.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["description", "passed", "reason"]
+}

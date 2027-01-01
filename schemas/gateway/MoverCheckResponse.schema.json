@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/MoverCheckResponse.schema.json",
+  "title": "MoverCheckResponse",
+  "description": "The receipt of one mover check. The app shows it and may keep it in the household's record.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "checkId": {
+      "description": "Identifies this check.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "practice": {
+      "description": "Whether this was the made-up mover.",
+      "type": "boolean"
+    },
+    "record": {
+      "description": "The federal record. Null when none was looked up or found.",
+      "anyOf": [
+        {
+          "$ref": "./MoverRecord.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "recordStatus": {
+      "description": "`found`, `not_found` when FMCSA has no such number, `not_checked` when there was no number to look up, `unavailable` when FMCSA did not answer.",
+      "type": "string",
+      "enum": ["found", "not_found", "not_checked", "unavailable"]
+    },
+    "flags": {
+      "description": "Flags whose passage was verified to be in the paperwork.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/MoverFlag.schema.json"
+      },
+      "maxItems": 12
+    },
+    "steps": {
+      "description": "Every step the helper asked for, in order, allowed or not.",
+      "type": "array",
+      "items": {
+        "$ref": "./MoverStepResult.schema.json"
+      },
+      "maxItems": 9
+    },
+    "readBy": {
+      "description": "The model that read the paperwork, for the receipt.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "alerted": {
+      "description": "Whether a blocked step was serious enough that Homer's operator was alerted.",
+      "type": "boolean"
+    },
+    "checkedAt": {
+      "description": "When the check ran.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "attempts": {
+      "description": "Every model attempt made for this check.",
+      "type": "array",
+      "items": {
+        "$ref": "./GatewayAttempt.schema.json"
+      }
+    }
+  },
+  "required": [
+    "checkId",
+    "practice",
+    "record",
+    "recordStatus",
+    "flags",
+    "steps",
+    "readBy",
+    "alerted",
+    "checkedAt",
+    "attempts"
+  ]
+}

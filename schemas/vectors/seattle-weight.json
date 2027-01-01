@@ -1,0 +1,31 @@
+{
+  "format": "homer.seattle/1",
+  "demo": false,
+  "profile": {
+    "fromCity": "Seattle",
+    "fromState": "WA",
+    "toCity": "Chicago",
+    "toState": "IL",
+    "pickupOn": null,
+    "deliveryOn": null,
+    "method": "professional"
+  },
+  "stage": "planning",
+  "selected": null,
+  "offers": [],
+  "checks": [],
+  "bookings": [],
+  "done": [],
+  "items": [],
+  "journal": [
+    {
+      "id": "0a08c3d9-945b-40fc-be7e-abc12adf372d",
+      "occurredAt": "2026-12-26T20:03:04.005Z",
+      "kind": "paperwork",
+      "detail": "Revisión de peso · lb\nBruto − tara = neto\nPrimero · 13,120 − 8,150 = 4,970\nNeto impreso 5,970 · Impreso − calculado +1,000\nNuevo pesaje · Neto impreso 5,019.99\nOferta 4,250\nFactura o solicitud 5,970\nPrimero − oferta +720\nFactura o solicitud − primero +1,000\nNuevo pesaje − primero +49.99\nFactura o solicitud − nuevo pesaje +950.01"
+    }
+  ],
+  "entries": [],
+  "conditions": [],
+  "updates": []
+}

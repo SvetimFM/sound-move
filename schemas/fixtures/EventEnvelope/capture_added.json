@@ -1,0 +1,53 @@
+{
+  "id": "f1e2d3c4-b5a6-4978-8675-309182736455",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "capture",
+  "streamId": "a1b2c3d4-e5f6-4a1b-8c2d-3e4f5a6b7c8d",
+  "hlc": "001790867041000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "capture.added",
+    "captureId": "a1b2c3d4-e5f6-4a1b-8c2d-3e4f5a6b7c8d",
+    "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+    "roomId": "3f9a9e3e-1a2b-4c3d-9e4f-5a6b7c8d9e0f",
+    "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+    "mediaType": "heic",
+    "widthPx": 2048,
+    "heightPx": 1536,
+    "byteCount": 482913,
+    "sha256": "25aa98585783e2380999c0c0b595cae82e5e322b003eb337447b361cc29618ca",
+    "takenAt": "2026-11-02T15:04:05.000Z",
+    "custodyPoint": "survey",
+    "source": "camera"
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "user",
+    "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+    "displayName": "Jordan Rivera"
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "user_input",
+        "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "human",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    }
+  ],
+  "proposalId": null,
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-11-02T15:04:05Z",
+  "recordedAt": "2026-11-02T15:04:06Z",
+  "custodyLink": null
+}

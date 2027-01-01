@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughGuidanceRecord.schema.json",
+  "title": "WalkthroughGuidanceRecord",
+  "description": "One guidance prompt already given earlier in this session, and what happened to it - sent back on every step so the model never repeats a prompt for the same target once it has been shown. Never nag: if an entry's `outcome` is \"done\" or \"skipped\", do not emit another `guide` action with the same `kind` and `target`.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "This prompt's id, matching the `id` the original `guide` action was given.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "kind": {
+      "description": "What kind of look or adjustment this prompt asked for.",
+      "$ref": "./WalkthroughGuidanceKind.schema.json"
+    },
+    "target": {
+      "description": "What the prompt pointed at, in words (for example \"the bookshelf\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "outcome": {
+      "description": "\"pending\" (shown to the user, no response yet), \"done\" (the user followed it - new frames responding to it are coming or have arrived), or \"skipped\" (the user declined, or nothing more was offered).",
+      "type": "string",
+      "enum": ["pending", "done", "skipped"]
+    }
+  },
+  "required": ["id", "kind", "target", "outcome"]
+}

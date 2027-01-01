@@ -1,0 +1,17 @@
+{
+  "type": "move.home_service_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "itemId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "cardId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+  "jobId": "47297106-0537-4eb9-9391-edbb01312e5d",
+  "previousIds": ["9570c448-fb2d-4eec-948f-77fe35283000", "9570c448-fb2d-4eec-948f-77fe35283000"],
+  "kind": "repair",
+  "performedOn": "2027-06-17",
+  "provider": "Sample Repair",
+  "paid": {
+    "amountCents": 8500,
+    "currency": "USD"
+  },
+  "receipt": "Folder 3",
+  "note": "Replaced the filter housing."
+}

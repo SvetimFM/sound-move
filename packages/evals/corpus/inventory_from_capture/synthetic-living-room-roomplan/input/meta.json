@@ -1,0 +1,15 @@
+{
+  "roomKind": "living",
+  "roomPlanSummary": {
+    "dimensions": { "widthFt": 14.0, "lengthFt": 11.5, "wallHeightFt": 8.0 },
+    "surfaces": [
+      { "kind": "wall", "widthFt": 14.0, "heightFt": 8.0 },
+      { "kind": "wall", "widthFt": 11.5, "heightFt": 8.0 },
+      { "kind": "window", "widthFt": 3.0, "heightFt": 4.0 },
+      { "kind": "door", "widthFt": 3.0, "heightFt": 6.8 }
+    ],
+    "objects": [
+      { "category": "sofa", "widthFt": 7.0, "lengthFt": 3.0, "heightFt": 2.8, "confidence": "high" }
+    ]
+  }
+}

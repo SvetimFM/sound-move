@@ -1,0 +1,114 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "U-Haul",
+      "span": {
+        "page": 1,
+        "quote": "Vendor: U-Haul"
+      }
+    },
+    "kind": {
+      "value": "truck",
+      "span": {
+        "page": 1,
+        "quote": "Service: moving truck"
+      }
+    },
+    "equipment": {
+      "value": "15 ft truck",
+      "span": {
+        "page": 1,
+        "quote": "Equipment: 15 ft truck"
+      }
+    },
+    "fromCity": {
+      "value": "Seattle",
+      "span": {
+        "page": 1,
+        "quote": "Pickup city: Seattle"
+      }
+    },
+    "toCity": {
+      "value": "Bellevue",
+      "span": {
+        "page": 1,
+        "quote": "Return city: Bellevue, WA"
+      }
+    },
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-04-12",
+        "latestOn": "2027-04-12",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Pickup date: 04/12/2027"
+      }
+    },
+    "endWindow": {
+      "value": {
+        "earliestOn": "2027-04-13",
+        "latestOn": "2027-04-13",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Return date: 2027-04-13"
+      }
+    },
+    "coverage": {
+      "value": "Safemove Plus declined",
+      "span": {
+        "page": 2,
+        "quote": "Protection: Safemove Plus declined"
+      }
+    },
+    "hours": null,
+    "workers": null,
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 28570
+      },
+      "span": {
+        "page": 2,
+        "quote": "Rental total: $285.70"
+      }
+    }
+  },
+  "reject": {
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 5000
+      },
+      "span": {
+        "page": 2,
+        "quote": "Deposit: $50"
+      }
+    },
+    "coverage": {
+      "value": "Safemove Plus",
+      "span": {
+        "page": 2,
+        "quote": "Protection: Safemove Plus declined"
+      }
+    },
+    "equipment": {
+      "value": "26 ft truck",
+      "span": {
+        "page": 1,
+        "quote": "Equipment: 15 ft truck"
+      }
+    },
+    "toCity": {
+      "value": "Seattle",
+      "span": {
+        "page": 1,
+        "quote": "Pickup city: Seattle"
+      }
+    }
+  },
+  "exclude": ["Example Pl", "9331", "0847", "SYNTH62241"]
+}

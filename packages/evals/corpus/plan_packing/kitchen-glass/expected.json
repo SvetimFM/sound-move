@@ -1,0 +1,32 @@
+{
+  "assignments": {
+    "11111111-2222-4333-8444-000000000001": "dish_pack",
+    "11111111-2222-4333-8444-000000000002": "dish_pack"
+  },
+  "boxCount": [1, 2],
+  "script": {
+    "boxes": [
+      {
+        "ref": "box-1",
+        "roomIndex": 0,
+        "boxType": "dish_pack",
+        "itemRefs": [
+          "11111111-2222-4333-8444-000000000001",
+          "11111111-2222-4333-8444-000000000002"
+        ],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 11,
+          "highLb": 16,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": true,
+        "packingNotes": null
+      }
+    ],
+    "materials": [],
+    "questions": [],
+    "notes": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Widget.schema.json",
+  "title": "Widget",
+  "description": "Test fixture: a struct exercising every supported field shape (scalars, formats, nullability, refs, inline enum, arrays and maps, including nested nullable refs).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "A non-null uuid.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "nickname": {
+      "description": "A nullable plain string.",
+      "type": ["string", "null"]
+    },
+    "count": {
+      "description": "A non-null integer.",
+      "type": "integer"
+    },
+    "weight": {
+      "description": "A nullable number.",
+      "type": ["number", "null"]
+    },
+    "isActive": {
+      "description": "A non-null boolean.",
+      "type": "boolean"
+    },
+    "createdAt": {
+      "description": "A non-null date-time.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "bornOn": {
+      "description": "A nullable date.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "homepage": {
+      "description": "A non-null uri.",
+      "type": "string",
+      "format": "uri"
+    },
+    "contactEmail": {
+      "description": "A nullable email.",
+      "type": ["string", "null"],
+      "format": "email"
+    },
+    "color": {
+      "description": "A non-null reference to a standalone, reused enum.",
+      "$ref": "./Color.schema.json"
+    },
+    "mood": {
+      "description": "A nullable inline enum. Includes \"unknown\" on purpose, to exercise the fallback-case collision: every generated enum already has a case named `unknown` for unrecognized values.",
+      "type": ["string", "null"],
+      "enum": ["happy", "sad", "unknown"]
+    },
+    "primaryLabel": {
+      "description": "A non-null reference to another struct.",
+      "$ref": "./Label.schema.json"
+    },
+    "secondaryLabel": {
+      "description": "A nullable reference to another struct.",
+      "anyOf": [{ "$ref": "./Label.schema.json" }, { "type": "null" }]
+    },
+    "labels": {
+      "description": "An array of a referenced struct.",
+      "type": "array",
+      "items": { "$ref": "./Label.schema.json" }
+    },
+    "maybeLabels": {
+      "description": "An array whose items are a nullable reference (a nested nullable ref).",
+      "type": "array",
+      "items": {
+        "description": "One possibly-missing label.",
+        "anyOf": [{ "$ref": "./Label.schema.json" }, { "type": "null" }]
+      }
+    },
+    "labelsByKey": {
+      "description": "A map from string to a referenced struct.",
+      "type": "object",
+      "additionalProperties": { "$ref": "./Label.schema.json" }
+    },
+    "labelsByKeyMaybe": {
+      "description": "A map whose values are a nullable reference (a nested nullable ref).",
+      "type": "object",
+      "additionalProperties": {
+        "description": "One possibly-missing label.",
+        "anyOf": [{ "$ref": "./Label.schema.json" }, { "type": "null" }]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "nickname",
+    "count",
+    "weight",
+    "isActive",
+    "createdAt",
+    "bornOn",
+    "homepage",
+    "contactEmail",
+    "color",
+    "mood",
+    "primaryLabel",
+    "secondaryLabel",
+    "labels",
+    "maybeLabels",
+    "labelsByKey",
+    "labelsByKeyMaybe"
+  ]
+}

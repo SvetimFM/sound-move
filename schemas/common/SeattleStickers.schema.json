@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleStickers.schema.json",
+  "title": "SeattleStickers",
+  "description": "Canonical printed sticker numbers, separate from contact details and warehouse access credentials.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Unique identity within this portable file.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Household-reported time to millisecond precision.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "subjectId": {
+      "description": "Moving item or carton.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "codes": {
+      "description": "Short printed numbers, preserving leading zeros.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 500,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{0,3}[0-9]{1,6}$"
+      }
+    }
+  },
+  "required": ["id", "occurredAt", "subjectId", "codes"]
+}

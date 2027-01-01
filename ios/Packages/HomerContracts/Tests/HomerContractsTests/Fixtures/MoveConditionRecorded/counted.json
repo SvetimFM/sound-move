@@ -1,0 +1,16 @@
+{
+  "type": "move.condition_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "subjectId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "subject": "item",
+  "status": "counted_delivery",
+  "captureId": null,
+  "detail": "Chipped corner",
+  "offerId": null,
+  "tally": {
+    "expected": 6,
+    "present": 4,
+    "damaged": 1,
+    "missing": 1
+  }
+}

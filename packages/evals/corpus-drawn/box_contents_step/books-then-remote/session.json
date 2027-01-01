@@ -1,0 +1,65 @@
+{
+  "boxNumber": 7,
+  "roomKind": "living",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Books",
+      "quantity": 5,
+      "fragile": false,
+      "weight": {
+        "lowLb": 5,
+        "highLb": 10,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    },
+    {
+      "ref": 2,
+      "label": "TV remote",
+      "quantity": 1,
+      "fragile": false,
+      "weight": {
+        "lowLb": 0.2,
+        "highLb": 0.5,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 1,
+      "label": "Books",
+      "quantity": 5
+    },
+    {
+      "ref": 2,
+      "label": "TV remote",
+      "quantity": 1
+    }
+  ],
+  "guidance": [],
+  "steps": [
+    {
+      "images": ["view-0.jpg"],
+      "script": {
+        "recordContents": [],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": null
+      }
+    },
+    {
+      "images": ["view-1.jpg"],
+      "script": {
+        "recordContents": [],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": null
+      }
+    }
+  ]
+}

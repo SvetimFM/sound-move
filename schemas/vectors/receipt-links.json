@@ -1,0 +1,574 @@
+{
+  "base": {
+    "vendor": "Example Rainier",
+    "carrier": "Sample Ferry",
+    "identifier": "USDOT 12345",
+    "role": "broker"
+  },
+  "cases": [
+    {
+      "title": "initials · vendor",
+      "before": {
+        "vendor": "A.B. Transit"
+      },
+      "after": {
+        "vendor": "AB Transit"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "initials · carrier",
+      "before": {
+        "carrier": "A.B. Transit"
+      },
+      "after": {
+        "carrier": "AB Transit"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "word boundary · vendor",
+      "before": {
+        "vendor": "Sample Peak"
+      },
+      "after": {
+        "vendor": "SamplePeak"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "word boundary · carrier",
+      "before": {
+        "carrier": "Sample Peak"
+      },
+      "after": {
+        "carrier": "SamplePeak"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "accent · vendor",
+      "before": {
+        "vendor": "Café Moving"
+      },
+      "after": {
+        "vendor": "Cafe Moving"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "accent · carrier",
+      "before": {
+        "carrier": "Café Moving"
+      },
+      "after": {
+        "carrier": "Cafe Moving"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "suffix · vendor",
+      "before": {
+        "vendor": "A. Truck"
+      },
+      "after": {
+        "vendor": "A. Truck LLC"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "suffix · carrier",
+      "before": {
+        "carrier": "A. Truck"
+      },
+      "after": {
+        "carrier": "A. Truck LLC"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "zero width · vendor",
+      "before": {
+        "vendor": "Sample Truck"
+      },
+      "after": {
+        "vendor": "Sample​ Truck"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "zero width · carrier",
+      "before": {
+        "carrier": "Sample Truck"
+      },
+      "after": {
+        "carrier": "Sample​ Truck"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "invisible in both · vendor",
+      "before": {
+        "vendor": "Sample​ Truck"
+      },
+      "after": {
+        "vendor": "Sample​ Truck"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "invisible in both · carrier",
+      "before": {
+        "carrier": "Sample​ Truck"
+      },
+      "after": {
+        "carrier": "Sample​ Truck"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "nonbreaking · vendor",
+      "before": {
+        "vendor": "Sample Truck"
+      },
+      "after": {
+        "vendor": "Sample Truck"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "nonbreaking · carrier",
+      "before": {
+        "carrier": "Sample Truck"
+      },
+      "after": {
+        "carrier": "Sample Truck"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "different alphabet · vendor",
+      "before": {
+        "vendor": "Oak"
+      },
+      "after": {
+        "vendor": "Оak"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "different alphabet · carrier",
+      "before": {
+        "carrier": "Oak"
+      },
+      "after": {
+        "carrier": "Оak"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "mixed script · vendor",
+      "before": {
+        "vendor": "シアトル運送"
+      },
+      "after": {
+        "vendor": "シアトル販売"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "mixed script · carrier",
+      "before": {
+        "carrier": "シアトル運送"
+      },
+      "after": {
+        "carrier": "シアトル販売"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "symbol · vendor",
+      "before": {
+        "vendor": "Pine & Oak"
+      },
+      "after": {
+        "vendor": "Pine + Oak"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "symbol · carrier",
+      "before": {
+        "carrier": "Pine & Oak"
+      },
+      "after": {
+        "carrier": "Pine + Oak"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "nonletters · vendor",
+      "before": {
+        "vendor": "007"
+      },
+      "after": {
+        "vendor": "007"
+      },
+      "reason": "name"
+    },
+    {
+      "title": "nonletters · carrier",
+      "before": {
+        "carrier": "007"
+      },
+      "after": {
+        "carrier": "007"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "Consistent HG 01234 and HG-01234",
+      "before": {
+        "identifier": "HG 01234"
+      },
+      "after": {
+        "identifier": "HG-01234"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent hg 12345 and HG #12345",
+      "before": {
+        "identifier": "hg 12345"
+      },
+      "after": {
+        "identifier": "HG #12345"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent THG00244 and THG 00244",
+      "before": {
+        "identifier": "THG00244"
+      },
+      "after": {
+        "identifier": "THG 00244"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent CC 00123 and cc-00123",
+      "before": {
+        "identifier": "CC 00123"
+      },
+      "after": {
+        "identifier": "cc-00123"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent US DOT 0004321 and USDOT #0004321",
+      "before": {
+        "identifier": "US DOT 0004321"
+      },
+      "after": {
+        "identifier": "USDOT #0004321"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent USDOT-1 and USDOT 1",
+      "before": {
+        "identifier": "USDOT-1"
+      },
+      "after": {
+        "identifier": "USDOT 1"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent MC0035 and MC 0035",
+      "before": {
+        "identifier": "MC0035"
+      },
+      "after": {
+        "identifier": "MC 0035"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent DEMO-024 and DEMO-024",
+      "before": {
+        "identifier": "DEMO-024"
+      },
+      "after": {
+        "identifier": "DEMO-024"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent 123 and 123",
+      "before": {
+        "identifier": "123"
+      },
+      "after": {
+        "identifier": "123"
+      },
+      "reason": null
+    },
+    {
+      "title": "Consistent UTC 42 and UTC 42",
+      "before": {
+        "identifier": "UTC 42"
+      },
+      "after": {
+        "identifier": "UTC 42"
+      },
+      "reason": null
+    },
+    {
+      "title": "Check HG 01234 and HG-1234",
+      "before": {
+        "identifier": "HG 01234"
+      },
+      "after": {
+        "identifier": "HG-1234"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check HG 12345 and THG 12345",
+      "before": {
+        "identifier": "HG 12345"
+      },
+      "after": {
+        "identifier": "THG 12345"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check MC00244 and USDOT 00244",
+      "before": {
+        "identifier": "MC00244"
+      },
+      "after": {
+        "identifier": "USDOT 00244"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check CC 00123 and cc-001.23",
+      "before": {
+        "identifier": "CC 00123"
+      },
+      "after": {
+        "identifier": "cc-001.23"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check US DOT 0004321 and USDOT 0004 321",
+      "before": {
+        "identifier": "US DOT 0004321"
+      },
+      "after": {
+        "identifier": "USDOT 0004 321"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check USDOT-1 and USDOT-0",
+      "before": {
+        "identifier": "USDOT-1"
+      },
+      "after": {
+        "identifier": "USDOT-0"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check USDOT #0 and USDOT #0",
+      "before": {
+        "identifier": "USDOT #0"
+      },
+      "after": {
+        "identifier": "USDOT #0"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check DEMO-024 and DEMO024",
+      "before": {
+        "identifier": "DEMO-024"
+      },
+      "after": {
+        "identifier": "DEMO024"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check 123 and 123.0",
+      "before": {
+        "identifier": "123"
+      },
+      "after": {
+        "identifier": "123.0"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check UTC 42 and utc 42",
+      "before": {
+        "identifier": "UTC 42"
+      },
+      "after": {
+        "identifier": "utc 42"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check ??? and ???",
+      "before": {
+        "identifier": "???"
+      },
+      "after": {
+        "identifier": "???"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check HG007 and HG00７",
+      "before": {
+        "identifier": "HG007"
+      },
+      "after": {
+        "identifier": "HG00７"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check 1234.5 and 1234.5",
+      "before": {
+        "identifier": "1234.5"
+      },
+      "after": {
+        "identifier": "1234.5"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check MC0041 and MC0041\u0000",
+      "before": {
+        "identifier": "MC0041"
+      },
+      "after": {
+        "identifier": "MC0041\u0000"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "Check ID-0000 and ID-0000",
+      "before": {
+        "identifier": "ID-0000"
+      },
+      "after": {
+        "identifier": "ID-0000"
+      },
+      "reason": "number"
+    },
+    {
+      "title": "New role",
+      "before": {},
+      "after": {
+        "role": "carrier"
+      },
+      "reason": "role"
+    },
+    {
+      "title": "Role missing",
+      "before": {
+        "role": "unknown"
+      },
+      "after": {},
+      "reason": "missing"
+    },
+    {
+      "title": "Newly appointed carrier",
+      "before": {
+        "carrier": null
+      },
+      "after": {
+        "carrier": "Ferry"
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "Removed carrier",
+      "before": {},
+      "after": {
+        "carrier": null
+      },
+      "reason": "carrier"
+    },
+    {
+      "title": "Unidentified carrier on broker terms",
+      "before": {
+        "carrier": null
+      },
+      "after": {},
+      "reason": "missing"
+    },
+    {
+      "title": "Carrier is the seller",
+      "before": {
+        "role": "carrier",
+        "carrier": null
+      },
+      "after": {},
+      "reason": null
+    },
+    {
+      "title": "No registration on either",
+      "before": {
+        "identifier": null
+      },
+      "after": {},
+      "reason": "missing"
+    },
+    {
+      "title": "No registration on later",
+      "before": {},
+      "after": {
+        "identifier": null
+      },
+      "reason": "missing"
+    },
+    {
+      "title": "Case and spaces",
+      "before": {},
+      "after": {
+        "vendor": "  EXAMPLE  rainier  ",
+        "carrier": "Sample FERRY"
+      },
+      "reason": null
+    },
+    {
+      "title": "Same accents",
+      "before": {
+        "vendor": "Café LLC"
+      },
+      "after": {
+        "vendor": "Café LLC"
+      },
+      "reason": null
+    },
+    {
+      "title": "Same alphabet",
+      "before": {
+        "carrier": "港運送"
+      },
+      "after": {},
+      "reason": null
+    }
+  ]
+}

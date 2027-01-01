@@ -1,0 +1,70 @@
+{
+  "items": {
+    "furniture": {
+      "sofa": { "volumeCuFt": [30, 80], "weightLb": [80, 300] },
+      "couch": { "volumeCuFt": [30, 80], "weightLb": [80, 300] },
+      "loveseat": { "volumeCuFt": [25, 45], "weightLb": [70, 160] },
+      "sectional": { "volumeCuFt": [60, 150], "weightLb": [200, 500] },
+      "armchair": { "volumeCuFt": [15, 35], "weightLb": [40, 110] },
+      "recliner": { "volumeCuFt": [20, 40], "weightLb": [60, 130] },
+      "ottoman": { "volumeCuFt": [3, 10], "weightLb": [10, 40] },
+      "coffee table": { "volumeCuFt": [6, 15], "weightLb": [20, 70] },
+      "dining table": { "volumeCuFt": [20, 50], "weightLb": [50, 200] },
+      "dining chair": { "volumeCuFt": [3, 8], "weightLb": [8, 30] },
+      "bed frame queen": { "volumeCuFt": [20, 40], "weightLb": [60, 150] },
+      "bed frame king": { "volumeCuFt": [25, 50], "weightLb": [80, 180] },
+      "mattress queen": { "volumeCuFt": [35, 55], "weightLb": [60, 130] },
+      "mattress king": { "volumeCuFt": [45, 70], "weightLb": [80, 160] },
+      "dresser": { "volumeCuFt": [20, 45], "weightLb": [80, 200] },
+      "nightstand": { "volumeCuFt": [3, 8], "weightLb": [15, 50] },
+      "bookshelf": { "volumeCuFt": [10, 30], "weightLb": [40, 150] },
+      "desk": { "volumeCuFt": [10, 30], "weightLb": [40, 150] },
+      "office chair": { "volumeCuFt": [5, 12], "weightLb": [20, 60] },
+      "wardrobe": { "volumeCuFt": [30, 70], "weightLb": [100, 300] }
+    },
+    "boxes": {
+      "box small": { "volumeCuFt": [1, 2], "weightLb": [5, 30] },
+      "box medium": { "volumeCuFt": [2, 4], "weightLb": [10, 50] },
+      "box large": { "volumeCuFt": [4, 6], "weightLb": [15, 65] }
+    },
+    "appliance": {
+      "refrigerator": { "volumeCuFt": [40, 80], "weightLb": [150, 350] },
+      "washer": { "volumeCuFt": [25, 40], "weightLb": [150, 250] },
+      "dryer": { "volumeCuFt": [25, 40], "weightLb": [100, 200] },
+      "oven": { "volumeCuFt": [20, 35], "weightLb": [100, 250] },
+      "microwave": { "volumeCuFt": [1, 4], "weightLb": [15, 40] },
+      "dishwasher": { "volumeCuFt": [20, 30], "weightLb": [70, 150] }
+    },
+    "electronics": {
+      "television": { "volumeCuFt": [3, 15], "weightLb": [10, 70] }
+    },
+    "fitness": {
+      "treadmill": { "volumeCuFt": [20, 45], "weightLb": [150, 350] }
+    },
+    "outdoor": {
+      "bicycle": { "volumeCuFt": [8, 18], "weightLb": [15, 40] }
+    },
+    "books": {
+      "book": { "volumeCuFt": [0.03, 0.12], "weightLb": [0.5, 3] }
+    },
+    "decor": {},
+    "kitchenware": {},
+    "clothing": {},
+    "tools": {},
+    "other": {}
+  },
+  "categories": {
+    "furniture": { "volumeCuFt": [3, 150], "weightLb": [8, 500] },
+    "appliance": { "volumeCuFt": [1, 80], "weightLb": [10, 350] },
+    "electronics": { "volumeCuFt": [0.2, 15], "weightLb": [1, 70] },
+    "boxes": { "volumeCuFt": [1, 6], "weightLb": [5, 65] },
+    "decor": { "volumeCuFt": [0.1, 15], "weightLb": [1, 60] },
+    "kitchenware": { "volumeCuFt": [0.1, 10], "weightLb": [0.5, 50] },
+    "books": { "volumeCuFt": [0.5, 6], "weightLb": [5, 60] },
+    "clothing": { "volumeCuFt": [0.5, 10], "weightLb": [2, 40] },
+    "outdoor": { "volumeCuFt": [1, 60], "weightLb": [2, 300] },
+    "fitness": { "volumeCuFt": [1, 45], "weightLb": [2, 350] },
+    "tools": { "volumeCuFt": [0.2, 20], "weightLb": [1, 150] },
+    "other": { "volumeCuFt": [0.1, 100], "weightLb": [0.5, 400] }
+  }
+}

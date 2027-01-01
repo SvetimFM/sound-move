@@ -1,0 +1,4975 @@
+[
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 70000,
+      "gapMin": 68500,
+      "gapMax": 68500,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "unclear",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": false,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkOne"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "10",
+      "high": "20",
+      "price": "8"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000,
+      "high": 2000,
+      "min": 600,
+      "max": 1200,
+      "price": 800,
+      "gapMin": 0,
+      "gapMax": 200,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25,25",
+      "high": "",
+      "price": "15,15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2525,
+      "high": 2525,
+      "min": 1515,
+      "max": 1515,
+      "price": 1515,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "10000.00",
+      "high": "",
+      "price": "9999999.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000000,
+      "high": 1000000,
+      "min": 600000,
+      "max": 600000,
+      "price": 999999999,
+      "gapMin": 999399999,
+      "gapMax": 999399999,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "  7.5 ",
+      "high": "-1",
+      "price": "   "
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 750,
+      "high": 750,
+      "min": 450,
+      "max": 450,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0.01",
+      "high": "",
+      "price": "0.01"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1,
+      "high": 1,
+      "min": 0,
+      "max": 1,
+      "price": 1,
+      "gapMin": 0,
+      "gapMax": 1,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "0.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 99,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0000025",
+      "high": "",
+      "price": "15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 1500,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "replacement",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "different",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "unclear",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": false,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkOne"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "10",
+      "high": "20",
+      "price": "8"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000,
+      "high": 2000,
+      "min": 600,
+      "max": 1200,
+      "price": 800,
+      "gapMin": 0,
+      "gapMax": 200,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25,25",
+      "high": "",
+      "price": "15,15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2525,
+      "high": 2525,
+      "min": 1515,
+      "max": 1515,
+      "price": 1515,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "10000.00",
+      "high": "",
+      "price": "9999999.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000000,
+      "high": 1000000,
+      "min": 600000,
+      "max": 600000,
+      "price": 999999999,
+      "gapMin": 999399999,
+      "gapMax": 999399999,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "  7.5 ",
+      "high": "-1",
+      "price": "   "
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 750,
+      "high": 750,
+      "min": 450,
+      "max": 450,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0.01",
+      "high": "",
+      "price": "0.01"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1,
+      "high": 1,
+      "min": 0,
+      "max": 1,
+      "price": 1,
+      "gapMin": 0,
+      "gapMax": 1,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "0.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 99,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0000025",
+      "high": "",
+      "price": "15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 1500,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "replacement",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "different",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "unclear",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": false,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkOne"
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "10",
+      "high": "20",
+      "price": "8"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000,
+      "high": 2000,
+      "min": 600,
+      "max": 1200,
+      "price": 800,
+      "gapMin": 0,
+      "gapMax": 200,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25,25",
+      "high": "",
+      "price": "15,15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2525,
+      "high": 2525,
+      "min": 1515,
+      "max": 1515,
+      "price": 1515,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "10000.00",
+      "high": "",
+      "price": "9999999.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1000000,
+      "high": 1000000,
+      "min": 600000,
+      "max": 600000,
+      "price": 999999999,
+      "gapMin": 999399999,
+      "gapMax": 999399999,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "  7.5 ",
+      "high": "-1",
+      "price": "   "
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 750,
+      "high": 750,
+      "min": 450,
+      "max": 450,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0.01",
+      "high": "",
+      "price": "0.01"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 1,
+      "high": 1,
+      "min": 0,
+      "max": 1,
+      "price": 1,
+      "gapMin": 0,
+      "gapMax": 1,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "0.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 99,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0000025",
+      "high": "",
+      "price": "15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": 1500,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "replacement",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "different",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "unsure",
+      "kind": "unclear",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "unsure",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "unsure",
+      "kind": "replacement",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "unsure",
+      "kind": "different",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "guide"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "72",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "74",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60.01",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "59.99",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "600",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "1",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "differentRate"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "0",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "0",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "0"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "-1",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "-1",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "-1",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "-1"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "1,000",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "1,000",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "1,000",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "1,000"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "10000.01",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "10000.01",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "10000.01",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "0.001",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "0.001",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "0.001",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "0.001"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "25.",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25.",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "25.",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "25."
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": ".5",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": ".5",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": ".5",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": ".5"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "1 2",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "1 2",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "1 2",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "1 2"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "1e2",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "1e2",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "1e2",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "1e2"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "$0.60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "$0.60",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "$0.60",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "$0.60"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "5\n",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "5\n",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "5\n",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "5\n"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "\t8",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "\t8",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "\t8",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "\t8"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "+60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "+60",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "+60",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "+60"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "6​0",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "6​0",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "6​0",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "6​0"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "７２",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "７２",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "７２",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "７２"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "27lb",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "27lb",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "27lb",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "27lb"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "6 × 12",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "6 × 12",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "6 × 12",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "6 × 12"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "55.0.0",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "55.0.0",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "55.0.0",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "55.0.0"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "5,2.0",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "5,2.0",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "5,2.0",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "5,2.0"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "111111111111111111111111111111111",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "111111111111111111111111111111111",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "111111111111111111111111111111111",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "111111111111111111111111111111111"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "10000000"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": "                                 "
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "25",
+      "high": "",
+      "price": " \n"
+    },
+    "state": "checkPrice"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "60",
+      "low": "                                 ",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkLow"
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "0.60",
+      "low": "25",
+      "high": "",
+      "price": "700.00"
+    },
+    "state": "checkRate"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "24.99",
+      "price": "700.00"
+    },
+    "state": "checkHigh"
+  },
+  {
+    "input": {
+      "route": "interstate",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "60",
+      "low": "25",
+      "high": "25",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 6000,
+      "low": 2500,
+      "high": 2500,
+      "min": 1500,
+      "max": 1500,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "72.50",
+      "low": "25.24",
+      "high": "25.99",
+      "price": "700.00"
+    },
+    "state": "example",
+    "example": {
+      "rate": 7250,
+      "low": 2524,
+      "high": 2599,
+      "min": 1829,
+      "max": 1885,
+      "price": 70000,
+      "gapMin": 68115,
+      "gapMax": 68171,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "10000",
+      "low": "10000",
+      "high": "",
+      "price": "9999999.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 1000000,
+      "low": 1000000,
+      "high": 1000000,
+      "min": 100000000,
+      "max": 100000000,
+      "price": 999999999,
+      "gapMin": 899999999,
+      "gapMax": 899999999,
+      "rounded": false
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": false,
+      "rate": "1",
+      "low": "0.01",
+      "high": "",
+      "price": "0.01"
+    },
+    "state": "example",
+    "example": {
+      "rate": 100,
+      "low": 1,
+      "high": 1,
+      "min": 0,
+      "max": 1,
+      "price": 1,
+      "gapMin": 0,
+      "gapMax": 1,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6705.87",
+      "low": "583.7",
+      "high": "5131.12",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 670587,
+      "low": 58370,
+      "high": 513112,
+      "min": 3914216,
+      "max": 34408624,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7776.72",
+      "low": "1441.95",
+      "high": "6283.93",
+      "price": "2396707.12"
+    },
+    "state": "example",
+    "example": {
+      "rate": 777672,
+      "low": 144195,
+      "high": 628393,
+      "min": 11213641,
+      "max": 48868365,
+      "price": 239670712,
+      "gapMin": 190802347,
+      "gapMax": 228457071,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1464.16",
+      "low": "3861.24",
+      "high": "5537.36",
+      "price": "7266005.4"
+    },
+    "state": "example",
+    "example": {
+      "rate": 146416,
+      "low": 386124,
+      "high": 553736,
+      "min": 5653473,
+      "max": 8107582,
+      "price": 726600540,
+      "gapMin": 718492958,
+      "gapMax": 720947067,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7767.46",
+      "low": "4677.6",
+      "high": "7859.29",
+      "price": "933498.57"
+    },
+    "state": "example",
+    "example": {
+      "rate": 776746,
+      "low": 467760,
+      "high": 785929,
+      "min": 36333070,
+      "max": 61046721,
+      "price": 93349857,
+      "gapMin": 32303136,
+      "gapMax": 57016787,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6192.76",
+      "low": "2212.09",
+      "high": "5166.63",
+      "price": "319945.24"
+    },
+    "state": "example",
+    "example": {
+      "rate": 619276,
+      "low": 221209,
+      "high": 516663,
+      "min": 13698942,
+      "max": 31995700,
+      "price": 31994524,
+      "gapMin": 0,
+      "gapMax": 18295582,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "983.46",
+      "low": "1146.3",
+      "high": "6219.81",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 98346,
+      "low": 114630,
+      "high": 621981,
+      "min": 1127340,
+      "max": 6116935,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5300.03",
+      "low": "3156.32",
+      "high": "5139.12",
+      "price": "6026322.98"
+    },
+    "state": "example",
+    "example": {
+      "rate": 530003,
+      "low": 315632,
+      "high": 513912,
+      "min": 16728590,
+      "max": 27237491,
+      "price": 602632298,
+      "gapMin": 575394807,
+      "gapMax": 585903708,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2085.96",
+      "low": "3754.01",
+      "high": "8407.26",
+      "price": "7530419.56"
+    },
+    "state": "example",
+    "example": {
+      "rate": 208596,
+      "low": 375401,
+      "high": 840726,
+      "min": 7830714,
+      "max": 17537209,
+      "price": 753041956,
+      "gapMin": 735504747,
+      "gapMax": 745211242,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5715.12",
+      "low": "2199.5",
+      "high": "6155.74",
+      "price": "4823345.39"
+    },
+    "state": "example",
+    "example": {
+      "rate": 571512,
+      "low": 219950,
+      "high": 615574,
+      "min": 12570406,
+      "max": 35180793,
+      "price": 482334539,
+      "gapMin": 447153746,
+      "gapMax": 469764133,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6179.89",
+      "low": "1458.53",
+      "high": "9243.74",
+      "price": "9334041.15"
+    },
+    "state": "example",
+    "example": {
+      "rate": 617989,
+      "low": 145853,
+      "high": 924374,
+      "min": 9013554,
+      "max": 57125297,
+      "price": 933404115,
+      "gapMin": 876278818,
+      "gapMax": 924390561,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "69.14",
+      "low": "3978.34",
+      "high": "9224.81",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 6914,
+      "low": 397834,
+      "high": 922481,
+      "min": 275062,
+      "max": 637804,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1675.14",
+      "low": "3660.27",
+      "high": "7215.71",
+      "price": "3653412.14"
+    },
+    "state": "example",
+    "example": {
+      "rate": 167514,
+      "low": 366027,
+      "high": 721571,
+      "min": 6131464,
+      "max": 12087325,
+      "price": 365341214,
+      "gapMin": 353253889,
+      "gapMax": 359209750,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2914.69",
+      "low": "815.17",
+      "high": "6128.86",
+      "price": "8197955.8"
+    },
+    "state": "example",
+    "example": {
+      "rate": 291469,
+      "low": 81517,
+      "high": 612886,
+      "min": 2375967,
+      "max": 17863727,
+      "price": 819795580,
+      "gapMin": 801931853,
+      "gapMax": 817419613,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3530.44",
+      "low": "535.88",
+      "high": "5486.25",
+      "price": "4079438.4"
+    },
+    "state": "example",
+    "example": {
+      "rate": 353044,
+      "low": 53588,
+      "high": 548625,
+      "min": 1891892,
+      "max": 19368877,
+      "price": 407943840,
+      "gapMin": 388574963,
+      "gapMax": 406051948,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1015.14",
+      "low": "1882.09",
+      "high": "9443.31",
+      "price": "3693196.45"
+    },
+    "state": "example",
+    "example": {
+      "rate": 101514,
+      "low": 188209,
+      "high": 944331,
+      "min": 1910584,
+      "max": 9586282,
+      "price": 369319645,
+      "gapMin": 359733363,
+      "gapMax": 367409061,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6331.52",
+      "low": "1386.86",
+      "high": "9231.67",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 633152,
+      "low": 138686,
+      "high": 923167,
+      "min": 8780931,
+      "max": 58450504,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "456.61",
+      "low": "3825.9",
+      "high": "7408.7",
+      "price": "5757705.3"
+    },
+    "state": "example",
+    "example": {
+      "rate": 45661,
+      "low": 382590,
+      "high": 740870,
+      "min": 1746944,
+      "max": 3382887,
+      "price": 575770530,
+      "gapMin": 572387643,
+      "gapMax": 574023586,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1309.89",
+      "low": "4835.49",
+      "high": "6984.61",
+      "price": "846110.67"
+    },
+    "state": "example",
+    "example": {
+      "rate": 130989,
+      "low": 483549,
+      "high": 698461,
+      "min": 6333959,
+      "max": 9149071,
+      "price": 84611067,
+      "gapMin": 75461996,
+      "gapMax": 78277108,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5789.56",
+      "low": "1537.1",
+      "high": "9348.46",
+      "price": "6749968.44"
+    },
+    "state": "example",
+    "example": {
+      "rate": 578956,
+      "low": 153710,
+      "high": 934846,
+      "min": 8899132,
+      "max": 54123471,
+      "price": 674996844,
+      "gapMin": 620873373,
+      "gapMax": 666097712,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6486.64",
+      "low": "4642.32",
+      "high": "9517.82",
+      "price": "3883026.53"
+    },
+    "state": "example",
+    "example": {
+      "rate": 648664,
+      "low": 464232,
+      "high": 951782,
+      "min": 30113058,
+      "max": 61738672,
+      "price": 388302653,
+      "gapMin": 326563981,
+      "gapMax": 358189595,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6054.97",
+      "low": "1008.15",
+      "high": "8693.98",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 605497,
+      "low": 100815,
+      "high": 869398,
+      "min": 6104318,
+      "max": 52641789,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "730.33",
+      "low": "240.26",
+      "high": "8466.92",
+      "price": "2447039.08"
+    },
+    "state": "example",
+    "example": {
+      "rate": 73033,
+      "low": 24026,
+      "high": 846692,
+      "min": 175469,
+      "max": 6183646,
+      "price": 244703908,
+      "gapMin": 238520262,
+      "gapMax": 244528439,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8107.2",
+      "low": "1517.23",
+      "high": "5418.33",
+      "price": "9183904.1"
+    },
+    "state": "example",
+    "example": {
+      "rate": 810720,
+      "low": 151723,
+      "high": 541833,
+      "min": 12300487,
+      "max": 43927485,
+      "price": 918390410,
+      "gapMin": 874462925,
+      "gapMax": 906089923,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2441.98",
+      "low": "4542.87",
+      "high": "5529.53",
+      "price": "4081574.3"
+    },
+    "state": "example",
+    "example": {
+      "rate": 244198,
+      "low": 454287,
+      "high": 552953,
+      "min": 11093597,
+      "max": 13503002,
+      "price": 408157430,
+      "gapMin": 394654428,
+      "gapMax": 397063833,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2915.76",
+      "low": "2377.18",
+      "high": "8332.81",
+      "price": "8956192.56"
+    },
+    "state": "example",
+    "example": {
+      "rate": 291576,
+      "low": 237718,
+      "high": 833281,
+      "min": 6931286,
+      "max": 24296475,
+      "price": 895619256,
+      "gapMin": 871322781,
+      "gapMax": 888687970,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3826.54",
+      "low": "852.78",
+      "high": "6940.81",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 382654,
+      "low": 85278,
+      "high": 694081,
+      "min": 3263196,
+      "max": 26559288,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3726.28",
+      "low": "1098.43",
+      "high": "8513.64",
+      "price": "2866652.5"
+    },
+    "state": "example",
+    "example": {
+      "rate": 372628,
+      "low": 109843,
+      "high": 851364,
+      "min": 4093057,
+      "max": 31724207,
+      "price": 286665250,
+      "gapMin": 254941043,
+      "gapMax": 282572193,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7360.11",
+      "low": "4910.77",
+      "high": "8583.75",
+      "price": "6958226.99"
+    },
+    "state": "example",
+    "example": {
+      "rate": 736011,
+      "low": 491077,
+      "high": 858375,
+      "min": 36143807,
+      "max": 63177345,
+      "price": 695822699,
+      "gapMin": 632645354,
+      "gapMax": 659678892,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "749.7",
+      "low": "3193.61",
+      "high": "8329.11",
+      "price": "1837587.21"
+    },
+    "state": "example",
+    "example": {
+      "rate": 74970,
+      "low": 319361,
+      "high": 832911,
+      "min": 2394249,
+      "max": 6244334,
+      "price": 183758721,
+      "gapMin": 177514387,
+      "gapMax": 181364472,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5601.86",
+      "low": "3822.73",
+      "high": "6283.51",
+      "price": "1754520.92"
+    },
+    "state": "example",
+    "example": {
+      "rate": 560186,
+      "low": 382273,
+      "high": 628351,
+      "min": 21414398,
+      "max": 35199344,
+      "price": 175452092,
+      "gapMin": 140252748,
+      "gapMax": 154037694,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4848.14",
+      "low": "1989.44",
+      "high": "6415.3",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 484814,
+      "low": 198944,
+      "high": 641530,
+      "min": 9645083,
+      "max": 31102273,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9704.42",
+      "low": "3355.45",
+      "high": "8607.95",
+      "price": "5980202.39"
+    },
+    "state": "example",
+    "example": {
+      "rate": 970442,
+      "low": 335545,
+      "high": 860795,
+      "min": 32562696,
+      "max": 83535163,
+      "price": 598020239,
+      "gapMin": 514485076,
+      "gapMax": 565457543,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2303.83",
+      "low": "3589.36",
+      "high": "6700.17",
+      "price": "9050053.54"
+    },
+    "state": "example",
+    "example": {
+      "rate": 230383,
+      "low": 358936,
+      "high": 670017,
+      "min": 8269275,
+      "max": 15436053,
+      "price": 905005354,
+      "gapMin": 889569301,
+      "gapMax": 896736079,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8057.35",
+      "low": "4068.48",
+      "high": "5293.27",
+      "price": "2459384.95"
+    },
+    "state": "example",
+    "example": {
+      "rate": 805735,
+      "low": 406848,
+      "high": 529327,
+      "min": 32781167,
+      "max": 42649730,
+      "price": 245938495,
+      "gapMin": 203288765,
+      "gapMax": 213157328,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8618.22",
+      "low": "168.3",
+      "high": "9220.75",
+      "price": "3387151.36"
+    },
+    "state": "example",
+    "example": {
+      "rate": 861822,
+      "low": 16830,
+      "high": 922075,
+      "min": 1450446,
+      "max": 79466453,
+      "price": 338715136,
+      "gapMin": 259248683,
+      "gapMax": 337264690,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4207.51",
+      "low": "1403.74",
+      "high": "5347.01",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 420751,
+      "low": 140374,
+      "high": 534701,
+      "min": 5906250,
+      "max": 22497599,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2213.31",
+      "low": "4787.47",
+      "high": "9943.56",
+      "price": "6090049.44"
+    },
+    "state": "example",
+    "example": {
+      "rate": 221331,
+      "low": 478747,
+      "high": 994356,
+      "min": 10596155,
+      "max": 22008181,
+      "price": 609004944,
+      "gapMin": 586996763,
+      "gapMax": 598408789,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9190.38",
+      "low": "3763.94",
+      "high": "6649.81",
+      "price": "2283060.12"
+    },
+    "state": "example",
+    "example": {
+      "rate": 919038,
+      "low": 376394,
+      "high": 664981,
+      "min": 34592038,
+      "max": 61114281,
+      "price": 228306012,
+      "gapMin": 167191731,
+      "gapMax": 193713974,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6873.77",
+      "low": "2617.41",
+      "high": "7074.25",
+      "price": "9499213"
+    },
+    "state": "example",
+    "example": {
+      "rate": 687377,
+      "low": 261741,
+      "high": 707425,
+      "min": 17991474,
+      "max": 48626768,
+      "price": 949921300,
+      "gapMin": 901294532,
+      "gapMax": 931929826,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9590.72",
+      "low": "3370.4",
+      "high": "7405.7",
+      "price": "1534072.01"
+    },
+    "state": "example",
+    "example": {
+      "rate": 959072,
+      "low": 337040,
+      "high": 740570,
+      "min": 32324562,
+      "max": 71025996,
+      "price": 153407201,
+      "gapMin": 82381205,
+      "gapMax": 121082639,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2778.46",
+      "low": "732.07",
+      "high": "6293.03",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 277846,
+      "low": 73207,
+      "high": 629303,
+      "min": 2034027,
+      "max": 17484933,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7812.77",
+      "low": "2943.19",
+      "high": "7825.79",
+      "price": "2821166.56"
+    },
+    "state": "example",
+    "example": {
+      "rate": 781277,
+      "low": 294319,
+      "high": 782579,
+      "min": 22994466,
+      "max": 61141098,
+      "price": 282116656,
+      "gapMin": 220975558,
+      "gapMax": 259122190,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7834",
+      "low": "3064.92",
+      "high": "7246.22",
+      "price": "9640299.82"
+    },
+    "state": "example",
+    "example": {
+      "rate": 783400,
+      "low": 306492,
+      "high": 724622,
+      "min": 24010583,
+      "max": 56766888,
+      "price": 964029982,
+      "gapMin": 907263094,
+      "gapMax": 940019399,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6119.78",
+      "low": "2094.01",
+      "high": "6897.9",
+      "price": "2354938.71"
+    },
+    "state": "example",
+    "example": {
+      "rate": 611978,
+      "low": 209401,
+      "high": 689790,
+      "min": 12814880,
+      "max": 42213631,
+      "price": 235493871,
+      "gapMin": 193280240,
+      "gapMax": 222678991,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1451.51",
+      "low": "2671.39",
+      "high": "7587.44",
+      "price": "976132.39"
+    },
+    "state": "example",
+    "example": {
+      "rate": 145151,
+      "low": 267139,
+      "high": 758744,
+      "min": 3877549,
+      "max": 11013246,
+      "price": 97613239,
+      "gapMin": 86599993,
+      "gapMax": 93735690,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7925.95",
+      "low": "247.03",
+      "high": "9514.65",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 792595,
+      "low": 24703,
+      "high": 951465,
+      "min": 1957947,
+      "max": 75412641,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1150.75",
+      "low": "801.33",
+      "high": "8289.62",
+      "price": "1717793.61"
+    },
+    "state": "example",
+    "example": {
+      "rate": 115075,
+      "low": 80133,
+      "high": 828962,
+      "min": 922130,
+      "max": 9539281,
+      "price": 171779361,
+      "gapMin": 162240080,
+      "gapMax": 170857231,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8306.55",
+      "low": "3567.69",
+      "high": "7213.33",
+      "price": "6403893.26"
+    },
+    "state": "example",
+    "example": {
+      "rate": 830655,
+      "low": 356769,
+      "high": 721333,
+      "min": 29635195,
+      "max": 59917887,
+      "price": 640389326,
+      "gapMin": 580471439,
+      "gapMax": 610754131,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "667.13",
+      "low": "2017.29",
+      "high": "7000.78",
+      "price": "6398303.23"
+    },
+    "state": "example",
+    "example": {
+      "rate": 66713,
+      "low": 201729,
+      "high": 700078,
+      "min": 1345794,
+      "max": 4670431,
+      "price": 639830323,
+      "gapMin": 635159892,
+      "gapMax": 638484529,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4908.85",
+      "low": "2774.09",
+      "high": "6318.13",
+      "price": "5940217.83"
+    },
+    "state": "example",
+    "example": {
+      "rate": 490885,
+      "low": 277409,
+      "high": 631813,
+      "min": 13617591,
+      "max": 31014753,
+      "price": 594021783,
+      "gapMin": 563007030,
+      "gapMax": 580404192,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9026.92",
+      "low": "4941.06",
+      "high": "5060.19",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 902692,
+      "low": 494106,
+      "high": 506019,
+      "min": 44602553,
+      "max": 45677931,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7134.28",
+      "low": "3778.66",
+      "high": "5600.58",
+      "price": "7319809.34"
+    },
+    "state": "example",
+    "example": {
+      "rate": 713428,
+      "low": 377866,
+      "high": 560058,
+      "min": 26958018,
+      "max": 39956106,
+      "price": 731980934,
+      "gapMin": 692024828,
+      "gapMax": 705022916,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9278.67",
+      "low": "2815.28",
+      "high": "8936.76",
+      "price": "2865013.63"
+    },
+    "state": "example",
+    "example": {
+      "rate": 927867,
+      "low": 281528,
+      "high": 893676,
+      "min": 26122054,
+      "max": 82921247,
+      "price": 286501363,
+      "gapMin": 203580116,
+      "gapMax": 260379309,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8060.34",
+      "low": "3360.49",
+      "high": "6783.49",
+      "price": "1197782.35"
+    },
+    "state": "example",
+    "example": {
+      "rate": 806034,
+      "low": 336049,
+      "high": 678349,
+      "min": 27086691,
+      "max": 54677236,
+      "price": 119778235,
+      "gapMin": 65100999,
+      "gapMax": 92691544,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3078.57",
+      "low": "2279.43",
+      "high": "5829.2",
+      "price": "4871821.21"
+    },
+    "state": "example",
+    "example": {
+      "rate": 307857,
+      "low": 227943,
+      "high": 582920,
+      "min": 7017384,
+      "max": 17945601,
+      "price": 487182121,
+      "gapMin": 469236520,
+      "gapMax": 480164737,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "35.02",
+      "low": "3785.85",
+      "high": "9591.99",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 3502,
+      "low": 378585,
+      "high": 959199,
+      "min": 132580,
+      "max": 335912,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7547.39",
+      "low": "1380.92",
+      "high": "7624.51",
+      "price": "8181506.84"
+    },
+    "state": "example",
+    "example": {
+      "rate": 754739,
+      "low": 138092,
+      "high": 762451,
+      "min": 10422341,
+      "max": 57545151,
+      "price": 818150684,
+      "gapMin": 760605533,
+      "gapMax": 807728343,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1874.3",
+      "low": "2661.72",
+      "high": "9784.79",
+      "price": "1142577.52"
+    },
+    "state": "example",
+    "example": {
+      "rate": 187430,
+      "low": 266172,
+      "high": 978479,
+      "min": 4988861,
+      "max": 18339632,
+      "price": 114257752,
+      "gapMin": 95918120,
+      "gapMax": 109268891,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9129.04",
+      "low": "3278.38",
+      "high": "6564.71",
+      "price": "9037355.82"
+    },
+    "state": "example",
+    "example": {
+      "rate": 912904,
+      "low": 327838,
+      "high": 656471,
+      "min": 29928462,
+      "max": 59929501,
+      "price": 903735582,
+      "gapMin": 843806081,
+      "gapMax": 873807120,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6700.87",
+      "low": "2661.62",
+      "high": "8192.75",
+      "price": "2135791.71"
+    },
+    "state": "example",
+    "example": {
+      "rate": 670087,
+      "low": 266162,
+      "high": 819275,
+      "min": 17835169,
+      "max": 54898553,
+      "price": 213579171,
+      "gapMin": 158680618,
+      "gapMax": 195744002,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1603.63",
+      "low": "1960.39",
+      "high": "8997.75",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 160363,
+      "low": 196039,
+      "high": 899775,
+      "min": 3143740,
+      "max": 14429062,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1694.96",
+      "low": "2827.9",
+      "high": "9999.08",
+      "price": "8360438.12"
+    },
+    "state": "example",
+    "example": {
+      "rate": 169496,
+      "low": 282790,
+      "high": 999908,
+      "min": 4793177,
+      "max": 16948041,
+      "price": 836043812,
+      "gapMin": 819095771,
+      "gapMax": 831250635,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9673.42",
+      "low": "2780.59",
+      "high": "9815.55",
+      "price": "6140.69"
+    },
+    "state": "example",
+    "example": {
+      "rate": 967342,
+      "low": 278059,
+      "high": 981555,
+      "min": 26897814,
+      "max": 94949938,
+      "price": 614069,
+      "gapMin": 0,
+      "gapMax": 0,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6281.38",
+      "low": "1699.52",
+      "high": "7561.7",
+      "price": "209129.93"
+    },
+    "state": "example",
+    "example": {
+      "rate": 628138,
+      "low": 169952,
+      "high": 756170,
+      "min": 10675330,
+      "max": 47497912,
+      "price": 20912993,
+      "gapMin": 0,
+      "gapMax": 10237663,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1174.01",
+      "low": "4871.16",
+      "high": "6903.06",
+      "price": "9435204.29"
+    },
+    "state": "example",
+    "example": {
+      "rate": 117401,
+      "low": 487116,
+      "high": 690306,
+      "min": 5718790,
+      "max": 8104262,
+      "price": 943520429,
+      "gapMin": 935416167,
+      "gapMax": 937801639,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8721.64",
+      "low": "4229.83",
+      "high": "6612.25",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 872164,
+      "low": 422983,
+      "high": 661225,
+      "min": 36891054,
+      "max": 57669665,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2511.83",
+      "low": "303.7",
+      "high": "6262.86",
+      "price": "9427556.31"
+    },
+    "state": "example",
+    "example": {
+      "rate": 251183,
+      "low": 30370,
+      "high": 626286,
+      "min": 762842,
+      "max": 15731240,
+      "price": 942755631,
+      "gapMin": 927024391,
+      "gapMax": 941992789,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5950.16",
+      "low": "4964.75",
+      "high": "5412.91",
+      "price": "919696.91"
+    },
+    "state": "example",
+    "example": {
+      "rate": 595016,
+      "low": 496475,
+      "high": 541291,
+      "min": 29541056,
+      "max": 32207681,
+      "price": 91969691,
+      "gapMin": 59762010,
+      "gapMax": 62428635,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7675.6",
+      "low": "2547.99",
+      "high": "9278.31",
+      "price": "743163.71"
+    },
+    "state": "example",
+    "example": {
+      "rate": 767560,
+      "low": 254799,
+      "high": 927831,
+      "min": 19557352,
+      "max": 71216597,
+      "price": 74316371,
+      "gapMin": 3099774,
+      "gapMax": 54759019,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7976.49",
+      "low": "2792.92",
+      "high": "9015.17",
+      "price": "1350343.25"
+    },
+    "state": "example",
+    "example": {
+      "rate": 797649,
+      "low": 279292,
+      "high": 901517,
+      "min": 22277698,
+      "max": 71909414,
+      "price": 135034325,
+      "gapMin": 63124911,
+      "gapMax": 112756627,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1347.28",
+      "low": "3459",
+      "high": "7491.84",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 134728,
+      "low": 345900,
+      "high": 749184,
+      "min": 4660241,
+      "max": 10093607,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9929.42",
+      "low": "2882.56",
+      "high": "5865.74",
+      "price": "2846023.85"
+    },
+    "state": "example",
+    "example": {
+      "rate": 992942,
+      "low": 288256,
+      "high": 586574,
+      "min": 28622148,
+      "max": 58243397,
+      "price": 284602385,
+      "gapMin": 226358988,
+      "gapMax": 255980237,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5534.06",
+      "low": "4574.07",
+      "high": "8180.29",
+      "price": "4543409.04"
+    },
+    "state": "example",
+    "example": {
+      "rate": 553406,
+      "low": 457407,
+      "high": 818029,
+      "min": 25313177,
+      "max": 45270216,
+      "price": 454340904,
+      "gapMin": 409070688,
+      "gapMax": 429027727,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2221.86",
+      "low": "4870.19",
+      "high": "7827.46",
+      "price": "8109598.29"
+    },
+    "state": "example",
+    "example": {
+      "rate": 222186,
+      "low": 487019,
+      "high": 782746,
+      "min": 10820880,
+      "max": 17391521,
+      "price": 810959829,
+      "gapMin": 793568308,
+      "gapMax": 800138949,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7654.88",
+      "low": "3616.9",
+      "high": "6054.61",
+      "price": "7655231.3"
+    },
+    "state": "example",
+    "example": {
+      "rate": 765488,
+      "low": 361690,
+      "high": 605461,
+      "min": 27686935,
+      "max": 46347313,
+      "price": 765523130,
+      "gapMin": 719175817,
+      "gapMax": 737836195,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3269.58",
+      "low": "2091.87",
+      "high": "8521.57",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 326958,
+      "low": 209187,
+      "high": 852157,
+      "min": 6839536,
+      "max": 27861955,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6815.46",
+      "low": "1957.8",
+      "high": "7296.9",
+      "price": "9659532.67"
+    },
+    "state": "example",
+    "example": {
+      "rate": 681546,
+      "low": 195780,
+      "high": 729690,
+      "min": 13343307,
+      "max": 49731731,
+      "price": 965953267,
+      "gapMin": 916221536,
+      "gapMax": 952609960,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5428.17",
+      "low": "2367.09",
+      "high": "5634.41",
+      "price": "2661866.32"
+    },
+    "state": "example",
+    "example": {
+      "rate": 542817,
+      "low": 236709,
+      "high": 563441,
+      "min": 12848966,
+      "max": 30584536,
+      "price": 266186632,
+      "gapMin": 235602096,
+      "gapMax": 253337666,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2357.12",
+      "low": "335.69",
+      "high": "6772.54",
+      "price": "225853.67"
+    },
+    "state": "example",
+    "example": {
+      "rate": 235712,
+      "low": 33569,
+      "high": 677254,
+      "min": 791261,
+      "max": 15963690,
+      "price": 22585367,
+      "gapMin": 6621677,
+      "gapMax": 21794106,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6169.86",
+      "low": "2904.15",
+      "high": "6206.46",
+      "price": "6318327.65"
+    },
+    "state": "example",
+    "example": {
+      "rate": 616986,
+      "low": 290415,
+      "high": 620646,
+      "min": 17918198,
+      "max": 38292990,
+      "price": 631832765,
+      "gapMin": 593539775,
+      "gapMax": 613914567,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2310.14",
+      "low": "37.71",
+      "high": "5372.2",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 231014,
+      "low": 3771,
+      "high": 537220,
+      "min": 87115,
+      "max": 12410535,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7423.25",
+      "low": "3308.8",
+      "high": "5308.66",
+      "price": "2458243.74"
+    },
+    "state": "example",
+    "example": {
+      "rate": 742325,
+      "low": 330880,
+      "high": 530866,
+      "min": 24562049,
+      "max": 39407511,
+      "price": 245824374,
+      "gapMin": 206416863,
+      "gapMax": 221262325,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "707.74",
+      "low": "4747.01",
+      "high": "5164.69",
+      "price": "9230264.81"
+    },
+    "state": "example",
+    "example": {
+      "rate": 70774,
+      "low": 474701,
+      "high": 516469,
+      "min": 3359648,
+      "max": 3655258,
+      "price": 923026481,
+      "gapMin": 919371223,
+      "gapMax": 919666833,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3465.79",
+      "low": "371.5",
+      "high": "7695.65",
+      "price": "2555555.32"
+    },
+    "state": "example",
+    "example": {
+      "rate": 346579,
+      "low": 37150,
+      "high": 769565,
+      "min": 1287540,
+      "max": 26671507,
+      "price": 255555532,
+      "gapMin": 228884025,
+      "gapMax": 254267992,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2921.04",
+      "low": "3507.38",
+      "high": "7544.96",
+      "price": "2300350.23"
+    },
+    "state": "example",
+    "example": {
+      "rate": 292104,
+      "low": 350738,
+      "high": 754496,
+      "min": 10245197,
+      "max": 22039130,
+      "price": 230035023,
+      "gapMin": 207995893,
+      "gapMax": 219789826,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5655.27",
+      "low": "693.7",
+      "high": "8792.45",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 565527,
+      "low": 69370,
+      "high": 879245,
+      "min": 3923060,
+      "max": 49723679,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9810.57",
+      "low": "4626.23",
+      "high": "7993.91",
+      "price": "6187025.45"
+    },
+    "state": "example",
+    "example": {
+      "rate": 981057,
+      "low": 462623,
+      "high": 799391,
+      "min": 45385953,
+      "max": 78424814,
+      "price": 618702545,
+      "gapMin": 540277731,
+      "gapMax": 573316592,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4957.31",
+      "low": "1274.01",
+      "high": "9113.66",
+      "price": "5078508.25"
+    },
+    "state": "example",
+    "example": {
+      "rate": 495731,
+      "low": 127401,
+      "high": 911366,
+      "min": 6315662,
+      "max": 45179238,
+      "price": 507850825,
+      "gapMin": 462671587,
+      "gapMax": 501535163,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8468.21",
+      "low": "2134.17",
+      "high": "5998.29",
+      "price": "1012815.58"
+    },
+    "state": "example",
+    "example": {
+      "rate": 846821,
+      "low": 213417,
+      "high": 599829,
+      "min": 18072599,
+      "max": 50794780,
+      "price": 101281558,
+      "gapMin": 50486778,
+      "gapMax": 83208959,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1017.39",
+      "low": "3454.97",
+      "high": "7259.94",
+      "price": "3804241.2"
+    },
+    "state": "example",
+    "example": {
+      "rate": 101739,
+      "low": 345497,
+      "high": 725994,
+      "min": 3515051,
+      "max": 7386191,
+      "price": 380424120,
+      "gapMin": 373037929,
+      "gapMax": 376909069,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4442.54",
+      "low": "2155.36",
+      "high": "7448.55",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 444254,
+      "low": 215536,
+      "high": 744855,
+      "min": 9575273,
+      "max": 33090482,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9058.98",
+      "low": "3822.46",
+      "high": "5284.01",
+      "price": "7230196.73"
+    },
+    "state": "example",
+    "example": {
+      "rate": 905898,
+      "low": 382246,
+      "high": 528401,
+      "min": 34627588,
+      "max": 47867741,
+      "price": 723019673,
+      "gapMin": 675151932,
+      "gapMax": 688392085,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6852.97",
+      "low": "3387.85",
+      "high": "5515.99",
+      "price": "650823.64"
+    },
+    "state": "example",
+    "example": {
+      "rate": 685297,
+      "low": 338785,
+      "high": 551599,
+      "min": 23216834,
+      "max": 37800914,
+      "price": 65082364,
+      "gapMin": 27281450,
+      "gapMax": 41865530,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4222.79",
+      "low": "3817.94",
+      "high": "6778.92",
+      "price": "8596296.61"
+    },
+    "state": "example",
+    "example": {
+      "rate": 422279,
+      "low": 381794,
+      "high": 677892,
+      "min": 16122358,
+      "max": 28625956,
+      "price": 859629661,
+      "gapMin": 831003705,
+      "gapMax": 843507303,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "9036.29",
+      "low": "572.89",
+      "high": "6303.67",
+      "price": "2057182.73"
+    },
+    "state": "example",
+    "example": {
+      "rate": 903629,
+      "low": 57289,
+      "high": 630367,
+      "min": 5176800,
+      "max": 56961791,
+      "price": 205718273,
+      "gapMin": 148756482,
+      "gapMax": 200541473,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1995.48",
+      "low": "2811.69",
+      "high": "7352.02",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 199548,
+      "low": 281169,
+      "high": 735202,
+      "min": 5610671,
+      "max": 14670809,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1470.91",
+      "low": "2211.88",
+      "high": "5962",
+      "price": "2990855.75"
+    },
+    "state": "example",
+    "example": {
+      "rate": 147091,
+      "low": 221188,
+      "high": 596200,
+      "min": 3253476,
+      "max": 8769566,
+      "price": 299085575,
+      "gapMin": 290316009,
+      "gapMax": 295832099,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4852",
+      "low": "1309.71",
+      "high": "9584.82",
+      "price": "9913488.96"
+    },
+    "state": "example",
+    "example": {
+      "rate": 485200,
+      "low": 130971,
+      "high": 958482,
+      "min": 6354712,
+      "max": 46505547,
+      "price": 991348896,
+      "gapMin": 944843349,
+      "gapMax": 984994184,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "791.46",
+      "low": "2323.29",
+      "high": "9236.36",
+      "price": "9248665.54"
+    },
+    "state": "example",
+    "example": {
+      "rate": 79146,
+      "low": 232329,
+      "high": 923636,
+      "min": 1838791,
+      "max": 7310210,
+      "price": 924866554,
+      "gapMin": 917556344,
+      "gapMax": 923027763,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8976.46",
+      "low": "2885.29",
+      "high": "5513.32",
+      "price": "543188.07"
+    },
+    "state": "example",
+    "example": {
+      "rate": 897646,
+      "low": 288529,
+      "high": 551332,
+      "min": 25899690,
+      "max": 49490097,
+      "price": 54318807,
+      "gapMin": 4828710,
+      "gapMax": 28419117,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6839.23",
+      "low": "2834.24",
+      "high": "9383.19",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 683923,
+      "low": 283424,
+      "high": 938319,
+      "min": 19384019,
+      "max": 64173795,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "155.74",
+      "low": "488.97",
+      "high": "9856.83",
+      "price": "8091347.97"
+    },
+    "state": "example",
+    "example": {
+      "rate": 15574,
+      "low": 48897,
+      "high": 985683,
+      "min": 76152,
+      "max": 1535103,
+      "price": 809134797,
+      "gapMin": 807599694,
+      "gapMax": 809058645,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8900.21",
+      "low": "1239.31",
+      "high": "5871.94",
+      "price": "4363837.75"
+    },
+    "state": "example",
+    "example": {
+      "rate": 890021,
+      "low": 123931,
+      "high": 587194,
+      "min": 11030119,
+      "max": 52261500,
+      "price": 436383775,
+      "gapMin": 384122275,
+      "gapMax": 425353656,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5093.31",
+      "low": "2523.71",
+      "high": "6120.65",
+      "price": "9284112.93"
+    },
+    "state": "example",
+    "example": {
+      "rate": 509331,
+      "low": 252371,
+      "high": 612065,
+      "min": 12854037,
+      "max": 31174368,
+      "price": 928411293,
+      "gapMin": 897236925,
+      "gapMax": 915557256,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4206.21",
+      "low": "4731.4",
+      "high": "5307.41",
+      "price": "1767777.63"
+    },
+    "state": "example",
+    "example": {
+      "rate": 420621,
+      "low": 473140,
+      "high": 530741,
+      "min": 19901261,
+      "max": 22324082,
+      "price": 176777763,
+      "gapMin": 154453681,
+      "gapMax": 156876502,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3974.82",
+      "low": "11.31",
+      "high": "7046.93",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 397482,
+      "low": 1131,
+      "high": 704693,
+      "min": 44955,
+      "max": 28010279,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2781.85",
+      "low": "4857.63",
+      "high": "9110.78",
+      "price": "8430262.28"
+    },
+    "state": "example",
+    "example": {
+      "rate": 278185,
+      "low": 485763,
+      "high": 911078,
+      "min": 13513198,
+      "max": 25344824,
+      "price": 843026228,
+      "gapMin": 817681404,
+      "gapMax": 829513030,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "4772.1",
+      "low": "1495.53",
+      "high": "7217.77",
+      "price": "7479594.31"
+    },
+    "state": "example",
+    "example": {
+      "rate": 477210,
+      "low": 149553,
+      "high": 721777,
+      "min": 7136818,
+      "max": 34443921,
+      "price": 747959431,
+      "gapMin": 713515510,
+      "gapMax": 740822613,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7660.9",
+      "low": "4107.08",
+      "high": "7913.82",
+      "price": "7106789.05"
+    },
+    "state": "example",
+    "example": {
+      "rate": 766090,
+      "low": 410708,
+      "high": 791382,
+      "min": 31463929,
+      "max": 60626984,
+      "price": 710678905,
+      "gapMin": 650051921,
+      "gapMax": 679214976,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7534.05",
+      "low": "2551.56",
+      "high": "5811.58",
+      "price": "2039012.84"
+    },
+    "state": "example",
+    "example": {
+      "rate": 753405,
+      "low": 255156,
+      "high": 581158,
+      "min": 19223580,
+      "max": 43784735,
+      "price": 203901284,
+      "gapMin": 160116549,
+      "gapMax": 184677704,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "3112.2",
+      "low": "1141.38",
+      "high": "5306.62",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 311220,
+      "low": 114138,
+      "high": 530662,
+      "min": 3552202,
+      "max": 16515263,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6074.14",
+      "low": "3857.39",
+      "high": "7842.66",
+      "price": "654526.91"
+    },
+    "state": "example",
+    "example": {
+      "rate": 607414,
+      "low": 385739,
+      "high": 784266,
+      "min": 23430326,
+      "max": 47637415,
+      "price": 65452691,
+      "gapMin": 17815276,
+      "gapMax": 42022365,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7844.09",
+      "low": "1644.2",
+      "high": "5299.71",
+      "price": "538399.21"
+    },
+    "state": "example",
+    "example": {
+      "rate": 784409,
+      "low": 164420,
+      "high": 529971,
+      "min": 12897252,
+      "max": 41571403,
+      "price": 53839921,
+      "gapMin": 12268518,
+      "gapMax": 40942669,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "6126.54",
+      "low": "2499.75",
+      "high": "7636.38",
+      "price": "9871844.1"
+    },
+    "state": "example",
+    "example": {
+      "rate": 612654,
+      "low": 249975,
+      "high": 763638,
+      "min": 15314818,
+      "max": 46784588,
+      "price": 987184410,
+      "gapMin": 940399822,
+      "gapMax": 971869592,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "8942.41",
+      "low": "2784.64",
+      "high": "5825.4",
+      "price": "610739.77"
+    },
+    "state": "example",
+    "example": {
+      "rate": 894241,
+      "low": 278464,
+      "high": 582540,
+      "min": 24901392,
+      "max": 52093116,
+      "price": 61073977,
+      "gapMin": 8980861,
+      "gapMax": 36172585,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "5325.96",
+      "low": "420.02",
+      "high": "9463.48",
+      "price": ""
+    },
+    "state": "example",
+    "example": {
+      "rate": 532596,
+      "low": 42002,
+      "high": 946348,
+      "min": 2237009,
+      "max": 50402116,
+      "price": null,
+      "gapMin": null,
+      "gapMax": null,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1949.51",
+      "low": "359.25",
+      "high": "8119.69",
+      "price": "729724.21"
+    },
+    "state": "example",
+    "example": {
+      "rate": 194951,
+      "low": 35925,
+      "high": 811969,
+      "min": 700361,
+      "max": 15829417,
+      "price": 72972421,
+      "gapMin": 57143004,
+      "gapMax": 72272060,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "7081.11",
+      "low": "4518.42",
+      "high": "6233.14",
+      "price": "4335507"
+    },
+    "state": "example",
+    "example": {
+      "rate": 708111,
+      "low": 451842,
+      "high": 623314,
+      "min": 31995429,
+      "max": 44137550,
+      "price": 433550700,
+      "gapMin": 389413150,
+      "gapMax": 401555271,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "another",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "1258.1",
+      "low": "4936.68",
+      "high": "9667.66",
+      "price": "6116843.19"
+    },
+    "state": "example",
+    "example": {
+      "rate": 125810,
+      "low": 493668,
+      "high": 966766,
+      "min": 6210837,
+      "max": 12162884,
+      "price": 611684319,
+      "gapMin": 599521435,
+      "gapMax": 605473482,
+      "rounded": true
+    }
+  },
+  {
+    "input": {
+      "route": "washington",
+      "kind": "weight",
+      "one": true,
+      "range": true,
+      "rate": "2582.75",
+      "low": "3035.21",
+      "high": "8116.99",
+      "price": "426722.88"
+    },
+    "state": "example",
+    "example": {
+      "rate": 258275,
+      "low": 303521,
+      "high": 811699,
+      "min": 7839188,
+      "max": 20964156,
+      "price": 42672288,
+      "gapMin": 21708132,
+      "gapMax": 34833100,
+      "rounded": true
+    }
+  }
+]

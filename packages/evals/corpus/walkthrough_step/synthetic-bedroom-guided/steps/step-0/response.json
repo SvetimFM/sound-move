@@ -1,0 +1,46 @@
+{
+  "actions": [
+    {
+      "type": "propose_item",
+      "ref": "itm_bed",
+      "label": "Queen bed frame",
+      "category": "furniture",
+      "quantity": 1,
+      "quantityIsEstimate": false,
+      "volume": { "lowCuFt": 20, "highCuFt": 40, "confidence": 0.7, "method": "category_prior" },
+      "weight": { "lowLb": 60, "highLb": 150, "confidence": 0.7, "method": "category_prior" },
+      "dimensionRange": null,
+      "fragile": false,
+      "disassemblyNotes": null,
+      "confidence": 0.85,
+      "basis": "seen",
+      "basisReason": null,
+      "frameIndex": 0,
+      "boundingBox": { "x": 0.1, "y": 0.3, "width": 0.6, "height": 0.5 },
+      "refines": null
+    },
+    {
+      "type": "guide",
+      "id": "guide_bookshelf",
+      "kind": "zoom_in",
+      "target": "the bookshelf",
+      "reason": "I can see books but can't count them",
+      "frameIndex": 0,
+      "boundingBox": { "x": 0.6, "y": 0.1, "width": 0.3, "height": 0.4 },
+      "priority": "high"
+    },
+    {
+      "type": "ask_user",
+      "id": "taking-bed",
+      "aboutRef": "itm_bed",
+      "question": "Is the queen bed moving?",
+      "options": ["Yes", "No"]
+    },
+    {
+      "type": "room_status",
+      "coverage": "partial",
+      "remainingAreas": ["bookshelf"],
+      "summary": "Partial - still need a closer look at the bookshelf"
+    }
+  ]
+}

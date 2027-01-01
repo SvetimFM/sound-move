@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MailReviewStep.schema.json",
+  "title": "MailReviewStep",
+  "description": "A general mail review step. A mark says only that the household reviewed the step.",
+  "type": "string",
+  "enum": ["post", "senders", "records"]
+}

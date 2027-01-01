@@ -1,0 +1,56 @@
+{
+  "rooms": [
+    {
+      "roomKind": "kitchen",
+      "roomName": "Room 1",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000001",
+          "label": "Dinner plates",
+          "category": "kitchenware",
+          "quantity": 6,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.4,
+            "highCuFt": 0.8,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 7,
+            "highLb": 10,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": true,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000002",
+          "label": "Glasses",
+          "category": "kitchenware",
+          "quantity": 4,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.35,
+            "highCuFt": 0.7,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 4,
+            "highLb": 6,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": true,
+          "disassemblyNotes": null
+        }
+      ]
+    }
+  ],
+  "whoPacks": "household",
+  "dateWindow": null
+}

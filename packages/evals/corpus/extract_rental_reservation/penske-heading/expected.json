@@ -1,0 +1,105 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "Penske Truck Rental",
+      "span": {
+        "page": 1,
+        "quote": "Penske Truck Rental confirmation"
+      }
+    },
+    "kind": {
+      "value": "truck",
+      "span": {
+        "page": 1,
+        "quote": "Service type: truck rental"
+      }
+    },
+    "equipment": {
+      "value": "22 ft truck",
+      "span": {
+        "page": 1,
+        "quote": "Vehicle: 22 ft truck"
+      }
+    },
+    "fromCity": {
+      "value": "Renton",
+      "span": {
+        "page": 1,
+        "quote": "Pickup: Renton"
+      }
+    },
+    "toCity": {
+      "value": "Portland",
+      "span": {
+        "page": 1,
+        "quote": "Return city: Portland, OR"
+      }
+    },
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-06-17",
+        "latestOn": "2027-06-17",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Pickup date: June 17, 2027"
+      }
+    },
+    "endWindow": {
+      "value": {
+        "earliestOn": "2027-06-20",
+        "latestOn": "2027-06-20",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "End date: 2027-06-20"
+      }
+    },
+    "coverage": null,
+    "hours": null,
+    "workers": null,
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 82020
+      },
+      "span": {
+        "page": 1,
+        "quote": "Estimated total $820.20"
+      }
+    }
+  },
+  "reject": {
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-06-20",
+        "latestOn": "2027-06-20",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "End date: 2027-06-20"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 82000
+      },
+      "span": {
+        "page": 1,
+        "quote": "Estimated total $820.20"
+      }
+    },
+    "equipment": {
+      "value": "22 ft truck",
+      "span": {
+        "page": 2,
+        "quote": "Vehicle: 22 ft truck"
+      }
+    }
+  },
+  "exclude": ["person@example"]
+}

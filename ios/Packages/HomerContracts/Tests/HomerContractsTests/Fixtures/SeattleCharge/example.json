@@ -1,0 +1,11 @@
+{
+  "id": "a0300000-5254-427a-8230-000000000011",
+  "occurredAt": "2026-12-26T00:11:00.000Z",
+  "kind": "payment",
+  "amount": {
+    "amountCents": 30000,
+    "currency": "USD"
+  },
+  "reason": "Deposit",
+  "offerId": "a0300000-5254-427a-8230-000000000001"
+}

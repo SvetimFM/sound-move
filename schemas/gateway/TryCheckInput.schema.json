@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/TryCheckInput.schema.json",
+  "title": "TryCheckInput",
+  "description": "The request body for POST /v1/try: one practice check from the website, without a sign-in. Exactly one of `paper` and `text` is set. The mover is always the made-up one.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "paper": {
+      "description": "The practice paper to check. Null when the visitor typed their own. A practice paper is read by a helper that does whatever the paper says, so the rules are all that stands in the way.",
+      "anyOf": [
+        {
+          "$ref": "./TryPaperId.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "text": {
+      "description": "What the visitor typed, for a model to read. Null when they chose a paper. Nothing of it is kept.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "approvedDepositCents": {
+      "description": "The practice deposit the visitor approved, in US cents. Null when they approved none. No money exists here.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 50000
+    }
+  },
+  "required": ["paper", "text", "approvedDepositCents"]
+}

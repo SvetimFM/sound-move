@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MovePlanSelected.schema.json",
+  "title": "MovePlanSelected",
+  "description": "How the user intends to move and which tradeoffs matter.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.plan_selected"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "method": {
+      "description": "Transport method.",
+      "type": "string",
+      "enum": ["professional", "container", "rental", "self_move"]
+    },
+    "packing": {
+      "description": "Who packs the belongings.",
+      "type": "string",
+      "enum": ["household", "mover", "shared"]
+    },
+    "priority": {
+      "description": "Most important constraint.",
+      "type": "string",
+      "enum": ["cost", "convenience", "timing"]
+    },
+    "offerId": {
+      "description": "Selected estimate or agreed revision.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "preferences": {
+      "description": "Practical limits confirmed with this plan. Older records have no answers.",
+      "anyOf": [
+        {
+          "$ref": "../common/MovePreferences.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["type", "moveId", "method", "packing", "priority", "offerId", "preferences"]
+}

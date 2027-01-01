@@ -1,0 +1,8 @@
+{
+  "type": "move.booking_recorded",
+  "kind": "elevator_origin",
+  "label": "Freight elevator",
+  "startOn": "2027-06-17",
+  "endOn": "2027-06-17",
+  "supersedesId": null
+}

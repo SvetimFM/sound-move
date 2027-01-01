@@ -1,0 +1,5 @@
+{
+  "elevator": true,
+  "carryFeet": 150,
+  "truck": "limited"
+}

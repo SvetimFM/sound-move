@@ -1,0 +1,9 @@
+[[page 1]]
+Provider: Fictional Box Crew
+Service: labor
+Job date: 2027-01-06
+Loading city: Bellevue
+Workers: 2
+Booked hours: 2.5
+Service address: 1 Test Court
+Rate: USD 110 per hour

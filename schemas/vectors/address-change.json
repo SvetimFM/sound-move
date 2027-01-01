@@ -1,0 +1,82 @@
+{
+  "groups": ["post", "senders", "records"],
+  "households": {
+    "single": "onePerson",
+    "family": "allTogether",
+    "stay": "staysBehind",
+    "different": "differentNames",
+    "apart": "moreThanOne",
+    "agent": "onBehalf",
+    "other": "specialOrder"
+  },
+  "stays": {
+    "permanent": "permanentPlan",
+    "temporary": "temporaryPlan",
+    "short": "askPost",
+    "abroad": "goingAbroad"
+  },
+  "licenses": {
+    "current": "waExisting",
+    "arriving": "waArriving",
+    "other": "waOther"
+  },
+  "timing": {
+    "current": 10,
+    "arriving": 30,
+    "other": null
+  },
+  "edits": {
+    "same": true,
+    "alterPickup": false,
+    "alterDelivery": false,
+    "slip": false,
+    "origin": false,
+    "destination": false,
+    "sameCity": false,
+    "method": true,
+    "sameWindow": true,
+    "appointment": true,
+    "article": true,
+    "payment": true,
+    "unusedQuote": true,
+    "reopenPickup": false,
+    "selectedWindow": false,
+    "clock": true,
+    "stage": true
+  },
+  "progress": [
+    [],
+    ["post"],
+    ["senders"],
+    ["records"],
+    ["post", "senders"],
+    ["post", "records"],
+    ["senders", "records"],
+    ["post", "senders", "records"]
+  ],
+  "invalid": [
+    null,
+    [],
+    false,
+    {},
+    1,
+    ["sender"],
+    ["post", "post"],
+    ["records", "senders"],
+    ["Post"],
+    ["post", "records", "senders"],
+    ["isProtected"],
+    ["household"],
+    ["card"],
+    ["mailCode"],
+    [null],
+    [["post"]],
+    [
+      {
+        "reviewed": "post"
+      }
+    ],
+    ["post", "senders", "records", "other"],
+    "post"
+  ]
+}

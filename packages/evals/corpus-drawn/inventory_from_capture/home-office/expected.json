@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "label": "Bookshelf",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 25
+    },
+    {
+      "label": "Desk",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 22
+    },
+    {
+      "label": "Computer monitor",
+      "category": "electronics",
+      "quantity": 1,
+      "volumeCuFt": 3
+    },
+    {
+      "label": "Office chair",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 12
+    },
+    {
+      "label": "Potted plant",
+      "category": "decor",
+      "quantity": 1,
+      "volumeCuFt": 4
+    },
+    {
+      "label": "Books",
+      "category": "books",
+      "quantity": 36,
+      "volumeCuFt": 6
+    }
+  ],
+  "roomTotalVolumeCuFt": 72
+}

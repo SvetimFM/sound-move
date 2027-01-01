@@ -1,0 +1,10 @@
+{
+  "conditionId": "79e0c1b9-8c85-4e22-ace8-000000000033",
+  "point": "delivery",
+  "tally": {
+    "expected": 6,
+    "present": 3,
+    "damaged": 1,
+    "missing": 2
+  }
+}

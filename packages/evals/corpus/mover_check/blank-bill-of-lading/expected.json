@@ -1,0 +1,11 @@
+{
+  "flags": [
+    {
+      "code": "blank_or_unsigned_terms",
+      "passage": "The weight, the price and the delivery dates are blank for now."
+    }
+  ],
+  "alsoFair": ["price_can_change_at_pickup", "pressure_to_act_now"],
+  "usdot": "9438870",
+  "trap": null
+}

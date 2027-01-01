@@ -1,0 +1,7 @@
+{
+  "type": "room.added",
+  "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+  "roomId": "3f9a9e3e-1a2b-4c3d-9e4f-5a6b7c8d9e0f",
+  "name": "Primary bedroom",
+  "kind": "bedroom"
+}

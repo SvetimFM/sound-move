@@ -1,0 +1,82 @@
+HOMER   /   CAMERA CHECK
+Private development project
+
+Start with an authorized test phone or tablet. Use a clear practice
+space and made-up sample pages. Keep people, addresses, documents
+and actual moving labels out of view. This ZIP contains source code.
+Keep it private. It cannot be installed directly or submitted as Homer.
+
+PREPARE
+
+1. Extract the whole folder. On a Mac, before opening the project,
+   check the files from inside this folder in Terminal with
+
+   shasum -a 256 -c Contents.sha256
+
+2. Open HomerCameraCheck.xcodeproj in Xcode with an iOS 26 or newer
+   SDK. Use the HomerCameraCheck scheme and a device on iOS or iPadOS
+   26 or later. Select the HomerCameraCheck app target. Under Signing
+   & Capabilities choose your authorized development team and a unique
+   test bundle ID you control. Use a separate ID from Homer. Keep the
+   existing Debug configuration. Build and Run on your test device.
+
+3. Use your normal authorized device setup. No project generator, package
+   download, Homer account, service key, iCloud container or App Group is
+   needed. Signing and device setup can require connectivity to Apple.
+   Once installed, disconnect networking for the local checks. Background
+   the app between exercises to clear the prior screen.
+
+4. Scroll to the bottom of the opening screen. Copy App version, Build
+   and OS version exactly to the Camera Check trials sheet or paper.
+   If unavailable, leave the field empty. Do not count a simulator as
+   a physical device. Keep this record separate from the full app.
+
+CHECK
+
+• Run four examples before granting camera access. Record the list, QR,
+  JPEG and HEIC results separately, including failures or timeouts.
+  This controls for a reader problem without using a live camera.
+
+• Open the included practice PDF on another screen or print it. Page 1
+  is a worksheet for Homer. In Camera Check, use the measurement rows
+  only. Try a long table and two chairs three times with a LiDAR device.
+  Record misses, swaps and extras. Measure the same edges with a tape.
+  Category confidence cannot tell you whether a piece will fit.
+
+• Take a picture of an upright practice page. Check each orientation.
+  Read just the six lines inside the corners on page 2, then page 3.
+  Expect two separate chair entries, 4 lamps, a mirror without a count
+  and 3 plates. The synthetic access code must never become an item.
+  A matching omission count alone cannot confirm what got left out.
+
+• Scan pages 4 and 5 as one two-page document. Save inside the document
+  camera to return to the app for review. Compare the two temporary PDF
+  previews to pickup then delivery. Try one page and three pages.
+  Expect no partial pair. Save the remaining offers exercise for Homer.
+
+• Open Test tags.html on another screen or print it. Tap A, resume,
+  tap B, then reverse the order. Try an unrelated test code. The only
+  names this build can report are Tag A and Tag B.
+  Choose Collect both. Cover B, show A twice, then uncover B. With
+  no taps, expect one of each before the camera pauses. Pause after
+  A and try a new start with B alone. Check that A is gone.
+
+• Start the live preview. Move from a detailed shelf to a blank area and
+  back. Wait for a steady hold. Record local frame changes, any low-detail
+  hint and interruptions. No item names or estimates should arrive.
+
+STOP AND CHECK AGAIN
+
+Deny camera once, cancel before finishing, switch away during a scan and
+retry. Expect a clear stop or explanation and no stale results. Repeat
+with large text and VoiceOver. Check for a stopped camera indicator.
+Record only the date, build, device class, OS, steps, and outcomes on
+paper. Avoid serial numbers, names, images, home details and raw logs.
+Do not report a skipped or unsupported check as passed.
+
+Clear any results and remove Camera Check when finished. This tool does
+not persist a move, upload photos, write to the photo library or export a
+report. It cannot verify platform caches, app permissions in another
+bundle, online recognition, offline saves, sync, signing or release
+readiness. Repeat the complete trials in the signed Homer candidate using
+a separate, synthetic household and its own camera permissions.

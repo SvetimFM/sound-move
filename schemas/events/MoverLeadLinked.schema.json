@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoverLeadLinked.schema.json",
+  "title": "MoverLeadLinked",
+  "description": "An explicit association between a prospect and one recorded offer. Deleting an association cannot delete that offer.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "mover.lead_linked"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "leadId": {
+      "description": "Original prospect entry.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "profileId": {
+      "description": "Exact company details reviewed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "offerId": {
+      "description": "Exact offer or revision linked to this company.",
+      "type": "string",
+      "format": "uuid"
+    }
+  },
+  "required": ["type", "moveId", "leadId", "profileId", "offerId"]
+}

@@ -1,0 +1,814 @@
+{
+  "cases": [
+    {
+      "kind": "late",
+      "company": "Example Delivery",
+      "basis": "unknown",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "late",
+      "company": "",
+      "basis": "unknown",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "late",
+      "company": "Example Delivery",
+      "basis": "invoice",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "late",
+      "company": "",
+      "basis": "invoice",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "late",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "late",
+      "company": "",
+      "basis": "due_now",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "late",
+      "company": "Example Delivery",
+      "basis": "extra",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "late",
+      "company": "",
+      "basis": "extra",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "late",
+      "company": "",
+      "basis": "unknown",
+      "demand": "",
+      "offered": "",
+      "paid": "",
+      "note": "",
+      "cents": [null, null, null]
+    },
+    {
+      "kind": "no_reply",
+      "company": "Example Delivery",
+      "basis": "unknown",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "no_reply",
+      "company": "",
+      "basis": "unknown",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "no_reply",
+      "company": "Example Delivery",
+      "basis": "invoice",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "no_reply",
+      "company": "",
+      "basis": "invoice",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "no_reply",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "no_reply",
+      "company": "",
+      "basis": "due_now",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "no_reply",
+      "company": "Example Delivery",
+      "basis": "extra",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "no_reply",
+      "company": "",
+      "basis": "extra",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "no_reply",
+      "company": "",
+      "basis": "unknown",
+      "demand": "",
+      "offered": "",
+      "paid": "",
+      "note": "",
+      "cents": [null, null, null]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "Example Delivery",
+      "basis": "unknown",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "Example Delivery",
+      "basis": "invoice",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "",
+      "basis": "invoice",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "",
+      "basis": "due_now",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "Example Delivery",
+      "basis": "extra",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "",
+      "basis": "extra",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "delivery_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "",
+      "offered": "",
+      "paid": "",
+      "note": "",
+      "cents": [null, null, null]
+    },
+    {
+      "kind": "location_refused",
+      "company": "Example Delivery",
+      "basis": "unknown",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "location_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "location_refused",
+      "company": "Example Delivery",
+      "basis": "invoice",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "location_refused",
+      "company": "",
+      "basis": "invoice",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "location_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "location_refused",
+      "company": "",
+      "basis": "due_now",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "location_refused",
+      "company": "Example Delivery",
+      "basis": "extra",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "location_refused",
+      "company": "",
+      "basis": "extra",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "location_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "",
+      "offered": "",
+      "paid": "",
+      "note": "",
+      "cents": [null, null, null]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "unknown",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "both_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "invoice",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "both_refused",
+      "company": "",
+      "basis": "invoice",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "both_refused",
+      "company": "",
+      "basis": "due_now",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "extra",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": [725000, 533500, 20000]
+    },
+    {
+      "kind": "both_refused",
+      "company": "",
+      "basis": "extra",
+      "demand": "0.00",
+      "offered": "$0",
+      "paid": "0.0",
+      "note": "",
+      "cents": [0, 0, 0]
+    },
+    {
+      "kind": "both_refused",
+      "company": "",
+      "basis": "unknown",
+      "demand": "",
+      "offered": "",
+      "paid": "",
+      "note": "",
+      "cents": [null, null, null]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Árbol y Río LLC",
+      "basis": "due_now",
+      "demand": "9999999.99",
+      "offered": "100.8",
+      "paid": "$23.02",
+      "note": "I asked for a written answer.",
+      "cents": [999999999, 10080, 2302]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "",
+      "paid": " 0.01 ",
+      "note": "I asked for a written answer.",
+      "cents": [725000, null, 1]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "70.5",
+      "paid": "",
+      "note": "¿Me pueden enviar los cargos?",
+      "cents": [725000, 7050, null]
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "1,24.2",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "1.011",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "12345678.00",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "-21",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "$-2",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "£9",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "9e10",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "1,24.2",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "1.011",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "12345678.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "-21",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "$-2",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "£9",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "9e10",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "1,24.2",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "1.011",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "12345678.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "-21",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$-2",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "£9",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "9e10",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "fraud",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "new",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "407 Stone Way N",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "nobody@example.com",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "206-555-0100",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "Código del portón: 2468",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "Garage code 203040",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "Text‭other",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "I asked for a written answer.",
+      "cents": null
+    },
+    {
+      "kind": "both_refused",
+      "company": "Example Delivery",
+      "basis": "due_now",
+      "demand": "$7,250.00",
+      "offered": "5,335",
+      "paid": "200.00",
+      "note": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "cents": null
+    }
+  ]
+}

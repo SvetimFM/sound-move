@@ -1,0 +1,506 @@
+{
+  "examples": [
+    {
+      "name": "hourly crew minute",
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "180",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "minute"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "100 min work + 12 min travel",
+        "112 min by the minute",
+        "Minimum 120 min",
+        "$180.00 per hour for the crew",
+        "120 billed min"
+      ],
+      "spanish": [
+        "100 min de trabajo + 12 min de viaje",
+        "112 min con registro por minuto",
+        "Mínimo de 120 min",
+        "$180.00 por hora para toda la cuadrilla",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "hourly team of three minute",
+      "input": {
+        "basis": "worker_time",
+        "rateLow": "60",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "minute",
+        "count": "3"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "$60.00 per worker per hour × 3 workers",
+        "112 min by the minute",
+        "120 billed min"
+      ],
+      "spanish": [
+        "$60.00 por hora por trabajador × 3 trabajadores",
+        "112 min con registro por minuto",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "hourly crew nearest",
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "180",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "nearest"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "100 min work + 12 min travel",
+        "105 min rounded to the nearest 15 minutes",
+        "Minimum 120 min",
+        "$180.00 per hour for the crew",
+        "120 billed min"
+      ],
+      "spanish": [
+        "100 min de trabajo + 12 min de viaje",
+        "105 min redondeados al cuarto de hora más cercano",
+        "Mínimo de 120 min",
+        "$180.00 por hora para toda la cuadrilla",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "hourly team of three nearest",
+      "input": {
+        "basis": "worker_time",
+        "rateLow": "60",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "nearest",
+        "count": "3"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "$60.00 per worker per hour × 3 workers",
+        "105 min rounded to the nearest 15 minutes",
+        "120 billed min"
+      ],
+      "spanish": [
+        "$60.00 por hora por trabajador × 3 trabajadores",
+        "105 min redondeados al cuarto de hora más cercano",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "hourly crew up",
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "180",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "up",
+        "increment": "15"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "100 min work + 12 min travel",
+        "120 min rounded up in 15-minute increments",
+        "Minimum 120 min",
+        "$180.00 per hour for the crew",
+        "120 billed min"
+      ],
+      "spanish": [
+        "100 min de trabajo + 12 min de viaje",
+        "120 min redondeados hacia arriba en bloques de 15 min",
+        "Mínimo de 120 min",
+        "$180.00 por hora para toda la cuadrilla",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "hourly team of three up",
+      "input": {
+        "basis": "worker_time",
+        "rateLow": "60",
+        "low": "100",
+        "travelLow": "12",
+        "minimum": "120",
+        "recording": "up",
+        "increment": "15",
+        "count": "3"
+      },
+      "cents": [36000, 36000],
+      "english": [
+        "$60.00 per worker per hour × 3 workers",
+        "120 min rounded up in 15-minute increments",
+        "120 billed min"
+      ],
+      "spanish": [
+        "$60.00 por hora por trabajador × 3 trabajadores",
+        "120 min redondeados hacia arriba en bloques de 15 min",
+        "120 min facturados"
+      ]
+    },
+    {
+      "name": "single worker, fraction of a cent",
+      "input": {
+        "basis": "worker_time",
+        "low": "1",
+        "minimum": "0",
+        "travelLow": "0",
+        "recording": "minute",
+        "count": "1",
+        "rateLow": "1"
+      },
+      "cents": [1, 2],
+      "english": ["$1.00 per worker per hour × 1 worker"],
+      "spanish": ["$1.00 por hora por trabajador × 1 trabajador"]
+    },
+    {
+      "name": "nearest quarter crosses a boundary",
+      "input": {
+        "basis": "crew_time",
+        "low": "67",
+        "high": "68",
+        "rateLow": "80",
+        "rateHigh": "100",
+        "minimum": "0",
+        "recording": "nearest",
+        "travelLow": "0"
+      },
+      "cents": [8000, 12500],
+      "english": ["60–75 min rounded", "60–75 billed min"],
+      "spanish": ["60–75 min redondeados", "60–75 min facturados"]
+    },
+    {
+      "name": "two days × three trucks",
+      "input": {
+        "basis": "day",
+        "rateLow": "60",
+        "count": "3",
+        "low": "2"
+      },
+      "cents": [36000, 36000],
+      "english": ["per day × 2 billed days × 3 units"],
+      "spanish": ["por día × 2 días facturados × 3 unidades"]
+    },
+    {
+      "name": "one month at a quoted range",
+      "input": {
+        "basis": "month",
+        "rateLow": "90.50",
+        "rateHigh": "95",
+        "count": "1",
+        "low": "1"
+      },
+      "cents": [9050, 9500],
+      "english": ["per month × 1 billed month × 1 unit"],
+      "spanish": ["por mes × 1 mes facturado × 1 unidad"]
+    },
+    {
+      "name": "mileage range crosses the allowance",
+      "input": {
+        "basis": "mile",
+        "rateLow": "1.20",
+        "low": "10",
+        "high": "31",
+        "allowance": "11"
+      },
+      "cents": [0, 2400],
+      "english": ["11 mi included", "0–20 mi"],
+      "spanish": ["11 mi incluidas", "0–20 mi"]
+    },
+    {
+      "name": "pooled rental mileage",
+      "input": {
+        "basis": "daily_miles",
+        "rateLow": "1.23",
+        "low": "35",
+        "high": "44",
+        "allowance": "12",
+        "count": "3"
+      },
+      "cents": [0, 984],
+      "english": ["12 mi/day × 3 days pooled", "0–8 mi"],
+      "spanish": ["12 mi/día × 3 días acumulados", "0–8 mi"]
+    },
+    {
+      "name": "one-day limit",
+      "input": {
+        "basis": "daily_miles",
+        "rateLow": "1",
+        "low": "12",
+        "allowance": "7",
+        "count": "1"
+      },
+      "cents": [500, 500],
+      "english": ["7 mi/day × 1 day pooled"],
+      "spanish": ["7 mi/día × 1 día"]
+    },
+    {
+      "name": "inverted efficiency and fractional gallon",
+      "input": {
+        "basis": "fuel",
+        "rateLow": "4.00",
+        "rateHigh": "5.50",
+        "low": "10",
+        "high": "11",
+        "mpgLow": "7",
+        "mpgHigh": "12"
+      },
+      "cents": [333, 865],
+      "english": ["7–12 mpg", "per US gallon", "higher mpg"],
+      "spanish": ["7–12 millas por galón", "por galón de EE. UU.", "mayor rendimiento"]
+    },
+    {
+      "name": "explicit free fixed",
+      "input": {
+        "basis": "fixed",
+        "rateLow": "0"
+      },
+      "cents": [0, 0],
+      "english": ["$0.00 as a single amount"],
+      "spanish": ["$0.00 como importe único"]
+    },
+    {
+      "name": "grouped USD with cents",
+      "input": {
+        "basis": "fixed",
+        "rateLow": "$1,250.50"
+      },
+      "cents": [125050, 125050],
+      "english": ["$1,250.50"],
+      "spanish": ["$1,250.50"]
+    }
+  ],
+  "rejects": [
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1,50"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "12,00"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1.000"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "$1,2,300"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1,234,5"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1.001"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1 200"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1.23.4"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "1e2"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "-10"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "9,999,999.999"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "10,000,000"
+      },
+      "warning": "USD"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "10",
+        "rateHigh": "5"
+      },
+      "warning": "máxima"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "",
+        "rateHigh": "10"
+      },
+      "warning": "mínima"
+    },
+    {
+      "input": {
+        "basis": "worker_time",
+        "rateLow": "10",
+        "low": "61",
+        "count": "2",
+        "minimum": "1",
+        "travelLow": "0"
+      },
+      "warning": "tiempo"
+    },
+    {
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "10",
+        "low": "7",
+        "recording": "nearest",
+        "minimum": "0",
+        "travelLow": "0"
+      },
+      "warning": "cero"
+    },
+    {
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "10",
+        "low": "61",
+        "recording": "up",
+        "minimum": "10",
+        "travelLow": "0",
+        "increment": "15"
+      },
+      "warning": "múltiplo"
+    },
+    {
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "10",
+        "low": "61",
+        "recording": "up",
+        "minimum": "60",
+        "travelLow": "0",
+        "increment": "1"
+      },
+      "warning": "Por minuto"
+    },
+    {
+      "input": {
+        "basis": "crew_time",
+        "rateLow": "10",
+        "low": "10081",
+        "recording": "minute",
+        "minimum": "0",
+        "travelLow": "0"
+      },
+      "warning": "10,080"
+    },
+    {
+      "input": {
+        "basis": "day",
+        "rateLow": "10",
+        "count": "2",
+        "low": "367"
+      },
+      "warning": "366"
+    },
+    {
+      "input": {
+        "basis": "month",
+        "rateLow": "10",
+        "count": "0",
+        "low": "1"
+      },
+      "warning": "100"
+    },
+    {
+      "input": {
+        "basis": "fuel",
+        "rateLow": "10",
+        "mpgLow": "17",
+        "mpgHigh": "12",
+        "low": "250"
+      },
+      "warning": "150"
+    },
+    {
+      "input": {
+        "basis": "mile",
+        "rateLow": "10",
+        "low": "100001",
+        "allowance": "0"
+      },
+      "warning": "100,000"
+    },
+    {
+      "input": {
+        "basis": "mile",
+        "rateLow": "10",
+        "low": "3.4",
+        "allowance": "0"
+      },
+      "warning": "enter"
+    },
+    {
+      "input": {
+        "basis": "daily_miles",
+        "rateLow": "10",
+        "low": "100000",
+        "count": "400",
+        "allowance": "0"
+      },
+      "warning": "366"
+    },
+    {
+      "input": {
+        "basis": "fixed",
+        "rateLow": "aaaaaa"
+      },
+      "warning": "USD"
+    }
+  ]
+}

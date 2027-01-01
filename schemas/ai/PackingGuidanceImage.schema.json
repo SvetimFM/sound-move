@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingGuidanceImage.schema.json",
+  "title": "PackingGuidanceImage",
+  "description": "An optional photo of the item sent to the packing_guidance task, prepared the same way inventory_from_capture's photos are: downsampled so the long edge is at most 1568px, converted to JPEG, and stripped of metadata. The gateway re-checks the image's real dimensions against its own frame header, not just this declared widthPx/heightPx.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "mediaType": {
+      "description": "The image's encoding. Always \"image_jpeg\": the app converts any HEIC source before sending, since the provider's vision input does not accept HEIC.",
+      "type": "string",
+      "enum": ["image_jpeg"]
+    },
+    "data": {
+      "description": "The image bytes, base64-encoded, with no \"data:\" URL prefix.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000000,
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    },
+    "widthPx": {
+      "description": "The image's width in pixels, after downsampling to at most 1568px on the long edge.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1568
+    },
+    "heightPx": {
+      "description": "The image's height in pixels, after downsampling to at most 1568px on the long edge.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1568
+    }
+  },
+  "required": ["mediaType", "data", "widthPx", "heightPx"]
+}

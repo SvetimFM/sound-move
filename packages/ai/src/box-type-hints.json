@@ -1,0 +1,27 @@
+{
+  "small": {
+    "typicalCuFt": [1.0, 2.0],
+    "weightLimitLb": [20, 35],
+    "source": "Example interior volume (1.5 cubic feet) from https://www.uhaul.com/MovingSupplies/Boxes/Standard-Sized-Moving-Boxes/Small-Moving-Box/?id=3245 \u00b7 Sizes vary. Weight is a Homer planning heuristic. Always consult the actual carton rating."
+  },
+  "medium": {
+    "typicalCuFt": [3.0, 4.5],
+    "weightLimitLb": [20, 40],
+    "source": "Example interior volume (3 cubic feet) from https://www.uhaul.com/MovingSupplies/Boxes/Standard-Sized-Moving-Boxes/Medium-Moving-Box/?id=2793 \u00b7 Sizes vary. Weight is a Homer planning heuristic. Always consult the actual carton rating."
+  },
+  "large": {
+    "typicalCuFt": [4.5, 6.0],
+    "weightLimitLb": [20, 40],
+    "source": "Example interior volume (4.5 cubic feet) from https://www.uhaul.com/MovingSupplies/Boxes/Standard-Sized-Moving-Boxes/Large-Moving-Box/?id=2753 \u00b7 Sizes vary. Weight is a Homer planning heuristic. Always consult the actual carton rating."
+  },
+  "wardrobe": {
+    "typicalCuFt": [10.0, 12.0],
+    "weightLimitLb": [20, 45],
+    "source": "Example interior volume (10 cubic feet) from https://www.uhaul.com/MovingSupplies/Boxes/Clothing-Moving-Boxes/Wardrobe-Box/?id=8698 \u00b7 Sizes vary. Weight is a Homer planning heuristic. Always consult the actual carton rating."
+  },
+  "dish_pack": {
+    "typicalCuFt": [5.0, 5.5],
+    "weightLimitLb": [20, 40],
+    "source": "Example interior volume (5.2 cubic feet) from https://www.uhaul.com/MovingSupplies/Boxes/Double-Wall-Boxes/Dish-Barrel-Box/?id=2573 \u00b7 Sizes vary. Weight is a Homer planning heuristic. Always consult the actual carton rating."
+  }
+}

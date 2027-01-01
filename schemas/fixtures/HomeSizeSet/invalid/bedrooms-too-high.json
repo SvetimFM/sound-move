@@ -1,0 +1,9 @@
+{
+  "type": "home.size_set",
+  "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+  "bedrooms": 11,
+  "floorArea": { "lowSqFt": 550, "highSqFt": 700, "confidence": 0.4, "method": "size_band" },
+  "hasGarage": false,
+  "hasBasement": false,
+  "hasStorageUnit": false
+}

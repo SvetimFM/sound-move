@@ -1,0 +1,6 @@
+{
+  "description": "action 0 ('Blue sofa' propose_item): plausibility vs 'sofa' prior (x1)",
+  "passed": false,
+  "reason": "volume 300-400 ft^3 does not overlap the typical 30-80 ft^3",
+  "actionIndices": [0]
+}

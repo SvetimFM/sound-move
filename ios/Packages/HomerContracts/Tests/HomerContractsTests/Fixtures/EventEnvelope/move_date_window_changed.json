@@ -1,0 +1,56 @@
+{
+  "id": "3f40c614-17da-48ad-a514-150bc54fbe4c",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "move",
+  "streamId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+  "hlc": "001790931600000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "move.date_window_changed",
+    "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+    "dateWindow": {
+      "earliestOn": "2026-11-10",
+      "latestOn": "2026-11-10",
+      "flexibility": "exact"
+    },
+    "reason": "vendor confirmed pickup date by email"
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "ai",
+    "id": "401d3fbf-90a9-4182-abae-b266a3e55acc",
+    "displayName": null
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "document",
+        "id": "dcf7b8c2-76b4-41ff-887b-f653cd525cc4",
+        "locator": {
+          "page": null,
+          "section": null,
+          "quote": "we will arrive November 10th to begin loading",
+          "charStart": 42,
+          "charEnd": 89,
+          "frameMs": null,
+          "boundingBox": null
+        }
+      },
+      "extractor": {
+        "kind": "model",
+        "task": "extract_message_changes",
+        "taskVersion": "1",
+        "model": "anthropic:claude-sonnet-5",
+        "promptVersion": "2026-09-01",
+        "runId": "401d3fbf-90a9-4182-abae-b266a3e55acc"
+      },
+      "confidence": 0.88
+    }
+  ],
+  "proposalId": "3022a906-0d21-4ee8-b4ba-d833467a0929",
+  "causationId": "33b74a76-7f65-4e05-a65c-8dd1f0986cbd",
+  "correlationId": "6e63ac46-3426-44f5-9f1d-ab9a472c9cb2",
+  "occurredAt": "2026-10-02T09:00:00Z",
+  "recordedAt": "2026-10-02T09:00:05Z",
+  "custodyLink": null
+}

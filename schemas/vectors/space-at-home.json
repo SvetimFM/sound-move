@@ -1,0 +1,219 @@
+{
+  "capacities": [[150, 250], [250, 400], [400, 600], [600, 850], [850, 1150], [1150, 1500]],
+  "boundaries": [
+    {
+      "bedrooms": 0,
+      "low": 150,
+      "high": 150,
+      "category": "comfortable",
+      "percent": 75
+    },
+    {
+      "bedrooms": 0,
+      "low": 0,
+      "high": 150,
+      "category": "comfortable",
+      "percent": 38
+    },
+    {
+      "bedrooms": 0,
+      "low": 0.01,
+      "high": 0.01,
+      "category": "comfortable",
+      "percent": 0
+    },
+    {
+      "bedrooms": 0,
+      "low": 100,
+      "high": 150.01,
+      "category": "tight",
+      "percent": 63
+    },
+    {
+      "bedrooms": 0,
+      "low": 150,
+      "high": 250,
+      "category": "tight",
+      "percent": 100
+    },
+    {
+      "bedrooms": 0,
+      "low": 249.99,
+      "high": 300.01,
+      "category": "tight",
+      "percent": 138
+    },
+    {
+      "bedrooms": 0,
+      "low": 250,
+      "high": 250,
+      "category": "over",
+      "percent": 125
+    },
+    {
+      "bedrooms": 0,
+      "low": 250,
+      "high": 250.01,
+      "category": "over",
+      "percent": 125
+    },
+    {
+      "bedrooms": 0,
+      "low": 250.01,
+      "high": 250.09,
+      "category": "over",
+      "percent": 125
+    },
+    {
+      "bedrooms": 0,
+      "low": 291,
+      "high": 365,
+      "category": "over",
+      "percent": 164
+    },
+    {
+      "bedrooms": 0,
+      "low": 110,
+      "high": 130,
+      "category": "comfortable",
+      "percent": 60
+    },
+    {
+      "bedrooms": 1,
+      "low": 124,
+      "high": 250,
+      "category": "comfortable",
+      "percent": 58
+    },
+    {
+      "bedrooms": 1,
+      "low": 250.01,
+      "high": 250.01,
+      "category": "tight",
+      "percent": 77
+    },
+    {
+      "bedrooms": 1,
+      "low": 400,
+      "high": 520,
+      "category": "over",
+      "percent": 142
+    },
+    {
+      "bedrooms": 2,
+      "low": 343,
+      "high": 398,
+      "category": "comfortable",
+      "percent": 74
+    },
+    {
+      "bedrooms": 2,
+      "low": 380,
+      "high": 530,
+      "category": "tight",
+      "percent": 91
+    },
+    {
+      "bedrooms": 2,
+      "low": 600.1,
+      "high": 800.1,
+      "category": "over",
+      "percent": 140
+    },
+    {
+      "bedrooms": 3,
+      "low": 590,
+      "high": 600,
+      "category": "comfortable",
+      "percent": 82
+    },
+    {
+      "bedrooms": 3,
+      "low": 849.9,
+      "high": 850.01,
+      "category": "tight",
+      "percent": 117
+    },
+    {
+      "bedrooms": 3,
+      "low": 851,
+      "high": 905,
+      "category": "over",
+      "percent": 121
+    },
+    {
+      "bedrooms": 4,
+      "low": 0,
+      "high": 850,
+      "category": "comfortable",
+      "percent": 43
+    },
+    {
+      "bedrooms": 4,
+      "low": 800,
+      "high": 1500,
+      "category": "tight",
+      "percent": 115
+    },
+    {
+      "bedrooms": 4,
+      "low": 1200,
+      "high": 1500,
+      "category": "over",
+      "percent": 135
+    },
+    {
+      "bedrooms": 5,
+      "low": 1050,
+      "high": 1150,
+      "category": "comfortable",
+      "percent": 83
+    },
+    {
+      "bedrooms": 5,
+      "low": 1250,
+      "high": 1680,
+      "category": "tight",
+      "percent": 111
+    },
+    {
+      "bedrooms": 5,
+      "low": 2000,
+      "high": 3000,
+      "category": "over",
+      "percent": 189
+    }
+  ],
+  "lists": [
+    {
+      "bands": [[95, 125], [38, 50], [48, 60], [110, 130]],
+      "counts": [1, 1, 1, 12],
+      "group": "Studio"
+    },
+    {
+      "bands": [
+        [0.01, 0.29],
+        [0.57, 1.29],
+        [1.01, 1.17],
+        [148.39, 149.71],
+        [5.05, 89.99],
+        [200, 201]
+      ],
+      "counts": [1, 1, 2, 20, 1, 500],
+      "group": "Decimal"
+    },
+    {
+      "bands": [
+        [0, 0.01],
+        [250, 250],
+        [450.03, 450.03],
+        [0.13, 40.01],
+        [110.29, 190.3],
+        [75, 130],
+        [20.09, 290.31]
+      ],
+      "counts": [1, 1, 11, 12, 9, 300, 3],
+      "group": "Touching"
+    }
+  ]
+}

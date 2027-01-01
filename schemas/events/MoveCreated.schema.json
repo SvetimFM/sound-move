@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveCreated.schema.json",
+  "title": "MoveCreated",
+  "description": "A new move was started between an origin and a destination home.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"move.created\".",
+      "const": "move.created"
+    },
+    "moveId": {
+      "description": "The id of the move that was created.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "originHomeId": {
+      "description": "The id of the home the household is moving from.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "destinationHomeId": {
+      "description": "The id of the home the household is moving to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "dateWindow": {
+      "description": "The move's initial date window. Null when no dates have been set yet.",
+      "anyOf": [{ "$ref": "../common/DateWindow.schema.json" }, { "type": "null" }]
+    },
+    "captureIntent": {
+      "description": "How the household chose to capture what they're moving. Null when not yet chosen.",
+      "anyOf": [{ "$ref": "../common/CaptureIntent.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["type", "moveId", "originHomeId", "destinationHomeId", "dateWindow", "captureIntent"]
+}

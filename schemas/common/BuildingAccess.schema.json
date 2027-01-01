@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/BuildingAccess.schema.json",
+  "title": "BuildingAccess",
+  "description": "Physical access requirements for one end of the move. No addresses, building names or codes.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "stairs": {
+      "description": "Flights of stairs carrying items, excluding trips by elevator.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 200
+    },
+    "elevator": {
+      "description": "Whether an elevator is needed for the move.",
+      "type": ["boolean", "null"]
+    },
+    "carryFeet": {
+      "description": "Approximate feet from curb to door, if known.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "truck": {
+      "description": "Whether a large moving truck can get close enough.",
+      "type": "string",
+      "enum": ["unknown", "suitable", "limited"]
+    }
+  },
+  "required": ["stairs", "elevator", "carryFeet", "truck"]
+}

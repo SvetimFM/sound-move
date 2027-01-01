@@ -1,0 +1,19 @@
+{
+  "type": "propose_item",
+  "ref": "itm_clothes_1",
+  "label": "Folded clothes in dresser",
+  "category": "clothing",
+  "quantity": 1,
+  "quantityIsEstimate": true,
+  "volume": { "lowCuFt": 2, "highCuFt": 6, "confidence": 0.3, "method": "inferred" },
+  "weight": { "lowLb": 10, "highLb": 30, "confidence": 0.3, "method": "inferred" },
+  "dimensionRange": null,
+  "fragile": false,
+  "disassemblyNotes": null,
+  "confidence": 0.3,
+  "basis": "inferred",
+  "basisReason": "Closed dresser in a bedroom typically holds folded clothes",
+  "frameIndex": null,
+  "boundingBox": null,
+  "refines": null
+}

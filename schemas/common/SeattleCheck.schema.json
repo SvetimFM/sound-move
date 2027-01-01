@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleCheck.schema.json",
+  "title": "SeattleCheck",
+  "description": "A person's observation about one party to one offer. No registry response or endorsement.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "offerId": {
+      "description": "Offer reviewed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "source": {
+      "description": "Registry chosen for this route.",
+      "type": "string",
+      "enum": ["wa_utc", "fmcsa", "other"]
+    },
+    "subject": {
+      "description": "Company on the offer, or the named company that takes custody.",
+      "type": "string",
+      "enum": ["company", "carrier"]
+    },
+    "result": {
+      "description": "What the user found.",
+      "type": "string",
+      "enum": ["matched", "discrepancy", "unresolved"]
+    },
+    "registeredName": {
+      "description": "Legal name as seen in the registry.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "registration": {
+      "description": "Identifier seen in the registry.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 64
+    }
+  },
+  "required": [
+    "id",
+    "occurredAt",
+    "offerId",
+    "source",
+    "subject",
+    "result",
+    "registeredName",
+    "registration"
+  ]
+}

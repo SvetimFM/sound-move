@@ -1,0 +1,17 @@
+{
+  "output": { "kind": "quote", "confidence": 0.93 },
+  "verification": { "spans": [], "arithmetic": [], "dates": [] },
+  "attempts": [
+    {
+      "task": "classify_document",
+      "taskVersion": "1",
+      "adapter": "anthropic",
+      "model": "claude-haiku-4-5",
+      "inputTokens": 900,
+      "outputTokens": 40,
+      "costMicroUsd": 1100,
+      "latencyMs": 800,
+      "outcome": "valid"
+    }
+  ]
+}

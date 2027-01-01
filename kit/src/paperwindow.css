@@ -1,0 +1,108 @@
+/* The text immediately after this disclosure stays the only input to list review. */
+#paper-reference {
+  border-block: 1px solid var(--line);
+  padding-block: 0.2rem;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+#paper-reference summary {
+  color: var(--pine);
+}
+#paper-reference [hidden],
+#paper-status:empty {
+  display: none;
+}
+.paper-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+  padding-block: 0.3rem 0.75rem;
+}
+.paper-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.95rem;
+}
+#paper-reference button {
+  text-align: start;
+  padding-block: 0.45rem;
+}
+#paper-intro .caption {
+  margin-top: 0.45rem;
+}
+#paper-tools {
+  min-width: 0;
+}
+#paper-strip {
+  margin-block: 0.35rem;
+}
+#paper-strip .paper-row {
+  font-variant-numeric: tabular-nums;
+}
+.paper-zoom {
+  display: flex;
+  border-radius: 0.6rem;
+  background: var(--wash);
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+#paper-reference .paper-zoom button {
+  min-width: min(100%, 44px);
+  justify-content: center;
+  padding-inline: 0.7rem;
+  border-radius: 0.6rem;
+}
+#paper-reference button[aria-pressed="true"] {
+  color: var(--on-forest);
+  background: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.paper-adjust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.65rem;
+}
+#paper-position {
+  flex: 1 1 5rem;
+  min-width: min(5rem, 100%);
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0;
+  accent-color: var(--pine);
+}
+#paper-reference .paper-adjust button {
+  min-width: min(100%, 44px);
+  justify-content: center;
+}
+#paper-port {
+  background: var(--soft);
+  overflow: auto;
+  max-height: 42dvh;
+  border: 1px solid var(--edge);
+  border-radius: 0.45rem;
+}
+#paper-view {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+#paper-port[data-whole="true"] canvas {
+  max-height: 42dvh;
+  object-fit: contain;
+}
+#paper-port[data-width="2"] canvas {
+  width: 200%;
+}
+#paper-port[data-width="3"] canvas {
+  width: 300%;
+}
+@media print {
+  #paper-reference {
+    display: none;
+  }
+}

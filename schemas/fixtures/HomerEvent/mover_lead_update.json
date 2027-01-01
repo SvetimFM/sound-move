@@ -1,0 +1,13 @@
+{
+  "type": "mover.lead_update",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "leadId": "9570c448-fb2d-4eec-948f-77fe35283002",
+  "profileId": "9570c448-fb2d-4eec-948f-77fe35283002",
+  "previousIds": [],
+  "route": "washington",
+  "kind": "requested",
+  "surveyOn": null,
+  "followUpOn": "2027-01-06",
+  "scopeMark": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "included": ["cities", "quantities"]
+}

@@ -1,0 +1,18 @@
+{
+  "actions": [
+    {
+      "type": "warning",
+      "text": "Ask the crew whether the maker requires upright transport."
+    },
+    {
+      "type": "ask_user",
+      "id": "q1",
+      "question": "Does the crew have suitable padding for the screen?",
+      "options": ["Yes", "No", "Need to check"]
+    },
+    {
+      "type": "note",
+      "text": "Show the crew any existing damage before they pack the TV."
+    }
+  ]
+}

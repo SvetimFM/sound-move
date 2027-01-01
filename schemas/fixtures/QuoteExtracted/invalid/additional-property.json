@@ -1,0 +1,27 @@
+{
+  "type": "quote.extracted",
+  "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "quoteId": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+  "extraction": {
+    "vendor": {
+      "name": null,
+      "usdot": null,
+      "mcNumber": null,
+      "role": { "value": "unknown", "span": null }
+    },
+    "quoteType": { "value": "unknown", "span": null },
+    "total": null,
+    "lineItems": [],
+    "includedServices": [],
+    "excludedServices": [],
+    "inventory": [],
+    "basis": { "value": "unknown", "span": null },
+    "estimatedWeightLb": null,
+    "estimatedVolumeCuFt": null,
+    "valuation": { "value": "unknown", "span": null },
+    "pickupWindow": null,
+    "deliveryWindow": null,
+    "deposit": null,
+    "cancellationTerms": null
+  }
+}

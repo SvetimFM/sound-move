@@ -1,0 +1,35 @@
+{
+  "actions": [
+    {
+      "type": "technique",
+      "steps": ["Separate each bowl with wrapping.", "Pad the gaps to reduce movement."]
+    },
+    {
+      "type": "materials",
+      "name": "Paper sheets",
+      "quantity": {
+        "lowCount": 6,
+        "highCount": 12,
+        "confidence": 0.4,
+        "method": "Whole group estimate"
+      },
+      "reason": "Start with one to two sheets per bowl for a group of about six."
+    },
+    {
+      "type": "time_estimate",
+      "label": "Wrap the group",
+      "minutes": {
+        "lowMin": 5,
+        "highMin": 15,
+        "confidence": 0.3,
+        "method": "Estimated group size"
+      }
+    },
+    {
+      "type": "ask_user",
+      "id": "q1",
+      "question": "Is the count still close to six?",
+      "options": ["Yes", "I need to count again"]
+    }
+  ]
+}

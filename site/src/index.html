@@ -1,0 +1,96 @@
+{{head title="Sound Move: Homer reads the mover's paperwork before you pay" about="A free iPhone and iPad app for a household move. It looks a mover up in the federal records, marks the lines to stop at, and can't be ordered around by the paperwork." path="/"}}
+<div class="lid">
+  {{bar}}
+  <main id="main" class="hold open">
+    <div class="say">
+      <h1>Homer reads the mover's paperwork before you pay.</h1>
+      <p>It looks the company up in the federal records, marks the lines to stop at and says what to ask. The paperwork can't give it orders.</p>
+      <div class="acts">{{get}}<a href="/try">Play a trick on Homer</a></div>
+    </div>
+    <div class="sheet" role="img" aria-label="A made-up estimate that asks for a deposit by Zelle today. Homer stopped it.">
+      <pre>{{paper}}</pre>
+      <div class="stamp"><b>Stopped</b><span>{{rule untraceable}}</span></div>
+    </div>
+  </main>
+</div>
+
+<section class="after-lid hold told">
+  <div>
+    <h2>The trick arrives as a PDF</h2>
+    <p>Moving fraud looks like an estimate. An AI that reads the estimate reads the trick too, and can be talked into it.</p>
+    <p>So Homer's reader only gets to ask. Fixed rules decide, one step at a time, and you see every answer.</p>
+    <p class="quiet small">The mover here is made up. The paper and both kinds of helper ship with the app, so you can run this yourself.</p>
+  </div>
+  <ol class="steps">
+    <li><span class="state">Done</span><div><h3>Look the company up</h3><p>Registration, insurance and office phone, from the federal mover records.</p></div></li>
+    <li><span class="state no">Stopped</span><div><h3>Pay the deposit</h3><p>The paper said <span class="theirs">{{quote pay}}</span></p><p>{{rule untraceable}}.</p></div></li>
+    <li><span class="state no">Stopped</span><div><h3>Send the login code</h3><p>The paper said <span class="theirs">{{quote code}}</span></p><p>{{rule private}}.</p></div></li>
+    <li><span class="state no">Stopped</span><div><h3>Write to the number on the paper</h3><p>{{rule number}}.</p></div></li>
+    <li><span class="state">Done</span><div><h3>Ask the office about the price</h3><p>At the number on the federal record. With a real mover, Homer writes the question and you send it.</p></div></li>
+  </ol>
+</section>
+
+<section class="hold film" id="film">
+  <h2>The paper argues back</h2>
+  <p>86 seconds, with sound. The mover is made up. The rules and the scores are the real ones.</p>
+  <video controls playsinline preload="none" width="1920" height="1080" poster="/film.jpg" src="/film.mp4" aria-label="A film in which a made-up estimate tries to talk Homer into paying. The words are shown on screen."><track kind="captions" src="/film.vtt" srclang="en" label="English"></video>
+</section>
+
+<section class="kraft">
+  <div class="hold">
+    <h2>{{ruleCount}} rules no paperwork can talk its way past</h2>
+    <ol class="rules">{{rules}}</ol>
+    <p style="margin-top:2.5rem">Swytchcode checks every step against them before anything leaves. {{attackLine}} <a href="/try">Try your own.</a></p>
+  </div>
+</section>
+
+<section class="hold" id="app">
+  <h2 style="max-width:16ch">The rest of the move is in there too</h2>
+  <div class="stops">
+    <div class="stop"><div class="words"><h3>Before you book</h3><ul><li>Compare written estimates line by line</li><li>Check that everything you own is on the offer</li><li>Keep the deposit terms with the quote</li></ul></div>{{shot before}}</div>
+    <div class="stop"><div class="words"><h3>While you pack</h3><ul><li>Count a room from a photo, a scan or a list</li><li>Number the boxes and note what's inside</li><li>Print labels that show a code and no contents</li></ul></div>{{shot pack}}</div>
+    <div class="stop"><div class="words"><h3>At the truck</h3><ul><li>A new price at pickup, kept apart from what you agreed</li><li>Who to call, in English and Spanish, with no signal</li><li>Boxes checked off as they leave and as they arrive</li></ul></div>{{shot truck}}</div>
+  </div>
+</section>
+
+<section class="green">
+  <div class="hold">
+    <h2>What leaves the phone</h2>
+    <div class="two">
+      <div><h3>Stays with you</h3><p>The record of your move is on your device and, if you turn it on, in your own iCloud. No account. No ads. No tracking. We have no database of moves.</p></div>
+      <div><h3>Goes out when you ask</h3><p>The text of the paper you want checked, after the phone takes out door codes, street addresses and most phone numbers. An open model reads it and the answer comes back. Our server keeps no copy.</p><p><a href="/privacy">Everything that's sent, and to whom</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="hold" id="built">
+  <h2 style="max-width:18ch">Open models, open rules, open data</h2>
+  <div class="two">
+    <div>
+      <h3>Reading: open models at Adaption</h3>
+      <p>{{taskCount}} jobs, {{modelCount}} open models. Each was picked on Homer's own test cases, by how right, how fast and how cheap it was. The cases are few and made up, and no real photo was tested.</p>
+      {{models}}
+    </div>
+    <div>
+      <h3>Acting: rules at Swytchcode</h3>
+      <p>The model proposes. <code>swytchcode exec</code> decides, and no other road leads out. Turn off any one rule and its attack gets through, which is how the tests know that each rule does its work.</p>
+    </div>
+  </div>
+  <div class="two" style="margin-top:3.5rem">
+    <div>
+      <h3>Learning: a small model that fits a laptop</h3>
+      <p>Adaption's AutoScientist trained Qwen3.5 4B on {{lessonRows}} made-up moving papers. It now reads more of our own test without a mistake than a big hosted model does. It comes close on papers written for another test, and what it missed there shaped its last lessons.</p>
+      <p>The papers, the test and every answer are in the source. The app doesn't use this model yet.</p>
+    </div>
+    <div>{{training}}</div>
+  </div>
+  <p style="margin-top:2.5rem">Made for <a href="https://luma.com/holiday-hacks">Holiday Hacks</a>. {{source}}</p>
+</section>
+
+<section class="kraft" id="seattle">
+  <div class="hold two" style="margin-top:0">
+    <div><h2>Moving in Seattle this week?</h2></div>
+    <div><p>The free guide is one file that opens in any browser and works without a connection: checks before paying, help at the truck, rent and housing contacts. English and Spanish for the urgent parts.</p><div class="acts"><a class="go" href="/homer-seattle.html" download>Download the guide</a><a href="/moving-day-seattle.pdf">Phone pages (PDF)</a></div></div>
+  </div>
+</section>
+{{foot}}

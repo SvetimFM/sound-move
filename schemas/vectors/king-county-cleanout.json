@@ -1,0 +1,846 @@
+{
+  "checked": "2026-12-28",
+  "reviewBy": "2027-03-28",
+  "phones": {
+    "county": "206-296-4692",
+    "paint": "855-724-6809",
+    "medicine": "844-482-5322",
+    "sharps": "206-263-9566"
+  },
+  "products": [
+    ["latex", "paint"],
+    ["oil", "county"],
+    ["spray", "county"],
+    ["cells", "county"],
+    ["vehicle", "ask"],
+    ["gas", "county"],
+    ["fuel", "county"],
+    ["cleaner", "county"],
+    ["pesticide", "county"],
+    ["bulb", "county"],
+    ["meds", "medicine"],
+    ["needles", "sharps"],
+    ["unclear", "ask"]
+  ],
+  "days": [
+    {
+      "day": "2026-12-28",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2026-12-31", "normal9"],
+        ["factoria", "closed", "2026-12-29", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2026-12-29",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2026-12-31", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2026-12-30",
+      "sites": [
+        ["north", "closed", "2027-01-03", "normal9"],
+        ["south", "closed", "2026-12-31", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2026-12-31", "normal8"]
+      ]
+    },
+    {
+      "day": "2026-12-31",
+      "sites": [
+        ["north", "closed", "2027-01-03", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-01",
+      "sites": [
+        ["north", "holiday", "2027-01-03", "normal9"],
+        ["south", "holiday", "2027-01-02", "normal9"],
+        ["factoria", "holiday", "2027-01-02", "normal9"],
+        ["algona", "holiday", "2027-01-02", "normal9"]
+      ]
+    },
+    {
+      "day": "2027-01-02",
+      "sites": [
+        ["north", "closed", "2027-01-03", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-03",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-07", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-04",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-07", "normal9"],
+        ["factoria", "closed", "2027-01-05", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-05",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-07", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-06",
+      "sites": [
+        ["north", "closed", "2027-01-10", "normal9"],
+        ["south", "closed", "2027-01-07", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-01-07", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-01-07",
+      "sites": [
+        ["north", "closed", "2027-01-10", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-08",
+      "sites": [
+        ["north", "closed", "2027-01-10", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-09",
+      "sites": [
+        ["north", "closed", "2027-01-10", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-10",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-14", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-11",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-14", "normal9"],
+        ["factoria", "closed", "2027-01-12", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-12",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-14", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-13",
+      "sites": [
+        ["north", "closed", "2027-01-17", "normal9"],
+        ["south", "closed", "2027-01-14", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-01-14", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-01-14",
+      "sites": [
+        ["north", "closed", "2027-01-17", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-15",
+      "sites": [
+        ["north", "closed", "2027-01-17", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-16",
+      "sites": [
+        ["north", "closed", "2027-01-17", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-17",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-21", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-18",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-21", "normal9"],
+        ["factoria", "closed", "2027-01-19", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-19",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-21", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-20",
+      "sites": [
+        ["north", "closed", "2027-01-24", "normal9"],
+        ["south", "closed", "2027-01-21", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-01-21", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-01-21",
+      "sites": [
+        ["north", "closed", "2027-01-24", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-22",
+      "sites": [
+        ["north", "closed", "2027-01-24", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-23",
+      "sites": [
+        ["north", "closed", "2027-01-24", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-24",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-28", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-25",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-28", "normal9"],
+        ["factoria", "closed", "2027-01-26", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-26",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-01-28", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-27",
+      "sites": [
+        ["north", "closed", "2027-01-31", "normal9"],
+        ["south", "closed", "2027-01-28", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-01-28", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-01-28",
+      "sites": [
+        ["north", "closed", "2027-01-31", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-29",
+      "sites": [
+        ["north", "closed", "2027-01-31", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-30",
+      "sites": [
+        ["north", "closed", "2027-01-31", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-01-31",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-04", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-01",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-04", "normal9"],
+        ["factoria", "closed", "2027-02-02", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-02",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-04", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-03",
+      "sites": [
+        ["north", "closed", "2027-02-07", "normal9"],
+        ["south", "closed", "2027-02-04", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-02-04", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-02-04",
+      "sites": [
+        ["north", "closed", "2027-02-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-05",
+      "sites": [
+        ["north", "closed", "2027-02-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-06",
+      "sites": [
+        ["north", "closed", "2027-02-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-07",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-11", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-08",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-11", "normal9"],
+        ["factoria", "closed", "2027-02-09", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-09",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-11", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-10",
+      "sites": [
+        ["north", "closed", "2027-02-14", "normal9"],
+        ["south", "closed", "2027-02-11", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-02-11", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-02-11",
+      "sites": [
+        ["north", "closed", "2027-02-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-12",
+      "sites": [
+        ["north", "closed", "2027-02-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-13",
+      "sites": [
+        ["north", "closed", "2027-02-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-14",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-18", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-15",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-18", "normal9"],
+        ["factoria", "closed", "2027-02-16", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-16",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-18", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-17",
+      "sites": [
+        ["north", "closed", "2027-02-21", "normal9"],
+        ["south", "closed", "2027-02-18", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-02-18", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-02-18",
+      "sites": [
+        ["north", "closed", "2027-02-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-19",
+      "sites": [
+        ["north", "closed", "2027-02-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-20",
+      "sites": [
+        ["north", "closed", "2027-02-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-21",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-25", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-22",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-25", "normal9"],
+        ["factoria", "closed", "2027-02-23", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-23",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-02-25", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-24",
+      "sites": [
+        ["north", "closed", "2027-02-28", "normal9"],
+        ["south", "closed", "2027-02-25", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-02-25", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-02-25",
+      "sites": [
+        ["north", "closed", "2027-02-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-26",
+      "sites": [
+        ["north", "closed", "2027-02-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-27",
+      "sites": [
+        ["north", "closed", "2027-02-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-02-28",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-04", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-01",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-04", "normal9"],
+        ["factoria", "closed", "2027-03-02", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-02",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-04", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-03",
+      "sites": [
+        ["north", "closed", "2027-03-07", "normal9"],
+        ["south", "closed", "2027-03-04", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-03-04", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-03-04",
+      "sites": [
+        ["north", "closed", "2027-03-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-05",
+      "sites": [
+        ["north", "closed", "2027-03-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-06",
+      "sites": [
+        ["north", "closed", "2027-03-07", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-07",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-11", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-08",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-11", "normal9"],
+        ["factoria", "closed", "2027-03-09", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-09",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-11", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-10",
+      "sites": [
+        ["north", "closed", "2027-03-14", "normal9"],
+        ["south", "closed", "2027-03-11", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-03-11", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-03-11",
+      "sites": [
+        ["north", "closed", "2027-03-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-12",
+      "sites": [
+        ["north", "closed", "2027-03-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-13",
+      "sites": [
+        ["north", "closed", "2027-03-14", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-14",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-18", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-15",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-18", "normal9"],
+        ["factoria", "closed", "2027-03-16", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-16",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-18", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-17",
+      "sites": [
+        ["north", "closed", "2027-03-21", "normal9"],
+        ["south", "closed", "2027-03-18", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-03-18", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-03-18",
+      "sites": [
+        ["north", "closed", "2027-03-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-19",
+      "sites": [
+        ["north", "closed", "2027-03-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-20",
+      "sites": [
+        ["north", "closed", "2027-03-21", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-21",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-25", "normal9"],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-22",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-25", "normal9"],
+        ["factoria", "closed", "2027-03-23", "normal8"],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-23",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "2027-03-25", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-24",
+      "sites": [
+        ["north", "closed", "2027-03-28", "normal9"],
+        ["south", "closed", "2027-03-25", "normal9"],
+        ["factoria", "normal8", "", ""],
+        ["algona", "closed", "2027-03-25", "normal8"]
+      ]
+    },
+    {
+      "day": "2027-03-25",
+      "sites": [
+        ["north", "closed", "2027-03-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-26",
+      "sites": [
+        ["north", "closed", "2027-03-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal8", "", ""],
+        ["algona", "normal8", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-27",
+      "sites": [
+        ["north", "closed", "2027-03-28", "normal9"],
+        ["south", "normal9", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    },
+    {
+      "day": "2027-03-28",
+      "sites": [
+        ["north", "normal9", "", ""],
+        ["south", "closed", "", ""],
+        ["factoria", "normal9", "", ""],
+        ["algona", "normal9", "", ""]
+      ]
+    }
+  ]
+}

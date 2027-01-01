@@ -1,0 +1,17 @@
+{
+  "type": "mover.check_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "offerId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "source": "wa_utc",
+  "result": "matched",
+  "registeredName": "Example Northwest",
+  "registration": "HG000001",
+  "subject": "company",
+  "inquiry": {
+    "authority": "carrier_active",
+    "phone": "same",
+    "callback": "confirmed"
+  },
+  "resolvedCheckIds": ["511e8720-2888-460a-a24f-e9c1fc5d330a"],
+  "carrierNumberMatched": null
+}

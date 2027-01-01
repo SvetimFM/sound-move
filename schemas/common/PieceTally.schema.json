@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/PieceTally.schema.json",
+  "title": "PieceTally",
+  "description": "Resident's current count on one inventory line. Damage is part of the present count. Missing and unchecked belongings are distinct.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "expected": {
+      "description": "Number of pieces in the reviewed group.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "present": {
+      "description": "Pieces physically loaded at pickup or received at delivery, including damaged pieces.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    },
+    "damaged": {
+      "description": "Of the pieces present at delivery, how many have damage. Always zero at pickup.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    },
+    "missing": {
+      "description": "Pieces specifically reported missing at delivery. Always zero at pickup.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    }
+  },
+  "required": ["expected", "present", "damaged", "missing"]
+}

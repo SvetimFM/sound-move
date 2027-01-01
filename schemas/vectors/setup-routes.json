@@ -1,0 +1,1640 @@
+[
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Montgomery, Alabama ",
+    "toState": "al",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Montgomery", "AL"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Montgomery, Alabama",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Montgomery", "AL"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Juneau, Alaska ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Juneau", "AK"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Juneau, Alaska",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "AK",
+    "pair": ["Seattle", "WA", "Juneau", "AK"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Phoenix, Arizona ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Phoenix", "AZ"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Phoenix, Arizona",
+    "fromState": "",
+    "toCity": "",
+    "toState": "AZ",
+    "pair": ["Seattle", "WA", "Phoenix", "AZ"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Little Rock, Arkansas ",
+    "toState": "ar",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Little Rock", "AR"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Little Rock, Arkansas",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "AR",
+    "pair": ["Seattle", "WA", "Little Rock", "AR"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Sacramento, California ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Sacramento", "CA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Sacramento, California",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Sacramento", "CA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Denver, Colorado ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Denver", "CO"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Denver, Colorado",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "CO",
+    "pair": ["Seattle", "WA", "Denver", "CO"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Hartford, Connecticut ",
+    "toState": "ct",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Hartford", "CT"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Hartford, Connecticut",
+    "fromState": "",
+    "toCity": "",
+    "toState": "CT",
+    "pair": ["Seattle", "WA", "Hartford", "CT"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Dover, Delaware ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Dover", "DE"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Dover, Delaware",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "DE",
+    "pair": ["Seattle", "WA", "Dover", "DE"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Washington, District of Columbia ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Washington", "DC"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Washington, District of Columbia",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Washington", "DC"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Tallahassee, Florida ",
+    "toState": "fl",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Tallahassee", "FL"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Tallahassee, Florida",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "FL",
+    "pair": ["Seattle", "WA", "Tallahassee", "FL"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Atlanta, Georgia ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Atlanta", "GA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Atlanta, Georgia",
+    "fromState": "",
+    "toCity": "",
+    "toState": "GA",
+    "pair": ["Seattle", "WA", "Atlanta", "GA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Honolulu, Hawaii ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Honolulu", "HI"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Honolulu, Hawaii",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "HI",
+    "pair": ["Seattle", "WA", "Honolulu", "HI"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Boise, Idaho ",
+    "toState": "id",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Boise", "ID"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Boise, Idaho",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Boise", "ID"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Springfield, Illinois ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Springfield", "IL"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Springfield, Illinois",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "IL",
+    "pair": ["Seattle", "WA", "Springfield", "IL"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Indianapolis, Indiana ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Indianapolis", "IN"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Indianapolis, Indiana",
+    "fromState": "",
+    "toCity": "",
+    "toState": "IN",
+    "pair": ["Seattle", "WA", "Indianapolis", "IN"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Des Moines, Iowa ",
+    "toState": "ia",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Des Moines", "IA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Des Moines, Iowa",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "IA",
+    "pair": ["Seattle", "WA", "Des Moines", "IA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Topeka, Kansas ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Topeka", "KS"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Topeka, Kansas",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Topeka", "KS"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Frankfort, Kentucky ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Frankfort", "KY"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Frankfort, Kentucky",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "KY",
+    "pair": ["Seattle", "WA", "Frankfort", "KY"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Baton Rouge, Louisiana ",
+    "toState": "la",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Baton Rouge", "LA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Baton Rouge, Louisiana",
+    "fromState": "",
+    "toCity": "",
+    "toState": "LA",
+    "pair": ["Seattle", "WA", "Baton Rouge", "LA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Augusta, Maine ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Augusta", "ME"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Augusta, Maine",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "ME",
+    "pair": ["Seattle", "WA", "Augusta", "ME"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Annapolis, Maryland ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Annapolis", "MD"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Annapolis, Maryland",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Annapolis", "MD"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Boston, Massachusetts ",
+    "toState": "ma",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Boston", "MA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Boston, Massachusetts",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "MA",
+    "pair": ["Seattle", "WA", "Boston", "MA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Lansing, Michigan ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Lansing", "MI"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Lansing, Michigan",
+    "fromState": "",
+    "toCity": "",
+    "toState": "MI",
+    "pair": ["Seattle", "WA", "Lansing", "MI"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Saint Paul, Minnesota ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Saint Paul", "MN"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Saint Paul, Minnesota",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "MN",
+    "pair": ["Seattle", "WA", "Saint Paul", "MN"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Jackson, Mississippi ",
+    "toState": "ms",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Jackson", "MS"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Jackson, Mississippi",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Jackson", "MS"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Jefferson City, Missouri ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Jefferson City", "MO"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Jefferson City, Missouri",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "MO",
+    "pair": ["Seattle", "WA", "Jefferson City", "MO"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Helena, Montana ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Helena", "MT"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Helena, Montana",
+    "fromState": "",
+    "toCity": "",
+    "toState": "MT",
+    "pair": ["Seattle", "WA", "Helena", "MT"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Lincoln, Nebraska ",
+    "toState": "ne",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Lincoln", "NE"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Lincoln, Nebraska",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "NE",
+    "pair": ["Seattle", "WA", "Lincoln", "NE"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Carson City, Nevada ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Carson City", "NV"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Carson City, Nevada",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Carson City", "NV"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Concord, New Hampshire ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Concord", "NH"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Concord, New Hampshire",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "NH",
+    "pair": ["Seattle", "WA", "Concord", "NH"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Trenton, New Jersey ",
+    "toState": "nj",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Trenton", "NJ"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Trenton, New Jersey",
+    "fromState": "",
+    "toCity": "",
+    "toState": "NJ",
+    "pair": ["Seattle", "WA", "Trenton", "NJ"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Santa Fe, New Mexico ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Santa Fe", "NM"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Santa Fe, New Mexico",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "NM",
+    "pair": ["Seattle", "WA", "Santa Fe", "NM"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Albany, New York ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Albany", "NY"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Albany, New York",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Albany", "NY"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Raleigh, North Carolina ",
+    "toState": "nc",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Raleigh", "NC"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Raleigh, North Carolina",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "NC",
+    "pair": ["Seattle", "WA", "Raleigh", "NC"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Bismarck, North Dakota ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Bismarck", "ND"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Bismarck, North Dakota",
+    "fromState": "",
+    "toCity": "",
+    "toState": "ND",
+    "pair": ["Seattle", "WA", "Bismarck", "ND"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Columbus, Ohio ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Columbus", "OH"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Columbus, Ohio",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "OH",
+    "pair": ["Seattle", "WA", "Columbus", "OH"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Oklahoma City, Oklahoma ",
+    "toState": "ok",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Oklahoma City", "OK"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Oklahoma City, Oklahoma",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Oklahoma City", "OK"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Salem, Oregon ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Salem", "OR"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Salem, Oregon",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "OR",
+    "pair": ["Seattle", "WA", "Salem", "OR"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Harrisburg, Pennsylvania ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Harrisburg", "PA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Harrisburg, Pennsylvania",
+    "fromState": "",
+    "toCity": "",
+    "toState": "PA",
+    "pair": ["Seattle", "WA", "Harrisburg", "PA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Providence, Rhode Island ",
+    "toState": "ri",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Providence", "RI"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Providence, Rhode Island",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "RI",
+    "pair": ["Seattle", "WA", "Providence", "RI"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Columbia, South Carolina ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Columbia", "SC"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Columbia, South Carolina",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Columbia", "SC"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Pierre, South Dakota ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Pierre", "SD"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Pierre, South Dakota",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "SD",
+    "pair": ["Seattle", "WA", "Pierre", "SD"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Nashville, Tennessee ",
+    "toState": "tn",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Nashville", "TN"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Nashville, Tennessee",
+    "fromState": "",
+    "toCity": "",
+    "toState": "TN",
+    "pair": ["Seattle", "WA", "Nashville", "TN"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Austin, Texas ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Austin", "TX"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Austin, Texas",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "TX",
+    "pair": ["Seattle", "WA", "Austin", "TX"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Salt Lake City, Utah ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Salt Lake City", "UT"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Salt Lake City, Utah",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Salt Lake City", "UT"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Montpelier, Vermont ",
+    "toState": "vt",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Montpelier", "VT"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Montpelier, Vermont",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "VT",
+    "pair": ["Seattle", "WA", "Montpelier", "VT"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Richmond, Virginia ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Richmond", "VA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Richmond, Virginia",
+    "fromState": "",
+    "toCity": "",
+    "toState": "VA",
+    "pair": ["Seattle", "WA", "Richmond", "VA"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Olympia, Washington ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Olympia", "WA"],
+    "route": "washington"
+  },
+  {
+    "fromCity": "Seattle, Washington->Olympia, Washington",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "WA",
+    "pair": ["Seattle", "WA", "Olympia", "WA"],
+    "direct": null,
+    "route": "washington"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Charleston, West Virginia ",
+    "toState": "wv",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Charleston", "WV"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington  To  Charleston, West Virginia",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Charleston", "WV"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "WA",
+    "toCity": "Madison, Wisconsin ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Madison", "WI"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington → Madison, Wisconsin",
+    "fromState": "wa",
+    "toCity": " ",
+    "toState": "WI",
+    "pair": ["Seattle", "WA", "Madison", "WI"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "  Seattle, wa",
+    "fromState": "Washington State",
+    "toCity": "Cheyenne, Wyoming ",
+    "toState": "",
+    "pair": null,
+    "direct": ["Seattle", "WA", "Cheyenne", "WY"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, Washington->Cheyenne, Wyoming",
+    "fromState": "",
+    "toCity": "",
+    "toState": "WY",
+    "pair": ["Seattle", "WA", "Cheyenne", "WY"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Tacoma", "WA"],
+    "direct": null,
+    "route": "washington"
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "WA",
+    "toCity": "Kent",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "OR",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "Washington",
+    "toCity": "Tacoma",
+    "toState": "wa",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "\t",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "\n",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "WA​",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Tacoma", "WA"],
+    "direct": null,
+    "route": "washington"
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "WA",
+    "toCity": "Kent",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "OR",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "Washington",
+    "toCity": "Tacoma",
+    "toState": "wa",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "",
+    "toCity": "\t",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "\n",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle ,  wa   to   Tacoma , WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "WA​",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Seattle", "WA", "Tacoma", "WA"],
+    "direct": null,
+    "route": "washington"
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "WA",
+    "toCity": "Kent",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "",
+    "toCity": "",
+    "toState": "OR",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "Washington",
+    "toCity": "Tacoma",
+    "toState": "wa",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "",
+    "toCity": "\t",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "\n",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Washington State->Tacoma, Washington",
+    "fromState": "",
+    "toCity": "",
+    "toState": "WA​",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "São Luís, WA → Côte-d’Or, OR",
+    "fromState": "wa",
+    "toCity": "",
+    "toState": "Oregon",
+    "pair": ["São Luís", "WA", "Côte-d’Or", "OR"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "O’Fallon, Missouri -> St. Louis, MO",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["O’Fallon", "MO", "St. Louis", "MO"],
+    "direct": null,
+    "route": "state"
+  },
+  {
+    "fromCity": "Washington, D.C. to Santa Fe, NM",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": ["Washington", "DC", "Santa Fe", "NM"],
+    "direct": null,
+    "route": "interstate"
+  },
+  {
+    "fromCity": "",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": ["", "", "", ""],
+    "route": "unknown"
+  },
+  {
+    "fromCity": "Portland",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": ["Portland", "", "", ""],
+    "route": "unknown"
+  },
+  {
+    "fromCity": "",
+    "fromState": "",
+    "toCity": "",
+    "toState": "WA",
+    "pair": null,
+    "direct": ["", "", "", "WA"],
+    "route": "unknown"
+  },
+  {
+    "fromCity": "",
+    "fromState": "WA",
+    "toCity": "",
+    "toState": "WA",
+    "pair": null,
+    "direct": ["", "WA", "", "WA"],
+    "route": "washington"
+  },
+  {
+    "fromCity": "",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "WA",
+    "pair": null,
+    "direct": ["", "OR", "", "WA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "OR",
+    "pair": null,
+    "direct": ["", "OR", "", "OR"],
+    "route": "state"
+  },
+  {
+    "fromCity": "Bellevue",
+    "fromState": "",
+    "toCity": "Tacoma",
+    "toState": "WA",
+    "pair": null,
+    "direct": ["Bellevue", "", "Tacoma", "WA"],
+    "route": "unknown"
+  },
+  {
+    "fromCity": "Federal Way",
+    "fromState": "WA",
+    "toCity": "Seattle",
+    "toState": "WA",
+    "pair": null,
+    "direct": ["Federal Way", "WA", "Seattle", "WA"],
+    "route": "washington"
+  },
+  {
+    "fromCity": "Washington, D.C.",
+    "fromState": "DC",
+    "toCity": "Washington , District of Columbia",
+    "toState": "",
+    "pair": null,
+    "direct": ["Washington", "DC", "Washington", "DC"],
+    "route": "state"
+  },
+  {
+    "fromCity": "Seattle, WA",
+    "fromState": "",
+    "toCity": "San José, CA",
+    "toState": "ca",
+    "pair": null,
+    "direct": ["Seattle", "WA", "San José", "CA"],
+    "route": "interstate"
+  },
+  {
+    "fromCity": "Washington",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Portland, OR",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Tácöma",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Boise, Idaho",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Spokane, WA → Nine Mile Falls, WA",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Seattle, OR",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA to Portland, OR",
+    "fromState": "British Columbia",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle → Tacoma",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA, Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA\nTacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA - Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "\tSeattle, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA\n",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA​",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA ",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Taco‍ ma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA → Kent, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, Canada → Kent, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Vancouver, BC",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → Tacoma, WA 98101",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": ", WA → Kent, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA → , WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA→Tacoma, WA                                                                                                                                                                                                                            ",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA\t",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "​Bellevue",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Kent\n",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "South \rBend",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "12 Main St",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Maple Way",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Maple Street, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Maple Street, WA → Tacoma, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "2065550155",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "person@example.test, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "buzzer #1234, WA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, wa → Seattle, W.A.",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle -> Tacoma",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle -> Tacoma, DC",
+    "fromState": "",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Seattle, WA",
+    "fromState": "OR",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "Portland",
+    "fromState": "OR",
+    "toCity": "Tacoma, WA",
+    "toState": "TX",
+    "pair": null,
+    "direct": null,
+    "route": null
+  },
+  {
+    "fromCity": "",
+    "fromState": "WA\n",
+    "toCity": "",
+    "toState": "",
+    "pair": null,
+    "direct": null,
+    "route": null
+  }
+]

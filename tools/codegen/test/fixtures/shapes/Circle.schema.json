@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/shapes/Circle.schema.json",
+  "title": "Circle",
+  "description": "Test fixture: one member of a plain (non-dotted) discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "Discriminator; always \"circle\".",
+      "const": "circle"
+    },
+    "radius": {
+      "description": "The circle's radius.",
+      "type": "number"
+    }
+  },
+  "required": ["kind", "radius"]
+}

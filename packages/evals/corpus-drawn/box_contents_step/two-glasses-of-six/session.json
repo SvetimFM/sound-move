@@ -1,0 +1,38 @@
+{
+  "boxNumber": 31,
+  "roomKind": "kitchen",
+  "planned": [
+    {
+      "ref": 4,
+      "label": "Drinking glasses",
+      "quantity": 6,
+      "fragile": true,
+      "weight": {
+        "lowLb": 3,
+        "highLb": 6,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 4,
+      "label": "Drinking glasses",
+      "quantity": 2
+    }
+  ],
+  "guidance": ["fragile", "uncertain"],
+  "steps": [
+    {
+      "images": ["view-0.jpg"],
+      "script": {
+        "recordContents": [],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": null
+      }
+    }
+  ]
+}

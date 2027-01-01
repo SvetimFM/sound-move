@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceAskUserAction.schema.json",
+  "title": "GuidanceAskUserAction",
+  "description": "A question only the user can answer about this item (for example \"Pack the good china separately from everyday dishes?\"), shown as tap options rather than a text box (invariant 6: UI, not chat). Ask only when the answer actually changes the guidance - not idle chatter.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"ask_user\".",
+      "const": "ask_user"
+    },
+    "id": {
+      "description": "This question's id, assigned by the model.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "question": {
+      "description": "The question, in plain words.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "options": {
+      "description": "Tap options for the user to choose from, 0 to 5 of them. Empty when the question is better answered freely than from a short list.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "minItems": 0,
+      "maxItems": 5
+    }
+  },
+  "required": ["type", "id", "question", "options"]
+}

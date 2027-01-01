@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/InventoryFromCaptureResponse.schema.json",
+  "title": "InventoryFromCaptureResponse",
+  "description": "The gateway's response envelope for POST /v1/tasks/inventory_from_capture: the candidate items, the verification checks run on them, and every router candidate attempt made.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "The candidate inventory items.",
+      "$ref": "../ai/InventoryCandidates.schema.json"
+    },
+    "verification": {
+      "description": "The verification checks run on `output`: structural, plausibility and duplicate checks.",
+      "$ref": "./InventoryVerificationReport.schema.json"
+    },
+    "attempts": {
+      "description": "Every router candidate attempt made while producing this result, in the order they were tried.",
+      "type": "array",
+      "items": { "$ref": "./GatewayAttempt.schema.json" }
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

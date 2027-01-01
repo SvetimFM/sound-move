@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoverLeadChecked.schema.json",
+  "title": "MoverLeadChecked",
+  "description": "A review limited to the prospect, the recorded profile and a particular route. No office confirmation of an offer or payee.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "mover.lead_checked"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "leadId": {
+      "description": "Original prospect entry.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "profileId": {
+      "description": "Exact company details reviewed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "previousIds": {
+      "description": "The current versions shown for this choice. Concurrent changes remain separate until reviewed together.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "route": {
+      "description": "Route in effect during this review.",
+      "type": "string",
+      "enum": ["washington", "interstate", "other_state", "unknown"]
+    },
+    "checkedAt": {
+      "description": "Time of the external result or resident's check.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "method": {
+      "description": "Personal review of the relevant sources, or the summary of a public registration lookup.",
+      "type": "string",
+      "enum": ["resident", "federal_lookup"]
+    },
+    "identity": {
+      "description": "Comparison of public business names and identifiers.",
+      "type": "string",
+      "enum": ["matches", "different", "unclear"]
+    },
+    "service": {
+      "description": "A cargo or general authority listing requires separate confirmation of the specific household goods service.",
+      "type": "string",
+      "enum": [
+        "carrier_confirmed",
+        "broker_confirmed",
+        "restricted",
+        "unclear",
+        "carrier_listing",
+        "broker_listing",
+        "dual_listing"
+      ]
+    },
+    "cargo": {
+      "description": "Household goods in the federal cargo list, separate from service authority.",
+      "type": "string",
+      "enum": ["listed", "absent", "unknown"]
+    },
+    "phone": {
+      "description": "Ephemeral comparison of business numbers, without the numbers.",
+      "type": "string",
+      "enum": ["same", "different", "unknown"]
+    },
+    "complaints": {
+      "description": "Resident's follow-up on complaint history.",
+      "type": "string",
+      "enum": ["reviewed", "concern", "unknown"]
+    },
+    "addressesConcerns": {
+      "description": "Explicit review of the competing and earlier concerns against an independent source.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "leadId",
+    "profileId",
+    "previousIds",
+    "route",
+    "checkedAt",
+    "method",
+    "identity",
+    "service",
+    "cargo",
+    "phone",
+    "complaints",
+    "addressesConcerns"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source": "fmcsa_open_data",
+  "usdot": "76235",
+  "legalName": "ALLIED VAN LINES INC",
+  "dbaName": null,
+  "mcNumbers": ["15735"],
+  "allowedToOperate": true,
+  "operatingStatus": "active",
+  "authorities": [
+    { "kind": "carrier_common", "status": "active" },
+    { "kind": "carrier_contract", "status": "active" },
+    { "kind": "broker", "status": "active" }
+  ],
+  "householdGoods": true,
+  "outOfServiceOn": null,
+  "safetyRating": "Satisfactory",
+  "checkedAt": "2026-12-31T08:00:00.000Z"
+}

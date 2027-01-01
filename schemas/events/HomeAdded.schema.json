@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/HomeAdded.schema.json",
+  "title": "HomeAdded",
+  "description": "A home was added to the household: a place the household lives, is moving from, or is moving to.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"home.added\".",
+      "const": "home.added"
+    },
+    "homeId": {
+      "description": "The id of the home that was added.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "address": {
+      "description": "The home's postal address.",
+      "$ref": "../common/Address.schema.json"
+    },
+    "kind": {
+      "description": "The kind of dwelling. Null when not yet known.",
+      "anyOf": [{ "$ref": "../common/HomeKind.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["type", "homeId", "address", "kind"]
+}

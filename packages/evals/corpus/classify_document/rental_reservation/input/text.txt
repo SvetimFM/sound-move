@@ -1,0 +1,8 @@
+[[page 1]]
+U-Haul rental confirmation
+Reservation ID: SAMPLE89302
+Equipment: 15 ft moving truck
+Pickup city: Seattle
+Pickup date: 2027-04-11
+Return city: Bellevue
+Rental total: USD 158.25

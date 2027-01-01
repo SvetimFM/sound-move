@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MovingService.schema.json",
+  "title": "MovingService",
+  "description": "A cost or access detail that needs comparable treatment across offers.",
+  "type": "string",
+  "enum": [
+    "stairs",
+    "elevator",
+    "long_carry",
+    "shuttle",
+    "assembly",
+    "packing",
+    "special_handling",
+    "additional_stop",
+    "storage",
+    "waiting",
+    "protection",
+    "fuel"
+  ]
+}

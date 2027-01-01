@@ -1,0 +1,6 @@
+{
+  "type": "move.journal_recorded",
+  "kind": "crew",
+  "detail": "Truck 12",
+  "captureId": null
+}

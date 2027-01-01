@@ -1,0 +1,56 @@
+{
+  "rooms": [
+    {
+      "roomKind": "living",
+      "roomName": "Room 1",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000001",
+          "label": "Sofa",
+          "category": "furniture",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 50,
+            "highCuFt": 100,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 133,
+            "highLb": 190,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000002",
+          "label": "Refrigerator",
+          "category": "appliance",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 20.5,
+            "highCuFt": 41,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 175,
+            "highLb": 250,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        }
+      ]
+    }
+  ],
+  "whoPacks": "household",
+  "dateWindow": null
+}

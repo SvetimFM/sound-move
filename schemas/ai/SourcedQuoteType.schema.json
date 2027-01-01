@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/SourcedQuoteType.schema.json",
+  "title": "SourcedQuoteType",
+  "description": "A quote-type conclusion, paired with where it was found. Every \"Sourced*\" type in schemas/ai/ shares this shape - `value` plus `span` - so the app can render any extracted fact as tap-to-source the same way. `span` is null when `value` is \"unknown\", or when the model could not point to a specific supporting quote.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "value": {
+      "description": "How the quote's price is committed.",
+      "$ref": "./QuoteType.schema.json"
+    },
+    "span": {
+      "description": "Where this conclusion is supported in the source document. Null when no specific supporting quote is available.",
+      "anyOf": [{ "$ref": "./Span.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["value", "span"]
+}

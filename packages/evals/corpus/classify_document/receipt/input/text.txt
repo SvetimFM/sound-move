@@ -1,0 +1,16 @@
+[[page 1]]
+PAYMENT RECEIPT
+
+Northgate Moving Co.
+Receipt #: R-55310
+Date: 2026-10-15
+
+Received from: Felicia Ortiz
+Payment method: Visa ending 4421
+Amount paid: $3,070.00
+Applied to: Invoice INV-90142
+
+Balance remaining: $0.00
+
+Thank you for your business! This receipt confirms payment in full; no further action is
+needed.

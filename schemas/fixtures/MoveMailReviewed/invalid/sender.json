@@ -1,0 +1,8 @@
+{
+  "type": "move.mail_reviewed",
+  "moveId": "a0400000-5254-427a-8230-000000000061",
+  "contextKey": "e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5",
+  "whole": false,
+  "steps": ["money"],
+  "previousIds": ["a0400000-5254-427a-8230-000000000062", "a0400000-5254-427a-8230-000000000063"]
+}

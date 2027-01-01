@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoverCheckRecorded.schema.json",
+  "title": "MoverCheckRecorded",
+  "description": "A personal record of checking an official source, never an endorsement.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "mover.check_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "offerId": {
+      "description": "Offer reviewed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "source": {
+      "description": "Registry chosen for this route.",
+      "type": "string",
+      "enum": ["wa_utc", "fmcsa", "other"]
+    },
+    "result": {
+      "description": "What the user found.",
+      "type": "string",
+      "enum": ["matched", "discrepancy", "unresolved"]
+    },
+    "registeredName": {
+      "description": "Legal name as seen in the registry.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "registration": {
+      "description": "Identifier seen in the registry.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "subject": {
+      "description": "Company on the offer, or the named company that takes custody.",
+      "type": "string",
+      "enum": ["company", "carrier"]
+    },
+    "inquiry": {
+      "description": "Independent checks for this party. Null in earlier or imported notes.",
+      "anyOf": [
+        {
+          "$ref": "../common/CompanyInquiry.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "resolvedCheckIds": {
+      "description": "Discrepancies for this offer and party reviewed and explicitly resolved in this check. Null for older, imported or non-resolving checks.",
+      "type": ["array", "null"],
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "minItems": 1,
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "carrierNumberMatched": {
+      "description": "Comparison of a separate carrier’s written number with its own independent listing. True for equal, false for a recorded difference, null for no comparison including earlier and imported records. The extra transcription is discarded.",
+      "type": ["boolean", "null"]
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "offerId",
+    "source",
+    "result",
+    "registeredName",
+    "registration",
+    "subject",
+    "inquiry",
+    "resolvedCheckIds",
+    "carrierNumberMatched"
+  ]
+}

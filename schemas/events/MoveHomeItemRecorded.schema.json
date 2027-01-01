@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveHomeItemRecorded.schema.json",
+  "title": "MoveHomeItemRecorded",
+  "description": "Private details for a delivered item or an item added after move-in. Corrections replace the whole card.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.home_item_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "itemId": {
+      "description": "Received inventory line or an independent destination item.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "roomLabel": {
+      "description": "Room in the new home. Otherwise use the room on the original inventory.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "manufacturer": {
+      "description": "Manufacturer as written on the product.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "model": {
+      "description": "Model number or name.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "serial": {
+      "description": "User-supplied serial number. Private unless specifically requested.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "purchasedOn": {
+      "description": "Purchase day as provided by the resident.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "paid": {
+      "description": "Purchase price if known.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "receipt": {
+      "description": "Private receipt reference or location, no account numbers.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "warrantyEndsOn": {
+      "description": "Last day of warranty as supplied by the user.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "careOn": {
+      "description": "Date the resident wants to check or service this item.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "careNote": {
+      "description": "Private maintenance note.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "seriesId": {
+      "description": "First card in this private history. Null on an original or legacy card.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "previousIds": {
+      "description": "Earlier versions reviewed together. Null on a card written before version tracking.",
+      "type": ["array", "null"],
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "intervalMonths": {
+      "description": "Resident-selected months between planned visits, starting from actual work. Requires a next service date.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 120
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "itemId",
+    "roomLabel",
+    "manufacturer",
+    "model",
+    "serial",
+    "purchasedOn",
+    "paid",
+    "receipt",
+    "warrantyEndsOn",
+    "careOn",
+    "careNote",
+    "seriesId",
+    "previousIds",
+    "intervalMonths"
+  ]
+}

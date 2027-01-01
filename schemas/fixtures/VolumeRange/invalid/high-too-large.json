@@ -1,0 +1,6 @@
+{
+  "lowCuFt": 1900,
+  "highCuFt": 2001,
+  "confidence": 0.2,
+  "method": "category_prior"
+}

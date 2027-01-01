@@ -1,0 +1,49 @@
+{
+  "assignments": {
+    "11111111-2222-4333-8444-000000000001": "medium",
+    "11111111-2222-4333-8444-000000000002": "medium",
+    "11111111-2222-4333-8444-000000000003": null,
+    "11111111-2222-4333-8444-000000000004": "medium"
+  },
+  "boxCount": [2, 3],
+  "script": {
+    "boxes": [
+      {
+        "ref": "box-1",
+        "roomIndex": 0,
+        "boxType": "medium",
+        "itemRefs": [
+          "11111111-2222-4333-8444-000000000001",
+          "11111111-2222-4333-8444-000000000002"
+        ],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 3,
+          "highLb": 5,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": false,
+        "packingNotes": null
+      },
+      {
+        "ref": "box-2",
+        "roomIndex": 1,
+        "boxType": "medium",
+        "itemRefs": ["11111111-2222-4333-8444-000000000004"],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 10,
+          "highLb": 15,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": false,
+        "packingNotes": null
+      }
+    ],
+    "materials": [],
+    "questions": [],
+    "notes": []
+  }
+}

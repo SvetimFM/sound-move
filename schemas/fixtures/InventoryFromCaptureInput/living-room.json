@@ -1,0 +1,30 @@
+{
+  "roomKind": "living",
+  "images": [
+    {
+      "index": 0,
+      "mediaType": "image_jpeg",
+      "data": "ZmFrZS1qcGVnLWJ5dGVzLWZvci1maXh0dXJlLW9ubHk=",
+      "widthPx": 1568,
+      "heightPx": 1176
+    },
+    {
+      "index": 1,
+      "mediaType": "image_jpeg",
+      "data": "ZmFrZS1qcGVnLWJ5dGVzLWZvci1maXh0dXJlLW9ubHk=",
+      "widthPx": 1176,
+      "heightPx": 1568
+    }
+  ],
+  "roomPlanSummary": {
+    "dimensions": { "widthFt": 12.0, "lengthFt": 10.0, "wallHeightFt": 8.0 },
+    "surfaces": [
+      { "kind": "window", "widthFt": 3.0, "heightFt": 4.0 },
+      { "kind": "window", "widthFt": 3.0, "heightFt": 4.0 },
+      { "kind": "door", "widthFt": 3.0, "heightFt": 6.8 }
+    ],
+    "objects": [
+      { "category": "bed", "widthFt": 6.3, "lengthFt": 6.6, "heightFt": 2.0, "confidence": "high" }
+    ]
+  }
+}

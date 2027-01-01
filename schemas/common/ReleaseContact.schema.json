@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/ReleaseContact.schema.json",
+  "title": "ReleaseContact",
+  "description": "One update on a delivery problem. Does not itself change an issue state, payment or shipment count.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "What the resident recorded.",
+      "type": "string",
+      "enum": [
+        "office",
+        "agency",
+        "refusal",
+        "location",
+        "promise",
+        "partial",
+        "released",
+        "correction",
+        "other"
+      ]
+    },
+    "detail": {
+      "description": "What was asked, the response or correction, without account or access details.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "required": ["kind", "detail"]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/BoxContentsStepResponse.schema.json",
+  "title": "BoxContentsStepResponse",
+  "description": "Response for one box_contents_step request after validation and redaction.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "Surviving suggestions.",
+      "$ref": "../ai/BoxContentsStepOutput.schema.json"
+    },
+    "verification": {
+      "description": "Deterministic review results.",
+      "$ref": "../gateway/BoxContentsReport.schema.json"
+    },
+    "attempts": {
+      "description": "Usage metadata.",
+      "type": "array",
+      "items": {
+        "$ref": "../gateway/GatewayAttempt.schema.json"
+      },
+      "maxItems": 12
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MoverProfile.schema.json",
+  "title": "MoverProfile",
+  "description": "A potential provider for one move. Public business details only. No personal contacts, web links or private notes.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Company name as recorded by the resident.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "tradeName": {
+      "description": "A separate trade name, if given.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "role": {
+      "description": "How this company described its role. A claim, never proof of authority.",
+      "type": "string",
+      "enum": ["carrier", "broker", "both", "labor", "unknown"]
+    },
+    "origin": {
+      "description": "How this lead reached the resident. An official directory can provide a name before the service-specific check.",
+      "type": "string",
+      "enum": ["state_directory", "federal_directory", "referral", "incoming", "other"]
+    },
+    "utcId": {
+      "description": "Washington UTC company identifier, separate from any permit.",
+      "type": ["string", "null"],
+      "pattern": "^[1-9][0-9]{0,7}$"
+    },
+    "permit": {
+      "description": "Washington household goods permit as reported by the resident.",
+      "type": ["string", "null"],
+      "pattern": "^T?HG[0-9]{3,12}$"
+    },
+    "usdot": {
+      "description": "Claimed federal USDOT number.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{1,8}$"
+    },
+    "mc": {
+      "description": "Claimed federal motor carrier number.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{1,8}$"
+    }
+  },
+  "required": ["name", "tradeName", "role", "origin", "utcId", "permit", "usdot", "mc"]
+}

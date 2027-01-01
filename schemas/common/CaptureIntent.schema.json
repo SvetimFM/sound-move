@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CaptureIntent.schema.json",
+  "title": "CaptureIntent",
+  "description": "How the household wants to capture what they're moving, chosen on the \"What are we moving?\" screen. `scan_home` walks through rooms with the camera/RoomPlan, `have_inventory` means they'll bring an existing list, and `quick_estimate` skips capture for a fast, rough estimate.",
+  "type": "string",
+  "enum": ["scan_home", "have_inventory", "quick_estimate"]
+}

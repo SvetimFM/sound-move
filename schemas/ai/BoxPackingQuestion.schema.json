@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxPackingQuestion.schema.json",
+  "title": "BoxPackingQuestion",
+  "description": "A short question to resolve uncertainty about the selected box.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "question": {
+      "description": "Ask about packing or the visible contents.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "options": {
+      "description": "Short choices.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64
+      },
+      "maxItems": 5,
+      "minItems": 2
+    }
+  },
+  "required": ["question", "options"]
+}

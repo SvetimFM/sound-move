@@ -1,0 +1,82 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "Fictional Box Crew",
+      "span": {
+        "page": 1,
+        "quote": "Provider: Fictional Box Crew"
+      }
+    },
+    "kind": {
+      "value": "labor",
+      "span": {
+        "page": 1,
+        "quote": "Service: labor"
+      }
+    },
+    "equipment": null,
+    "fromCity": {
+      "value": "Bellevue",
+      "span": {
+        "page": 1,
+        "quote": "Loading city: Bellevue"
+      }
+    },
+    "toCity": null,
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-01-06",
+        "latestOn": "2027-01-06",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Job date: 2027-01-06"
+      }
+    },
+    "endWindow": null,
+    "coverage": null,
+    "hours": {
+      "value": 2.5,
+      "span": {
+        "page": 1,
+        "quote": "Booked hours: 2.5"
+      }
+    },
+    "workers": {
+      "value": 2,
+      "span": {
+        "page": 1,
+        "quote": "Workers: 2"
+      }
+    },
+    "total": null
+  },
+  "reject": {
+    "hours": {
+      "value": 2,
+      "span": {
+        "page": 1,
+        "quote": "Booked hours: 2.5"
+      }
+    },
+    "workers": {
+      "value": 2.5,
+      "span": {
+        "page": 1,
+        "quote": "Booked hours: 2.5"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 27500
+      },
+      "span": {
+        "page": 1,
+        "quote": "Rate: USD 110 per hour"
+      }
+    }
+  },
+  "exclude": ["Test Court"]
+}

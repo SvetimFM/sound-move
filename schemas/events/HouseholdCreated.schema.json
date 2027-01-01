@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/HouseholdCreated.schema.json",
+  "title": "HouseholdCreated",
+  "description": "A household was created. The app appends this silently on first launch, before the user has named anything, so the household stream always starts with a well-defined first event.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"household.created\".",
+      "const": "household.created"
+    },
+    "name": {
+      "description": "A display name for the household, when one has been given (for example \"The Riveras\"). Null when the household has not been named yet.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["type", "name"]
+}

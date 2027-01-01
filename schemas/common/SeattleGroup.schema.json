@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleGroup.schema.json",
+  "title": "SeattleGroup",
+  "description": "A loose inventory line with more than one piece. Its recorded volume and weight are totals for the whole group.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "itemId": {
+      "description": "Loose line, never a carton.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "quantity": {
+      "description": "Exact number of pieces sharing this label.",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 500
+    }
+  },
+  "required": ["itemId", "quantity"]
+}

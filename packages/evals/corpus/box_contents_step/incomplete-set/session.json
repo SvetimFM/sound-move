@@ -1,0 +1,96 @@
+{
+  "boxNumber": 4,
+  "roomKind": "dining",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Blue glasses",
+      "quantity": 6,
+      "fragile": true,
+      "weight": {
+        "lowLb": 3,
+        "highLb": 5,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 1,
+      "label": "Blue glasses",
+      "quantity": 4
+    }
+  ],
+  "guidance": ["fragile", "uncertain"],
+  "steps": [
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 1,
+            "label": "Blue glasses",
+            "quantity": 4,
+            "frameIndex": 0,
+            "boxNumber": 4,
+            "confidence": 0.4
+          }
+        ],
+        "guides": ["Cushion each glass."],
+        "questions": [
+          {
+            "question": "Are all six packed?",
+            "options": ["Yes", "No"]
+          }
+        ],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 4,
+          "frameIndex": 0,
+          "fullness": "half_full",
+          "estimatedWeight": {
+            "lowLb": 1,
+            "highLb": 4,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Cushion each glass.",
+            "outcome": "done"
+          }
+        ],
+        "questions": [
+          {
+            "question": "Are all six packed?",
+            "answer": "No"
+          }
+        ]
+      }
+    },
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [],
+        "guides": [],
+        "questions": [],
+        "notes": ["The remaining two glasses are staying out for now."],
+        "boxStatus": {
+          "boxNumber": 4,
+          "frameIndex": 0,
+          "fullness": "half_full",
+          "estimatedWeight": {
+            "lowLb": 1,
+            "highLb": 4,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      }
+    }
+  ]
+}

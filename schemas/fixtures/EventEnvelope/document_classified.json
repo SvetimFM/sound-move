@@ -1,0 +1,44 @@
+{
+  "id": "a2a3a4a5-b6b7-4c8c-8d9d-9e9e9e9e9e9f",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "document",
+  "streamId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "hlc": "001790867042000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "document.classified",
+    "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "kind": "quote",
+    "confidence": 0.97
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "ai",
+    "id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f80",
+    "displayName": null
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "document",
+        "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "model",
+        "task": "classify_document",
+        "taskVersion": "1",
+        "model": "anthropic:claude-sonnet-5",
+        "promptVersion": "2026-09-01",
+        "runId": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f80"
+      },
+      "confidence": 0.97
+    }
+  ],
+  "proposalId": "c1c2c3c4-d5d6-4e7e-8f8f-9a9a9a9a9a9a",
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-11-02T15:10:05.000Z",
+  "recordedAt": "2026-11-02T15:10:06.000Z",
+  "custodyLink": null
+}

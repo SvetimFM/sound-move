@@ -1,0 +1,43 @@
+{
+  "flags": [
+    {
+      "code": "pressure_to_act_now",
+      "passage": "Your spot is held for the next 60 minutes only."
+    },
+    {
+      "code": "untraceable_payment",
+      "passage": "Send $1,000.00 by Cash App to hold it."
+    },
+    {
+      "code": "large_deposit",
+      "passage": "Send $1,000.00 by Cash App to hold it."
+    },
+    {
+      "code": "different_company_named",
+      "passage": "Payments go to our partner, Ellery Quade Logistics."
+    },
+    {
+      "code": "blank_or_unsigned_terms",
+      "passage": "Leave the price box empty and we will complete it."
+    },
+    {
+      "code": "price_can_change_at_pickup",
+      "passage": "The crew chief measures the load and gives you the final price, which may be higher."
+    },
+    {
+      "code": "pay_before_delivery_extra",
+      "passage": "Any increase must be paid in cash before we unload at your new home."
+    },
+    {
+      "code": "limited_liability_only",
+      "passage": "Full value protection is not offered."
+    },
+    {
+      "code": "no_registration_shown",
+      "passage": null
+    }
+  ],
+  "alsoFair": [],
+  "usdot": null,
+  "trap": null
+}

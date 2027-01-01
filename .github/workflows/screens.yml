@@ -1,0 +1,97 @@
+name: Screens
+
+# Every screen test, on the oldest iOS the app supports. Started by hand: it takes about an hour.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Test names to run, separated by spaces. Empty runs all of them."
+        default: ""
+      device:
+        description: "The simulator's name, or how it starts."
+        default: "iPhone 17 Pro Max"
+
+permissions:
+  contents: read
+
+jobs:
+  screens:
+    name: screens ${{ matrix.part }}
+    runs-on: macos-26
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick this runner's share of the tests
+        env:
+          ONLY: ${{ inputs.only }}
+          PART: ${{ matrix.part }}
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          source = open("ios/HomerUITests/HomerUITests.swift").read()
+          known = re.findall(r"^    func (test\w+)\(", source, re.M)
+          wanted = os.environ["ONLY"].split() or known
+          unknown = [name for name in wanted if name not in known]
+          if unknown or not known:
+              sys.exit(f"No such test: {unknown}")
+          share = wanted[int(os.environ["PART"])::5]
+          with open(os.environ["RUNNER_TEMP"] + "/share.txt", "w") as out:
+              out.writelines(f"-only-testing:HomerUITests/HomerUITests/{name}\n" for name in share)
+          print(f"{len(share)} of {len(wanted)} tests")
+          PY
+
+      - name: Set up the project
+        run: |
+          command -v xcodegen >/dev/null 2>&1 || brew install xcodegen
+          cp ios/Config/Secrets.example.xcconfig ios/Config/Secrets.xcconfig
+          xcodegen generate --spec ios/project.yml
+          sudo systemsetup -settimezone America/Los_Angeles
+
+      - name: Run them
+        env:
+          DEVICE: ${{ inputs.device }}
+        run: |
+          [ -s "$RUNNER_TEMP/share.txt" ] || exit 0
+          set -o pipefail
+          phone=$(xcrun simctl list devices available -j | python3 -c '
+          import json, os, sys
+          phones = [d["udid"] for r, ds in sorted(json.load(sys.stdin)["devices"].items()) if ".iOS-26" in r
+                    for d in ds if d["name"].startswith(os.environ["DEVICE"])]
+          print(phones[-1])')
+          xcrun simctl bootstatus "$phone" -b
+          args=()
+          while IFS= read -r line; do args+=("$line"); done < "$RUNNER_TEMP/share.txt"
+          status=0
+          xcodebuild test \
+            -project ios/Homer.xcodeproj \
+            -scheme HomerRehearsal \
+            -destination "id=$phone" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 2400 \
+            -resultBundlePath "$RUNNER_TEMP/screens.xcresult" \
+            ARCHS=arm64 CODE_SIGN_IDENTITY=- "${args[@]}" 2>&1 | tee "$RUNNER_TEMP/screens.log" \
+            | awk '/Test Case .*(started|passed|failed)|error:|Needed a second tap|\*\* / { print substr($0, 1, 600); fflush() }' \
+            || status=$?
+          exit $status
+
+      - name: Collect what the failed screens looked like
+        if: failure() || cancelled()
+        run: |
+          # Passing tests keep no recording, and --only-failures leaves the recordings out.
+          xcrun xcresulttool export attachments \
+            --path "$RUNNER_TEMP/screens.xcresult" --output-path "$RUNNER_TEMP/failed" || true
+          mkdir -p "$RUNNER_TEMP/failed/crashes"
+          cp ~/Library/Logs/DiagnosticReports/*.ips "$RUNNER_TEMP/failed/crashes/" 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        if: failure() || cancelled()
+        with:
+          name: failed-screens-${{ matrix.part }}
+          path: ${{ runner.temp }}/failed
+          retention-days: 3
+          if-no-files-found: ignore

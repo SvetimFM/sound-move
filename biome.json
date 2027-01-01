@@ -1,0 +1,62 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!**/generated",
+      "!**/Generated",
+      "!ios",
+      "!**/*.xcodeproj",
+      "!**/.swytchcode"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double",
+      "semicolons": "always",
+      "trailingCommas": "all"
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["training/mover-paperwork/scores/**/*.json"],
+      "formatter": { "enabled": false }
+    },
+    {
+      "includes": [
+        "schemas/vectors/phone-list-apple.json",
+        "schemas/vectors/phone-list-book.json",
+        "schemas/vectors/practice-survey.json",
+        "schemas/vectors/practice-survey-move.json",
+        "schemas/vectors/seattle-bids.json",
+        "schemas/vectors/seattle-rooms.json",
+        "schemas/vectors/seattle-shifts.json",
+        "schemas/vectors/seattle-web-protected.json",
+        "schemas/vectors/seattle-shifts-locked.json"
+      ],
+      "formatter": { "enabled": false }
+    }
+  ],
+  "json": {
+    "formatter": {
+      "enabled": true
+    }
+  }
+}

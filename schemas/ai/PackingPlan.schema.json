@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingPlan.schema.json",
+  "title": "PackingPlan",
+  "description": "A tentative plan for the supplied inventory, grouped into boxes, materials, questions and notes. The user can review and edit before creating any boxes. Omitted items remain visible outside the proposed boxes.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "boxes": {
+      "description": "The boxes this plan proposes.",
+      "type": "array",
+      "items": { "$ref": "./PlanBoxAction.schema.json" },
+      "maxItems": 200
+    },
+    "materials": {
+      "description": "Packing materials this plan recommends, beyond the boxes themselves.",
+      "type": "array",
+      "items": { "$ref": "./PackingMaterialsAction.schema.json" },
+      "maxItems": 50
+    },
+    "questions": {
+      "description": "Questions for the user, with tap options.",
+      "type": "array",
+      "items": { "$ref": "./PackingAskUserAction.schema.json" },
+      "maxItems": 50
+    },
+    "notes": {
+      "description": "Free-text notes about the plan overall.",
+      "type": "array",
+      "items": { "$ref": "./PackingNoteAction.schema.json" },
+      "maxItems": 50
+    }
+  },
+  "required": ["boxes", "materials", "questions", "notes"]
+}

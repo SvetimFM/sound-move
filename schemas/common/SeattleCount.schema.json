@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleCount.schema.json",
+  "title": "SeattleCount",
+  "description": "Exact custody counts for a grouped line at pickup or delivery.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "conditionId": {
+      "description": "Observation in this file.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "point": {
+      "description": "Which end of the move was observed.",
+      "type": "string",
+      "enum": ["pickup", "delivery"]
+    },
+    "tally": {
+      "description": "Numbers for that observation only.",
+      "$ref": "../common/PieceTally.schema.json"
+    }
+  },
+  "required": ["conditionId", "point", "tally"]
+}

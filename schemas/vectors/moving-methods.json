@@ -1,0 +1,711 @@
+[
+  {
+    "name": "All answers open",
+    "reason": "missing",
+    "focus": null
+  },
+  {
+    "name": "No one can drive, no placement",
+    "canDrive": false,
+    "placement": false,
+    "reason": "only",
+    "focus": "professional"
+  },
+  {
+    "name": "No driver, placement unknown",
+    "canDrive": false,
+    "reason": "missing",
+    "focus": null
+  },
+  {
+    "name": "Need hired packing and lifting",
+    "priority": "convenience",
+    "packing": "mover",
+    "hiredLoading": true,
+    "reason": "effort",
+    "focus": "professional"
+  },
+  {
+    "name": "Own car, coordinate dates",
+    "priority": "timing",
+    "canDrive": true,
+    "vehicle": true,
+    "reason": "control",
+    "focus": "self_move"
+  },
+  {
+    "name": "Household drive unknown",
+    "priority": "timing",
+    "vehicle": true,
+    "reason": "timing",
+    "focus": null
+  },
+  {
+    "name": "Dependent on packing crew",
+    "priority": "timing",
+    "canDrive": true,
+    "vehicle": true,
+    "packing": "shared",
+    "reason": "timing",
+    "focus": null
+  },
+  {
+    "name": "Need hired unloading",
+    "priority": "timing",
+    "canDrive": true,
+    "vehicle": true,
+    "hiredLoading": true,
+    "reason": "timing",
+    "focus": null
+  },
+  {
+    "name": "Timing important but no day",
+    "priority": "timing",
+    "canDrive": true,
+    "vehicle": true,
+    "daysOpen": true,
+    "reason": "timingOpen",
+    "focus": null
+  },
+  {
+    "name": "Firm dates and prices",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "firmDays": true,
+    "daysOpen": true,
+    "reason": "timingOpen",
+    "focus": null
+  },
+  {
+    "name": "Flexible move, price first",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "daysOpen": true,
+    "reason": "prices",
+    "focus": "rental"
+  },
+  {
+    "name": "Same work & dates",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "reason": "prices",
+    "focus": "rental"
+  },
+  {
+    "name": "Unanswered vehicle",
+    "canDrive": true,
+    "vehicle": null,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "reason": "missing",
+    "focus": null
+  },
+  {
+    "name": "Same lower limit",
+    "canDrive": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "container",
+        "low": 15000,
+        "high": 17500
+      },
+      {
+        "method": "professional",
+        "low": 15000,
+        "high": 17000
+      }
+    ],
+    "reason": "overlap",
+    "focus": null
+  },
+  {
+    "name": "One common point",
+    "canDrive": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "container",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "professional",
+        "low": 110000,
+        "high": 140000
+      }
+    ],
+    "reason": "overlap",
+    "focus": null
+  },
+  {
+    "name": "One cent gap",
+    "canDrive": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "container",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "professional",
+        "low": 110001,
+        "high": 140000
+      }
+    ],
+    "reason": "prices",
+    "focus": "container"
+  },
+  {
+    "name": "Unknown worksheet version",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      },
+      {
+        "method": null
+      }
+    ],
+    "reason": "unresolved",
+    "focus": null
+  },
+  {
+    "name": "Changing who will pack",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "changed": true,
+    "reason": "changed",
+    "focus": null
+  },
+  {
+    "name": "Missing additional worksheet",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      },
+      {
+        "method": "container"
+      }
+    ],
+    "reason": "missing",
+    "focus": null
+  },
+  {
+    "name": "Open question about price",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "warning": true,
+    "reason": "checkTerms",
+    "focus": null
+  },
+  {
+    "name": "Disputed mover and effort first",
+    "priority": "convenience",
+    "packing": "mover",
+    "warning": true,
+    "reason": "checkTerms",
+    "focus": null
+  },
+  {
+    "name": "All options over",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "899.99",
+    "limit": "above",
+    "reason": "budget",
+    "focus": null
+  },
+  {
+    "name": "One cent over cap",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "1099.99",
+    "limit": "crosses",
+    "reason": "prices",
+    "focus": "rental"
+  },
+  {
+    "name": "Exact cap",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "1,100.00",
+    "limit": "within",
+    "reason": "prices",
+    "focus": "rental"
+  },
+  {
+    "name": "No price or cap inferred",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "limit": "unknown",
+    "reason": "missing",
+    "focus": null
+  },
+  {
+    "name": "An intentional zero",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 18300,
+        "high": 18300
+      },
+      {
+        "method": "container",
+        "low": 26400,
+        "high": 26400
+      },
+      {
+        "method": "rental",
+        "low": 0,
+        "high": 0
+      }
+    ],
+    "budget": "0",
+    "limit": "within",
+    "reason": "prices",
+    "focus": "rental"
+  },
+  {
+    "name": "Zero cap with positive prices",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "$0.00",
+    "limit": "above",
+    "reason": "budget",
+    "focus": null
+  },
+  {
+    "name": "Whole dollars plus fraction rejected",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "172.005",
+    "reason": "invalidBudget",
+    "focus": null
+  },
+  {
+    "name": "Negative limit",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "-1.00",
+    "reason": "invalidBudget",
+    "focus": null
+  },
+  {
+    "name": "Odd grouping",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "budget": "11,11.00",
+    "reason": "invalidBudget",
+    "focus": null
+  },
+  {
+    "name": "Comfort vs spending",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "priority": "convenience",
+    "packing": "mover",
+    "budget": "1500",
+    "reason": "checkLimit",
+    "focus": null
+  },
+  {
+    "name": "A second truck spans container price",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      },
+      {
+        "method": "rental",
+        "low": 130000,
+        "high": 136000
+      }
+    ],
+    "reason": "overlap",
+    "focus": null
+  },
+  {
+    "name": "One option blocked, lower price disregarded",
+    "canDrive": false,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      }
+    ],
+    "reason": "prices",
+    "focus": "container"
+  },
+  {
+    "name": "Your own vehicle over target",
+    "priority": "timing",
+    "canDrive": true,
+    "vehicle": true,
+    "budget": "13",
+    "prices": [
+      {
+        "method": "self_move",
+        "low": 2700,
+        "high": 2700
+      }
+    ],
+    "reason": "checkLimit",
+    "focus": null
+  },
+  {
+    "name": "Blocked choices never win",
+    "canDrive": false,
+    "placement": false,
+    "prices": [
+      {
+        "method": "container",
+        "low": 0,
+        "high": 0
+      }
+    ],
+    "reason": "only",
+    "focus": "professional"
+  },
+  {
+    "name": "Overlapping prices among more expensive methods",
+    "canDrive": true,
+    "vehicle": false,
+    "placement": true,
+    "prices": [
+      {
+        "method": "professional",
+        "low": 140000,
+        "high": 200000
+      },
+      {
+        "method": "rental",
+        "low": 90000,
+        "high": 110000
+      },
+      {
+        "method": "container",
+        "low": 120000,
+        "high": 130000
+      },
+      {
+        "method": "container",
+        "low": 150000,
+        "high": 150000
+      }
+    ],
+    "reason": "prices",
+    "focus": "rental"
+  }
+]

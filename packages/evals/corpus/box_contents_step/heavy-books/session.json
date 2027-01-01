@@ -1,0 +1,111 @@
+{
+  "boxNumber": 1,
+  "roomKind": "office",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Hardcovers",
+      "quantity": 10,
+      "fragile": false,
+      "weight": {
+        "lowLb": 25,
+        "highLb": 32,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    },
+    {
+      "ref": 2,
+      "label": "Textbooks",
+      "quantity": 3,
+      "fragile": false,
+      "weight": {
+        "lowLb": 10,
+        "highLb": 16,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 1,
+      "label": "Hardcovers",
+      "quantity": 10
+    },
+    {
+      "ref": 2,
+      "label": "Textbooks",
+      "quantity": 3
+    }
+  ],
+  "guidance": ["heavy"],
+  "steps": [
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 1,
+            "label": "Hardcovers",
+            "quantity": 10,
+            "frameIndex": 0,
+            "boxNumber": 1,
+            "confidence": 0.9
+          }
+        ],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 1,
+          "frameIndex": 0,
+          "fullness": "half_full",
+          "estimatedWeight": {
+            "lowLb": 22,
+            "highLb": 33,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      }
+    },
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 2,
+            "label": "Textbooks",
+            "quantity": 3,
+            "frameIndex": 0,
+            "boxNumber": 1,
+            "confidence": 0.9
+          }
+        ],
+        "guides": ["Split these into two boxes."],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 1,
+          "frameIndex": 0,
+          "fullness": "nearly_full",
+          "estimatedWeight": {
+            "lowLb": 32,
+            "highLb": 46,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Split these into two boxes.",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  ]
+}

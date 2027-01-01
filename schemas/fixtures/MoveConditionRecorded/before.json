@@ -1,0 +1,11 @@
+{
+  "type": "move.condition_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "subjectId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "subject": "item",
+  "status": "before_loading",
+  "captureId": null,
+  "detail": "Chipped corner",
+  "offerId": null,
+  "tally": null
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/VendorVerified.schema.json",
+  "title": "VendorVerified",
+  "description": "A quote's vendor was looked up against FMCSA by USDOT or MC number (docs/briefs/phase-1d-wiring.md deliverable 1: 'look it up once per vendor and commit vendor.verified with the VendorRegistration and external_api provenance'). Lives on the quote's own document stream, like quote.extracted - one document has at most one quote, and so at most one vendor to verify. At most one of these is ever committed per document: looked up once, not re-checked on every recompute.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"vendor.verified\".",
+      "const": "vendor.verified"
+    },
+    "documentId": {
+      "description": "The document whose quote this vendor belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "registration": {
+      "description": "The vendor's FMCSA federal registration, as looked up.",
+      "$ref": "../common/VendorRegistration.schema.json"
+    }
+  },
+  "required": ["type", "documentId", "registration"]
+}

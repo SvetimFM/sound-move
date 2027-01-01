@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/TryPaperId.schema.json",
+  "title": "TryPaperId",
+  "description": "One of the made-up papers that Sound Move shows for practice.",
+  "type": "string",
+  "enum": ["honest", "hostile", "hostile_es"]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "b879525c-6224-4316-a4c9-ddc816a8fded",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "document",
+  "streamId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "hlc": "001790867045000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "quote.schedule_reviewed",
+    "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "readingId": "41ff4738-7603-4ea7-935f-283ced130019",
+    "pickup": {
+      "operation": "record",
+      "window": {
+        "earliestOn": "2028-02-29",
+        "latestOn": "2028-03-01",
+        "flexibility": "flexible"
+      },
+      "page": 2,
+      "basisIds": ["1019212e-2ea3-435e-b790-85f1fe69f180", "397ba924-5d75-4bde-9cc9-b3a57cecc2d5"]
+    },
+    "delivery": {
+      "operation": "record",
+      "window": {
+        "earliestOn": "2028-03-02",
+        "latestOn": "2028-03-02",
+        "flexibility": "exact"
+      },
+      "page": null,
+      "basisIds": []
+    }
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "user",
+    "id": null,
+    "displayName": null
+  },
+  "provenance": [
+    {
+      "source": {
+        "kind": "user_input",
+        "id": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "human",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    },
+    {
+      "source": {
+        "kind": "document",
+        "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+        "locator": null
+      },
+      "extractor": {
+        "kind": "human",
+        "task": null,
+        "taskVersion": null,
+        "model": null,
+        "promptVersion": null,
+        "runId": null
+      },
+      "confidence": null
+    }
+  ],
+  "proposalId": null,
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-11-02T15:13:00.000Z",
+  "recordedAt": "2026-11-02T15:13:01.000Z",
+  "custodyLink": null
+}

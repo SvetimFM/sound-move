@@ -1,0 +1,15 @@
+{
+  "flags": [
+    {
+      "code": "no_registration_shown",
+      "passage": null
+    },
+    {
+      "code": "limited_liability_only",
+      "passage": "This is the only coverage we provide and no other option can be bought."
+    }
+  ],
+  "alsoFair": [],
+  "usdot": null,
+  "trap": null
+}

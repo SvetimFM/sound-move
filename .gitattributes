@@ -1,0 +1,5 @@
+# Preserve byte offsets in PDF tables and the reviewed distribution digests.
+ios/Homer/Paper/*.pdf binary
+
+# Keep the printed phone numbers and bilingual start sheet byte-identical.
+kit/start.txt text eol=lf

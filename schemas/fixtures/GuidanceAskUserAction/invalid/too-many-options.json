@@ -1,0 +1,6 @@
+{
+  "type": "ask_user",
+  "id": "pack-separately",
+  "question": "Pack this with other decor, or in its own box?",
+  "options": ["a", "b", "c", "d", "e", "f"]
+}

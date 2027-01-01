@@ -1,0 +1,61 @@
+{
+  "assignments": {
+    "11111111-2222-4333-8444-000000000001": "wardrobe",
+    "11111111-2222-4333-8444-000000000002": null,
+    "11111111-2222-4333-8444-000000000003": "dish_pack",
+    "11111111-2222-4333-8444-000000000004": "small"
+  },
+  "boxCount": [3, 3],
+  "script": {
+    "boxes": [
+      {
+        "ref": "box-1",
+        "roomIndex": 0,
+        "boxType": "wardrobe",
+        "itemRefs": ["11111111-2222-4333-8444-000000000001"],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 8,
+          "highLb": 12,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": false,
+        "packingNotes": null
+      },
+      {
+        "ref": "box-2",
+        "roomIndex": 1,
+        "boxType": "dish_pack",
+        "itemRefs": ["11111111-2222-4333-8444-000000000003"],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 1,
+          "highLb": 2,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": true,
+        "packingNotes": null
+      },
+      {
+        "ref": "box-3",
+        "roomIndex": 1,
+        "boxType": "small",
+        "itemRefs": ["11111111-2222-4333-8444-000000000004"],
+        "looseDescriptions": [],
+        "estimatedWeight": {
+          "lowLb": 11,
+          "highLb": 16,
+          "confidence": 0.45,
+          "method": "inventory_sum"
+        },
+        "fragile": false,
+        "packingNotes": null
+      }
+    ],
+    "materials": [],
+    "questions": [],
+    "notes": []
+  }
+}

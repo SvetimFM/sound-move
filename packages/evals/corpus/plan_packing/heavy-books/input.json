@@ -1,0 +1,56 @@
+{
+  "rooms": [
+    {
+      "roomKind": "office",
+      "roomName": "Room 1",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000001",
+          "label": "Hardbacks",
+          "category": "books",
+          "quantity": 9,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.6,
+            "highCuFt": 1.2,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 16,
+            "highLb": 23,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000002",
+          "label": "Medical texts",
+          "category": "books",
+          "quantity": 7,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.5,
+            "highCuFt": 1,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 16,
+            "highLb": 24,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        }
+      ]
+    }
+  ],
+  "whoPacks": "household",
+  "dateWindow": null
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/AuthError.schema.json",
+  "title": "AuthError",
+  "description": "The 401 response body from POST /v1/auth/{challenge,attest,refresh} (correctness review, TestFlight fix round 1). Every other error status from these routes (400 validation, 413 too large, 429 rate limited, 503 unavailable) keeps the plain { error } shape every other gateway route uses - only a 401 from these three routes carries this machine-readable code, so a client can tell a stale challenge (fetch a new one and retry once) apart from a rejected key (discard it and attest again) without parsing the human-readable message.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "error": {
+      "description": "A human-readable summary - never includes the attestation, assertion, challenge or any credential bytes.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "code": {
+      "description": "Which of the five reasons this 401 was - see AuthErrorCode.",
+      "$ref": "./AuthErrorCode.schema.json"
+    }
+  },
+  "required": ["error", "code"]
+}

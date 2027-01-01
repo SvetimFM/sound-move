@@ -1,0 +1,6 @@
+{
+  "lowIn": 590,
+  "highIn": 601,
+  "confidence": 0.2,
+  "method": "category_prior"
+}

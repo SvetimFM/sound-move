@@ -1,0 +1,9 @@
+{
+  "type": "move.release_contact_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "reportId": "a1400000-5254-427a-8230-000000000001",
+  "contact": {
+    "kind": "office",
+    "detail": "A supervisor promised to check."
+  }
+}

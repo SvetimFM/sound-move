@@ -1,0 +1,32 @@
+{
+  "output": {
+    "actions": [
+      {
+        "type": "technique",
+        "steps": [
+          "Tape an X across the glass with painter's tape.",
+          "Wrap the mirror in a moving blanket or glass-safe bubble wrap.",
+          "Stand it upright inside a mirror box, never flat."
+        ]
+      },
+      {
+        "type": "warning",
+        "text": "Keep the mirror upright - laying it flat under other boxes risks cracking it."
+      }
+    ]
+  },
+  "verification": { "spans": [], "arithmetic": [], "dates": [] },
+  "attempts": [
+    {
+      "task": "packing_guidance",
+      "taskVersion": "1",
+      "adapter": "anthropic",
+      "model": "claude-sonnet-5",
+      "inputTokens": 900,
+      "outputTokens": 320,
+      "costMicroUsd": 4200,
+      "latencyMs": 1400,
+      "outcome": "valid"
+    }
+  ]
+}

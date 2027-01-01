@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RoomPlanObject.schema.json",
+  "title": "RoomPlanObject",
+  "description": "One piece of furniture or a fixed appliance RoomPlan recognized and measured while scanning a room. Becomes an inventory candidate with a measured (not estimated) volume.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "description": "The kind of object RoomPlan recognized. \"other\" covers any category this app version does not know by name, including a future RoomPlan category - never fails the scan over an unrecognized value.",
+      "type": "string",
+      "enum": [
+        "storage",
+        "refrigerator",
+        "stove",
+        "bed",
+        "sink",
+        "washer_dryer",
+        "toilet",
+        "bathtub",
+        "oven",
+        "dishwasher",
+        "table",
+        "sofa",
+        "chair",
+        "fireplace",
+        "television",
+        "stairs",
+        "other"
+      ]
+    },
+    "widthFt": {
+      "description": "The object's width, in feet, from RoomPlan's own measurement.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "lengthFt": {
+      "description": "The object's length (depth), in feet, from RoomPlan's own measurement.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "heightFt": {
+      "description": "The object's height, in feet, from RoomPlan's own measurement.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "confidence": {
+      "description": "RoomPlan's own confidence that it identified this object's category correctly.",
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    }
+  },
+  "required": ["category", "widthFt", "lengthFt", "heightFt", "confidence"]
+}

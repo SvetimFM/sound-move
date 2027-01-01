@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/PackingVerificationReport.schema.json",
+  "title": "PackingVerificationReport",
+  "description": "The deterministic checks run on a plan_packing output after schema validation: structural checks (room/item references resolve) and soft flags (weight over a box type's typical limit, fragile mixed with heavy in one box, an item too large for any box type). This task has no document spans, arithmetic or dates to check, so it uses its own report shape rather than the shared VerificationReport.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "structuralChecks": {
+      "description": "Room-index and item-ref reference checks - one or more per box in PackingPlan.boxes.",
+      "type": "array",
+      "items": { "$ref": "./PackingCheck.schema.json" }
+    },
+    "softFlags": {
+      "description": "Weight-limit, fragile-mixed-with-heavy and item-too-large flags. Informational only - shown at review, never a rejection (ADR-0009).",
+      "type": "array",
+      "items": { "$ref": "./PackingCheck.schema.json" }
+    }
+  },
+  "required": ["structuralChecks", "softFlags"]
+}

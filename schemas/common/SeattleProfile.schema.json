@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleProfile.schema.json",
+  "title": "SeattleProfile",
+  "description": "City-level itinerary in the standalone Seattle guide. No street address, coordinates or contact data.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "fromCity": {
+      "description": "Origin city, or empty if undecided.",
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 80
+    },
+    "fromState": {
+      "description": "Two-letter US state or DC, or empty if unknown.",
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 2
+    },
+    "toCity": {
+      "description": "Destination city, or empty if undecided.",
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 80
+    },
+    "toState": {
+      "description": "Two-letter US state or DC, or empty if unknown.",
+      "type": "string",
+      "minLength": 0,
+      "maxLength": 2
+    },
+    "pickupOn": {
+      "description": "Resident's intended pickup day.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "deliveryOn": {
+      "description": "Resident's intended delivery day.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "method": {
+      "description": "Transport method.",
+      "type": "string",
+      "enum": ["professional", "container", "rental", "self_move"]
+    }
+  },
+  "required": ["fromCity", "fromState", "toCity", "toState", "pickupOn", "deliveryOn", "method"]
+}

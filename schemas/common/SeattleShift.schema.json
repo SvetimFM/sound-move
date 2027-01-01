@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleShift.schema.json",
+  "title": "SeattleShift",
+  "description": "Latest state of a single crew log in a portable move.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "shift": {
+      "description": "Crew record and its own terms.",
+      "$ref": "../common/CrewShift.schema.json"
+    }
+  },
+  "required": ["id", "occurredAt", "shift"]
+}

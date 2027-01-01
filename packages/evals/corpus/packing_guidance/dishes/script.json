@@ -1,0 +1,23 @@
+{
+  "actions": [
+    {
+      "type": "technique",
+      "steps": ["Wrap each dish separately.", "Pad gaps to keep wrapped pieces apart."]
+    },
+    {
+      "type": "materials",
+      "name": "Sheets of paper",
+      "quantity": {
+        "lowCount": 12,
+        "highCount": 24,
+        "confidence": 0.4,
+        "method": "Whole group estimate"
+      },
+      "reason": "Allow one or two sheets per dish for the full set."
+    },
+    {
+      "type": "warning",
+      "text": "Check the actual carton weight often."
+    }
+  ]
+}

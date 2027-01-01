@@ -1,0 +1,235 @@
+.night-head h2 {
+  overflow-wrap: anywhere;
+}
+#modal.night .sheet-body {
+  padding-top: 0.45rem;
+}
+.night :is(p, span, dt, label, button, bdi, dd, h3) {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.night-tools,
+.night-count,
+.night-truck dl div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.6rem;
+  flex-wrap: wrap;
+}
+.night-tools button,
+.night-count button {
+  font-size: 0.94rem;
+  min-height: 44px;
+}
+.night .night-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0.4rem;
+  gap: 0.35rem;
+}
+.night-tabs button {
+  padding: 0.5rem 0.25rem;
+  min-height: 3.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  justify-content: space-between;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--sheet);
+  color: var(--pine);
+  font-size: 1rem;
+  line-height: 1.25;
+}
+.night-tabs button[aria-pressed="true"] {
+  background: var(--forest);
+  color: var(--on-forest);
+  border-color: var(--forest);
+  box-shadow: inset 0 -3px currentColor;
+}
+.night-tabs small {
+  font-size: 0.87rem;
+  font-weight: 550;
+}
+#modal.night .night-private {
+  margin-top: 0.7rem;
+  color: var(--secondary);
+  font-size: 0.94rem;
+}
+.night-basis {
+  border-inline-start: 3px solid var(--forest);
+  background: var(--wash);
+  padding: 0.85rem 1rem;
+}
+.night-basis.caution {
+  border-color: var(--umber);
+  background: var(--warm);
+}
+.night-basis strong {
+  display: block;
+  line-height: 1.25;
+  font-family: var(--serif);
+  font-size: 1.42rem;
+}
+.night-basis span {
+  display: block;
+  font-weight: bold;
+  margin-block: 0.25rem;
+}
+.night-basis p,
+.night-save p,
+.night-law p,
+.night-truck p {
+  margin: 0.25rem 0 0;
+}
+.night-count {
+  font-weight: 700;
+  color: var(--pine);
+}
+.night .night-row {
+  border-top: 1px solid var(--line);
+  padding-block: 0.9rem;
+  margin-block: 0;
+  align-items: flex-start;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.night-row input {
+  flex-shrink: 0;
+  margin: 0.06rem 0 0;
+}
+.night-row:has(:checked) {
+  color: var(--pine);
+}
+.night-rooms h3,
+.night-truck h3 {
+  font-family: var(--serif);
+  font-size: 1.43rem;
+}
+.night-rooms p {
+  margin-block: 0.4rem 0.8rem;
+}
+.night-law {
+  padding: 0 0 0.85rem;
+  color: var(--secondary);
+}
+.night .night-law {
+  margin: 0 0 0.5rem 2.1rem;
+}
+.night-law details {
+  padding-top: 0.25rem;
+}
+.night-law a {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  min-height: 44px;
+}
+.night .night-save,
+.night .night-truck {
+  background: var(--wash);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.night-save button {
+  margin-top: 0.7rem;
+  width: 100%;
+}
+.night-truck dl {
+  margin: 0.4rem 0;
+}
+.night-truck dt,
+.night-truck dd {
+  margin: 0;
+}
+.night-truck dd {
+  font-weight: bold;
+}
+#modal.night .sheet-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+#modal.night .sheet-actions button {
+  min-height: 44px;
+  line-height: 1.25;
+  min-width: 0;
+  justify-content: center;
+  padding: 0.56rem 0.48rem;
+}
+@media (max-width: 27rem) {
+  #sheet .night-head {
+    padding: 0.65rem 0.85rem;
+    gap: 0.3rem;
+  }
+  #sheet .night-head h2 {
+    font-size: 1.26rem;
+  }
+  #modal.night .sheet-body,
+  #modal.night .sheet-actions {
+    padding-inline: 1rem;
+  }
+  .night .night-tabs button {
+    font-size: 0.95rem;
+  }
+  .night .night-law {
+    margin-left: 0;
+  }
+}
+@media (max-height: 28rem) {
+  #sheet .night-head,
+  #modal.night .sheet-actions {
+    padding-block: 0.18rem;
+  }
+  #sheet .night-head h2 {
+    font-size: 1.18rem;
+  }
+  #modal.night .night-tabs {
+    margin-block: 0.2rem;
+  }
+}
+@media print {
+  #print .night-paper {
+    font-size: 10.75pt;
+    line-height: 1.3;
+  }
+  #print .night-paper h1 {
+    font-size: 20pt;
+    line-height: 1.14;
+    margin: 0 0 0.15in;
+  }
+  #print .night-paper h2 {
+    font-size: 15pt;
+    line-height: 1.15;
+    margin: 0.16in 0 0.08in;
+  }
+  #print .night-paper ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  #print .night-paper li {
+    position: relative;
+    margin: 0.12in 0;
+    padding-left: 0.29in;
+    break-inside: avoid;
+  }
+  #print .night-paper li::before {
+    content: "";
+    position: absolute;
+    top: 0.005in;
+    left: 0;
+    width: 0.15in;
+    height: 0.15in;
+    border: 1.2pt solid;
+  }
+  #print .night-paper-next {
+    break-before: page;
+  }
+  #print .night-lines {
+    height: 0.7in;
+    border-block: 1px solid;
+    margin-top: 0.45in;
+  }
+}

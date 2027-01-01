@@ -1,0 +1,6 @@
+{
+  "lowSqFt": 500,
+  "highSqFt": 20001,
+  "confidence": 0.4,
+  "method": "size_band"
+}

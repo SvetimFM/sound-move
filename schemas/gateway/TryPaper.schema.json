@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/TryPaper.schema.json",
+  "title": "TryPaper",
+  "description": "A made-up mover's paper, to try the mover check with. No such company exists.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Which paper.",
+      "$ref": "./TryPaperId.schema.json"
+    },
+    "language": {
+      "description": "The language the paper is in, as a two-letter code.",
+      "type": "string",
+      "enum": ["en", "es"]
+    },
+    "title": {
+      "description": "What the paper is, in a few words.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "text": {
+      "description": "The paper's text. One page, without a page marker.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    }
+  },
+  "required": ["id", "language", "title", "text"]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "edccc7f2-a97b-4d02-a73d-a9d4b8761c35",
+  "householdId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "streamType": "household",
+  "streamId": "461fbbd9-ea3d-4b14-8cc3-034645fd1eee",
+  "hlc": "001790867040000:00000",
+  "deviceId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "event": {
+    "type": "home.added",
+    "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+    "address": {
+      "line1": "742 Evergreen Terrace",
+      "line2": null,
+      "city": "Springfield",
+      "region": "OR",
+      "postalCode": "97403",
+      "country": "US",
+      "latitude": null,
+      "longitude": null
+    },
+    "kind": "house"
+  },
+  "schemaVersion": 1,
+  "actor": {
+    "kind": "user",
+    "id": "505af00d-0a1b-4c81-a33f-f5b971f90b98",
+    "displayName": "Jordan Rivera"
+  },
+  "provenance": [],
+  "proposalId": null,
+  "causationId": "0ab5b948-7fa6-4d30-9775-6bf58c827396",
+  "correlationId": "e3f17aa2-c7a7-486e-bf6f-f4ed4a2f4cdf",
+  "occurredAt": "2026-10-01T15:04:00Z",
+  "recordedAt": "2026-10-01T15:04:01Z",
+  "custodyLink": null
+}

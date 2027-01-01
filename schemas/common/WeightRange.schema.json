@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/WeightRange.schema.json",
+  "title": "WeightRange",
+  "description": "An estimated weight as a range rather than a bare number, since estimates (an item's weight, a move's total shipment weight) are never exact. Mirrors VolumeRange's shape.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "lowLb": {
+      "description": "The low end of the estimated weight, in pounds.",
+      "type": "number",
+      "minimum": 0
+    },
+    "highLb": {
+      "description": "The high end of the estimated weight, in pounds. Greater than or equal to `lowLb`. Capped well above any real single item or room (security review L3) - untrusted text visible in a photo must never be able to inflate this into an unreasonable number.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 5000
+    },
+    "confidence": {
+      "description": "How confident the estimate is, from 0 (no confidence) to 1 (certain). Null when the method does not produce a confidence score.",
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "method": {
+      "description": "A short label for how the range was produced (for example \"category_prior\" or \"roomplan_scan\"). Null when the method is not recorded.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["lowLb", "highLb", "confidence", "method"]
+}

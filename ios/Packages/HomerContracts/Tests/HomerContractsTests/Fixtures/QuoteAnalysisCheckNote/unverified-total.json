@@ -1,0 +1,5 @@
+{
+  "rule": "high_deposit",
+  "factPaths": ["deposit", "total"],
+  "note": "We couldn't confirm the deposit and total against the document yet - check how much of the total the deposit represents."
+}

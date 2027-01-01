@@ -1,0 +1,189 @@
+/* Share the three-step controls and print rules with the first-night review. */
+#sheet:has(.mail-review)::backdrop {
+  background: var(--paper);
+  opacity: 1;
+}
+.mail-review .mail-urgent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(13.8rem, 100%), 1fr));
+  gap: 0.25rem 0.8rem;
+}
+.mail-urgent button {
+  min-height: 44px;
+  text-align: left;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding: 0.45rem 0;
+  line-height: 1.34;
+}
+.mail-skip summary {
+  color: var(--forest);
+  cursor: pointer;
+  min-height: 44px;
+  padding-block: 0.7rem;
+  font-weight: 650;
+}
+.mail-skip button {
+  display: block;
+  min-height: 44px;
+  text-align: left;
+  white-space: normal;
+}
+.mail-review .mail-note,
+.mail-review .mail-advice {
+  border-left: 3px solid var(--forest);
+  padding: 0.8rem 1rem;
+  background: var(--wash);
+  overflow-wrap: anywhere;
+}
+.mail-review .mail-links {
+  display: grid;
+  gap: 0.25rem;
+}
+.mail-links .out {
+  padding-block: 0.38rem;
+  min-height: 44px;
+  justify-self: start;
+  align-items: center;
+  line-height: 1.34;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.mail-links small {
+  display: block;
+  color: var(--secondary);
+  font-weight: 450;
+  font-size: 0.93rem;
+}
+.mail-review .mail-choice {
+  min-height: 44px;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-block: 0.65rem;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.mail-choice input {
+  margin: 0.1rem 0 0;
+}
+.mail-choice span {
+  font-weight: 530;
+}
+#modal.mail-review fieldset.mail-choices {
+  min-width: 0;
+  padding: 0.85rem 0.8rem;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+}
+#modal.mail-review fieldset.mail-choices > .mail-choice,
+#modal.mail-review fieldset.mail-choices > .mail-advice {
+  margin-block: 0;
+}
+.mail-choices .mail-choice:has(input:checked) {
+  color: var(--pine);
+  font-weight: 700;
+}
+.mail-review .mail-choices legend {
+  overflow-wrap: anywhere;
+  padding-inline: 0.35rem;
+  max-width: 100%;
+}
+.mail-review .mail-mark {
+  padding: 0.2rem 1rem 0.9rem;
+  background: var(--wash);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+}
+#modal.mail-review .mail-mark .night-row {
+  font-size: 1.05rem;
+  padding-block: 0.75rem;
+  border: none;
+}
+.mail-mark .caption {
+  margin: 0;
+}
+#modal.mail-review .sheet-actions {
+  align-items: start;
+  padding-top: 0.7rem;
+  padding-bottom: max(0.6rem, env(safe-area-inset-bottom));
+}
+#modal.mail-review .sheet-actions > :only-child {
+  grid-column: 1 / -1;
+}
+.mail-progress {
+  min-width: 0;
+  text-align: center;
+}
+.mail-progress button {
+  width: 100%;
+}
+.mail-progress small {
+  display: block;
+  margin-top: 0.35rem;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+#modal.mail-review .sheet-body > h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  line-height: 1.16;
+  margin-top: 1.4rem;
+}
+#modal.mail-review .sheet-body > .mail-urgent {
+  margin-top: 0.1rem;
+}
+#modal.mail-review .sheet-body > .night-tabs {
+  margin-top: 0.4rem;
+}
+@media (max-width: 23rem) {
+  #modal.mail-review .night-tabs button {
+    padding-inline: 0.13rem;
+    font-size: 0.89rem;
+  }
+  #modal.mail-review .night-tabs small {
+    font-size: 0.8rem;
+  }
+}
+@media (max-height: 32rem), (max-width: 19rem) {
+  #sheet:has(.mail-review) {
+    overflow-y: auto;
+    display: block;
+  }
+  #sheet:not([open]):has(.mail-review) {
+    display: none;
+  }
+  #modal.mail-review .sheet-body {
+    overflow: visible;
+  }
+}
+@media (max-width: 19rem) {
+  #modal.mail-review .night-tabs {
+    grid-template-columns: 1fr;
+  }
+  #modal.mail-review .night-tabs button {
+    min-height: 44px;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  #modal.mail-review .sheet-actions {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  #print .mail-paper p {
+    margin: 0.1in 0;
+    line-height: 1.32;
+  }
+  #print .mail-paper li {
+    margin-block: 0.105in;
+  }
+  #print .mail-notes {
+    break-inside: avoid;
+  }
+  #print .mail-paper .night-lines {
+    height: 0.38in;
+    margin-top: 0.38in;
+  }
+}

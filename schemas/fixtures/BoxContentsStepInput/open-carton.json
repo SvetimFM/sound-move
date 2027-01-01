@@ -1,0 +1,32 @@
+{
+  "boxNumber": 8,
+  "roomKind": "kitchen",
+  "stepIndex": 0,
+  "frames": [
+    {
+      "index": 0,
+      "mediaType": "image_jpeg",
+      "data": "YWJj",
+      "respondingToGuidanceId": null
+    }
+  ],
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Dinner plates",
+      "quantity": 4,
+      "fragile": true,
+      "weight": {
+        "lowLb": 2,
+        "highLb": 6,
+        "confidence": 0.5,
+        "method": "Inventory range"
+      }
+    }
+  ],
+  "seenRefs": [],
+  "looseDescriptions": [],
+  "guidanceHistory": [],
+  "answers": [],
+  "notes": []
+}

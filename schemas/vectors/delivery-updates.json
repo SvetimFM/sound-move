@@ -1,0 +1,298 @@
+[
+  {
+    "kind": "late",
+    "updates": [],
+    "state": "open",
+    "focus": "original",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["correction", "office"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": [],
+    "state": "open",
+    "focus": "original",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["correction", "office"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "delivery_refused",
+    "updates": [],
+    "state": "open",
+    "focus": "original",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "delivery_refused",
+    "updates": ["correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "delivery_refused",
+    "updates": ["correction", "office"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "location_refused",
+    "updates": [],
+    "state": "open",
+    "focus": "original",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "location_refused",
+    "updates": ["correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "location_refused",
+    "updates": ["correction", "office"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": [],
+    "state": "open",
+    "focus": "original",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["correction", "office"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["location"],
+    "state": "open",
+    "focus": "update",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "delivery_refused",
+    "updates": ["office", "location", "promise"],
+    "state": "open",
+    "focus": "update",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["agency"],
+    "state": "open",
+    "focus": "update",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["office"],
+    "state": "open",
+    "focus": "update",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["office"],
+    "state": "submitted",
+    "focus": "submitted",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["refusal"],
+    "state": "open",
+    "focus": "update",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["agency", "refusal"],
+    "state": "submitted",
+    "focus": "submitted",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": [],
+    "state": "submitted",
+    "focus": "submitted",
+    "refusal": true,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["other"],
+    "state": "open",
+    "focus": "update",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["released"],
+    "state": "open",
+    "focus": "arrival",
+    "refusal": false,
+    "arrived": true
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["partial"],
+    "state": "submitted",
+    "focus": "arrival",
+    "refusal": true,
+    "arrived": true
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["partial", "agency"],
+    "state": "open",
+    "focus": "arrival",
+    "refusal": false,
+    "arrived": true
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["partial", "released", "location"],
+    "state": "open",
+    "focus": "arrival",
+    "refusal": true,
+    "arrived": true
+  },
+  {
+    "kind": "no_reply",
+    "updates": ["partial", "released", "correction"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": true
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["correction", "released"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": true
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["partial", "correction", "agency"],
+    "state": "submitted",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": true
+  },
+  {
+    "kind": "late",
+    "updates": ["refusal", "correction", "office"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "late",
+    "updates": ["correction", "refusal"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["correction", "office", "correction", "agency"],
+    "state": "open",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["correction", "office"],
+    "state": "resolved",
+    "focus": "correction",
+    "refusal": false,
+    "arrived": false
+  },
+  {
+    "kind": "both_refused",
+    "updates": ["partial"],
+    "state": "resolved",
+    "focus": "closed",
+    "refusal": true,
+    "arrived": true
+  },
+  {
+    "kind": "late",
+    "updates": [],
+    "state": "resolved",
+    "focus": "closed",
+    "refusal": false,
+    "arrived": false
+  }
+]

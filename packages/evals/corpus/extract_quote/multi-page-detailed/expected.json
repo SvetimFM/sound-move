@@ -1,0 +1,10 @@
+{
+  "vendorRole": "carrier",
+  "quoteType": "binding",
+  "valuation": "full_value",
+  "totalCents": 460000,
+  "pickupEarliestOn": "2026-08-03",
+  "deliveryEarliestOn": "2026-08-09",
+  "pickupLatestOn": "2026-08-04",
+  "deliveryLatestOn": "2026-08-10"
+}

@@ -1,0 +1,362 @@
+{
+  "valid": {
+    "2000000": 200000000,
+    "0.01": 1,
+    " 10,000.01 ": 1000001,
+    "2,000,000.00": 200000000,
+    "1.2": 120,
+    "0.29": 29,
+    "9,999.99": 999999,
+    "1111111.11": 111111111,
+    "0000001": 100,
+    "  43,210": 4321000
+  },
+  "invalid": [
+    "",
+    "0",
+    "-0.1",
+    ".01",
+    "2.000",
+    "0.00",
+    "1.000,00",
+    "5,00",
+    "1,0000",
+    "1,0.03",
+    "1e2",
+    "1.2e-1",
+    "22 lbs",
+    "NaN",
+    "∞",
+    "-123",
+    "+42",
+    "2,000,000.01",
+    "2000001",
+    "12345678",
+    "00000123",
+    "12 000",
+    "\u200912",
+    "12\u200b",
+    "\u202e12",
+    "12\n",
+    "12\n3",
+    "12\t",
+    "1\u0000",
+    "١٠",
+    "１０",
+    "\u00a042",
+    "1_999",
+    "3'000",
+    "00,00,00",
+    "99999999.99"
+  ],
+  "reads": [
+    {
+      "input": "Gross weight: 13,120 LB\r\nTARE 8,150 lbs.\r\nNET wt. 5,970 pounds",
+      "values": {
+        "gross": 1312000,
+        "tare": 815000,
+        "printed": 597000
+      }
+    },
+    {
+      "input": "Peso neto 5,019.99 libras\nTara = 8,140.11 lb\nPESO BRUTO\t13160.10 LB",
+      "values": {
+        "printed": 501999,
+        "tare": 814011,
+        "gross": 1316010
+      }
+    },
+    {
+      "input": "Example Freight\nTicket 5088\nElena Ejemplo\n123 Example Road\nDoor code 0478\nPhone 206-555-0112\nGPS 47.600, −122.300\nNet: 1475.09 lbs\nReference EXAMPLE-77",
+      "values": {
+        "printed": 147509
+      }
+    },
+    {
+      "input": " BRUTO  101lb \r tara 1 lb",
+      "values": {
+        "gross": 10100,
+        "tare": 100
+      }
+    },
+    {
+      "input": "NET:0.01 lb",
+      "values": {
+        "printed": 1
+      }
+    },
+    {
+      "input": "Tare 1,050.5  Lb",
+      "values": {
+        "tare": 105050
+      }
+    }
+  ],
+  "refuse": [
+    "",
+    "1250 lb",
+    "NET",
+    "13,120\n8150",
+    "Net 1,250",
+    "gross 500 lbs\ntare 400",
+    "Gross 500 lb\nnet 1O0 lb",
+    "Gross 500 lb\nNet 400 kg",
+    "Gross 500 lb\nTare 22 pounds/10 kilos",
+    "Net 500 lb\n21 kilos",
+    "Net 500 lb\n5 cu. ft.",
+    "Net 500 lb\n2 t",
+    "Net 500 lb\n18m³",
+    "Net 500 lb\nRate $4/CWT",
+    "Net 500 lb\n1,204 CF",
+    "Net 500 lb\nAxle 1 5037",
+    "Net 500 lb\nCapacity 2120",
+    "Net 500 lb\nGROSS 2,0O0 LB",
+    "Net 500 lb\nNeto 500 lb",
+    "Net 500 lb\nNET 600 lbs",
+    "Ticket 1\nGross 3,500 lb\nTicket 2\nTare 1,500 lb",
+    "Gross 1,600 lb\nReweigh\nTare 505 lb",
+    "Net weight 1,000 lb Gross 3,000 lb",
+    "Gross 80/90 lb",
+    "Net: 301.010 lb",
+    "Tare 0 lb",
+    "Net: 0,5 lb",
+    "Net 22 lb + 3",
+    "Net: 301 lb | 150 kg",
+    "Door code Net 2345 lb",
+    "Gross 1000000 lb\nName \u202eElena",
+    "Tare 11000 lb\u200b",
+    "Tare 11e4 lb",
+    "Neto −42 lb",
+    "Tare 1,200 lb\nNet 1.2 tons",
+    "net 2,000,001 lb",
+    "Neto 345.22 lb • tel. 555-0100",
+    "\u0000Net 2 lb",
+    "Número de eje 7\nNeto 1,030 lb",
+    "Minimum 803\nTare 503 lb"
+  ],
+  "tests": [
+    {
+      "data": {
+        "gross": "13,120",
+        "tare": "8,150",
+        "printed": "5,970",
+        "againGross": "13,160.10",
+        "againTare": "8,140.11",
+        "againPrinted": "5,019.99",
+        "offer": "4,250",
+        "bill": "5,970"
+      },
+      "second": true,
+      "first": 497000,
+      "next": 501999,
+      "printedGap": 100000,
+      "secondPrintedGap": 0,
+      "gaps": {
+        "offerGap": 72000,
+        "billGap": 100000,
+        "changeGap": 4999,
+        "afterGap": 95001
+      },
+      "outcome": "checkNet"
+    },
+    {
+      "data": {
+        "gross": "10,000.01",
+        "tare": "9,999.99"
+      },
+      "first": 2,
+      "gaps": {},
+      "outcome": "arithmetic"
+    },
+    {
+      "data": {
+        "printed": "5.01"
+      },
+      "first": 501,
+      "gaps": {},
+      "outcome": "single"
+    },
+    {
+      "data": {
+        "printed": "555.99",
+        "againPrinted": "555.98",
+        "bill": "555.99"
+      },
+      "second": true,
+      "first": 55599,
+      "next": 55598,
+      "gaps": {
+        "billGap": 0,
+        "changeGap": -1,
+        "afterGap": 1
+      },
+      "outcome": "checkBill"
+    },
+    {
+      "data": {
+        "gross": "4200.01",
+        "tare": "4200",
+        "printed": "0.01",
+        "bill": "0.01",
+        "offer": "0.01"
+      },
+      "first": 1,
+      "gaps": {
+        "offerGap": 0,
+        "billGap": 0
+      },
+      "printedGap": 0,
+      "outcome": "matches"
+    },
+    {
+      "data": {
+        "gross": "2000000",
+        "tare": "0.01",
+        "offer": "2000000"
+      },
+      "first": 199999999,
+      "gaps": {
+        "offerGap": -1
+      },
+      "outcome": "checkOffer"
+    },
+    {
+      "data": {
+        "printed": "4,970",
+        "againPrinted": "5,970"
+      },
+      "second": true,
+      "first": 497000,
+      "next": 597000,
+      "gaps": {
+        "changeGap": 100000
+      },
+      "outcome": "checkSecond"
+    },
+    {
+      "data": {
+        "printed": "4,970",
+        "againGross": "8,150",
+        "againTare": "4,000",
+        "againPrinted": "4,151"
+      },
+      "second": true,
+      "first": 497000,
+      "next": 415000,
+      "secondPrintedGap": 100,
+      "gaps": {
+        "changeGap": -82000
+      },
+      "outcome": "checkNet"
+    },
+    {
+      "data": {
+        "printed": "4,970",
+        "bill": "4,530",
+        "offer": "5000"
+      },
+      "first": 497000,
+      "gaps": {
+        "offerGap": -3000,
+        "billGap": -44000
+      },
+      "outcome": "checkBill"
+    }
+  ],
+  "errors": [
+    {
+      "data": {},
+      "reason": "required",
+      "field": "gross"
+    },
+    {
+      "data": {
+        "bill": "85",
+        "offer": "30"
+      },
+      "reason": "required",
+      "field": "gross"
+    },
+    {
+      "data": {
+        "gross": "5",
+        "printed": "3"
+      },
+      "reason": "both",
+      "field": "tare"
+    },
+    {
+      "data": {
+        "tare": "99"
+      },
+      "reason": "both",
+      "field": "gross"
+    },
+    {
+      "data": {
+        "gross": "1",
+        "tare": "2"
+      },
+      "reason": "reversed",
+      "field": "gross"
+    },
+    {
+      "data": {
+        "gross": "2",
+        "tare": "2",
+        "printed": "3"
+      },
+      "reason": "reversed",
+      "field": "gross"
+    },
+    {
+      "data": {
+        "gross": "5",
+        "againTare": "3"
+      },
+      "second": true,
+      "reason": "both",
+      "field": "tare"
+    },
+    {
+      "data": {
+        "printed": "5"
+      },
+      "second": true,
+      "reason": "required",
+      "field": "againGross"
+    },
+    {
+      "data": {
+        "printed": "5",
+        "againTare": "2",
+        "againPrinted": "3"
+      },
+      "second": true,
+      "reason": "both",
+      "field": "againGross"
+    },
+    {
+      "data": {
+        "printed": "5",
+        "againGross": "2",
+        "againTare": "3"
+      },
+      "second": true,
+      "reason": "reversed",
+      "field": "againGross"
+    },
+    {
+      "data": {
+        "printed": "5",
+        "offer": "0"
+      },
+      "reason": "invalid",
+      "field": "offer"
+    }
+  ],
+  "en": "Weight check · lb\nGross − tare = net\nFirst · 13,120 − 8,150 = 4,970\nPrinted net 5,970 · Printed − calculated +1,000\nReweigh · 13,160.10 − 8,140.11 = 5,019.99\nPrinted net 5,019.99 · Printed − calculated 0\nOffer 4,250\nBill or request 5,970\nFirst − offer +720\nBill or request − first +1,000\nReweigh − first +49.99\nBill or request − reweigh +950.01",
+  "es": "Revisión de peso · lb\nBruto − tara = neto\nPrimero · 13,120 − 8,150 = 4,970\nNeto impreso 5,970 · Impreso − calculado +1,000\nNuevo pesaje · 13,160.10 − 8,140.11 = 5,019.99\nNeto impreso 5,019.99 · Impreso − calculado 0\nOferta 4,250\nFactura o solicitud 5,970\nPrimero − oferta +720\nFactura o solicitud − primero +1,000\nNuevo pesaje − primero +49.99\nFactura o solicitud − nuevo pesaje +950.01",
+  "askEn": "I request a reweigh before unloading begins. Please tell me where and when it will take place so I can observe it. Please give me copies of the tickets and the revised charges in writing.\n\nPlease explain the difference between the printed net and gross minus tare. Can we check the original scale records together?",
+  "askEs": "Solicito otro pesaje antes de que empiece la descarga. Indíqueme dónde y cuándo se hará para poder observarlo. Entrégueme copias de los comprobantes y los cargos revisados por escrito.\n\nExplique la diferencia entre el neto impreso y el bruto menos la tara. ¿Podemos revisar juntos los comprobantes originales de la báscula?"
+}

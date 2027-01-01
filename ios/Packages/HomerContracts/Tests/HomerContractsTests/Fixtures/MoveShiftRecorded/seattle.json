@@ -1,0 +1,90 @@
+{
+  "type": "move.shift_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "seriesId": null,
+  "previousIds": [],
+  "shift": {
+    "part": "whole_move",
+    "offerId": null,
+    "marks": [
+      {
+        "minute": 29990465,
+        "offset": -480,
+        "activity": "work",
+        "source": "clock",
+        "enteredAt": "2027-01-08T17:05:00.000Z"
+      },
+      {
+        "minute": 29990542,
+        "offset": -480,
+        "activity": "pause",
+        "source": "clock",
+        "enteredAt": "2027-01-08T18:22:00.000Z"
+      },
+      {
+        "minute": 29990557,
+        "offset": -480,
+        "activity": "work",
+        "source": "entered",
+        "enteredAt": "2027-01-08T19:11:00.000Z"
+      },
+      {
+        "minute": 29990587,
+        "offset": -480,
+        "activity": "drive",
+        "source": "clock",
+        "enteredAt": "2027-01-08T19:07:00.000Z"
+      },
+      {
+        "minute": 29990612,
+        "offset": -480,
+        "activity": "wait",
+        "source": "clock",
+        "enteredAt": "2027-01-08T19:32:00.000Z"
+      },
+      {
+        "minute": 29990624,
+        "offset": -480,
+        "activity": "work",
+        "source": "clock",
+        "enteredAt": "2027-01-08T19:44:00.000Z"
+      },
+      {
+        "minute": 29990670,
+        "offset": -480,
+        "activity": "end",
+        "source": "corrected",
+        "enteredAt": "2027-01-08T20:37:00.000Z"
+      }
+    ],
+    "retired": [
+      {
+        "minute": 29990668,
+        "offset": -480,
+        "activity": "end",
+        "source": "clock",
+        "enteredAt": "2027-01-08T20:28:00.000Z"
+      }
+    ],
+    "bill": {
+      "recording": "nearest",
+      "increment": null,
+      "minimum": 60,
+      "outside": 0,
+      "drive": "include",
+      "wait": "unknown",
+      "basis": "crew",
+      "rate": {
+        "amountCents": 18000,
+        "currency": "USD"
+      },
+      "workers": null,
+      "varies": false,
+      "chargedMinutes": 210,
+      "chargedAmount": {
+        "amountCents": 63000,
+        "currency": "USD"
+      }
+    }
+  }
+}

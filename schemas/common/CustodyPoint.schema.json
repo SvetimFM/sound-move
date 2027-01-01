@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CustodyPoint.schema.json",
+  "title": "CustodyPoint",
+  "description": "Where in a move a capture or observation was taken: before the move while surveying, as items are picked up, while in transit, at delivery, sometime after the move, or another point.",
+  "type": "string",
+  "enum": ["survey", "pickup", "in_transit", "delivery", "post_move", "other"]
+}

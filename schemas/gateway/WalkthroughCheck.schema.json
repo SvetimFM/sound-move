@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/WalkthroughCheck.schema.json",
+  "title": "WalkthroughCheck",
+  "description": "One deterministic check run on a walkthrough_step action: either a hard structural check that caused the action to be rejected (removed from the response's `output.actions`), or a soft plausibility flag attached to an action that was kept. The same generic shape InventoryCheck and DateCheck already use, scoped to this task.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "What this check covers (for example \"action 2 ('Blue sofa' propose_item): plausibility\").",
+      "type": "string"
+    },
+    "passed": {
+      "description": "Whether the check passed. Always false for an entry in `rejectedActions` (failing is why the action was removed) and for a likely-duplicate-style flag - being flagged at all is the signal.",
+      "type": "boolean"
+    },
+    "reason": {
+      "description": "Why the check did not pass. Null when `passed` is true.",
+      "type": ["string", "null"]
+    },
+    "actionIndices": {
+      "description": "The index (or indices) into the model's own action list this check is about. For `rejectedActions`, this indexes the model's raw, unfiltered action list (the action itself is no longer in the response's `output.actions`, since it was removed) - diagnostic only. For `flags`, this indexes the *returned* `output.actions`, so the app can resolve it directly.",
+      "type": "array",
+      "items": { "type": "integer", "minimum": 0 },
+      "minItems": 1,
+      "maxItems": 2
+    }
+  },
+  "required": ["description", "passed", "reason", "actionIndices"]
+}

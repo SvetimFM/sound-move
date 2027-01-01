@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/ItemDisposition.schema.json",
+  "title": "ItemDisposition",
+  "description": "What will happen to an item for this move (docs/glossary.md Manifest). `undecided` is the default from the moment an item is added, and counts as `move` for every total and fit calculation until the user says otherwise (docs/briefs/phase-2b-make-everything-fit.md).",
+  "type": "string",
+  "enum": ["move", "sell", "donate", "storage", "discard", "undecided"]
+}

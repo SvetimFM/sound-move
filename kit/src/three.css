@@ -1,0 +1,109 @@
+/* Use three reading columns where the sheet itself has room. At larger
+   text sizes the letter and number stay beside each result. */
+#sheet:has(.three-review) {
+  width: min(52rem, 100vw - 1.25rem);
+}
+.three-review {
+  container-type: inline-size;
+  overflow-wrap: anywhere;
+}
+.three-review > section + section,
+.three-review > .caption {
+  margin-block-start: 1.45rem;
+}
+.three-review > section + section {
+  border-block-start: 1px solid var(--edge);
+  padding-block-start: 1.2rem;
+}
+.three-review :where(.caption, p) + p,
+.three-review :where(h3, h4) + p {
+  margin-block-start: 0.42rem;
+}
+.three-review h3 {
+  font: 600 1.43rem / 1.15 var(--serif);
+}
+.three-stop {
+  border-inline-start: 0.24rem solid var(--alert);
+  padding-inline-start: 0.9rem;
+}
+.three-stop :where(h3) {
+  color: var(--alert);
+}
+.three-stop ul {
+  padding: 0;
+  margin-block: 0.7rem 0;
+  list-style-type: none;
+}
+.three-review summary {
+  color: var(--forest);
+}
+.three-grid,
+.three-select {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+  margin-block: 0.85rem;
+}
+.three-grid > div {
+  display: grid;
+  grid-template-columns: 4.25rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
+}
+.three-grid dt {
+  color: var(--forest);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.three-grid dd {
+  min-width: 0;
+  margin: 0;
+}
+.three-select .field,
+.three-select select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.three-grid dd :where(p + p) {
+  margin-block-start: 0.19rem;
+}
+.three-name {
+  font: 600 1.24rem / 1.2 var(--serif);
+}
+.three-total {
+  font-size: 1.14rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding-block: 0.14rem;
+}
+.three-gap,
+.three-flip {
+  color: var(--umber);
+}
+.three-gap {
+  font-size: 0.95rem;
+}
+.three-flip {
+  background: var(--warm);
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius);
+}
+@container (min-width: 39rem) {
+  .three-grid,
+  .three-select {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.3rem;
+  }
+  .three-grid > div {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    border-block-start: 1px solid var(--line);
+    padding-block-start: 0.45rem;
+  }
+}
+@container (max-width: 14rem) {
+  .three-grid > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

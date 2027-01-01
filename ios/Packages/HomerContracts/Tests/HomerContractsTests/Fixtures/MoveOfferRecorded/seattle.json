@@ -1,0 +1,28 @@
+{
+  "type": "move.offer_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "kind": "estimate",
+  "baselineId": null,
+  "documentId": null,
+  "terms": {
+    "vendor": "Sample Moving",
+    "role": "broker",
+    "carrier": null,
+    "identifier": null,
+    "quoteType": "nonbinding",
+    "total": {
+      "amountCents": 480000,
+      "currency": "USD"
+    },
+    "deposit": null,
+    "pickup": null,
+    "delivery": null,
+    "valuation": "unknown",
+    "cancellationOn": null,
+    "terms": null,
+    "written": true,
+    "surveyed": false,
+    "cashOnly": false,
+    "blankFields": false
+  }
+}

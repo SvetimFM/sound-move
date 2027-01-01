@@ -1,0 +1,96 @@
+{
+  "costs": [
+    {
+      "id": "79e0c1b9-8c85-4e22-ace8-000000000031",
+      "occurredAt": "2026-12-26T12:23:31.000Z",
+      "sheet": {
+        "title": "Professional with added help",
+        "method": "professional",
+        "offerId": "a0300000-5254-427a-8230-000000000002",
+        "reservationIds": [],
+        "lines": [
+          {
+            "category": "labor",
+            "part": "pickup",
+            "basis": "worker_time",
+            "rateLow": {
+              "amountCents": 5500,
+              "currency": "USD"
+            },
+            "rateHigh": {
+              "amountCents": 5500,
+              "currency": "USD"
+            },
+            "count": 2,
+            "low": 61,
+            "high": 126,
+            "travelLow": 0,
+            "travelHigh": 15,
+            "minimum": 120,
+            "increment": 15,
+            "allowance": null,
+            "mpgLow": null,
+            "mpgHigh": null
+          }
+        ],
+        "checked": ["labor"],
+        "aligned": false
+      },
+      "changed": []
+    }
+  ],
+  "groups": [
+    {
+      "itemId": "79e0c1b9-8c85-4e22-ace8-000000000032",
+      "quantity": 6
+    }
+  ],
+  "counts": [
+    {
+      "conditionId": "79e0c1b9-8c85-4e22-ace8-000000000033",
+      "point": "delivery",
+      "tally": {
+        "expected": 6,
+        "present": 3,
+        "damaged": 1,
+        "missing": 2
+      }
+    }
+  ],
+  "stickers": [
+    {
+      "id": "79e0c1b9-8c85-4e22-ace8-000000000034",
+      "occurredAt": "2026-12-26T12:23:34.000Z",
+      "subjectId": "79e0c1b9-8c85-4e22-ace8-000000000032",
+      "codes": ["B003", "B004", "B005"]
+    }
+  ],
+  "leads": [
+    {
+      "id": "79e0c1b9-8c85-4e22-ace8-000000000035",
+      "occurredAt": "2026-12-26T12:23:35.000Z",
+      "profile": {
+        "name": "Sample Lift",
+        "tradeName": null,
+        "role": "labor",
+        "origin": "referral",
+        "utcId": null,
+        "permit": null,
+        "usdot": null,
+        "mc": null
+      },
+      "offerIds": []
+    }
+  ],
+  "contacts": [
+    {
+      "id": "79e0c1b9-8c85-4e22-ace8-000000000036",
+      "occurredAt": "2026-12-26T12:23:36.000Z",
+      "leadId": "79e0c1b9-8c85-4e22-ace8-000000000035",
+      "kind": "survey",
+      "route": "washington",
+      "surveyOn": "2027-01-03",
+      "followUpOn": "2027-01-04"
+    }
+  ]
+}

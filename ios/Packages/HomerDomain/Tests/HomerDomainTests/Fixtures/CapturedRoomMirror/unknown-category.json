@@ -1,0 +1,7 @@
+{
+  "floor": { "widthM": 3.0, "lengthM": 3.0 },
+  "surfaces": [],
+  "objects": [
+    { "category": "treadmill", "widthM": 0.9, "lengthM": 1.8, "heightM": 1.4, "confidence": "medium" }
+  ]
+}

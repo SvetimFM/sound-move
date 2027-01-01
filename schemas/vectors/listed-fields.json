@@ -1,0 +1,358 @@
+[
+  {
+    "label": "Washington carrier with both phones",
+    "record": "basic information through permanent permit",
+    "count": 3
+  },
+  {
+    "label": "Interstate carrier with both phones",
+    "record": "authority and labeled company agree",
+    "count": 3
+  },
+  {
+    "label": "Resident leaves phone out",
+    "record": "authority and labeled company agree",
+    "includePhone": false,
+    "count": 2
+  },
+  {
+    "label": "Offer telephone still unknown",
+    "record": "basic information through permanent permit",
+    "offeredPhone": "",
+    "count": 3
+  },
+  {
+    "label": "Already copied phone, alternate layout",
+    "record": "basic information through permanent permit",
+    "listedPhone": "+1 (206) 555-0138",
+    "count": 2
+  },
+  {
+    "label": "Typed name belongs to another desk",
+    "record": "basic information through permanent permit",
+    "name": "Example Other LLC",
+    "stop": "name"
+  },
+  {
+    "label": "Cannot remove an accent",
+    "record": "authority and labeled company agree",
+    "name": "Rio Example Moving LLC",
+    "stop": "name"
+  },
+  {
+    "label": "Manual case and spacing survive",
+    "record": "basic information through permanent permit",
+    "name": "RÍO   EXAMPLE Moving LLC",
+    "count": 2
+  },
+  {
+    "label": "Decomposed accent is the same transcription",
+    "record": "authority and labeled company agree",
+    "name": "Río Example Moving LLC",
+    "count": 2
+  },
+  {
+    "label": "Do not change the formatting of a typed USDOT",
+    "record": "authority and labeled company agree",
+    "number": "US DOT #0007341",
+    "count": 2
+  },
+  {
+    "label": "Honor zeros in the official permit",
+    "record": "basic information through permanent permit",
+    "number": "HG00719",
+    "stop": "number"
+  },
+  {
+    "label": "Honor zero in federal registration",
+    "record": "authority and labeled company agree",
+    "number": "USDOT 007341",
+    "stop": "number"
+  },
+  {
+    "label": "Recheck an already typed different telephone",
+    "record": "authority and labeled company agree",
+    "listedPhone": "206 555 0188",
+    "stop": "phone"
+  },
+  {
+    "label": "Even omitting the phone doesn't hide a difference",
+    "record": "authority and labeled company agree",
+    "listedPhone": "206-555-0188",
+    "includePhone": false,
+    "stop": "phone"
+  },
+  {
+    "label": "Do not combine two permit sources",
+    "record": "basic information through permanent permit",
+    "permitLine": "207 Household Goods Carriers Active HG000719 Permanent",
+    "stop": "row"
+  },
+  {
+    "label": "Active but cancelled permit",
+    "record": "active company with canceled household permit",
+    "stop": "restricted"
+  },
+  {
+    "label": "Active row but inactive account",
+    "record": "nonactive account with active permit",
+    "stop": "inactive"
+  },
+  {
+    "label": "Suspended row",
+    "record": "suspended entry with unrelated active account",
+    "stop": "restricted"
+  },
+  {
+    "label": "Temporary permit with exact THG",
+    "record": "temporary, no public USDOT",
+    "printed": "THG000719",
+    "count": 3,
+    "note": "temporary"
+  },
+  {
+    "label": "Temporary term cannot replace an HG",
+    "record": "temporary, no public USDOT",
+    "printed": "HG000719",
+    "stop": "paper"
+  },
+  {
+    "label": "Broker only statement for a carrier",
+    "record": "broker statement",
+    "stop": "role"
+  },
+  {
+    "label": "Broker statement with own registration",
+    "record": "broker statement",
+    "role": "broker",
+    "count": 3
+  },
+  {
+    "label": "Carrier statement for a broker",
+    "record": "authority and labeled company agree",
+    "role": "broker",
+    "stop": "role"
+  },
+  {
+    "label": "UTC transport entry in arranger review",
+    "record": "basic information through permanent permit",
+    "role": "broker",
+    "stop": "role"
+  },
+  {
+    "label": "US statement covers either role",
+    "record": "authority for either activity, freight forwarder number",
+    "count": 3,
+    "note": "mixed"
+  },
+  {
+    "label": "US statement covers either role for broker",
+    "record": "authority for either activity, freight forwarder number",
+    "role": "broker",
+    "count": 3,
+    "note": "mixed"
+  },
+  {
+    "label": "Explicit negative",
+    "record": "official negative language",
+    "stop": "restricted"
+  },
+  {
+    "label": "No phone available beyond a fax",
+    "record": "primary has only a fax",
+    "count": 2,
+    "note": "noPhone"
+  },
+  {
+    "label": "No primary contact",
+    "record": "report contact and representative only",
+    "count": 2,
+    "note": "noPhone"
+  },
+  {
+    "label": "Extension is not a complete phone comparison",
+    "record": "primary has an extension",
+    "count": 2,
+    "note": "noPhone"
+  },
+  {
+    "label": "Interstate fax only",
+    "record": "blank office, populated fax",
+    "count": 2,
+    "note": "noPhone"
+  },
+  {
+    "label": "Interstate extension",
+    "record": "extension near telephone",
+    "count": 2,
+    "note": "noPhone"
+  },
+  {
+    "label": "Different seller spelling",
+    "record": "basic information through permanent permit",
+    "business": "Río ExampleMoving LLC",
+    "stop": "business"
+  },
+  {
+    "label": "Version missing a printed registration",
+    "record": "basic information through permanent permit",
+    "printed": "",
+    "count": 3,
+    "note": "paper"
+  },
+  {
+    "label": "Different printed permit even by one zero",
+    "record": "basic information through permanent permit",
+    "printed": "HG00719",
+    "stop": "paper"
+  },
+  {
+    "label": "Never map an MC number to a USDOT",
+    "record": "broker statement",
+    "role": "broker",
+    "printed": "MC 0007341",
+    "stop": "paper"
+  },
+  {
+    "label": "Read a separate carrier's own copy",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "paper": "USDOT 0007341",
+    "count": 3
+  },
+  {
+    "label": "Do not invent carrier paperwork",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "count": 3,
+    "note": "paper"
+  },
+  {
+    "label": "Carrier paper is off by one zero",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "paper": "USDOT 007341",
+    "stop": "paper"
+  },
+  {
+    "label": "Seller's number printed twice",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "printed": "USDOT 0007341",
+    "paper": "USDOT 0007341",
+    "stop": "seller"
+  },
+  {
+    "label": "Seller cannot supply carrier's blank",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "printed": "USDOT 0007341",
+    "stop": "seller"
+  },
+  {
+    "label": "A matching suffix does not make MC and USDOT equal",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "printed": "MC 0007341",
+    "paper": "USDOT 0007341",
+    "count": 3
+  },
+  {
+    "label": "A named carrier with a different business name",
+    "record": "authority and labeled company agree",
+    "party": "carrier",
+    "business": "Fictional Truck LLC",
+    "stop": "business"
+  },
+  {
+    "label": "Do not fill read-only details with a broker's statement",
+    "record": "broker statement",
+    "party": "carrier",
+    "stop": "role"
+  },
+  {
+    "label": "Alert on different phone from the offer",
+    "record": "basic information through permanent permit",
+    "offeredPhone": "206-555-0111",
+    "count": 3,
+    "note": "different"
+  },
+  {
+    "label": "Do not hide a known phone discrepancy",
+    "record": "basic information through permanent permit",
+    "offeredPhone": "206-555-0111",
+    "includePhone": false,
+    "stop": "compare"
+  },
+  {
+    "label": "Partial phone to complete by hand",
+    "record": "basic information through permanent permit",
+    "offeredPhone": "206",
+    "count": 3,
+    "note": "partial"
+  },
+  {
+    "label": "Manual matching values remain as typed",
+    "record": "basic information through permanent permit",
+    "name": "Río Example Moving LLC",
+    "number": "HG #000719",
+    "listedPhone": "206.555.0138",
+    "stop": "filled"
+  },
+  {
+    "label": "Only a listed phone is missing",
+    "record": "basic information through permanent permit",
+    "name": "Río Example Moving LLC",
+    "number": "HG000719",
+    "count": 1
+  },
+  {
+    "label": "Company contact without a clear role",
+    "record": "authority and labeled company agree",
+    "role": "unknown",
+    "count": 3,
+    "note": "uncertain"
+  },
+  {
+    "label": "Do not accept two records",
+    "record": "basic information through permanent permit",
+    "duplicate": true,
+    "stop": "unreadable"
+  },
+  {
+    "label": "Manual review after unreadable copy",
+    "record": "authority and labeled company agree",
+    "source": "junk",
+    "stop": "unreadable"
+  },
+  {
+    "label": "No echo of oversized source",
+    "record": "authority and labeled company agree",
+    "long": true,
+    "stop": "unreadable"
+  },
+  {
+    "label": "Wrong state for this record",
+    "record": "basic information through permanent permit",
+    "route": "interstate",
+    "stop": "unreadable"
+  },
+  {
+    "label": "Wrong country directory",
+    "record": "authority and labeled company agree",
+    "route": "washington",
+    "stop": "unreadable"
+  },
+  {
+    "label": "Unknown route",
+    "record": "basic information through permanent permit",
+    "route": "unknown",
+    "stop": "unsupported"
+  },
+  {
+    "label": "Other state",
+    "record": "authority and labeled company agree",
+    "route": "otherState",
+    "stop": "unsupported"
+  }
+]

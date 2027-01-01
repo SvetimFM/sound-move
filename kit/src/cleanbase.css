@@ -1,0 +1,254 @@
+:root {
+  --paper: #faf7ef;
+  --sheet: #fffdf8;
+  --ink: #203b32;
+  --forest: #134f40;
+  --pine: #0f5945;
+  --on-forest: #fffdf3;
+  --secondary: #53635b;
+  --line: #c9cfbf;
+  --edge: #6e8071;
+  --wash: #e4ede2;
+  --soft: #eeeadd;
+  --warm: #f8ecd7;
+  --umber: #874416;
+  --alert: #953222;
+  --ring: #116aa1;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Avenir Next", "Avenir", "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  color-scheme: light;
+  font: 500 100% / 1.55 var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #13241c;
+    --sheet: #20352d;
+    --ink: #faf4df;
+    --pine: #acdcbc;
+    --forest: #c2e5cd;
+    --on-forest: #14332a;
+    --secondary: #bdcabe;
+    --line: #465f53;
+    --edge: #85988b;
+    --wash: #253e32;
+    --soft: #2e4036;
+    --warm: #42321f;
+    --alert: #ffb4a2;
+    --umber: #ffc682;
+    --ring: #8bcfff;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+fieldset,
+legend,
+ul {
+  margin: 0;
+  padding: 0;
+}
+fieldset {
+  border: 0;
+  min-inline-size: 0;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+summary {
+  cursor: pointer;
+}
+a {
+  color: var(--pine);
+}
+#clean-paper {
+  display: none;
+}
+.co-basic,
+.co-stand {
+  width: min(100%, 71rem);
+  margin-inline: auto;
+  padding: 0 max(1.1rem, 4vw, env(safe-area-inset-right)) 2rem
+    max(1.1rem, 4vw, env(safe-area-inset-left));
+}
+.co-basic {
+  max-width: 45rem;
+  padding-block: 2rem;
+}
+.co-basic + .co-basic {
+  border-top: 1px solid var(--edge);
+}
+.co-stand .co-brand,
+.co-stand .co-lead,
+.co-brandname {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.co-stand .co-brand {
+  border-bottom: 1px solid var(--edge);
+  padding-top: max(0.8rem, env(safe-area-inset-top));
+  padding-bottom: 0.8rem;
+}
+.co-stand .co-brandname {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+.co-stand .co-brandname b {
+  font: 700 1.55rem / 1.2 var(--serif);
+  color: var(--forest);
+  letter-spacing: -0.045em;
+}
+.co-stand .co-brandname span {
+  font-size: 0.925rem;
+  color: var(--secondary);
+}
+.co-stand .co-lead {
+  margin-block: clamp(1.2rem, 3vh, 2.4rem) 1.2rem;
+}
+.co-stand .co-deck {
+  max-width: 34rem;
+  font-size: clamp(1.025rem, 1.7vw, 1.2rem);
+  line-height: 1.4;
+  color: var(--secondary);
+  margin-top: 0.6rem;
+}
+.co-stand .co-art {
+  width: clamp(10rem, 24vw, 17.625rem);
+  height: auto;
+  flex-shrink: 0;
+}
+.co-stand .co-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15.5rem, 31%);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+  margin-top: 2rem;
+}
+.co-stand .co-mobile {
+  display: none;
+}
+.co-stand aside {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(1.4rem, 3vw, 2.4rem);
+}
+.co-stand .co-work {
+  min-width: 0;
+}
+.co-stand .co-actions {
+  position: sticky;
+  bottom: 0;
+  padding: 1rem 0 max(1rem, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  margin-top: 1.4rem;
+  background: var(--paper);
+}
+.co-stand .co-contact {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1.4rem;
+  margin-bottom: 1.25rem;
+}
+.co-stand .co-contact .co-number,
+.co-basic .co-contact .co-number {
+  display: block;
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+}
+.co-stand button,
+.co-stand a,
+.co-stand summary {
+  scroll-margin-block: 1.5rem 7rem;
+}
+@media (max-width: 51rem) {
+  .co-stand .co-main {
+    display: block;
+    margin-top: 1rem;
+  }
+  .co-stand aside {
+    border-left: none;
+    padding-left: 0;
+    margin-top: 1rem;
+  }
+  .co-stand .co-mobile {
+    display: block;
+  }
+  .co-stand .co-brandname span {
+    font-size: 0.825rem;
+  }
+  .co-stand .co-brandname {
+    column-gap: 0.7rem;
+  }
+  .co-stand .co-art {
+    width: 20vw;
+  }
+}
+@media (max-width: 38rem) {
+  .co-stand .co-art {
+    display: none;
+  }
+  .co-stand .co-lead {
+    margin-block: 1rem;
+  }
+  .co-stand .co-brandname {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .co-stand .co-brand {
+    padding-block: 0.65rem;
+  }
+}
+@media (max-height: 29rem) {
+  .co-stand .co-actions {
+    position: static;
+  }
+}
+@media print {
+  :root {
+    color-scheme: light;
+    color: #151515;
+    background: #fff;
+    font:
+      11pt / 1.4 system-ui,
+      sans-serif;
+  }
+  @page {
+    margin: 0.6in;
+  }
+  body:has(#clean-paper:not(:empty)) #cleanout {
+    display: none;
+  }
+  #clean-paper:not(:empty) {
+    display: block;
+  }
+  .co-basic {
+    padding: 0;
+  }
+  .co-basic + .co-basic {
+    break-before: page;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveTaskChanged.schema.json",
+  "title": "MoveTaskChanged",
+  "description": "A reversible checklist action for a stable task key.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.task_changed"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "key": {
+      "description": "Stable task key independent of display order or wording.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "done": {
+      "description": "Whether the task is checked.",
+      "type": "boolean"
+    }
+  },
+  "required": ["type", "moveId", "key", "done"]
+}

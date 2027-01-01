@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisExtraItem.schema.json",
+  "title": "QuoteAnalysisExtraItem",
+  "description": "A concept the quote lists that no household item matches (docs/briefs/phase-1d-diff-and-risk.md deliverable 2: 'extra on the quote'). Mirrors HomerDomain's own ExtraQuoteItem.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "The quote's own text for this item.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "quantity": {
+      "description": "How many the quote lists.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    }
+  },
+  "required": ["description", "quantity"]
+}

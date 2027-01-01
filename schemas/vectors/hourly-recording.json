@@ -1,0 +1,3477 @@
+{
+  "rates": {
+    "nearest": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_time",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "up": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_time",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "combine": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 29,
+      "high": 29,
+      "travelLow": 31,
+      "travelHigh": 31,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "alternate": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "crew-range": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 67,
+      "high": 68,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "worker-range": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": 3,
+      "low": 66,
+      "high": 66,
+      "travelLow": 1,
+      "travelHigh": 2,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "four-small": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 1
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 1
+      },
+      "count": null,
+      "low": 8,
+      "high": 8,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 0,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "extreme": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 29761
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 29761
+      },
+      "count": 100,
+      "low": 10080,
+      "high": 10080,
+      "travelLow": 10080,
+      "travelHigh": 10080,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "too much": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 29762
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 29762
+      },
+      "count": 100,
+      "low": 10080,
+      "high": 10080,
+      "travelLow": 10080,
+      "travelHigh": 10080,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 1": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 1,
+      "high": 1,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 2": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 2,
+      "high": 2,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 3": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 3,
+      "high": 3,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 4": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 4,
+      "high": 4,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 5": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 5,
+      "high": 5,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 6": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 6,
+      "high": 6,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 7": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 7,
+      "high": 7,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 8": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 8,
+      "high": 8,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 9": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 9,
+      "high": 9,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 10": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 10,
+      "high": 10,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 11": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 11,
+      "high": 11,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 12": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 12,
+      "high": 12,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 13": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 13,
+      "high": 13,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 14": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 14,
+      "high": 14,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 15": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 15,
+      "high": 15,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 16": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 16,
+      "high": 16,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 17": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 17,
+      "high": 17,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 18": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 18,
+      "high": 18,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 19": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 19,
+      "high": 19,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 20": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 20,
+      "high": 20,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 21": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 21,
+      "high": 21,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 22": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 22,
+      "high": 22,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 23": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 23,
+      "high": 23,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 24": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 24,
+      "high": 24,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 25": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 25,
+      "high": 25,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 26": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 26,
+      "high": 26,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 27": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 27,
+      "high": 27,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 28": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 28,
+      "high": 28,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 29": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 29,
+      "high": 29,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 30": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 30,
+      "high": 30,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 31": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 31,
+      "high": 31,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 32": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 32,
+      "high": 32,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "minute 33": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14281
+      },
+      "count": null,
+      "low": 33,
+      "high": 33,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 0": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 15394
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 15394
+      },
+      "count": 1,
+      "low": 301,
+      "high": 308,
+      "travelLow": 36,
+      "travelHigh": 47,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 1": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14977
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14978
+      },
+      "count": 1,
+      "low": 180,
+      "high": 207,
+      "travelLow": 38,
+      "travelHigh": 46,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 2": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 10135
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 10137
+      },
+      "count": null,
+      "low": 333,
+      "high": 359,
+      "travelLow": 34,
+      "travelHigh": 43,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 3": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 11496
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 11499
+      },
+      "count": 1,
+      "low": 212,
+      "high": 216,
+      "travelLow": 36,
+      "travelHigh": 43,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 4": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 33550
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 33554
+      },
+      "count": 2,
+      "low": 249,
+      "high": 250,
+      "travelLow": 43,
+      "travelHigh": 53,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 5": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 34844
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 34849
+      },
+      "count": 3,
+      "low": 481,
+      "high": 504,
+      "travelLow": 37,
+      "travelHigh": 37,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 6": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 29363
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 29369
+      },
+      "count": null,
+      "low": 491,
+      "high": 492,
+      "travelLow": 41,
+      "travelHigh": 56,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 7": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 51231
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 51238
+      },
+      "count": 3,
+      "low": 367,
+      "high": 385,
+      "travelLow": 16,
+      "travelHigh": 20,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 8": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 52606
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 52614
+      },
+      "count": 1,
+      "low": 55,
+      "high": 66,
+      "travelLow": 12,
+      "travelHigh": 23,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 9": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 32490
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 32499
+      },
+      "count": null,
+      "low": 328,
+      "high": 339,
+      "travelLow": 25,
+      "travelHigh": 28,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 10": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 51815
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 51825
+      },
+      "count": null,
+      "low": 372,
+      "high": 377,
+      "travelLow": 10,
+      "travelHigh": 21,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 11": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 30354
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 30365
+      },
+      "count": 1,
+      "low": 428,
+      "high": 437,
+      "travelLow": 0,
+      "travelHigh": 15,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 12": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 22641
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 22653
+      },
+      "count": 2,
+      "low": 494,
+      "high": 508,
+      "travelLow": 38,
+      "travelHigh": 51,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 13": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 41332
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 41345
+      },
+      "count": 3,
+      "low": 95,
+      "high": 103,
+      "travelLow": 3,
+      "travelHigh": 17,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 14": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 50346
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 50360
+      },
+      "count": null,
+      "low": 264,
+      "high": 292,
+      "travelLow": 13,
+      "travelHigh": 18,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 15": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 55869
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 55884
+      },
+      "count": 3,
+      "low": 304,
+      "high": 316,
+      "travelLow": 4,
+      "travelHigh": 6,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 16": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18736
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18752
+      },
+      "count": 3,
+      "low": 415,
+      "high": 418,
+      "travelLow": 12,
+      "travelHigh": 14,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 17": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31673
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31690
+      },
+      "count": 1,
+      "low": 252,
+      "high": 271,
+      "travelLow": 41,
+      "travelHigh": 44,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 18": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 50740
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 50758
+      },
+      "count": 1,
+      "low": 162,
+      "high": 171,
+      "travelLow": 10,
+      "travelHigh": 15,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 19": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 36100
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 36119
+      },
+      "count": 1,
+      "low": 221,
+      "high": 234,
+      "travelLow": 42,
+      "travelHigh": 54,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 20": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 36394
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 36414
+      },
+      "count": null,
+      "low": 328,
+      "high": 346,
+      "travelLow": 9,
+      "travelHigh": 18,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 21": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 13050
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 13071
+      },
+      "count": 2,
+      "low": 490,
+      "high": 504,
+      "travelLow": 43,
+      "travelHigh": 58,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 22": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 9408
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 9430
+      },
+      "count": 1,
+      "low": 526,
+      "high": 543,
+      "travelLow": 21,
+      "travelHigh": 30,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 23": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 6650
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 6673
+      },
+      "count": 2,
+      "low": 373,
+      "high": 395,
+      "travelLow": 25,
+      "travelHigh": 39,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 24": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 34331
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 34355
+      },
+      "count": 3,
+      "low": 150,
+      "high": 169,
+      "travelLow": 7,
+      "travelHigh": 21,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 25": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 20989
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 21014
+      },
+      "count": null,
+      "low": 110,
+      "high": 130,
+      "travelLow": 33,
+      "travelHigh": 36,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 26": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 52425
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 52451
+      },
+      "count": 1,
+      "low": 246,
+      "high": 276,
+      "travelLow": 16,
+      "travelHigh": 31,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 27": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 10646
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 10673
+      },
+      "count": 3,
+      "low": 423,
+      "high": 447,
+      "travelLow": 35,
+      "travelHigh": 39,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 28": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 26216
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 26244
+      },
+      "count": 10,
+      "low": 607,
+      "high": 613,
+      "travelLow": 30,
+      "travelHigh": 45,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 29": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18084
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18113
+      },
+      "count": 2,
+      "low": 238,
+      "high": 240,
+      "travelLow": 25,
+      "travelHigh": 39,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 30": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 17201
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 17231
+      },
+      "count": 2,
+      "low": 607,
+      "high": 608,
+      "travelLow": 15,
+      "travelHigh": 30,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 31": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 25603
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 25634
+      },
+      "count": 10,
+      "low": 91,
+      "high": 112,
+      "travelLow": 7,
+      "travelHigh": 10,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 32": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 17705
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 17737
+      },
+      "count": null,
+      "low": 625,
+      "high": 652,
+      "travelLow": 12,
+      "travelHigh": 27,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 33": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31225
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31258
+      },
+      "count": 2,
+      "low": 63,
+      "high": 83,
+      "travelLow": 5,
+      "travelHigh": 9,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 34": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 16165
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 16199
+      },
+      "count": null,
+      "low": 152,
+      "high": 163,
+      "travelLow": 5,
+      "travelHigh": 9,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 35": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 52621
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 52656
+      },
+      "count": 1,
+      "low": 178,
+      "high": 193,
+      "travelLow": 25,
+      "travelHigh": 28,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 36": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 386
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 422
+      },
+      "count": 3,
+      "low": 323,
+      "high": 327,
+      "travelLow": 29,
+      "travelHigh": 36,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 37": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 2570
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 2607
+      },
+      "count": 1,
+      "low": 160,
+      "high": 172,
+      "travelLow": 43,
+      "travelHigh": 50,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 38": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 55604
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 55642
+      },
+      "count": 1,
+      "low": 361,
+      "high": 390,
+      "travelLow": 6,
+      "travelHigh": 20,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 39": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 49264
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 49303
+      },
+      "count": null,
+      "low": 540,
+      "high": 557,
+      "travelLow": 8,
+      "travelHigh": 14,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 40": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 26548
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 26588
+      },
+      "count": null,
+      "low": 421,
+      "high": 443,
+      "travelLow": 21,
+      "travelHigh": 30,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 41": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 12732
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 12773
+      },
+      "count": 3,
+      "low": 281,
+      "high": 295,
+      "travelLow": 27,
+      "travelHigh": 41,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 42": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 29411
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 29453
+      },
+      "count": 2,
+      "low": 564,
+      "high": 592,
+      "travelLow": 28,
+      "travelHigh": 31,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 43": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 15546
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 15589
+      },
+      "count": 10,
+      "low": 298,
+      "high": 311,
+      "travelLow": 10,
+      "travelHigh": 14,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 44": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31690
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31734
+      },
+      "count": 1,
+      "low": 594,
+      "high": 613,
+      "travelLow": 43,
+      "travelHigh": 57,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 45": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31175
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31220
+      },
+      "count": 10,
+      "low": 493,
+      "high": 504,
+      "travelLow": 40,
+      "travelHigh": 41,
+      "minimum": 1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 46": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 55882
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 55928
+      },
+      "count": 2,
+      "low": 308,
+      "high": 330,
+      "travelLow": 29,
+      "travelHigh": 29,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 47": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 46415
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 46462
+      },
+      "count": 10,
+      "low": 348,
+      "high": 374,
+      "travelLow": 20,
+      "travelHigh": 26,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 48": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 54277
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 54325
+      },
+      "count": 1,
+      "low": 198,
+      "high": 201,
+      "travelLow": 4,
+      "travelHigh": 13,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 49": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31174
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31223
+      },
+      "count": 10,
+      "low": 78,
+      "high": 91,
+      "travelLow": 35,
+      "travelHigh": 35,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 50": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 22426
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 22476
+      },
+      "count": 1,
+      "low": 566,
+      "high": 570,
+      "travelLow": 41,
+      "travelHigh": 44,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 51": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18786
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18837
+      },
+      "count": null,
+      "low": 267,
+      "high": 274,
+      "travelLow": 26,
+      "travelHigh": 38,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 52": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 14212
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 14264
+      },
+      "count": 10,
+      "low": 628,
+      "high": 628,
+      "travelLow": 24,
+      "travelHigh": 30,
+      "minimum": 65,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 53": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 10208
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 10261
+      },
+      "count": 3,
+      "low": 443,
+      "high": 460,
+      "travelLow": 30,
+      "travelHigh": 31,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 54": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 41835
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 41889
+      },
+      "count": 10,
+      "low": 319,
+      "high": 327,
+      "travelLow": 33,
+      "travelHigh": 47,
+      "minimum": 30,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 55": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 31366
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 31421
+      },
+      "count": 2,
+      "low": 356,
+      "high": 382,
+      "travelLow": 27,
+      "travelHigh": 34,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 56": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 45
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 101
+      },
+      "count": 2,
+      "low": 177,
+      "high": 195,
+      "travelLow": 40,
+      "travelHigh": 51,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 57": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 52224
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 52281
+      },
+      "count": null,
+      "low": 625,
+      "high": 649,
+      "travelLow": 28,
+      "travelHigh": 38,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 58": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 55564
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 55622
+      },
+      "count": 3,
+      "low": 206,
+      "high": 231,
+      "travelLow": 11,
+      "travelHigh": 20,
+      "minimum": 240,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift 59": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 17184
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 17243
+      },
+      "count": 10,
+      "low": 88,
+      "high": 104,
+      "travelLow": 25,
+      "travelHigh": 34,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "zero observed": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 0,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "round to zero": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 1,
+      "high": 61,
+      "travelLow": 1,
+      "travelHigh": 1,
+      "minimum": 0,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "wrong increment": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 10,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "shift minimum": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": -1,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "missing workers": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "worker_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "crew count": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": 4,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "excess": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 10081,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "travel order": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 15,
+      "travelHigh": 14,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null
+    },
+    "surcharge hidden": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": 10
+    },
+    "mixed": {
+      "category": "labor",
+      "part": "whole_move",
+      "basis": "crew_quarter",
+      "rateLow": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "rateHigh": {
+        "currency": "USD",
+        "amountCents": 18000
+      },
+      "count": null,
+      "low": 61,
+      "high": 61,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 60,
+      "increment": 15,
+      "allowance": 0,
+      "mpgLow": null,
+      "mpgHigh": null
+    }
+  },
+  "cases": [
+    {
+      "name": "nearest",
+      "lines": ["nearest"],
+      "low": 18000,
+      "high": 18000
+    },
+    {
+      "name": "minute",
+      "lines": ["minute"],
+      "low": 18300,
+      "high": 18300
+    },
+    {
+      "name": "up",
+      "lines": ["up"],
+      "low": 22500,
+      "high": 22500
+    },
+    {
+      "name": "combine",
+      "lines": ["combine"],
+      "low": 18000,
+      "high": 18000
+    },
+    {
+      "name": "alternate",
+      "lines": ["alternate"],
+      "low": 19500,
+      "high": 19500
+    },
+    {
+      "name": "crew-range",
+      "lines": ["crew-range"],
+      "low": 18000,
+      "high": 22500
+    },
+    {
+      "name": "worker-range",
+      "lines": ["worker-range"],
+      "low": 54000,
+      "high": 67500
+    },
+    {
+      "name": "four-small",
+      "lines": ["four-small"],
+      "low": 0,
+      "high": 1
+    },
+    {
+      "name": "exact sum",
+      "lines": ["four-small", "four-small", "four-small", "four-small"],
+      "low": 1,
+      "high": 1
+    },
+    {
+      "name": "alternating",
+      "lines": ["nearest", "four-small", "minute", "up", "worker-range"],
+      "low": 112800,
+      "high": 126301
+    },
+    {
+      "name": "extreme",
+      "lines": ["extreme"],
+      "low": 999969600,
+      "high": 999969600
+    },
+    {
+      "name": "too much",
+      "lines": ["too much"]
+    },
+    {
+      "name": "minute 1",
+      "lines": ["minute 1"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 2",
+      "lines": ["minute 2"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 3",
+      "lines": ["minute 3"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 4",
+      "lines": ["minute 4"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 5",
+      "lines": ["minute 5"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 6",
+      "lines": ["minute 6"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 7",
+      "lines": ["minute 7"],
+      "low": 238,
+      "high": 239
+    },
+    {
+      "name": "minute 8",
+      "lines": ["minute 8"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 9",
+      "lines": ["minute 9"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 10",
+      "lines": ["minute 10"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 11",
+      "lines": ["minute 11"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 12",
+      "lines": ["minute 12"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 13",
+      "lines": ["minute 13"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 14",
+      "lines": ["minute 14"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 15",
+      "lines": ["minute 15"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 16",
+      "lines": ["minute 16"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 17",
+      "lines": ["minute 17"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 18",
+      "lines": ["minute 18"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 19",
+      "lines": ["minute 19"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 20",
+      "lines": ["minute 20"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 21",
+      "lines": ["minute 21"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 22",
+      "lines": ["minute 22"],
+      "low": 3570,
+      "high": 3571
+    },
+    {
+      "name": "minute 23",
+      "lines": ["minute 23"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 24",
+      "lines": ["minute 24"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 25",
+      "lines": ["minute 25"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 26",
+      "lines": ["minute 26"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 27",
+      "lines": ["minute 27"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 28",
+      "lines": ["minute 28"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 29",
+      "lines": ["minute 29"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 30",
+      "lines": ["minute 30"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 31",
+      "lines": ["minute 31"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 32",
+      "lines": ["minute 32"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "minute 33",
+      "lines": ["minute 33"],
+      "low": 7140,
+      "high": 7141
+    },
+    {
+      "name": "shift 0",
+      "lines": ["shift 0"],
+      "low": 84667,
+      "high": 92364
+    },
+    {
+      "name": "shift 1",
+      "lines": ["shift 1"],
+      "low": 56163,
+      "high": 63657
+    },
+    {
+      "name": "shift 2",
+      "lines": ["shift 2"],
+      "low": 60810,
+      "high": 68425
+    },
+    {
+      "name": "shift 3",
+      "lines": ["shift 3"],
+      "low": 48858,
+      "high": 48871
+    },
+    {
+      "name": "shift 4",
+      "lines": ["shift 4"],
+      "low": 318725,
+      "high": 335540
+    },
+    {
+      "name": "shift 5",
+      "lines": ["shift 5"],
+      "low": 914655,
+      "high": 940923
+    },
+    {
+      "name": "shift 6",
+      "lines": ["shift 6"],
+      "low": 256926,
+      "high": 271664
+    },
+    {
+      "name": "shift 7",
+      "lines": ["shift 7"],
+      "low": 999004,
+      "high": 1037570
+    },
+    {
+      "name": "shift 8",
+      "lines": ["shift 8"],
+      "low": 56989,
+      "high": 78921
+    },
+    {
+      "name": "shift 9",
+      "lines": ["shift 9"],
+      "low": 194940,
+      "high": 194994
+    },
+    {
+      "name": "shift 10",
+      "lines": ["shift 10"],
+      "low": 323843,
+      "high": 349819
+    },
+    {
+      "name": "shift 11",
+      "lines": ["shift 11"],
+      "low": 220066,
+      "high": 227738
+    },
+    {
+      "name": "shift 12",
+      "lines": ["shift 12"],
+      "low": 396217,
+      "high": 419081
+    },
+    {
+      "name": "shift 13",
+      "lines": ["shift 13"],
+      "low": 247992,
+      "high": 248070
+    },
+    {
+      "name": "shift 14",
+      "lines": ["shift 14"],
+      "low": 226557,
+      "high": 264390
+    },
+    {
+      "name": "shift 15",
+      "lines": ["shift 15"],
+      "low": 879936,
+      "high": 880173
+    },
+    {
+      "name": "shift 16",
+      "lines": ["shift 16"],
+      "low": 393456,
+      "high": 407856
+    },
+    {
+      "name": "shift 17",
+      "lines": ["shift 17"],
+      "low": 158365,
+      "high": 166373
+    },
+    {
+      "name": "shift 18",
+      "lines": ["shift 18"],
+      "low": 139535,
+      "high": 152274
+    },
+    {
+      "name": "shift 19",
+      "lines": ["shift 19"],
+      "low": 162450,
+      "high": 171566
+    },
+    {
+      "name": "shift 20",
+      "lines": ["shift 20"],
+      "low": 200167,
+      "high": 218484
+    },
+    {
+      "name": "shift 21",
+      "lines": ["shift 21"],
+      "low": 234900,
+      "high": 241814
+    },
+    {
+      "name": "shift 22",
+      "lines": ["shift 22"],
+      "low": 84672,
+      "high": 89585
+    },
+    {
+      "name": "shift 23",
+      "lines": ["shift 23"],
+      "low": 89775,
+      "high": 96759
+    },
+    {
+      "name": "shift 24",
+      "lines": ["shift 24"],
+      "low": 411972,
+      "high": 412260
+    },
+    {
+      "name": "shift 25",
+      "lines": ["shift 25"],
+      "low": 52472,
+      "high": 57789
+    },
+    {
+      "name": "shift 26",
+      "lines": ["shift 26"],
+      "low": 222806,
+      "high": 262255
+    },
+    {
+      "name": "shift 27",
+      "lines": ["shift 27"],
+      "low": 247519,
+      "high": 256152
+    },
+    {
+      "name": "shift 28",
+      "lines": ["shift 28"],
+      "low": 2752680,
+      "high": 2886840
+    },
+    {
+      "name": "shift 29",
+      "lines": ["shift 29"],
+      "low": 162756,
+      "high": 172074
+    },
+    {
+      "name": "shift 30",
+      "lines": ["shift 30"],
+      "low": 352620,
+      "high": 370467
+    },
+    {
+      "name": "shift 31",
+      "lines": ["shift 31"],
+      "low": 448052,
+      "high": 512680
+    },
+    {
+      "name": "shift 32",
+      "lines": ["shift 32"],
+      "low": 185902,
+      "high": 199542
+    },
+    {
+      "name": "shift 33",
+      "lines": ["shift 33"],
+      "low": 249800,
+      "high": 250064
+    },
+    {
+      "name": "shift 34",
+      "lines": ["shift 34"],
+      "low": 64660,
+      "high": 64796
+    },
+    {
+      "name": "shift 35",
+      "lines": ["shift 35"],
+      "low": 210484,
+      "high": 210624
+    },
+    {
+      "name": "shift 36",
+      "lines": ["shift 36"],
+      "low": 6658,
+      "high": 7596
+    },
+    {
+      "name": "shift 37",
+      "lines": ["shift 37"],
+      "low": 8995,
+      "high": 9777
+    },
+    {
+      "name": "shift 38",
+      "lines": ["shift 38"],
+      "low": 333624,
+      "high": 375584
+    },
+    {
+      "name": "shift 39",
+      "lines": ["shift 39"],
+      "low": 455692,
+      "high": 468379
+    },
+    {
+      "name": "shift 40",
+      "lines": ["shift 40"],
+      "low": 192473,
+      "high": 212704
+    },
+    {
+      "name": "shift 41",
+      "lines": ["shift 41"],
+      "low": 200529,
+      "high": 210755
+    },
+    {
+      "name": "shift 42",
+      "lines": ["shift 42"],
+      "low": 573514,
+      "high": 618513
+    },
+    {
+      "name": "shift 43",
+      "lines": ["shift 43"],
+      "low": 816165,
+      "high": 857395
+    },
+    {
+      "name": "shift 44",
+      "lines": ["shift 44"],
+      "low": 332745,
+      "high": 357008
+    },
+    {
+      "name": "shift 45",
+      "lines": ["shift 45"],
+      "low": 2805750,
+      "high": 2809800
+    },
+    {
+      "name": "shift 46",
+      "lines": ["shift 46"],
+      "low": 614702,
+      "high": 671136
+    },
+    {
+      "name": "shift 47",
+      "lines": ["shift 47"],
+      "low": 2900937,
+      "high": 3136185
+    },
+    {
+      "name": "shift 48",
+      "lines": ["shift 48"],
+      "low": 176400,
+      "high": 190138
+    },
+    {
+      "name": "shift 49",
+      "lines": ["shift 49"],
+      "low": 1246960,
+      "high": 1248920
+    },
+    {
+      "name": "shift 50",
+      "lines": ["shift 50"],
+      "low": 224260,
+      "high": 230379
+    },
+    {
+      "name": "shift 51",
+      "lines": ["shift 51"],
+      "low": 93930,
+      "high": 98895
+    },
+    {
+      "name": "shift 52",
+      "lines": ["shift 52"],
+      "low": 1527790,
+      "high": 1569040
+    },
+    {
+      "name": "shift 53",
+      "lines": ["shift 53"],
+      "low": 244992,
+      "high": 253960
+    },
+    {
+      "name": "shift 54",
+      "lines": ["shift 54"],
+      "low": 2405512,
+      "high": 2618063
+    },
+    {
+      "name": "shift 55",
+      "lines": ["shift 55"],
+      "low": 407758,
+      "high": 439894
+    },
+    {
+      "name": "shift 56",
+      "lines": ["shift 56"],
+      "low": 360,
+      "high": 808
+    },
+    {
+      "name": "shift 57",
+      "lines": ["shift 57"],
+      "low": 574464,
+      "high": 601232
+    },
+    {
+      "name": "shift 58",
+      "lines": ["shift 58"],
+      "low": 666768,
+      "high": 709181
+    },
+    {
+      "name": "shift 59",
+      "lines": ["shift 59"],
+      "low": 343680,
+      "high": 387968
+    },
+    {
+      "name": "multi 0",
+      "lines": [
+        "shift 59",
+        "shift 4",
+        "shift 37",
+        "shift 22",
+        "shift 9",
+        "shift 19",
+        "shift 16",
+        "shift 38",
+        "shift 32",
+        "shift 40"
+      ],
+      "low": 2218917,
+      "high": 2385113
+    },
+    {
+      "name": "multi 1",
+      "lines": [
+        "shift 16",
+        "shift 17",
+        "shift 4",
+        "shift 22",
+        "shift 28",
+        "shift 26",
+        "shift 41",
+        "shift 53",
+        "shift 34",
+        "shift 8"
+      ],
+      "low": 4497875,
+      "high": 4756880
+    },
+    {
+      "name": "multi 2",
+      "lines": [
+        "shift 45",
+        "shift 42",
+        "shift 30",
+        "shift 59",
+        "shift 37",
+        "shift 32",
+        "shift 29",
+        "shift 55",
+        "shift 52",
+        "shift 18"
+      ],
+      "low": 6508301,
+      "high": 6729346
+    },
+    {
+      "name": "multi 3",
+      "lines": [
+        "shift 27",
+        "shift 13",
+        "shift 53",
+        "shift 39",
+        "shift 54",
+        "shift 30",
+        "shift 11",
+        "shift 40",
+        "shift 49",
+        "shift 19"
+      ],
+      "low": 5776278,
+      "high": 6076016
+    },
+    {
+      "name": "multi 4",
+      "lines": [
+        "shift 27",
+        "shift 22",
+        "shift 25",
+        "shift 41",
+        "shift 8",
+        "shift 55",
+        "shift 9",
+        "shift 14",
+        "shift 7",
+        "shift 31"
+      ],
+      "low": 2918494,
+      "high": 3142729
+    },
+    {
+      "name": "multi 5",
+      "lines": [
+        "shift 21",
+        "shift 43",
+        "shift 24",
+        "shift 1",
+        "shift 10",
+        "shift 16",
+        "shift 26",
+        "shift 40",
+        "shift 35",
+        "shift 4"
+      ],
+      "low": 3180988,
+      "high": 3353923
+    },
+    {
+      "name": "multi 6",
+      "lines": [
+        "shift 36",
+        "shift 11",
+        "shift 58",
+        "shift 9",
+        "shift 22",
+        "shift 13",
+        "shift 57",
+        "shift 30",
+        "shift 47",
+        "shift 1"
+      ],
+      "low": 5305282,
+      "high": 5648703
+    },
+    {
+      "name": "multi 7",
+      "lines": [
+        "shift 20",
+        "shift 44",
+        "shift 8",
+        "shift 22",
+        "shift 54",
+        "shift 48",
+        "shift 5",
+        "shift 45",
+        "shift 4",
+        "shift 55"
+      ],
+      "low": 7703374,
+      "high": 8078355
+    },
+    {
+      "name": "multi 8",
+      "lines": [
+        "shift 25",
+        "shift 15",
+        "shift 23",
+        "shift 19",
+        "shift 2",
+        "shift 24",
+        "shift 14",
+        "shift 3",
+        "shift 21",
+        "shift 1"
+      ],
+      "low": 2223895,
+      "high": 2305701
+    },
+    {
+      "name": "multi 9",
+      "lines": [
+        "shift 19",
+        "shift 20",
+        "shift 57",
+        "shift 29",
+        "shift 50",
+        "shift 24",
+        "shift 43",
+        "shift 17",
+        "shift 11",
+        "shift 3"
+      ],
+      "low": 2979523,
+      "high": 3106369
+    },
+    {
+      "name": "multi 10",
+      "lines": [
+        "shift 48",
+        "shift 52",
+        "shift 20",
+        "shift 33",
+        "shift 13",
+        "shift 23",
+        "shift 55",
+        "shift 6",
+        "shift 41",
+        "shift 32"
+      ],
+      "low": 3543040,
+      "high": 3694407
+    },
+    {
+      "name": "multi 11",
+      "lines": [
+        "shift 55",
+        "shift 48",
+        "shift 4",
+        "shift 15",
+        "shift 31",
+        "shift 14",
+        "shift 11",
+        "shift 40",
+        "shift 49",
+        "shift 22"
+      ],
+      "low": 4201601,
+      "high": 4401761
+    },
+    {
+      "name": "zero observed",
+      "lines": ["zero observed"]
+    },
+    {
+      "name": "round to zero",
+      "lines": ["round to zero"]
+    },
+    {
+      "name": "wrong increment",
+      "lines": ["wrong increment"]
+    },
+    {
+      "name": "shift minimum",
+      "lines": ["shift minimum"]
+    },
+    {
+      "name": "missing workers",
+      "lines": ["missing workers"]
+    },
+    {
+      "name": "crew count",
+      "lines": ["crew count"]
+    },
+    {
+      "name": "excess",
+      "lines": ["excess"]
+    },
+    {
+      "name": "travel order",
+      "lines": ["travel order"]
+    },
+    {
+      "name": "surcharge hidden",
+      "lines": ["surcharge hidden"]
+    },
+    {
+      "name": "mixed",
+      "lines": ["mixed"]
+    }
+  ]
+}

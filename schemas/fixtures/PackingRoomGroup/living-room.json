@@ -1,0 +1,30 @@
+{
+  "roomKind": "living",
+  "roomName": "Living room",
+  "items": [
+    {
+      "itemId": "11111111-1111-4111-8111-111111111111",
+      "label": "Floor lamp",
+      "category": "decor",
+      "quantity": 1,
+      "quantityIsEstimate": false,
+      "dimensionRange": null,
+      "volume": { "lowCuFt": 3, "highCuFt": 5, "confidence": 0.5, "method": "category_prior" },
+      "weight": { "lowLb": 8, "highLb": 15, "confidence": 0.5, "method": "category_prior" },
+      "fragile": true,
+      "disassemblyNotes": "Shade lifts off the base for transport."
+    },
+    {
+      "itemId": "22222222-2222-4222-8222-222222222222",
+      "label": "Books",
+      "category": "books",
+      "quantity": 40,
+      "quantityIsEstimate": false,
+      "dimensionRange": null,
+      "volume": { "lowCuFt": 12, "highCuFt": 16, "confidence": 0.6, "method": "category_prior" },
+      "weight": { "lowLb": 120, "highLb": 160, "confidence": 0.6, "method": "category_prior" },
+      "fragile": false,
+      "disassemblyNotes": null
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "format": "homer.seattle/10",
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "Seattle",
+      "fromState": "WA",
+      "toCity": "Kent",
+      "toState": "WA",
+      "pickupOn": "2027-04-20",
+      "deliveryOn": "2027-04-21",
+      "method": "professional"
+    },
+    "stage": "delivery",
+    "selected": null,
+    "offers": [],
+    "checks": [],
+    "bookings": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000001",
+        "occurredAt": "2027-04-21T20:00:01.000Z",
+        "kind": "services_old",
+        "label": "Old home · utility date",
+        "startOn": "2027-04-22",
+        "endOn": "2027-04-22",
+        "supersedesId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000002",
+        "occurredAt": "2027-04-21T20:00:02.000Z",
+        "kind": "services_new",
+        "label": "New home · utility date",
+        "startOn": "2027-04-19",
+        "endOn": "2027-04-19",
+        "supersedesId": null
+      }
+    ],
+    "done": [
+      "services-old",
+      "booking-d45c8a9c-0470-4ba7-a227-000000000001",
+      "services-new",
+      "booking-d45c8a9c-0470-4ba7-a227-000000000002"
+    ],
+    "items": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000003",
+        "occurredAt": "2027-04-21T20:00:03.000Z",
+        "number": 1,
+        "label": "Camera",
+        "room": "Office",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000004",
+        "occurredAt": "2027-04-21T20:00:04.000Z",
+        "number": 2,
+        "label": "Lamps",
+        "room": "Bedroom",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000005",
+        "occurredAt": "2027-04-21T20:00:05.000Z",
+        "number": 3,
+        "label": "Records",
+        "room": "Hall",
+        "type": "box",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "occurredAt": "2027-04-21T20:00:06.000Z",
+        "number": 4,
+        "label": "Chairs",
+        "room": "Dining",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000007",
+        "occurredAt": "2027-04-21T20:00:07.000Z",
+        "number": 5,
+        "label": "Desk",
+        "room": "Study",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000008",
+        "occurredAt": "2027-04-21T20:00:08.000Z",
+        "number": 6,
+        "label": "Rug",
+        "room": "Den",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000009",
+        "occurredAt": "2027-04-21T20:00:09.000Z",
+        "number": 7,
+        "label": "Stool",
+        "room": "Yard",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "donate"
+      }
+    ],
+    "journal": [],
+    "entries": [],
+    "conditions": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000010",
+        "occurredAt": "2027-04-21T20:00:10.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000003",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000011",
+        "occurredAt": "2027-04-21T20:00:11.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000004",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000012",
+        "occurredAt": "2027-04-21T20:00:12.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000005",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000013",
+        "occurredAt": "2027-04-21T20:00:13.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000014",
+        "occurredAt": "2027-04-21T20:00:14.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000015",
+        "occurredAt": "2027-04-21T20:00:15.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "status": "unchecked",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000016",
+        "occurredAt": "2027-04-21T20:00:16.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000007",
+        "status": "loaded",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000017",
+        "occurredAt": "2027-04-21T20:00:17.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000008",
+        "status": "withheld",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000018",
+        "occurredAt": "2027-04-21T20:00:18.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "status": "missing",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000019",
+        "occurredAt": "2027-04-21T20:00:19.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000007",
+        "status": "missing",
+        "detail": null,
+        "offerId": null
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000020",
+        "occurredAt": "2027-04-21T20:00:20.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000008",
+        "status": "damaged",
+        "detail": "Keep the original report",
+        "offerId": null
+      }
+    ],
+    "updates": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000021",
+        "occurredAt": "2027-04-21T20:00:21.000Z",
+        "entryId": "d45c8a9c-0470-4ba7-a227-000000000020",
+        "state": "submitted",
+        "remedy": "Estimate for repair",
+        "amount": {
+          "amountCents": 9432,
+          "currency": "USD"
+        }
+      }
+    ]
+  },
+  "worksheets": {
+    "calls": [],
+    "measurements": [],
+    "sizes": [],
+    "needs": [],
+    "scopes": [],
+    "reservations": [],
+    "earlierDates": [],
+    "losses": [],
+    "placements": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000022",
+        "occurredAt": "2027-04-21T20:00:22.000Z",
+        "itemId": "d45c8a9c-0470-4ba7-a227-000000000003",
+        "room": "Photo studio",
+        "careOn": "2028-02-29"
+      },
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000023",
+        "occurredAt": "2027-04-21T20:00:23.000Z",
+        "itemId": "d45c8a9c-0470-4ba7-a227-000000000004",
+        "room": "Reading room",
+        "careOn": "2028-02-29"
+      }
+    ]
+  },
+  "planning": {
+    "costs": [],
+    "groups": [
+      {
+        "itemId": "d45c8a9c-0470-4ba7-a227-000000000004",
+        "quantity": 2
+      },
+      {
+        "itemId": "d45c8a9c-0470-4ba7-a227-000000000006",
+        "quantity": 4
+      }
+    ],
+    "counts": [
+      {
+        "conditionId": "d45c8a9c-0470-4ba7-a227-000000000015",
+        "point": "pickup",
+        "tally": {
+          "expected": 4,
+          "present": 3,
+          "damaged": 0,
+          "missing": 0
+        }
+      },
+      {
+        "conditionId": "d45c8a9c-0470-4ba7-a227-000000000018",
+        "point": "delivery",
+        "tally": {
+          "expected": 4,
+          "present": 2,
+          "damaged": 1,
+          "missing": 1
+        }
+      }
+    ],
+    "stickers": [
+      {
+        "id": "d45c8a9c-0470-4ba7-a227-000000000024",
+        "occurredAt": "2027-04-21T20:00:24.000Z",
+        "subjectId": "d45c8a9c-0470-4ba7-a227-000000000004",
+        "codes": ["B003", "B004"]
+      }
+    ],
+    "leads": [],
+    "contacts": []
+  },
+  "choices": null,
+  "deliveryReports": null,
+  "shifts": [],
+  "walks": [],
+  "separate": [
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000025",
+      "occurredAt": "2027-04-21T20:00:25.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000013",
+      "expected": 4,
+      "choice": "shipment"
+    },
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000026",
+      "occurredAt": "2027-04-21T20:00:26.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000006",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000014",
+      "expected": 4,
+      "choice": "shipment"
+    },
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000027",
+      "occurredAt": "2027-04-21T20:00:27.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000003",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000010",
+      "expected": 1,
+      "choice": "here"
+    },
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000028",
+      "occurredAt": "2027-04-21T20:00:28.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000003",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000010",
+      "expected": 1,
+      "choice": "apart"
+    },
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000029",
+      "occurredAt": "2027-04-21T20:00:29.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000004",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000011",
+      "expected": 2,
+      "choice": "here"
+    },
+    {
+      "id": "d45c8a9c-0470-4ba7-a227-000000000030",
+      "occurredAt": "2027-04-21T20:00:30.000Z",
+      "subjectId": "d45c8a9c-0470-4ba7-a227-000000000005",
+      "pickupId": "d45c8a9c-0470-4ba7-a227-000000000012",
+      "expected": 1,
+      "choice": "here"
+    }
+  ],
+  "mail": ["post", "records"]
+}

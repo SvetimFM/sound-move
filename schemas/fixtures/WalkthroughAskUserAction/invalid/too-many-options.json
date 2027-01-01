@@ -1,0 +1,7 @@
+{
+  "type": "ask_user",
+  "id": "ask_1",
+  "question": "Is this cabinet coming with you?",
+  "options": ["Yes", "No", "Not sure", "Maybe", "Ask me later", "Donate it"],
+  "aboutRef": null
+}

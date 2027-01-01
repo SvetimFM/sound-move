@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/BoxContentsRecorded.schema.json",
+  "title": "BoxContentsRecorded",
+  "description": "Records the exact inventory lines and an optional photo on an existing box after human review. Summary and fragility edits use the existing box.corrected events in the same transaction.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "box.contents_recorded"
+    },
+    "boxId": {
+      "description": "The existing box.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "itemIds": {
+      "description": "Complete, distinct list of inventory lines the user confirmed.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 500,
+      "uniqueItems": true
+    },
+    "captureId": {
+      "description": "A separately retained photo of the contents, if any.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    }
+  },
+  "required": ["type", "boxId", "itemIds", "captureId"]
+}

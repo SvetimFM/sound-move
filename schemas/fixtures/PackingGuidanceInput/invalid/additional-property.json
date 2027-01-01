@@ -1,0 +1,17 @@
+{
+  "item": {
+    "label": "Framed mirror",
+    "category": "decor",
+    "quantity": 1,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": null,
+    "volume": null,
+    "weight": null,
+    "photo": null
+  },
+  "roomKind": "living",
+  "whoPacks": "household",
+  "moveDateWindow": null,
+  "unexpected": true
+}

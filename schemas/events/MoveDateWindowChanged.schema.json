@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveDateWindowChanged.schema.json",
+  "title": "MoveDateWindowChanged",
+  "description": "A move's date window was changed after the move was created, for example when a vendor confirms firm dates or a member narrows their flexibility.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"move.date_window_changed\".",
+      "const": "move.date_window_changed"
+    },
+    "moveId": {
+      "description": "The id of the move whose date window changed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "dateWindow": {
+      "description": "The move's new date window.",
+      "$ref": "../common/DateWindow.schema.json"
+    },
+    "reason": {
+      "description": "A short human-readable explanation of why the window changed (for example \"vendor confirmed pickup date\"). Null when no reason was recorded.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["type", "moveId", "dateWindow", "reason"]
+}

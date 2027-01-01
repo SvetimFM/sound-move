@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/QuoteFactCorrected.schema.json",
+  "title": "QuoteFactCorrected",
+  "description": "The user corrected a quote fact to a different value than the model suggested, as part of reviewing a document's extracted quote (docs/architecture/domain-model.md, 'Proposals and the commit policy'). `previousValue` keeps what the model said next to what the user says is true - domain-model.md: 'the most valuable eval data we will get, used only with consent.'",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"quote.fact_corrected\".",
+      "const": "quote.fact_corrected"
+    },
+    "documentId": {
+      "description": "The document whose quote this fact belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "factPath": {
+      "description": "Which fact this is, as a short dotted/bracketed path matching FactSpanCheck.factPath (for example \"vendor.name\" or \"total\").",
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "description": "The user's corrected value, as display text.",
+      "type": "string",
+      "minLength": 1
+    },
+    "previousValue": {
+      "description": "What the model suggested for this fact, as display text. Null when the model suggested no value at all (for example the user is adding a fact the extraction missed entirely).",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["type", "documentId", "factPath", "value", "previousValue"]
+}

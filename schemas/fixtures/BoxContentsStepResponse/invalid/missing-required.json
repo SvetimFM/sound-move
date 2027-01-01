@@ -1,0 +1,19 @@
+{
+  "verification": {
+    "rejectedCount": 0,
+    "warnings": ["Check the quantity before sealing."]
+  },
+  "attempts": [
+    {
+      "task": "box_contents_step",
+      "taskVersion": "1",
+      "adapter": "fake",
+      "model": "scripted",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "costMicroUsd": 0,
+      "latencyMs": 0,
+      "outcome": "valid"
+    }
+  ]
+}

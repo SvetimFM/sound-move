@@ -1,0 +1,16 @@
+{
+  "type": "mover.lead_checked",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "leadId": "9570c448-fb2d-4eec-948f-77fe35283002",
+  "profileId": "9570c448-fb2d-4eec-948f-77fe35283002",
+  "previousIds": [],
+  "route": "washington",
+  "checkedAt": "2026-12-26T21:00:40.000Z",
+  "method": "resident",
+  "identity": "matches",
+  "service": "carrier_confirmed",
+  "cargo": "unknown",
+  "phone": "different",
+  "complaints": "unknown",
+  "addressesConcerns": false
+}

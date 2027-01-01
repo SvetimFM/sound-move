@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/GatewayAttempt.schema.json",
+  "title": "GatewayAttempt",
+  "description": "One router candidate's full attempt at a task, as returned to the app (docs/architecture/ai-layer.md, \"Cost and latency accounting\"). The app records these per move; the gateway itself stores nothing (ADR-0007).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "task": {
+      "description": "The task's name (for example \"extract_quote\").",
+      "type": "string"
+    },
+    "taskVersion": {
+      "description": "The version of the task definition that ran.",
+      "type": "string"
+    },
+    "adapter": {
+      "description": "The id of the provider adapter used (for example \"anthropic\").",
+      "type": "string"
+    },
+    "model": {
+      "description": "The model id the router chose for this attempt (for example \"claude-sonnet-5\").",
+      "type": "string"
+    },
+    "inputTokens": {
+      "description": "Input tokens consumed by this attempt, summed across its repair call if it made one.",
+      "type": "integer"
+    },
+    "outputTokens": {
+      "description": "Output tokens produced by this attempt, summed across its repair call if it made one.",
+      "type": "integer"
+    },
+    "costMicroUsd": {
+      "description": "This attempt's cost in micro-USD (1/1,000,000 of a US dollar), summed across its repair call if it made one.",
+      "type": "integer"
+    },
+    "latencyMs": {
+      "description": "This attempt's wall-clock latency in milliseconds, summed across its repair call if it made one.",
+      "type": "integer"
+    },
+    "outcome": {
+      "description": "How this attempt ended.",
+      "$ref": "./GatewayAttemptOutcome.schema.json"
+    }
+  },
+  "required": [
+    "task",
+    "taskVersion",
+    "adapter",
+    "model",
+    "inputTokens",
+    "outputTokens",
+    "costMicroUsd",
+    "latencyMs",
+    "outcome"
+  ]
+}

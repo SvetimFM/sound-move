@@ -1,0 +1,417 @@
+{
+  "description": "Shared test vectors for value-in-quote matching (packages/ai/src/verifiers/value-match.ts and its Swift port in HomerDomain): does a fact's own stated value actually appear inside its span's quoted text? Each case names which of the five value-match functions it exercises via `kind` (money -> quoteContainsAmountCents, number -> quoteContainsNumber, date -> quoteContainsDate, digits -> quoteContainsExactDigits, text -> quoteContainsText) and supplies that function's exact arguments. `pageText` is only present for `date` cases (quoteContainsDate's third argument, used for the yearless-date fallback); TypeScript and Swift must agree on every case.",
+  "cases": [
+    {
+      "name": "money-dollar-sign-exact",
+      "kind": "money",
+      "quote": "$4,020.00",
+      "amountCents": 402000,
+      "expected": true
+    },
+    {
+      "name": "money-comma-grouped-no-decimal",
+      "kind": "money",
+      "quote": "4,020",
+      "amountCents": 402000,
+      "expected": true
+    },
+    {
+      "name": "money-plain-decimal-no-dollar-or-comma",
+      "kind": "money",
+      "quote": "4020.00",
+      "amountCents": 402000,
+      "expected": true
+    },
+    {
+      "name": "money-embedded-in-sentence",
+      "kind": "money",
+      "quote": "Total: $300.00 due at signing",
+      "amountCents": 30000,
+      "expected": true
+    },
+    {
+      "name": "money-small-amount",
+      "kind": "money",
+      "quote": "$0.50",
+      "amountCents": 50,
+      "expected": true
+    },
+    {
+      "name": "money-label-not-value-mismatch",
+      "kind": "money",
+      "quote": "TOTAL: $4,020.00",
+      "amountCents": 100,
+      "expected": false
+    },
+    {
+      "name": "money-no-number-at-all",
+      "kind": "money",
+      "quote": "Valuation: Full Value Protection included",
+      "amountCents": 100,
+      "expected": false
+    },
+    {
+      "name": "money-multi-number-matches-total",
+      "kind": "money",
+      "quote": "Base: $3,800.00 + Fuel: $220.00 = TOTAL: $4,020.00",
+      "amountCents": 402000,
+      "expected": true
+    },
+    {
+      "name": "money-multi-number-matches-base",
+      "kind": "money",
+      "quote": "Base: $3,800.00 + Fuel: $220.00 = TOTAL: $4,020.00",
+      "amountCents": 380000,
+      "expected": true
+    },
+    {
+      "name": "money-multi-number-no-match",
+      "kind": "money",
+      "quote": "Base: $3,800.00 + Fuel: $220.00 = TOTAL: $4,020.00",
+      "amountCents": 999,
+      "expected": false
+    },
+    {
+      "name": "money-bare-integer-is-a-year-not-dollars",
+      "kind": "money",
+      "quote": "Total $4,020.00 due by June 2027",
+      "amountCents": 202700,
+      "expected": false
+    },
+    {
+      "name": "money-bare-integer-is-a-day-not-one-dollar",
+      "kind": "money",
+      "quote": "$0 due June 1",
+      "amountCents": 100,
+      "expected": false
+    },
+    {
+      "name": "money-zero-dollars-matches-dollar-sign-zero",
+      "kind": "money",
+      "quote": "$0 due June 1",
+      "amountCents": 0,
+      "expected": true
+    },
+    {
+      "name": "money-negative-does-not-match-positive",
+      "kind": "money",
+      "quote": "-$200.00",
+      "amountCents": 20000,
+      "expected": false
+    },
+    {
+      "name": "money-negative-matches-negative",
+      "kind": "money",
+      "quote": "-$200.00",
+      "amountCents": -20000,
+      "expected": true
+    },
+    {
+      "name": "money-positive-does-not-match-negative",
+      "kind": "money",
+      "quote": "$200.00",
+      "amountCents": -20000,
+      "expected": false
+    },
+
+    {
+      "name": "number-plain-integer",
+      "kind": "number",
+      "quote": "Estimated weight: 2500 lb",
+      "value": 2500,
+      "expected": true
+    },
+    {
+      "name": "number-comma-grouped",
+      "kind": "number",
+      "quote": "2,500 lb estimated",
+      "value": 2500,
+      "expected": true
+    },
+    {
+      "name": "number-decimal",
+      "kind": "number",
+      "quote": "Volume: 350.5 cu ft",
+      "value": 350.5,
+      "expected": true
+    },
+    {
+      "name": "number-no-match",
+      "kind": "number",
+      "quote": "Estimated weight: 2500 lb",
+      "value": 9999,
+      "expected": false
+    },
+
+    {
+      "name": "date-month-name-full-year",
+      "kind": "date",
+      "quote": "June 17, 2027",
+      "isoDate": "2027-06-17",
+      "pageText": "June 17, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-month-name-abbreviated",
+      "kind": "date",
+      "quote": "Jun 17, 2027",
+      "isoDate": "2027-06-17",
+      "pageText": "Jun 17, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-numeric-slash-four-digit-year",
+      "kind": "date",
+      "quote": "6/17/2027",
+      "isoDate": "2027-06-17",
+      "pageText": "6/17/2027",
+      "expected": true
+    },
+    {
+      "name": "date-numeric-slash-two-digit-year",
+      "kind": "date",
+      "quote": "6/17/27",
+      "isoDate": "2027-06-17",
+      "pageText": "6/17/27",
+      "expected": true
+    },
+    {
+      "name": "date-sentence-embedded-range-earliest",
+      "kind": "date",
+      "quote": "Pickup window: November 2, 2026 - November 3, 2026",
+      "isoDate": "2026-11-02",
+      "pageText": "Pickup window: November 2, 2026 - November 3, 2026",
+      "expected": true
+    },
+    {
+      "name": "date-sentence-embedded-range-latest",
+      "kind": "date",
+      "quote": "Pickup window: November 2, 2026 - November 3, 2026",
+      "isoDate": "2026-11-03",
+      "pageText": "Pickup window: November 2, 2026 - November 3, 2026",
+      "expected": true
+    },
+    {
+      "name": "date-wrong-day",
+      "kind": "date",
+      "quote": "June 17, 2027",
+      "isoDate": "2027-06-18",
+      "pageText": "June 17, 2027",
+      "expected": false
+    },
+    {
+      "name": "date-wrong-year-explicit",
+      "kind": "date",
+      "quote": "June 17, 2028",
+      "isoDate": "2027-06-17",
+      "pageText": "June 17, 2028",
+      "expected": false
+    },
+    {
+      "name": "date-no-date-in-quote",
+      "kind": "date",
+      "quote": "Valuation: Full Value Protection",
+      "isoDate": "2027-06-17",
+      "pageText": "Valuation: Full Value Protection",
+      "expected": false
+    },
+    {
+      "name": "date-mayor-guard-not-a-month-name",
+      "kind": "date",
+      "quote": "Mayor 17 announced the new policy",
+      "isoDate": "2027-05-17",
+      "pageText": "Mayor 17 announced the new policy",
+      "expected": false
+    },
+    {
+      "name": "date-may-three-letter-month-not-confused-with-mayor",
+      "kind": "date",
+      "quote": "May 17, 2027",
+      "isoDate": "2027-05-17",
+      "pageText": "May 17, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-september-full-name",
+      "kind": "date",
+      "quote": "September 5, 2027",
+      "isoDate": "2027-09-05",
+      "pageText": "September 5, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-yearless-fallback-year-not-on-page",
+      "kind": "date",
+      "quote": "June 20",
+      "isoDate": "2099-06-20",
+      "pageText": "Delivery window: June 20. No other dates are mentioned on this page.",
+      "expected": false
+    },
+    {
+      "name": "date-yearless-fallback-year-found-elsewhere-on-page",
+      "kind": "date",
+      "quote": "June 20",
+      "isoDate": "2099-06-20",
+      "pageText": "Quote prepared 2099-01-01. Delivery window: June 20.",
+      "expected": true
+    },
+    {
+      "name": "date-compact-range-month-name-earliest-year-from-page",
+      "kind": "date",
+      "quote": "June 17-19",
+      "isoDate": "2027-06-17",
+      "pageText": "Quote year: 2027. Pickup window: June 17-19.",
+      "expected": true
+    },
+    {
+      "name": "date-compact-range-month-name-latest-year-from-page",
+      "kind": "date",
+      "quote": "June 17-19",
+      "isoDate": "2027-06-19",
+      "pageText": "Quote year: 2027. Pickup window: June 17-19.",
+      "expected": true
+    },
+    {
+      "name": "date-range-month-name-with-year-earliest",
+      "kind": "date",
+      "quote": "June 17-19, 2027",
+      "isoDate": "2027-06-17",
+      "pageText": "June 17-19, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-range-month-name-with-year-latest",
+      "kind": "date",
+      "quote": "June 17-19, 2027",
+      "isoDate": "2027-06-19",
+      "pageText": "June 17-19, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-range-repeated-month-name-earliest",
+      "kind": "date",
+      "quote": "June 17 - June 19, 2027",
+      "isoDate": "2027-06-17",
+      "pageText": "June 17 - June 19, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-range-repeated-month-name-latest",
+      "kind": "date",
+      "quote": "June 17 - June 19, 2027",
+      "isoDate": "2027-06-19",
+      "pageText": "June 17 - June 19, 2027",
+      "expected": true
+    },
+    {
+      "name": "date-compact-numeric-range-earliest-year-from-page",
+      "kind": "date",
+      "quote": "6/17-6/19",
+      "isoDate": "2027-06-17",
+      "pageText": "Quote year: 2027. Pickup window: 6/17-6/19.",
+      "expected": true
+    },
+    {
+      "name": "date-compact-numeric-range-latest-year-from-page",
+      "kind": "date",
+      "quote": "6/17-6/19",
+      "isoDate": "2027-06-19",
+      "pageText": "Quote year: 2027. Pickup window: 6/17-6/19.",
+      "expected": true
+    },
+    {
+      "name": "date-compact-numeric-range-no-year-anywhere",
+      "kind": "date",
+      "quote": "6/17-6/19",
+      "isoDate": "2027-06-17",
+      "pageText": "6/17-6/19",
+      "expected": false
+    },
+
+    {
+      "name": "digits-usdot-with-hash",
+      "kind": "digits",
+      "quote": "USDOT# 1234567",
+      "value": "1234567",
+      "expected": true
+    },
+    {
+      "name": "digits-mc-with-dash",
+      "kind": "digits",
+      "quote": "MC-998877",
+      "value": "998877",
+      "expected": true
+    },
+    {
+      "name": "digits-stated-value-has-non-digit-prefix",
+      "kind": "digits",
+      "quote": "MC #998877",
+      "value": "MC-998877",
+      "expected": true
+    },
+    {
+      "name": "digits-wrong-number",
+      "kind": "digits",
+      "quote": "USDOT #7654321",
+      "value": "1234567",
+      "expected": false
+    },
+    {
+      "name": "digits-no-match",
+      "kind": "digits",
+      "quote": "MC-998877",
+      "value": "111111",
+      "expected": false
+    },
+    {
+      "name": "digits-substring-of-longer-run-rejected",
+      "kind": "digits",
+      "quote": "USDOT# 91234567",
+      "value": "1234567",
+      "expected": false
+    },
+    {
+      "name": "digits-no-digits-in-quote",
+      "kind": "digits",
+      "quote": "USDOT number not stated",
+      "value": "1234567",
+      "expected": false
+    },
+
+    {
+      "name": "text-with-trailing-context",
+      "kind": "text",
+      "quote": "Smith Movers LLC, USDOT# 1234567",
+      "value": "Smith Movers LLC",
+      "expected": true
+    },
+    {
+      "name": "text-case-insensitive",
+      "kind": "text",
+      "quote": "SMITH MOVERS LLC",
+      "value": "Smith Movers LLC",
+      "expected": true
+    },
+    {
+      "name": "text-embedded-in-sentence",
+      "kind": "text",
+      "quote": "Thank you for choosing Smith Movers LLC for your move",
+      "value": "Smith Movers LLC",
+      "expected": true
+    },
+    {
+      "name": "text-no-match",
+      "kind": "text",
+      "quote": "Movers LLC",
+      "value": "Totally Different Movers",
+      "expected": false
+    },
+    {
+      "name": "text-empty-stated-value",
+      "kind": "text",
+      "quote": "Smith Movers LLC",
+      "value": "",
+      "expected": false
+    }
+  ]
+}

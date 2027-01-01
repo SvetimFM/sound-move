@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/InventoryFromCaptureImage.schema.json",
+  "title": "InventoryFromCaptureImage",
+  "description": "One room photo sent to the inventory_from_capture task. The app has already downsampled it so the long edge is at most 1568px (Homer's own cap, not necessarily the provider's own resize threshold - sending anything larger only costs more tokens with no quality benefit) and converted it to JPEG (the provider's vision input does not take HEIC). The gateway re-checks the image's real dimensions against its own frame header, not just this declared widthPx/heightPx.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "index": {
+      "description": "This image's 0-based position among the images sent in this request. A candidate item's `seenInImageIndex` refers back to this number, so it must match the image's actual position in `InventoryFromCaptureInput.images`.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9
+    },
+    "mediaType": {
+      "description": "The image's encoding. Always \"image_jpeg\" in this phase: the app converts any HEIC source before sending, since the provider's vision input does not accept HEIC.",
+      "type": "string",
+      "enum": ["image_jpeg"]
+    },
+    "data": {
+      "description": "The image bytes, base64-encoded, with no \"data:\" URL prefix.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000000,
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    },
+    "widthPx": {
+      "description": "The image's width in pixels, after downsampling to at most 1568px on the long edge.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1568
+    },
+    "heightPx": {
+      "description": "The image's height in pixels, after downsampling to at most 1568px on the long edge.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1568
+    }
+  },
+  "required": ["index", "mediaType", "data", "widthPx", "heightPx"]
+}

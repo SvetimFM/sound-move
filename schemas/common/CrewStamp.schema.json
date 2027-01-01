@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CrewStamp.schema.json",
+  "title": "CrewStamp",
+  "description": "The start of one observed activity or the end of a shift. The neutral wall-clock reading and offset are reported by the resident.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "minute": {
+      "description": "Whole minutes since the UTC epoch. Supported instants are in 2000 through 2099 UTC.",
+      "type": "integer",
+      "minimum": 15778080,
+      "maximum": 68374079
+    },
+    "offset": {
+      "description": "Minutes east of UTC at the reported time. Retain the original wall-clock reading across time zone changes.",
+      "type": "integer",
+      "minimum": -720,
+      "maximum": 840
+    },
+    "activity": {
+      "description": "What began at this minute. End closes the preceding interval.",
+      "type": "string",
+      "enum": ["work", "drive", "pause", "wait", "unseen", "end"]
+    },
+    "source": {
+      "description": "Device clock, entered by hand or a correction to an earlier record.",
+      "type": "string",
+      "enum": ["clock", "entered", "corrected"]
+    },
+    "enteredAt": {
+      "description": "Separate device time when the resident captured or entered this mark.",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["minute", "offset", "activity", "source", "enteredAt"]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/FmcsaLookupInput.schema.json",
+  "title": "FmcsaLookupInput",
+  "description": "The request body for POST /v1/lookups/fmcsa: looks up a mover's federal registration by USDOT number or MC (motor carrier operating authority) number (docs/glossary.md, US moving terms). Exactly one of `usdot` or `mcNumber` must be non-null - the schema cannot express that cross-field rule on its own (schemas/README.md rule 10 disallows oneOf/not for this), so the route validates it in code and returns 400 when both or neither are given.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "usdot": {
+      "description": "The carrier's USDOT number, digits only (1-8 digits, no punctuation). Null when looking up by `mcNumber` instead.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{1,8}$"
+    },
+    "mcNumber": {
+      "description": "The carrier or broker's MC (motor carrier operating authority) number, digits only (1-8 digits, no \"MC-\" prefix). Null when looking up by `usdot` instead.",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{1,8}$"
+    }
+  },
+  "required": ["usdot", "mcNumber"]
+}

@@ -1,0 +1,33 @@
+{
+  "occurredAt": "2026-12-26T00:22:00.000Z",
+  "offerId": "a0300000-5254-427a-8230-000000000002",
+  "counts": [
+    {
+      "itemId": "a0300000-5254-427a-8230-000000000008",
+      "quantity": 0
+    }
+  ],
+  "quotedBoxes": 18,
+  "boxBasis": "manual",
+  "plannedBoxes": 34,
+  "terms": [
+    {
+      "service": "assembly",
+      "treatment": "included",
+      "low": null,
+      "high": null
+    },
+    {
+      "service": "stairs",
+      "treatment": "extra",
+      "low": {
+        "amountCents": 8000,
+        "currency": "USD"
+      },
+      "high": {
+        "amountCents": 15000,
+        "currency": "USD"
+      }
+    }
+  ]
+}

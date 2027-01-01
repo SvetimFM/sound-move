@@ -1,0 +1,50 @@
+# Fly.io config for the stateless AI gateway. Deploy from the repo root:
+#   fly deploy --config services/gateway/fly.toml --dockerfile services/gateway/Dockerfile --ha=false
+# Secrets (never in this file): ADAPTION_API_KEY (required: every task runs on open models hosted
+# by Adaption), GATEWAY_TOKEN_SECRET (required - ADR-0008 App Attest), GATEWAY_DEV_TOKEN (leave
+# unset once App Attest ships - ADR-0008), FMCSA_WEB_KEY, set with `fly secrets set`.
+# ANTHROPIC_API_KEY is only for a deployment without an Adaption key: with both set it is unused.
+# The app names one AI provider, so changing it here needs an app that says so.
+# GATEWAY_APP_ATTEST_ALLOW_DEVELOPMENT is deliberately not a secret and not set here: this
+# deployed instance only ever accepts production App Attest attestations.
+# GATEWAY_ALLOW_DEV_TOKEN_IN_PRODUCTION (security review M2) must also stay unset here: with
+# NODE_ENV=production, the gateway refuses to start at all if GATEWAY_DEV_TOKEN is set unless
+# this is "1" - leave both unset once App Attest ships, and only ever set this override, on a
+# throwaway deploy, for a deliberate temporary reason.
+# One machine only: the rate limiter, the daily spend cap and the used-challenge set are all per
+# instance - this is also why every `fly deploy` here must keep `--ha=false`.
+# Mover checks (docs/architecture/mover-check.md) have secrets of their own: SWYTCHCODE_TOKEN,
+# without which they answer 503, and ALERT_TO, ALERT_WORKSPACE, ALERT_TENANT and
+# ALERT_SWYTCHCODE_TOKEN for the alert emails. TRY_ALLOWED_ORIGINS opens the website's practice
+# route. It is closed until that is set.
+app = "homer-gateway"
+primary_region = "sjc"
+
+[env]
+  NODE_ENV = "production"
+  HOST = "0.0.0.0"
+  PORT = "8080"
+  GATEWAY_DAILY_SPEND_CAP_USD = "25"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 20
+    hard_limit = 40
+
+  [[http_service.checks]]
+    grace_period = "10s"
+    interval = "30s"
+    method = "GET"
+    path = "/health"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

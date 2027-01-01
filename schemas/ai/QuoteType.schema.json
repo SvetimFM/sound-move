@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/QuoteType.schema.json",
+  "title": "QuoteType",
+  "description": "How a moving quote's price is committed (docs/glossary.md, US moving terms: Binding estimate, Non-binding estimate, Binding not-to-exceed). `hourly` is a local/hourly-rate quote rather than a weight- or volume-based estimate. `unknown` means the document does not state this.",
+  "type": "string",
+  "enum": ["binding", "nonbinding", "binding_not_to_exceed", "hourly", "unknown"]
+}

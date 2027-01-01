@@ -1,0 +1,8 @@
+{
+  "type": "move.created",
+  "moveId": "0e9f8d7c-6b5a-4493-8271-605f4e3d2c1b",
+  "originHomeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+  "destinationHomeId": "6d26653a-0d52-4b10-9783-4e899e19580f",
+  "dateWindow": null,
+  "captureIntent": "quick_estimate"
+}

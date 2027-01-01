@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/PlanPackingResponse.schema.json",
+  "title": "PlanPackingResponse",
+  "description": "The gateway's response envelope for POST /v1/tasks/plan_packing: the planned actions, the verification checks run on them, and every router candidate attempt made.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "The planned actions.",
+      "$ref": "../ai/PackingPlan.schema.json"
+    },
+    "verification": {
+      "description": "The verification checks run on `output`: structural checks and soft flags.",
+      "$ref": "./PackingVerificationReport.schema.json"
+    },
+    "attempts": {
+      "description": "Every router candidate attempt made while producing this result, in the order they were tried.",
+      "type": "array",
+      "items": { "$ref": "./GatewayAttempt.schema.json" }
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

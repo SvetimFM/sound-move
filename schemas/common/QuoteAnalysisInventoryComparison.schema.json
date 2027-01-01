@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisInventoryComparison.schema.json",
+  "title": "QuoteAnalysisInventoryComparison",
+  "description": "The household's inventory matched against a quote's listed inventory (docs/briefs/phase-1d-diff-and-risk.md deliverable 2: 'match_inventory'). Mirrors HomerDomain's own InventoryMatchResult/BoxCountComparison. Present on a QuoteAnalysis only once the household has items to compare against; null means 'no inventory yet' (the UI then says 'Scan your home to compare').",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "matched": {
+      "description": "Household concepts the quote covers (quotedQuantity >= householdQuantity).",
+      "type": "array",
+      "items": { "$ref": "./QuoteAnalysisInventoryCount.schema.json" },
+      "maxItems": 500
+    },
+    "missing": {
+      "description": "Household concepts the quote doesn't fully cover: entirely absent or short by count.",
+      "type": "array",
+      "items": { "$ref": "./QuoteAnalysisInventoryCount.schema.json" },
+      "maxItems": 500
+    },
+    "extra": {
+      "description": "Concepts the quote lists that no household item matches.",
+      "type": "array",
+      "items": { "$ref": "./QuoteAnalysisExtraItem.schema.json" },
+      "maxItems": 500
+    },
+    "quotedBoxCount": {
+      "description": "How many boxes the quote lists.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "estimatedBoxCount": {
+      "description": "How many boxes the household's own box-category items estimate, for comparison (for example '18 boxes quoted, ~34 estimated').",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000
+    }
+  },
+  "required": ["matched", "missing", "extra", "quotedBoxCount", "estimatedBoxCount"]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveMailReviewed.schema.json",
+  "title": "MoveMailReviewed",
+  "description": "An explicit snapshot of general mail review progress. No sensitive details, recipient choices or charges.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.mail_reviewed"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "contextKey": {
+      "description": "Local binding to this household, both homes and the reviewed journey dates.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "minLength": 64,
+      "maxLength": 64
+    },
+    "whole": {
+      "description": "One manual whole-reminder check without separate steps. Independent of filing or delivery.",
+      "type": "boolean"
+    },
+    "steps": {
+      "description": "General steps this household marked reviewed, in fixed display order. Empty for a manual check or when clearing all steps.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/MailReviewStep.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 3,
+      "uniqueItems": true
+    },
+    "previousIds": {
+      "description": "Visible mail review versions for this same trip that this decision replaces.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    }
+  },
+  "required": ["type", "moveId", "contextKey", "whole", "steps", "previousIds"]
+}

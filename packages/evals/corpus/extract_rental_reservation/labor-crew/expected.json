@@ -1,0 +1,91 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "Moving Help",
+      "span": {
+        "page": 1,
+        "quote": "Moving Help booking"
+      }
+    },
+    "kind": {
+      "value": "labor",
+      "span": {
+        "page": 1,
+        "quote": "Service: loading"
+      }
+    },
+    "equipment": null,
+    "fromCity": {
+      "value": "Seattle",
+      "span": {
+        "page": 1,
+        "quote": "Service city: Seattle"
+      }
+    },
+    "toCity": null,
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-06-17",
+        "latestOn": "2027-06-17",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Service date: 2027-06-17"
+      }
+    },
+    "endWindow": null,
+    "coverage": null,
+    "hours": {
+      "value": 4,
+      "span": {
+        "page": 1,
+        "quote": "3 movers for 4 hours"
+      }
+    },
+    "workers": {
+      "value": 3,
+      "span": {
+        "page": 1,
+        "quote": "3 movers for 4 hours"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 30000
+      },
+      "span": {
+        "page": 1,
+        "quote": "Booking total: USD 300.00"
+      }
+    }
+  },
+  "reject": {
+    "hours": {
+      "value": 3,
+      "span": {
+        "page": 1,
+        "quote": "3 movers for 4 hours"
+      }
+    },
+    "workers": {
+      "value": 4,
+      "span": {
+        "page": 1,
+        "quote": "3 movers for 4 hours"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 90000
+      },
+      "span": {
+        "page": 1,
+        "quote": "Booking total: USD 300.00"
+      }
+    }
+  },
+  "exclude": ["2427", "5571", "Western Ave"]
+}

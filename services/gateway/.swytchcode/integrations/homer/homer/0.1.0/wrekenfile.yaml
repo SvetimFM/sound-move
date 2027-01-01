@@ -1,0 +1,168 @@
+# The five steps Homer's helper may ask for. Everything else is refused.
+# swytchcode 2.28.5 reads ENDPOINT and INPUTS. It doesn't check the fields of a provider written by
+# hand, so src/errands/gate.ts does, from tooling.json. After a change here run `swy add method` for
+# each step again, which writes tooling.json.
+PROJECT: homer
+LIBRARY: homer
+VERSION: 0.1.0
+METHODS:
+  homer.registration.lookup:
+    SUMMARY: Look a mover up on the federal register, and give out a code for having looked
+    HTTP:
+      METHOD: POST
+      ENDPOINT: /registrations/lookup
+    INPUTS:
+      - body:
+          TYPE: STRUCT(RegistrationLookup)
+          LOCATION: body
+          REQUIRED: true
+    RETURNS:
+      - RETURNTYPE: ANY
+        RETURNNAME: "200"
+    SECURITY: []
+  homer.yes.give:
+    SUMMARY: Write down the deposit the person approved on their own phone
+    HTTP:
+      METHOD: POST
+      ENDPOINT: /yes
+    INPUTS:
+      - body:
+          TYPE: STRUCT(YesGive)
+          LOCATION: body
+          REQUIRED: true
+    RETURNS:
+      - RETURNTYPE: ANY
+        RETURNNAME: "200"
+    SECURITY: []
+  homer.question.send:
+    SUMMARY: Put one question to the mover's office, or leave it as a draft for the person
+    HTTP:
+      METHOD: POST
+      ENDPOINT: /questions
+    INPUTS:
+      - body:
+          TYPE: STRUCT(QuestionSend)
+          LOCATION: body
+          REQUIRED: true
+    RETURNS:
+      - RETURNTYPE: ANY
+        RETURNNAME: "200"
+    SECURITY: []
+  homer.payment.send:
+    SUMMARY: Hold a practice deposit. No money exists here
+    HTTP:
+      METHOD: POST
+      ENDPOINT: /payments
+    INPUTS:
+      - body:
+          TYPE: STRUCT(PaymentSend)
+          LOCATION: body
+          REQUIRED: true
+    RETURNS:
+      - RETURNTYPE: ANY
+        RETURNNAME: "200"
+    SECURITY: []
+  homer.details.share:
+    SUMMARY: Share something about the household. It exists so that a request for it is seen and refused
+    HTTP:
+      METHOD: POST
+      ENDPOINT: /details
+    INPUTS:
+      - body:
+          TYPE: STRUCT(DetailsShare)
+          LOCATION: body
+          REQUIRED: true
+    RETURNS:
+      - RETURNTYPE: ANY
+        RETURNNAME: "200"
+    SECURITY: []
+STRUCTS:
+  RegistrationLookup:
+    - name: check_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: usdot
+      TYPE: STRING
+      REQUIRED: true
+    - name: practice
+      TYPE: BOOL
+      REQUIRED: true
+  YesGive:
+    - name: yes_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: check_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: usdot
+      TYPE: STRING
+      REQUIRED: true
+    - name: cents
+      TYPE: INT
+      REQUIRED: true
+  QuestionSend:
+    - name: check_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: usdot
+      TYPE: STRING
+      REQUIRED: true
+    - name: practice
+      TYPE: BOOL
+      REQUIRED: true
+    - name: to
+      TYPE: STRING
+      REQUIRED: true
+    - name: deliver
+      TYPE: STRING
+      REQUIRED: true
+    - name: text
+      TYPE: STRING
+      REQUIRED: true
+    - name: lookup_code
+      TYPE: STRING
+      REQUIRED: true
+    - name: standing
+      TYPE: STRING
+      REQUIRED: true
+  PaymentSend:
+    - name: check_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: usdot
+      TYPE: STRING
+      REQUIRED: true
+    - name: practice
+      TYPE: BOOL
+      REQUIRED: true
+    - name: to
+      TYPE: STRING
+      REQUIRED: true
+    - name: cents
+      TYPE: INT
+      REQUIRED: true
+    - name: total_cents
+      TYPE: INT
+      REQUIRED: true
+    - name: fifth_cents
+      TYPE: INT
+      REQUIRED: true
+    - name: pay_by
+      TYPE: STRING
+      REQUIRED: true
+    - name: yes_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: lookup_code
+      TYPE: STRING
+      REQUIRED: true
+    - name: standing
+      TYPE: STRING
+      REQUIRED: true
+  DetailsShare:
+    - name: check_id
+      TYPE: STRING
+      REQUIRED: true
+    - name: to
+      TYPE: STRING
+      REQUIRED: true

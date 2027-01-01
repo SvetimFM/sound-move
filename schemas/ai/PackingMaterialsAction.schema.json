@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingMaterialsAction.schema.json",
+  "title": "PackingMaterialsAction",
+  "description": "A packing material the plan recommends buying or gathering (for example packing paper or bubble wrap), beyond the boxes themselves. One of PackingPlan's four parallel action lists (see PlanBoxAction's doc comment for why there is no discriminated union).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "The material's name (for example \"Packing paper\" or \"Bubble wrap\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "quantity": {
+      "description": "How much of it to get, as a range.",
+      "$ref": "../common/CountRange.schema.json"
+    },
+    "why": {
+      "description": "A short reason this material is recommended (for example \"for the dish pack's glassware\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    }
+  },
+  "required": ["name", "quantity", "why"]
+}

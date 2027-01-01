@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Pong.schema.json",
+  "title": "Pong",
+  "description": "Test fixture: the other member of a dotted-discriminator union.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"signal.pong\".",
+      "const": "signal.pong"
+    },
+    "sequence": {
+      "description": "A sequence number.",
+      "type": "integer"
+    }
+  },
+  "required": ["type", "sequence"]
+}

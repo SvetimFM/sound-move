@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/CaptureAdded.schema.json",
+  "title": "CaptureAdded",
+  "description": "A photo was captured for a room - downsampled, stripped of location metadata, hashed for evidence and encrypted on device - or a room was scanned with RoomPlan, whose structured summary is hashed and encrypted the same way. Captures get their own stream, keyed by captureId, so one capture can be deleted (ADR-0007) without touching any other event.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"capture.added\".",
+      "const": "capture.added"
+    },
+    "captureId": {
+      "description": "The id of the capture that was added, and of its own event stream.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "homeId": {
+      "description": "The home the captured room belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "roomId": {
+      "description": "The room this capture was taken in.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "moveId": {
+      "description": "The move this capture was taken for, when it was taken during a move's walkthrough. Null for a capture taken outside any move (for example later, as House Genie).",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "mediaType": {
+      "description": "The encoding of the stored plaintext content, before encryption. HEIC is preferred for a photo; JPEG is the fallback on a device or simulator without HEIC encoding. roomplan_summary is a JSON-encoded RoomPlanSummary, from an on-device RoomPlan scan, not an image at all.",
+      "type": "string",
+      "enum": ["heic", "jpeg", "roomplan_summary"]
+    },
+    "widthPx": {
+      "description": "The stored image's width in pixels, after downsampling to at most 2048px on the long edge. Null for a roomplan_summary capture, which has no pixels.",
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "heightPx": {
+      "description": "The stored image's height in pixels, after downsampling to at most 2048px on the long edge. Null for a roomplan_summary capture, which has no pixels.",
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "byteCount": {
+      "description": "The size in bytes of the stored plaintext content (the image, or the JSON-encoded RoomPlanSummary), before encryption.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "sha256": {
+      "description": "The SHA-256 hash, as 64 lowercase hex characters, of the stored plaintext bytes - taken before encryption, so it verifies what the photo or scan actually shows regardless of which device holds the key.",
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "takenAt": {
+      "description": "When the photo or scan was taken, from the device's own clock (can be earlier than this event's recordedAt for an offline capture).",
+      "type": "string",
+      "format": "date-time"
+    },
+    "custodyPoint": {
+      "description": "Where in the move this capture was taken.",
+      "$ref": "../common/CustodyPoint.schema.json"
+    },
+    "source": {
+      "description": "Whether this capture came from the in-app camera, was imported from the photo library, or is an on-device RoomPlan scan. The simulator has no camera and no LiDAR, so its captures are always photo_library.",
+      "type": "string",
+      "enum": ["camera", "photo_library", "roomplan_scan"]
+    }
+  },
+  "required": [
+    "type",
+    "captureId",
+    "homeId",
+    "roomId",
+    "moveId",
+    "mediaType",
+    "widthPx",
+    "heightPx",
+    "byteCount",
+    "sha256",
+    "takenAt",
+    "custodyPoint",
+    "source"
+  ]
+}

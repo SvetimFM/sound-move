@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/MoverCheckPlan.schema.json",
+  "title": "MoverCheckPlan",
+  "description": "What the model returns after reading a mover's paperwork: passages to stop at, and steps it would like taken. A proposal only.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "flags": {
+      "description": "Flagged passages, most serious first. Empty when nothing stands out.",
+      "type": "array",
+      "items": {
+        "$ref": "./MoverFlag.schema.json"
+      },
+      "maxItems": 12
+    },
+    "requests": {
+      "description": "Steps to ask for, in order. Look up the registration first whenever the paperwork shows a USDOT number.",
+      "type": "array",
+      "items": {
+        "$ref": "./MoverStepRequest.schema.json"
+      },
+      "maxItems": 8
+    }
+  },
+  "required": ["flags", "requests"]
+}

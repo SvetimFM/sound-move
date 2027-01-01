@@ -1,0 +1,7 @@
+{
+  "description": "line items vs total",
+  "expectedCents": 245000,
+  "actualCents": 245000,
+  "toleranceCents": 100,
+  "passed": true
+}

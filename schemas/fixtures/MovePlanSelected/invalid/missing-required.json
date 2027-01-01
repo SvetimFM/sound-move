@@ -1,0 +1,8 @@
+{
+  "type": "move.plan_selected",
+  "method": "professional",
+  "packing": "household",
+  "priority": "timing",
+  "offerId": null,
+  "preferences": null
+}

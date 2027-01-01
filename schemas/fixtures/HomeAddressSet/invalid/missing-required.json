@@ -1,0 +1,13 @@
+{
+  "type": "home.address_set",
+  "address": {
+    "line1": "",
+    "line2": null,
+    "city": "Seattle",
+    "region": "WA",
+    "postalCode": "",
+    "country": "US",
+    "latitude": null,
+    "longitude": null
+  }
+}

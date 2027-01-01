@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleBooking.schema.json",
+  "title": "SeattleBooking",
+  "description": "A reservation or reminder, keeping previous versions.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "kind": {
+      "description": "Kind of reservation or deadline.",
+      "type": "string",
+      "enum": [
+        "elevator_origin",
+        "elevator_destination",
+        "parking_origin",
+        "parking_destination",
+        "utility",
+        "services_old",
+        "services_new",
+        "deposit",
+        "reminder",
+        "home_care"
+      ]
+    },
+    "label": {
+      "description": "Short user-facing label.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "startOn": {
+      "description": "First calendar day.",
+      "type": "string",
+      "format": "date"
+    },
+    "endOn": {
+      "description": "Last calendar day.",
+      "type": "string",
+      "format": "date"
+    },
+    "supersedesId": {
+      "description": "An earlier reservation of this kind being replaced. Its history remains available.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    }
+  },
+  "required": ["id", "occurredAt", "kind", "label", "startOn", "endOn", "supersedesId"]
+}

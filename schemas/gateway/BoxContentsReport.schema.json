@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/BoxContentsReport.schema.json",
+  "title": "BoxContentsReport",
+  "description": "Counts rejected actions without returning their text. Warnings require user review.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rejectedCount": {
+      "description": "Number of omitted actions.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 60
+    },
+    "warnings": {
+      "description": "Concise review hints.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "maxItems": 12
+    }
+  },
+  "required": ["rejectedCount", "warnings"]
+}

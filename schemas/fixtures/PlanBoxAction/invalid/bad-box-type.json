@@ -1,0 +1,10 @@
+{
+  "ref": "box-1",
+  "roomIndex": 0,
+  "boxType": "huge",
+  "itemRefs": [],
+  "looseDescriptions": [],
+  "estimatedWeight": { "lowLb": 8, "highLb": 15, "confidence": 0.5, "method": "category_prior" },
+  "fragile": false,
+  "packingNotes": null
+}

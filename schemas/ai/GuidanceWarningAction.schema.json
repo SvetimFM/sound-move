@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceWarningAction.schema.json",
+  "title": "GuidanceWarningAction",
+  "description": "A short, important caution about this item - for example a hazard movers won't transport, or how to keep it safe (\"Keep the TV upright\", \"Movers won't take propane tanks\"). Plain words; never legal or insurance advice (CLAUDE.md invariant 9).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"warning\".",
+      "const": "warning"
+    },
+    "text": {
+      "description": "The warning, in plain words.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": ["type", "text"]
+}

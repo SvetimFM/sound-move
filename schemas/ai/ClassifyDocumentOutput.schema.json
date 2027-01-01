@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/ClassifyDocumentOutput.schema.json",
+  "title": "ClassifyDocumentOutput",
+  "description": "The output of the classify_document task: what kind of document this is, and how confident the model is. Pick the single best-fitting kind; use \"other\" only when none of the specific kinds fit at all.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "The document's kind.",
+      "$ref": "../common/DocumentKind.schema.json"
+    },
+    "confidence": {
+      "description": "How confident the model is in `kind`, from 0 (no confidence) to 1 (certain).",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": ["kind", "confidence"]
+}

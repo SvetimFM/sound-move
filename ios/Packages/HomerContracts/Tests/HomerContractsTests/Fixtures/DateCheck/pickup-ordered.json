@@ -1,0 +1,5 @@
+{
+  "description": "pickup window is ordered (earliest <= latest)",
+  "passed": true,
+  "reason": null
+}

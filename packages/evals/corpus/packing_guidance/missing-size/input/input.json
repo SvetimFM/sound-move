@@ -1,0 +1,17 @@
+{
+  "item": {
+    "label": "Picture frame",
+    "category": "decor",
+    "quantity": 1,
+    "quantityIsEstimate": false,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": null,
+    "volume": null,
+    "weight": null,
+    "photo": null
+  },
+  "whoPacks": "household",
+  "roomKind": "kitchen",
+  "moveDateWindow": null
+}

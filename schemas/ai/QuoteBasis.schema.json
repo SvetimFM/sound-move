@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/QuoteBasis.schema.json",
+  "title": "QuoteBasis",
+  "description": "What a moving quote's total is primarily calculated on. `weight` and `volume` are shipment-size based; `flat_rate` is a single fixed price regardless of size; `hourly` is a local/hourly-rate job. `unknown` means the document does not state this.",
+  "type": "string",
+  "enum": ["weight", "volume", "flat_rate", "hourly", "unknown"]
+}

@@ -1,0 +1,54 @@
+{{head title="Privacy in Sound Move" about="What Sound Move keeps, what it sends, to whom, and how to delete it." path="/privacy"}}
+<div class="lid">{{bar}}</div>
+<main id="main" class="hold plain text">
+  <h1>Privacy</h1>
+  <p class="quiet">In force since {{updated}}. For the Sound Move app, its helper Homer, and this website.</p>
+  <p><strong>Short version:</strong> your move stays on your device and in your own iCloud. We have no accounts, no ads, no tracking and no database of moves. When you ask Homer to read something, that one thing goes through our server to the services named below, and our server doesn't keep it.</p>
+
+  <h2>On your device and in your iCloud</h2>
+  <p>Addresses, dates, rooms, belongings, photos, quotes, notes and files you save. With iCloud sync on, Apple stores them in your private iCloud, and we can't open them. Door, gate and lockbox codes stay on the device.</p>
+
+  <h2>Sent only when you ask</h2>
+  <div class="scroll"><table>
+    <thead><tr><th scope="col">You ask Homer to</th><th scope="col">What's sent</th><th scope="col">Who gets it</th></tr></thead>
+    <tbody>
+      <tr><td>Check a mover, read a quote or a booking</td><td>The text of that paper. The phone first takes out door and gate codes, and lines with a street, phone number, email or link. A mover check keeps such a line if it asks for money, a code or an ID, or talks to software, because that is what it looks for. Names and prices stay in.</td><td>Our server, then an open model hosted by Adaption Labs</td></tr>
+      <tr><td>Look a mover up</td><td>The USDOT or MC number</td><td>Our server, then FMCSA, the US agency that registers movers</td></tr>
+      <tr><td>Take a step after a check</td><td>What the step is and whom it's for: a number, a dollar amount, or a question</td><td>Our server, then Swytchcode, which holds the step against the rules and logs the decision</td></tr>
+      <tr><td>Name things in a photo or a room, or plan packing</td><td>The pictures you pick, made smaller and without location, or the list and preferences you choose</td><td>Our server, then an open model hosted by Adaption Labs</td></tr>
+    </tbody>
+  </table></div>
+  <p style="margin-top:1rem">Nothing is sent until you tap for it, and the app says what goes and to whom first. One switch pauses all of it. The rest of the app works without it.</p>
+
+  <h2>What those services do with it</h2>
+  <ul>
+    <li><strong>Our server</strong> runs at Fly.io in California. It answers and forgets. It logs the kind of request, the time, how long it took, the cost and whether it worked. It never logs what you sent.</li>
+    <li><strong>Adaption Labs</strong> runs the models. Every request tells it not to store the conversation. Its own terms apply to what it handles, and they don’t plainly promise that inputs are never used for training. In this beta, cover names, addresses and account numbers before you send a paper. <a href="https://adaptionlabs.ai/privacy-policy">Adaption's privacy policy</a></li>
+    <li><strong>Swytchcode</strong> keeps a log of which step was allowed or stopped, and by which rule. <a href="https://www.swytchcode.com/privacy">Swytchcode's privacy policy</a></li>
+    <li><strong>Gmail</strong> brings us an email when a rule stops something serious. It says which kind of step and which rule, and holds nothing from your paper and nothing about you.</li>
+    <li><strong>Apple</strong> confirms to our server that a request comes from a real copy of the app. The server gets a random key for that, and no name.</li>
+  </ul>
+  <p>We don't sell anything about you, share it for advertising, or train models on it.</p>
+
+  <h2>This website</h2>
+  <p>No cookies and no analytics. Cloudflare delivers the pages and sees your IP address, as any host does. On <a href="/try">Play a trick on Homer</a>, the paper you write goes to the same services as a check in the app, is answered and isn't kept, so use made-up details. What you send through <a href="/support">Support</a> is kept for up to 90 days so somebody can answer, then deleted.</p>
+  <p>Our server uses your IP address for a short time to limit how often one place can ask. It isn't written to the log.</p>
+
+  <h2>TestFlight</h2>
+  <p>In the beta, Apple gives us crash reports, the device model and what you write in feedback. Apple's TestFlight terms cover that.</p>
+
+  <h2>Deleting</h2>
+  <ul>
+    <li>A move: open it in the app and remove it. That also removes it from your synced devices.</li>
+    <li>Everything on a device: delete the app.</li>
+    <li>What's in iCloud: Settings, your name, iCloud, storage, Sound Move.</li>
+    <li>A support message: write to Support again and say which one.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is for adults running a household move. It isn't made for children under 13.</p>
+
+  <h2>Changes and questions</h2>
+  <p>If this changes, the date at the top changes, and the app asks again before anything new is sent to somebody new. Questions go to <a href="/support">Support</a>.</p>
+</main>
+{{foot}}

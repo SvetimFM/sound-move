@@ -1,0 +1,27 @@
+{
+  "spans": [
+    {
+      "factPath": "vendor.name",
+      "page": 1,
+      "quote": "Smith Movers LLC",
+      "verified": true,
+      "reason": null
+    }
+  ],
+  "arithmetic": [
+    {
+      "description": "line items vs total",
+      "expectedCents": 245000,
+      "actualCents": 245000,
+      "toleranceCents": 100,
+      "passed": true
+    }
+  ],
+  "dates": [
+    {
+      "description": "pickup window is ordered (earliest <= latest)",
+      "passed": true,
+      "reason": null
+    }
+  ]
+}

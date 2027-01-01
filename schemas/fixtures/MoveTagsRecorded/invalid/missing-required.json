@@ -1,0 +1,8 @@
+{
+  "type": "move.tags_recorded",
+  "subjectId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+  "subject": "item",
+  "expected": 6,
+  "previousIds": [],
+  "codes": ["A001", "A002", "A003", "A004", "A005"]
+}

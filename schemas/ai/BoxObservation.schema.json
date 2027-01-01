@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxObservation.schema.json",
+  "title": "BoxObservation",
+  "description": "One thing visibly going into the open carton. Only a person can accept it.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "boxNumber": {
+      "description": "The household's box number, 1 through 9999.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "frameIndex": {
+      "description": "Position of the supporting frame in the current step.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "itemRef": {
+      "description": "Matching reference in the plan, or null for loose contents.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 80
+    },
+    "label": {
+      "description": "Simple visual description without identifying text.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "quantity": {
+      "description": "How many are visible.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "confidence": {
+      "description": "Confidence in the observation from 0 to 1.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": ["boxNumber", "frameIndex", "itemRef", "label", "quantity", "confidence"]
+}

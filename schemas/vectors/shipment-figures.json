@@ -1,0 +1,304 @@
+{
+  "comparisons": [
+    {
+      "id": "none-none",
+      "offer": {
+        "volume": "",
+        "weight": ""
+      },
+      "request": {
+        "volume": "",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "bothMissing"
+    },
+    {
+      "id": "none-volume",
+      "offer": {
+        "volume": "",
+        "weight": ""
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "offerMissing"
+    },
+    {
+      "id": "none-weight",
+      "offer": {
+        "volume": "",
+        "weight": ""
+      },
+      "request": {
+        "volume": "",
+        "weight": "7945.82"
+      },
+      "change": null,
+      "gap": "offerMissing"
+    },
+    {
+      "id": "none-both",
+      "offer": {
+        "volume": "",
+        "weight": ""
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": "7945.82"
+      },
+      "change": null,
+      "gap": "offerMissing"
+    },
+    {
+      "id": "volume-none",
+      "offer": {
+        "volume": "1,240",
+        "weight": ""
+      },
+      "request": {
+        "volume": "",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "requestMissing"
+    },
+    {
+      "id": "volume-volume",
+      "offer": {
+        "volume": "1,240",
+        "weight": ""
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": ""
+      },
+      "change": "+460 ft³",
+      "gap": "none"
+    },
+    {
+      "id": "volume-weight",
+      "offer": {
+        "volume": "1,240",
+        "weight": ""
+      },
+      "request": {
+        "volume": "",
+        "weight": "7945.82"
+      },
+      "change": null,
+      "gap": "differentUnits"
+    },
+    {
+      "id": "volume-both",
+      "offer": {
+        "volume": "1,240",
+        "weight": ""
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": "7945.82"
+      },
+      "change": "+460 ft³",
+      "gap": "offerWeight"
+    },
+    {
+      "id": "weight-none",
+      "offer": {
+        "volume": "",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "requestMissing"
+    },
+    {
+      "id": "weight-volume",
+      "offer": {
+        "volume": "",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "differentUnits"
+    },
+    {
+      "id": "weight-weight",
+      "offer": {
+        "volume": "",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "",
+        "weight": "7945.82"
+      },
+      "change": "-0.01 lb",
+      "gap": "none"
+    },
+    {
+      "id": "weight-both",
+      "offer": {
+        "volume": "",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": "7945.82"
+      },
+      "change": "-0.01 lb",
+      "gap": "offerVolume"
+    },
+    {
+      "id": "both-none",
+      "offer": {
+        "volume": "1,240",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "",
+        "weight": ""
+      },
+      "change": null,
+      "gap": "requestMissing"
+    },
+    {
+      "id": "both-volume",
+      "offer": {
+        "volume": "1,240",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": ""
+      },
+      "change": "+460 ft³",
+      "gap": "requestWeight"
+    },
+    {
+      "id": "both-weight",
+      "offer": {
+        "volume": "1,240",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "",
+        "weight": "7945.82"
+      },
+      "change": "-0.01 lb",
+      "gap": "requestVolume"
+    },
+    {
+      "id": "both-both",
+      "offer": {
+        "volume": "1,240",
+        "weight": "7,945.83"
+      },
+      "request": {
+        "volume": "1,700",
+        "weight": "7945.82"
+      },
+      "change": "+460 ft³ · -0.01 lb",
+      "gap": "none"
+    },
+    {
+      "id": "equal",
+      "offer": {
+        "volume": "0.29",
+        "weight": "0.01"
+      },
+      "request": {
+        "volume": "0.29",
+        "weight": "0.01"
+      },
+      "change": "0 ft³ · 0 lb",
+      "gap": "none"
+    },
+    {
+      "id": "max",
+      "offer": {
+        "volume": "999,999.99",
+        "weight": "1,999,999.99"
+      },
+      "request": {
+        "volume": "1,000,000",
+        "weight": "2,000,000"
+      },
+      "change": "+0.01 ft³ · +0.01 lb",
+      "gap": "none"
+    },
+    {
+      "id": "small",
+      "offer": {
+        "volume": "0.30",
+        "weight": "0.28"
+      },
+      "request": {
+        "volume": "0.29",
+        "weight": "0.29"
+      },
+      "change": "-0.01 ft³ · +0.01 lb",
+      "gap": "none"
+    },
+    {
+      "id": "decrease",
+      "offer": {
+        "volume": "1,000,000",
+        "weight": "2,000,000"
+      },
+      "request": {
+        "volume": "0.01",
+        "weight": "0.01"
+      },
+      "change": "-999,999.99 ft³ · -1,999,999.99 lb",
+      "gap": "none"
+    },
+    {
+      "id": "group",
+      "offer": {
+        "volume": " 0000409.90 ",
+        "weight": "20,030.88"
+      },
+      "request": {
+        "volume": "415.20",
+        "weight": " 4,900.57 "
+      },
+      "change": "+5.3 ft³ · -15,130.31 lb",
+      "gap": "none"
+    }
+  ],
+  "invalidBoth": [
+    "0",
+    ".5",
+    "0.001",
+    "2.300",
+    "0.290",
+    "0.2ft",
+    "100 000",
+    "1,20",
+    "1,20,999",
+    "$76.00",
+    "2,000,000.01",
+    "2.3.4",
+    "4/5",
+    "1e2",
+    "1e-2",
+    "９０",
+    "0x10",
+    "±5",
+    "-4",
+    "+45",
+    "NaN",
+    "Infinity",
+    "5\n1",
+    "4‮3"
+  ],
+  "invalidVolume": ["1,000,000.01", "1,005,000", "2,000,000"]
+}

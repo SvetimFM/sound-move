@@ -1,0 +1,18 @@
+[[page 1]]
+INVOICE
+
+Northgate Moving Co.
+Invoice #: INV-90142
+Invoice date: 2026-10-01
+Due date: 2026-10-15
+
+Bill to: Felicia Ortiz
+
+Description                        Amount
+Moving services (completed 2026-09-28)   $2,950.00
+Additional stair carry fee                 $120.00
+----------------------------------------------------
+Amount due                               $3,070.00
+
+Payment is due within 14 days of the invoice date. Please remit payment to the address above
+or pay online at northgatemoving.example/pay.

@@ -1,0 +1,1780 @@
+{
+  "bases": {
+    "wa": {
+      "role": "carrier",
+      "offerName": "Río Example LLC",
+      "registryName": "  RÍO  EXAMPLE LLC ",
+      "offerPhone": "+1 (206) 555-0123",
+      "registryPhone": "206.555.0123",
+      "source": "true",
+      "authority": "carrierActive",
+      "complaints": "checked",
+      "response": "confirmed",
+      "route": "wa",
+      "offerNumber": "hg-000719",
+      "registryNumber": "HG000719"
+    },
+    "us": {
+      "role": "carrier",
+      "offerName": "Río Example LLC",
+      "registryName": "  RÍO  EXAMPLE LLC ",
+      "offerPhone": "+1 (206) 555-0123",
+      "registryPhone": "206.555.0123",
+      "source": "true",
+      "authority": "carrierActive",
+      "complaints": "checked",
+      "response": "confirmed",
+      "route": "us",
+      "offerNumber": "US DOT # 007191",
+      "registryNumber": "007191"
+    },
+    "blank": {}
+  },
+  "cases": [
+    {
+      "title": "WA independent confirmation",
+      "base": "wa",
+      "input": {},
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "USDOT leading zeros",
+      "base": "us",
+      "input": {},
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "NFC accent",
+      "base": "us",
+      "input": {
+        "offerName": "Río Example LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Phone without punctuation",
+      "base": "us",
+      "input": {
+        "registryPhone": "12065550123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "No record or route",
+      "base": "blank",
+      "input": {},
+      "edits": [],
+      "pairs": {
+        "name": "missing",
+        "phone": "missing"
+      },
+      "alerts": [],
+      "tasks": [
+        "needRoute",
+        "needRole",
+        "needSource",
+        "needName",
+        "needPhone",
+        "needAuthority",
+        "needHistory",
+        "needCall"
+      ],
+      "row": null
+    },
+    {
+      "title": "Unresolved storage trip",
+      "base": "wa",
+      "input": {
+        "route": "unknown",
+        "role": "unknown"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needRoute", "needRole"],
+      "row": null
+    },
+    {
+      "title": "Only loading labor",
+      "base": "wa",
+      "input": {
+        "route": "other"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needRoute"],
+      "row": null
+    },
+    {
+      "title": "Interstate office denial",
+      "base": "us",
+      "input": {
+        "response": "denied"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": ["denial"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Matching broker",
+      "base": "us",
+      "input": {
+        "role": "broker",
+        "authority": "brokerActive"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needCarrier"],
+      "row": null
+    },
+    {
+      "title": "Carrier listed as a broker",
+      "base": "us",
+      "input": {
+        "authority": "brokerActive"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": ["mismatch"],
+      "tasks": ["needCarrier"],
+      "row": null
+    },
+    {
+      "title": "WA broker is a separate check",
+      "base": "wa",
+      "input": {
+        "role": "broker",
+        "authority": "brokerActive"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needCarrier", "needAuthority"],
+      "row": null
+    },
+    {
+      "title": "WA broker gives a carrier permit",
+      "base": "wa",
+      "input": {
+        "role": "broker"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["mismatch"],
+      "tasks": ["needCarrier"],
+      "row": null
+    },
+    {
+      "title": "Unclear company role",
+      "base": "us",
+      "input": {
+        "role": "unknown"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needRole"],
+      "row": null
+    },
+    {
+      "title": "Office not answering",
+      "base": "wa",
+      "input": {
+        "response": "waiting"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needCall"],
+      "row": null
+    },
+    {
+      "title": "Skipped complaints",
+      "base": "wa",
+      "input": {
+        "complaints": "open"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needHistory"],
+      "row": null
+    },
+    {
+      "title": "Skipped source invalidates confidence",
+      "base": "us",
+      "input": {
+        "source": "false"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needSource", "needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Restrictions and complaints",
+      "base": "wa",
+      "input": {
+        "authority": "restricted",
+        "complaints": "concern"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block", "complaintIssue"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Dispute takes priority",
+      "base": "wa",
+      "input": {
+        "authority": "restricted",
+        "complaints": "concern",
+        "source": "false",
+        "response": "denied",
+        "registryPhone": "4255550182",
+        "registryName": "Sur Example LLC",
+        "registryNumber": "HG719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "different",
+        "permit": "different",
+        "phone": "different"
+      },
+      "alerts": ["denial", "block", "nameDiff", "numberDiff", "phoneDiff", "complaintIssue"],
+      "tasks": ["needSource", "needAuthority", "needHistory"],
+      "row": null
+    },
+    {
+      "title": "Name difference Rio Example LLC",
+      "base": "wa",
+      "input": {
+        "offerName": "Rio Example LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "different",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["nameDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Name difference Río Example Inc",
+      "base": "wa",
+      "input": {
+        "offerName": "Río Example Inc"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "different",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["nameDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Name difference Río Example, LLC",
+      "base": "wa",
+      "input": {
+        "offerName": "Río Example, LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "different",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["nameDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Name difference Río Example L.L.C.",
+      "base": "wa",
+      "input": {
+        "offerName": "Río Example L.L.C."
+      },
+      "edits": [],
+      "pairs": {
+        "name": "different",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["nameDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Manual name Cyrillic",
+      "base": "wa",
+      "input": {
+        "offerName": "Ríо Example LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Kelvin symbol",
+      "base": "wa",
+      "input": {
+        "offerName": "King"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Bidi",
+      "base": "wa",
+      "input": {
+        "offerName": "Río‮ Example LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Link",
+      "base": "wa",
+      "input": {
+        "offerName": "example.invalid.com"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name URL",
+      "base": "wa",
+      "input": {
+        "offerName": "https://example.invalid/"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Email",
+      "base": "wa",
+      "input": {
+        "offerName": "mover@example.invalid"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Markup",
+      "base": "wa",
+      "input": {
+        "offerName": "<script>"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Combining invisibles",
+      "base": "wa",
+      "input": {
+        "offerName": "Río‍ Example"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Overlong",
+      "base": "wa",
+      "input": {
+        "offerName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Digits",
+      "base": "wa",
+      "input": {
+        "offerName": "1234567"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Manual name Non-breaking space",
+      "base": "wa",
+      "input": {
+        "offerName": "Río Example LLC"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "invalid",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needName"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 33",
+      "base": "us",
+      "input": {
+        "offerPhone": "(206) 555-0123 x4"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 34",
+      "base": "us",
+      "input": {
+        "offerPhone": "02065550123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 35",
+      "base": "us",
+      "input": {
+        "offerPhone": "20655501⁠123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 36",
+      "base": "us",
+      "input": {
+        "offerPhone": "2065550123\n"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 37",
+      "base": "us",
+      "input": {
+        "offerPhone": "2065550123ext"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 38",
+      "base": "us",
+      "input": {
+        "offerPhone": "555-0123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 39",
+      "base": "us",
+      "input": {
+        "offerPhone": "２０６５５５０１２３"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 40",
+      "base": "us",
+      "input": {
+        "offerPhone": "(000) 000-0000"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 41",
+      "base": "us",
+      "input": {
+        "offerPhone": "tel:2065550123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 42",
+      "base": "us",
+      "input": {
+        "offerPhone": "2065550123#"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 43",
+      "base": "us",
+      "input": {
+        "offerPhone": "(206555-0123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Unsupported phone 44",
+      "base": "us",
+      "input": {
+        "offerPhone": "(206)555-0123;123"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "invalid"
+      },
+      "alerts": [],
+      "tasks": ["needPhone"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 45",
+      "base": "wa",
+      "input": {
+        "offerNumber": "604000719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 46",
+      "base": "wa",
+      "input": {
+        "offerNumber": "207"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 47",
+      "base": "wa",
+      "input": {
+        "offerNumber": "UTC 000719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 48",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG000719X"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 49",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG０００７１９"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 50",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG000719​"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 51",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG000719 | THG000719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 52",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG000000"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong permit 53",
+      "base": "wa",
+      "input": {
+        "offerNumber": "THG 21"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needPermit"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 54",
+      "base": "us",
+      "input": {
+        "offerNumber": "MC 007191"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 55",
+      "base": "us",
+      "input": {
+        "offerNumber": "USDOT 007191 MC-42"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 56",
+      "base": "us",
+      "input": {
+        "offerNumber": "HG007191"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 57",
+      "base": "us",
+      "input": {
+        "offerNumber": "US D.O.T. 007191"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 58",
+      "base": "us",
+      "input": {
+        "offerNumber": "000"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 59",
+      "base": "us",
+      "input": {
+        "offerNumber": "12345678901"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 60",
+      "base": "us",
+      "input": {
+        "offerNumber": "DOT-007191"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Wrong DOT 61",
+      "base": "us",
+      "input": {
+        "offerNumber": "DOT ７１"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "invalid",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needDOT"],
+      "row": null
+    },
+    {
+      "title": "Missing leading US zeros",
+      "base": "us",
+      "input": {
+        "offerNumber": "7191"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "different",
+        "phone": "same"
+      },
+      "alerts": ["numberDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Missing leading WA zeros",
+      "base": "wa",
+      "input": {
+        "offerNumber": "HG719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "different",
+        "phone": "same"
+      },
+      "alerts": ["numberDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Temporary prefix matters",
+      "base": "wa",
+      "input": {
+        "offerNumber": "THG000719"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "different",
+        "phone": "same"
+      },
+      "alerts": ["numberDiff"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Permanent permit fills blank",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent",
+        "registryNumber": ""
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": {
+        "active": true,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "active"
+      }
+    },
+    {
+      "title": "Blank USDOT column",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active |  | HG000719 | Permanent",
+        "registryNumber": ""
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": {
+        "active": true,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "active"
+      }
+    },
+    {
+      "title": "Temporary row",
+      "base": "wa",
+      "input": {
+        "row": "207\tHousehold Goods Carriers\tActive\t\tTHG000719\tTemporary",
+        "offerNumber": "THG000719",
+        "registryNumber": ""
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needTerm"],
+      "row": {
+        "active": true,
+        "temporary": true,
+        "permit": "THG000719",
+        "status": "active"
+      }
+    },
+    {
+      "title": "Inactive row cannot be undone",
+      "base": "wa",
+      "input": {
+        "row": "207 Household Goods Carriers Inactive HG000719 Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block", "rowDispute"],
+      "tasks": [],
+      "row": {
+        "active": false,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "inactive"
+      }
+    },
+    {
+      "title": "Canceled and unconfirmed",
+      "base": "wa",
+      "input": {
+        "authority": "unknown",
+        "row": "207 | Household Goods Carriers | Cancelled | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block"],
+      "tasks": ["needAuthority"],
+      "row": {
+        "active": false,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "canceled"
+      }
+    },
+    {
+      "title": "Different manual ID",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000718 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["rowDispute"],
+      "tasks": [],
+      "row": {
+        "active": true,
+        "permit": "HG000718",
+        "temporary": false,
+        "status": "active"
+      }
+    },
+    {
+      "title": "Paste is not independent confirmation",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent",
+        "source": "false",
+        "registryNumber": "",
+        "response": "waiting",
+        "authority": "unknown",
+        "complaints": "open"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needSource", "needAuthority", "needHistory", "needCall"],
+      "row": {
+        "active": true,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "active"
+      }
+    },
+    {
+      "title": "No WA paste for US",
+      "base": "us",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 73",
+      "base": "wa",
+      "input": {
+        "row": "202 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 74",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Unknown | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 75",
+      "base": "wa",
+      "input": {
+        "row": "207 || Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 76",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent |"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 77",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent\n"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 78",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent Note"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 79",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent https://example.invalid"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 80",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent\n207 | Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 81",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 82",
+      "base": "wa",
+      "input": {
+        "row": "Company account Active 207"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 83",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Status | DOT | Permit | Term"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 84",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | HG007192 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 85",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234 | HG000000 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 86",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Active | 991234​ | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 87",
+      "base": "wa",
+      "input": {
+        "row": "２０７ | Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 88",
+      "base": "wa",
+      "input": {
+        "row": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Reject pasted row 89",
+      "base": "wa",
+      "input": {
+        "row": "207 \t| Household Goods Carriers | Active | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["invalidRow"],
+      "row": null
+    },
+    {
+      "title": "Revert name after confirming",
+      "base": "us",
+      "input": {},
+      "edits": [["offerName", "Other"], ["offerName", "Río Example LLC"]],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["changed", "needSource", "needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Phone update after denying",
+      "base": "wa",
+      "input": {
+        "response": "denied"
+      },
+      "edits": [["offerPhone", "2065550154"]],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "different"
+      },
+      "alerts": ["prior", "phoneDiff"],
+      "tasks": ["changed", "needSource", "needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Source removed",
+      "base": "us",
+      "input": {},
+      "edits": [["source", "false"]],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["changed", "needSource", "needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Confirming again does not restore old answers",
+      "base": "us",
+      "input": {},
+      "edits": [["source", "false"], ["source", "true"]],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": [],
+      "tasks": ["needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Do not clear a dispute when confirming source",
+      "base": "wa",
+      "input": {
+        "source": "false",
+        "response": "denied"
+      },
+      "edits": [["source", "true"]],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["denial"],
+      "tasks": ["needAuthority", "needHistory"],
+      "row": null
+    },
+    {
+      "title": "Contact answer corrected",
+      "base": "us",
+      "input": {
+        "response": "denied"
+      },
+      "edits": [["response", "confirmed"]],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": ["prior"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Role change",
+      "base": "wa",
+      "input": {},
+      "edits": [["role", "broker"]],
+      "pairs": {
+        "name": "missing",
+        "permit": "missing",
+        "phone": "missing"
+      },
+      "alerts": [],
+      "tasks": [
+        "changed",
+        "needCarrier",
+        "needSource",
+        "needName",
+        "needPermit",
+        "needPhone",
+        "needAuthority",
+        "needHistory",
+        "needCall"
+      ],
+      "row": null
+    },
+    {
+      "title": "Route change",
+      "base": "wa",
+      "input": {},
+      "edits": [["route", "us"]],
+      "pairs": {
+        "name": "missing",
+        "dot": "missing",
+        "phone": "missing"
+      },
+      "alerts": [],
+      "tasks": [
+        "changed",
+        "needSource",
+        "needName",
+        "needDOT",
+        "needPhone",
+        "needAuthority",
+        "needHistory",
+        "needCall"
+      ],
+      "row": null
+    },
+    {
+      "title": "Stale response to new authority",
+      "base": "us",
+      "input": {},
+      "edits": [["authority", "brokerActive"]],
+      "pairs": {
+        "name": "same",
+        "dot": "same",
+        "phone": "same"
+      },
+      "alerts": ["mismatch"],
+      "tasks": ["changed", "needCarrier", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Return to company after complaint",
+      "base": "wa",
+      "input": {
+        "complaints": "concern"
+      },
+      "edits": [["complaints", "checked"]],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["prior"],
+      "tasks": [],
+      "row": null
+    },
+    {
+      "title": "Remove inactive row",
+      "base": "wa",
+      "input": {
+        "row": "207 | Household Goods Carriers | Revoked | 991234 | HG000719 | Permanent"
+      },
+      "edits": [["row", ""]],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["prior"],
+      "tasks": ["changed", "needSource", "needAuthority", "needHistory", "needCall"],
+      "row": null
+    },
+    {
+      "title": "Named permit status Revoked",
+      "base": "wa",
+      "input": {
+        "authority": "unknown",
+        "row": "207 | Household Goods Carriers | Revoked | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block"],
+      "tasks": ["needAuthority"],
+      "row": {
+        "active": false,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "revoked"
+      }
+    },
+    {
+      "title": "Named permit status Suspended",
+      "base": "wa",
+      "input": {
+        "authority": "unknown",
+        "row": "207 | Household Goods Carriers | Suspended | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block"],
+      "tasks": ["needAuthority"],
+      "row": {
+        "active": false,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "suspended"
+      }
+    },
+    {
+      "title": "Named permit status Canceled",
+      "base": "wa",
+      "input": {
+        "authority": "unknown",
+        "row": "207 | Household Goods Carriers | Canceled | 991234 | HG000719 | Permanent"
+      },
+      "edits": [],
+      "pairs": {
+        "name": "same",
+        "permit": "same",
+        "phone": "same"
+      },
+      "alerts": ["block"],
+      "tasks": ["needAuthority"],
+      "row": {
+        "active": false,
+        "permit": "HG000719",
+        "temporary": false,
+        "status": "canceled"
+      }
+    }
+  ]
+}

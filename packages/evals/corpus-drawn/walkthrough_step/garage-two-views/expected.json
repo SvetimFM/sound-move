@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "label": "Washing machine",
+      "category": "appliance",
+      "quantity": 1
+    },
+    {
+      "label": "Ladder",
+      "category": "tools",
+      "quantity": 1
+    },
+    {
+      "label": "Toolbox",
+      "category": "tools",
+      "quantity": 1
+    },
+    {
+      "label": "Bicycle",
+      "category": "outdoor",
+      "quantity": 1
+    },
+    {
+      "label": "Moving boxes",
+      "category": "boxes",
+      "quantity": 3
+    }
+  ]
+}

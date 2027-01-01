@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/ItemDispositionSet.schema.json",
+  "title": "ItemDispositionSet",
+  "description": "The user set (or changed) what will happen to an item for this move - move, sell, donate, storage or discard (docs/briefs/phase-2b-make-everything-fit.md \"Make everything fit\"). On the item's own stream, like `item.corrected`; items carry no moveId (docs/architecture/domain-model.md Streams: items outlive the move that recorded them), so this reflects the item's current disposition rather than one move's historical record of it. The default, before this event is ever written, is `undecided` (docs/glossary.md), which counts as `move` for every total.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"item.disposition_set\".",
+      "const": "item.disposition_set"
+    },
+    "itemId": {
+      "description": "The id of the item whose disposition was set.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "disposition": {
+      "description": "What will happen to this item.",
+      "$ref": "../common/ItemDisposition.schema.json"
+    }
+  },
+  "required": ["type", "itemId", "disposition"]
+}

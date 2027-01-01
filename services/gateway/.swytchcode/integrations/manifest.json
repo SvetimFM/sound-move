@@ -1,0 +1,22 @@
+{
+  "homer.homer": {
+    "version": "0.1.0",
+    "sandbox_endpoint": "http://localhost:8788",
+    "production_endpoint": "http://localhost:8788",
+    "methods": 5,
+    "auth": {
+      "type": "none"
+    },
+    "execution_policy": {
+      "max_retries": 0,
+      "base_delay_ms": 250,
+      "max_delay_ms": 1000,
+      "connect_timeout_ms": 2000,
+      "http_timeout_ms": 15000,
+      "total_timeout_ms": 16000,
+      "idempotency": {
+        "mode": "dynamic"
+      }
+    }
+  }
+}

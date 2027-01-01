@@ -1,0 +1,14 @@
+{
+  "type": "move.loss_value_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "entryId": "938c8e1e-fc8f-4b46-8f55-4de04066c008",
+  "declaredValue": {
+    "amountCents": 480000,
+    "currency": "USD"
+  },
+  "replacementCost": {
+    "amountCents": 347700,
+    "currency": "USD"
+  },
+  "repairEstimate": null
+}

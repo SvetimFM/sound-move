@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisCheckNote.schema.json",
+  "title": "QuoteAnalysisCheckNote",
+  "description": "A risk rule that would fire or clear if a fact were verified, but can't yet because the fact hasn't been re-checked against its source on device (docs/briefs/phase-1d-diff-and-risk.md: an unverified fact can't trigger or clear a flag; instead it adds a 'check this' note). Mirrors HomerDomain's own QuoteRiskCheckNote.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "rule": {
+      "description": "Which risk rule this note is about.",
+      "$ref": "./QuoteAnalysisRiskRule.schema.json"
+    },
+    "factPaths": {
+      "description": "Every unverified fact path behind this note (for example both \"deposit\" and \"total\" when both are unverified).",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "maxItems": 20
+    },
+    "note": {
+      "description": "Plain-language text explaining what still needs confirming before this rule can decide.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["rule", "factPaths", "note"]
+}

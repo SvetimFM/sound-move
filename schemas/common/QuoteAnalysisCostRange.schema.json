@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisCostRange.schema.json",
+  "title": "QuoteAnalysisCostRange",
+  "description": "A realistic cost estimate as a range, never a point value (docs/briefs/phase-1d-diff-and-risk.md deliverable 4: 'Never show it as a single number'). Mirrors HomerDomain's own QuoteCostRange. `method` is shown next to the range so the user always knows how it was produced.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "low": {
+      "description": "The low end of the realistic range.",
+      "$ref": "./Money.schema.json"
+    },
+    "high": {
+      "description": "The high end of the realistic range.",
+      "$ref": "./Money.schema.json"
+    },
+    "confidence": {
+      "description": "How confident this v0, rule-based method is in the range it produced, from 0 to 1.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "method": {
+      "description": "A short label for how the range was produced (for example \"binding_plus_10pct\" or \"nonbinding_volume_ratio\") - the method text always shown next to the range.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["low", "high", "confidence", "method"]
+}

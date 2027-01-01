@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleObservation.schema.json",
+  "title": "SeattleObservation",
+  "description": "Pickup or delivery observation for one numbered piece.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "subjectId": {
+      "description": "Item or box id.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "status": {
+      "description": "State observed by the user.",
+      "type": "string",
+      "enum": ["loaded", "withheld", "received", "damaged", "missing", "unchecked"]
+    },
+    "detail": {
+      "description": "What was observed.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "offerId": {
+      "description": "Active terms when the report was saved. Null for moves with no selected offer.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    }
+  },
+  "required": ["id", "occurredAt", "subjectId", "status", "detail", "offerId"]
+}

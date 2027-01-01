@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceNoteAction.schema.json",
+  "title": "GuidanceNoteAction",
+  "description": "A short aside about this item that doesn't fit the other card types (for example \"this set has pieces already wrapped\") - never legal or insurance advice, and never a substitute for a warning the user needs to see prominently.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"note\".",
+      "const": "note"
+    },
+    "text": {
+      "description": "The note's text.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280
+    }
+  },
+  "required": ["type", "text"]
+}

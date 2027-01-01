@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingGuidanceOutput.schema.json",
+  "title": "PackingGuidanceOutput",
+  "description": "The packing_guidance task's output: the cards this item's guidance is made of. At least one card - even an item with nothing special about it gets a short note saying so, rather than an empty response.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "actions": {
+      "description": "The guidance cards, in the order they should be shown.",
+      "type": "array",
+      "items": { "$ref": "./GuidanceCard.schema.json" },
+      "minItems": 1,
+      "maxItems": 20
+    }
+  },
+  "required": ["actions"]
+}

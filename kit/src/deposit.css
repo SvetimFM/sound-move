@@ -1,0 +1,208 @@
+/* Keep rental amounts distinct from the visit or a mover payment. */
+#sheet:has(.deposit)::backdrop {
+  background: var(--paper);
+  opacity: 1;
+}
+#sheet:has(.deposit) {
+  overflow-wrap: anywhere;
+}
+#sheet:has(.deposit) .sheet-top h2 {
+  font-size: clamp(1.14rem, 5vw, 1.68rem);
+}
+#sheet:has(.deposit) .sheet-body,
+.deposit-entry,
+.deposit .sheet-actions > *,
+.deposit .check span {
+  min-width: 0;
+}
+.deposit-entry,
+.deposit-gap {
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  background: var(--wash);
+}
+.deposit-entry .link {
+  text-align: start;
+  padding: 0.25rem 0;
+}
+#modal .deposit-entry p {
+  margin-top: 0.15rem;
+}
+.deposit .check {
+  align-items: flex-start;
+  padding: 0.55rem 0;
+}
+#modal.deposit .deposit-choices > .check {
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.deposit .check input {
+  flex-shrink: 0;
+  margin-block-start: 0.1rem;
+}
+#modal.deposit .deposit-line {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+}
+#modal.deposit .deposit-line > legend {
+  padding-inline: 0.35rem;
+  margin-bottom: 0;
+}
+.deposit .deposit-line button {
+  color: var(--alert);
+}
+.deposit .field + textarea {
+  min-height: 3.12rem;
+  margin-top: 0.35rem;
+  resize: vertical;
+}
+/* Let the selected reason wrap. The native select fills the same
+   hit area. Only it owns the value, keyboard events and accessible name. */
+.deposit-selection {
+  display: none;
+}
+@media (forced-colors: none) {
+  .field.deposit-reason::after {
+    display: none;
+  }
+  .deposit-picker {
+    position: relative;
+    display: block;
+    min-width: 0;
+  }
+  .deposit-picker select {
+    position: absolute;
+    inset: 0;
+    min-width: 0;
+    height: 100%;
+    opacity: 0;
+    z-index: 1;
+  }
+  .deposit-picker .deposit-selection {
+    display: flex;
+    min-height: 3.12rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    padding: 0.64rem 0.65rem;
+    border: 1px solid var(--edge);
+    border-radius: var(--radius);
+    background: var(--sheet);
+    color: var(--ink);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    pointer-events: none;
+  }
+  .deposit-picker .deposit-selection span {
+    font-size: inherit;
+    min-width: 0;
+  }
+  .deposit-picker select[aria-invalid="true"] + .deposit-selection {
+    border-color: var(--alert);
+  }
+  .deposit-picker select:focus + .deposit-selection {
+    outline: 3px solid var(--ring);
+    outline-offset: 4px;
+  }
+}
+.deposit-issue:empty,
+#deposit-repeat:empty {
+  display: none;
+}
+#modal.deposit .deposit-issue:not(:empty) {
+  color: var(--alert);
+  display: block;
+  font-weight: 650;
+  margin-top: 0.28rem;
+}
+.deposit [aria-invalid="true"] {
+  border-color: var(--alert);
+}
+.deposit-totals > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 0.85rem;
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.68rem;
+}
+.deposit-totals dd {
+  font-weight: 700;
+  margin-inline-start: auto;
+  font-variant-numeric: tabular-nums;
+}
+.deposit-attention {
+  background: var(--warm);
+  color: var(--umber);
+}
+#modal.deposit .deposit-gap > p {
+  margin-top: 0.32rem;
+}
+.deposit-contact {
+  border-top: 1px solid var(--line);
+  padding-top: 0.8rem;
+}
+.deposit-contact a {
+  display: flex;
+  align-items: center;
+  column-gap: 0.45rem;
+  width: fit-content;
+  min-height: 44px;
+}
+#deposit-letter,
+.deposit-copy {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#deposit-letter {
+  padding: 1rem;
+  background: var(--paper);
+  border-inline-start: 3px solid var(--forest);
+  user-select: text;
+  -webkit-user-select: text;
+}
+#modal.deposit .sheet-actions > button {
+  max-width: 100%;
+  flex: 1 1 8rem;
+  padding-inline: 0.55rem;
+}
+@media (max-width: 32rem), (max-height: 28rem) {
+  #sheet:has(.deposit) .sheet-top,
+  #modal.deposit .sheet-actions {
+    padding: 0.5rem 0.85rem;
+    gap: 0.35rem;
+  }
+  #modal.deposit .sheet-body {
+    padding: 0.65rem 1rem 1.1rem;
+  }
+  #modal.deposit .sheet-actions > button {
+    flex-basis: 0;
+    padding-inline: 0.25rem;
+    line-height: 1.3;
+  }
+  #modal.deposit .sheet-actions > button .icon {
+    display: none;
+  }
+}
+@media (max-height: 25rem), (max-width: 18rem) {
+  #sheet:has(.deposit) {
+    display: block;
+    overflow-y: auto;
+  }
+  #modal.deposit,
+  #modal.deposit .sheet-body {
+    display: block;
+    overflow-y: visible;
+  }
+  #sheet:has(.deposit) .sheet-top,
+  #modal.deposit .sheet-actions {
+    flex-wrap: wrap;
+  }
+  #modal.deposit .sheet-actions > button {
+    flex-basis: 9rem;
+  }
+}

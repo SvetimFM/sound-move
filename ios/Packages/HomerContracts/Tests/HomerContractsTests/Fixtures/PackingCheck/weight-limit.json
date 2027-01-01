@@ -1,0 +1,6 @@
+{
+  "description": "box 'box-2' (dish_pack): weight limit",
+  "passed": false,
+  "reason": "estimated weight 45-70 lb exceeds the typical 20-40 lb limit for a dish_pack - consider a smaller box",
+  "boxRefs": ["box-2"]
+}

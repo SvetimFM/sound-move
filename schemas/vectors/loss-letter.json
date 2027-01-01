@@ -1,0 +1,106 @@
+{
+  "header": {
+    "service": "washington",
+    "date": "2027-03-08",
+    "to": "Fictional North Transport",
+    "from": "Rosa Muñoz",
+    "reference": "BOL 205-61/A"
+  },
+  "rows": [
+    {
+      "piece": "Blue bowls · group A",
+      "detail": "Chipped rim on one bowl",
+      "missing": "2",
+      "damaged": "1",
+      "money": "42.13"
+    },
+    {
+      "piece": "Mesa de roble",
+      "detail": "Pata delantera rota",
+      "missing": "0",
+      "damaged": "1",
+      "money": "$100.04"
+    }
+  ],
+  "totalCents": 14217,
+  "untrusted": [
+    "Gate code 7319",
+    "Cash App Tag",
+    "Llaves 7373",
+    "Casillero 5512",
+    "Portón 5221",
+    "cuenta 122",
+    "access 7C",
+    "Llave · código 9043",
+    "enter door code 9374",
+    "mira‮lámpara",
+    "Chair\nDemand",
+    "‎New total",
+    "<tag>",
+    "☎ 206.555.0113",
+    "12 Example Street",
+    "122 calle Luna",
+    "Contact Ana",
+    "Door pin 7251",
+    "holder@fake.invalid",
+    "Pay $40 now",
+    "go to shop.test",
+    "wＷw.example.com",
+    "Wire money",
+    "send cash",
+    "pago inmediato",
+    "tel:2065550115",
+    "Box 🔥️",
+    "Room new",
+    "Piece\u0000",
+    "Transferencia bancaria"
+  ],
+  "badID": [
+    "https://example.com",
+    "ABC//pay",
+    "keypad 73",
+    "A\rB",
+    "123-456-7890",
+    "Practice-206-555-0124",
+    "206 555 0124 ABC",
+    "BOL-206_555_0124",
+    "206/555/0124",
+    "BOL-4111-1111-1111-1111-A",
+    "11111111111111A",
+    "4111111111111111",
+    "GATE CODE 9",
+    "💼",
+    "B.O.L. 47",
+    "----",
+    " #123",
+    "0"
+  ],
+  "nonmoney": [
+    "0",
+    "0.00",
+    "$-10",
+    "abc",
+    "1,00",
+    "1.0.0",
+    ".50",
+    "12.345",
+    "4e1",
+    "1 234",
+    "1,234.5.5",
+    "1,23,45.67",
+    "1,000,000,000",
+    "10000000",
+    "-42",
+    "１０",
+    "1．00",
+    "$ 10",
+    "$40\n€",
+    "4USD",
+    "1\u0000",
+    "1\n2"
+  ],
+  "expected": {
+    "en": "Written claim for loss or damage\nLetter date · 2027-03-08\n\nTo · Fictional North Transport\nFrom · Rosa Muñoz\nShipment reference · BOL 205-61/A\n\nI hold the carrier identified above responsible for the following loss or damage to my shipment. I request payment of $142.17 USD.\n\n1. Blue bowls · group A\nMissing · 2\nReceived damaged · 1\nDamage or loss details · Chipped rim on one bowl\nAmount requested for this line · $42.13\n\n2. Mesa de roble\nReceived damaged · 1\nDamage or loss details · Pata delantera rota\nAmount requested for this line · $100.04\n\nTotal requested · $142.17 USD\n\nPlease acknowledge this claim in writing with the date received and your claim number. Please tell me how to arrange an inspection and provide supporting documents, and send your decision in writing.",
+    "es": "Reclamo por escrito por pérdida o daño\nFecha de la carta · 2027-03-08\n\nPara · Fictional North Transport\nDe · Rosa Muñoz\nReferencia del envío · BOL 205-61/A\n\nResponsabilizo al transportista indicado por la siguiente pérdida o daño de mis bienes. Solicito el pago de $142.17 USD.\n\n1. Blue bowls · group A\nFaltan · 2\nRecibidos con daños · 1\nDetalles del daño o la pérdida · Chipped rim on one bowl\nMonto reclamado por este renglón · $42.13\n\n2. Mesa de roble\nRecibidos con daños · 1\nDetalles del daño o la pérdida · Pata delantera rota\nMonto reclamado por este renglón · $100.04\n\nTotal reclamado · $142.17 USD\n\nPor favor, confirmen este reclamo por escrito con la fecha de recepción y el número de reclamo. Indiquen cómo coordinar una inspección y aportar comprobantes, y comuníquenme su decisión por escrito."
+  }
+}

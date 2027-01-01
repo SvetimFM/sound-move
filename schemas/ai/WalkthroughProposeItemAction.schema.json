@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughProposeItemAction.schema.json",
+  "title": "WalkthroughProposeItemAction",
+  "description": "A candidate inventory item the model is proposing this step - something it actually saw in a frame (`basis: \"seen\"`, citing the frame and box it saw it in), or something it is inferring probably exists without having seen it directly (`basis: \"inferred\"`, for example \"a closed dresser in a bedroom probably holds folded clothes\" - always with a `basisReason` explaining the inference). Count a group of identical items as one entry with a quantity greater than 1. Set `refines` when this replaces an earlier proposal in `knownItems` (for example a better count after zooming in) rather than proposing a new item.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"propose_item\".",
+      "const": "propose_item"
+    },
+    "ref": {
+      "description": "This item's stable id, assigned by the model. Reuse the same ref across steps for the same physical item (via `refines`) rather than minting a new one.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "label": {
+      "description": "A short, generic description of the item or item group (for example \"Blue sofa\" or \"Moving boxes, medium\"). Never a guessed brand or model name.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "category": {
+      "description": "The item's broad category.",
+      "$ref": "../common/ItemCategory.schema.json"
+    },
+    "quantity": {
+      "description": "How many of this item this entry represents. Capped well above any real household quantity - untrusted text visible in a frame must never be able to inflate this into an unreasonable number.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "quantityIsEstimate": {
+      "description": "True when `quantity` is a visual estimate rather than an exact count.",
+      "type": "boolean"
+    },
+    "volume": {
+      "description": "The item's estimated volume (for the whole quantity, not per unit).",
+      "$ref": "../common/VolumeRange.schema.json"
+    },
+    "weight": {
+      "description": "The item's estimated weight (for the whole quantity, not per unit).",
+      "$ref": "../common/WeightRange.schema.json"
+    },
+    "dimensionRange": {
+      "description": "The item's longest single dimension, when reasonably estimable. Null when there is not enough information.",
+      "anyOf": [{ "$ref": "../common/DimensionRange.schema.json" }, { "type": "null" }]
+    },
+    "fragile": {
+      "description": "True when the item looks fragile and should be flagged for careful packing.",
+      "type": "boolean"
+    },
+    "disassemblyNotes": {
+      "description": "A short note when the item likely needs disassembly to move. Null when disassembly is not expected.",
+      "type": ["string", "null"],
+      "maxLength": 500
+    },
+    "confidence": {
+      "description": "How confident this identification is, from 0 (a guess) to 1 (certain).",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "basis": {
+      "description": "\"seen\": actually visible in a frame this step or an earlier one - cite `frameIndex` (its evidence), and `boundingBox` too when you can give one. \"inferred\": not directly seen, inferred from context (cite `basisReason`).",
+      "type": "string",
+      "enum": ["seen", "inferred"]
+    },
+    "basisReason": {
+      "description": "Why this item is being inferred rather than seen (for example \"closed dresser in a bedroom typically holds folded clothes\"). Required (non-null, non-empty) when `basis` is \"inferred\"; null when `basis` is \"seen\".",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "frameIndex": {
+      "description": "The `index` of the frame (from this step's `frames`) this item was seen in - its evidence. Required (non-null) when `basis` is \"seen\"; null when `basis` is \"inferred\".",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 3
+    },
+    "boundingBox": {
+      "description": "Where in that frame the item appears. Optional even when `basis` is \"seen\" - give one when you can, but an amorphous pile or a stack of boxes has no single box worth drawing. Null when `basis` is \"inferred\", or when no specific box applies.",
+      "anyOf": [{ "$ref": "../common/BoundingBox.schema.json" }, { "type": "null" }]
+    },
+    "refines": {
+      "description": "The `ref` of an earlier proposal (from `knownItems`, or from another `propose_item` action earlier in this same step) that this replaces - for example a better count after a zoom-in, or a correction. Null when this is a new item.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    }
+  },
+  "required": [
+    "type",
+    "ref",
+    "label",
+    "category",
+    "quantity",
+    "quantityIsEstimate",
+    "volume",
+    "weight",
+    "dimensionRange",
+    "fragile",
+    "disassemblyNotes",
+    "confidence",
+    "basis",
+    "basisReason",
+    "frameIndex",
+    "boundingBox",
+    "refines"
+  ]
+}

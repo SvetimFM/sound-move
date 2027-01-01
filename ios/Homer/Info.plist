@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- GENERATE_INFOPLIST_FILE is off for this target: Xcode's INFOPLIST_KEY_* convenience
+	     mechanism only recognizes a fixed set of Apple-defined keys (confirmed by building and
+	     inspecting the result - a custom key under that mechanism is silently dropped, not an
+	     error), so HomerGatewayBaseURL/HomerGatewayDevToken - and everything else below that
+	     GENERATE_INFOPLIST_FILE: YES was synthesizing - have to be spelled out here instead,
+	     with $(VAR) macros Xcode still substitutes at build time regardless. -->
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<!-- What people see under the icon. Homer is the helper inside, and the code name. -->
+	<key>CFBundleDisplayName</key>
+	<string>Sound Move</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<!-- All of the app's encryption is Apple's: HTTPS through URLSession, CryptoKit,
+	     CommonCrypto and the Keychain, and CloudKit's encrypted fields. It protects the
+	     household's own files. Nothing ships its own algorithm or a crypto library, so the
+	     app is exempt and needs no export documents. scripts/check-ios-resources.py fails if
+	     a crypto package is ever added. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+
+	<!-- Phase 1c's in-app camera (ios/Homer/Support/CameraCaptureView.swift). Required by iOS
+	     itself - starting an AVCaptureSession with no camera usage description crashes the app,
+	     not just an App Store review rule. -->
+	<key>NSCameraUsageDescription</key>
+	<string>Use the camera to measure furniture, read paper lists, photograph belongings, damage and paperwork, or scan moving labels. You choose when to send images for online recognition.</string>
+
+	<!-- Push capability: a signed build needs an App ID provisioned for push to do anything
+	     with this, but the entitlement plus this background mode is the capability's full
+	     declaration, and CI only ever builds unsigned (CODE_SIGNING_ALLOWED=NO), so neither
+	     requires a real entitlement to compile. CKSyncEngine uses silent pushes to learn about
+	     remote changes without polling (ios/Packages/HomerData's CloudKitSyncTransport). -->
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<true/>
+		<key>UISceneConfigurations</key>
+		<dict/>
+	</dict>
+	<!-- The app's paper color, light and dark, so a launch never flashes white. -->
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchPaper</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+
+	<!-- docs/briefs/phase-1b-ios-quote-flow.md: "the base URL and dev token come from Info.plist
+	     keys filled by xcconfig." Debug fills these from the gitignored Config/Secrets.xcconfig
+	     (ios/project.yml's Homer target configFiles). Release sets the production base
+	     URL and an empty dev token. Check the processed Info.plist on each build. -->
+	<key>HomerPrivacyPolicyURL</key>
+	<string>$(HOMER_PRIVACY_POLICY_URL)</string>
+	<key>HomerSupportURL</key>
+	<string>$(HOMER_SUPPORT_URL)</string>
+	<key>HomerGatewayBaseURL</key>
+	<string>$(HOMER_GATEWAY_BASE_URL)</string>
+	<key>HomerGatewayDevToken</key>
+	<string>$(HOMER_GATEWAY_DEV_TOKEN)</string>
+</dict>
+</plist>

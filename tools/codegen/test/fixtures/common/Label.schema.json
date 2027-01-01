@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Label.schema.json",
+  "title": "Label",
+  "description": "Test fixture: a small struct used as a $ref target inside arrays and maps.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "description": "The label text. Non-empty, to exercise validate()'s minLength check and, when nested (Widget, Constrained), its pointer-prefixing on recursion.",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": ["text"]
+}

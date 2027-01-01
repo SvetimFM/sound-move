@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/ObservationRecorded.schema.json",
+  "title": "ObservationRecorded",
+  "description": "One or more items were seen in one capture, at a custody point in the move (docs/architecture/domain-model.md Observation; docs/briefs/phase-1c-inventory-review.md). Recorded on the capture's own stream - the capture is what was observed - with `itemIds` as the cross-reference, the same way `CaptureAdded.roomId` references the household stream's room by id. Grouping every item confirmed from the same photo into one event (rather than one per item) avoids repeating \"this photo was taken at this time\" once per item.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"observation.recorded\".",
+      "const": "observation.recorded"
+    },
+    "itemIds": {
+      "description": "The items seen in this capture, confirmed together in one review action.",
+      "type": "array",
+      "items": { "type": "string", "format": "uuid" },
+      "minItems": 1,
+      "maxItems": 500
+    },
+    "captureId": {
+      "description": "The capture (photo) these items were seen in - and this event's own stream id.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "custodyPoint": {
+      "description": "Where in the move this observation was made. Always \"survey\" for an inventory-review observation in this phase; the same event shape is reused at later custody points (pickup, delivery, ...) in later phases.",
+      "$ref": "../common/CustodyPoint.schema.json"
+    },
+    "takenAt": {
+      "description": "When the underlying photo was taken, from the device's own clock - the same value as the capture's own `CaptureAdded.takenAt`.",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["type", "itemIds", "captureId", "custodyPoint", "takenAt"]
+}

@@ -1,0 +1,1 @@
+A separate-check example for a direct service request. The reviewed iPhone journey normally directs a plant to its local checks first. The sample warns about destination restrictions and asks about this carrier. A warning beside instructions for boxing the plants must fail the rubric.

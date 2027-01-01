@@ -1,0 +1,12 @@
+{
+  "type": "message.drafted",
+  "messageId": "c3d4e5f6-a7b8-4c9d-9e0f-2a3b4c5d6e7f",
+  "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+  "vendorName": "Smith Movers LLC",
+  "subject": "Questions about your quote - Smith Movers LLC",
+  "body": "Hi Smith Movers LLC,\n\nWe're moving from Seattle, WA to Chicago, IL, regarding the quote you sent on Nov 2, 2026.\n\n1. Which carrier will actually be moving our belongings?\n2. Could you share that carrier's USDOT number?\n\nThanks for your time.",
+  "questionIds": ["broker_only_0", "broker_only_1"],
+  "recipientEmail": null,
+  "userEdited": false
+}

@@ -1,0 +1,7 @@
+{
+  "inquiry": {
+    "authority": "broker_active",
+    "phone": "same",
+    "callback": "confirmed"
+  }
+}

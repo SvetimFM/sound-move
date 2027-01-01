@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattlePlanner.schema.json",
+  "title": "SeattlePlanner",
+  "description": "Portable version 3. Open as one complete file, with fresh identifiers and an explicit review of all imported checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "description": "Portable guide version.",
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 15,
+      "pattern": "^homer[.]seattle/3$"
+    },
+    "move": {
+      "description": "Unchanged version 1 move.",
+      "$ref": "../common/SeattleBook.schema.json"
+    },
+    "worksheets": {
+      "description": "Version 2 worksheets.",
+      "$ref": "../common/SeattleWorksheets.schema.json"
+    },
+    "planning": {
+      "description": "Options, group counts and follow-up.",
+      "$ref": "../common/SeattlePlanning.schema.json"
+    }
+  },
+  "required": ["format", "move", "worksheets", "planning"]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "move.requirements_set",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "origin": {
+    "stairs": 1,
+    "elevator": true,
+    "carryFeet": 150,
+    "truck": "limited"
+  },
+  "destination": {
+    "stairs": null,
+    "elevator": null,
+    "carryFeet": null,
+    "truck": "unknown"
+  },
+  "services": ["packing", "assembly"]
+}

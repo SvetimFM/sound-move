@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/RentalReservationExtraction.schema.json",
+  "title": "RentalReservationExtraction",
+  "description": "Review-only booking facts with page sources. Use a whole supporting line. No contact information, account numbers, street addresses or access details.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "vendor": {
+      "description": "Company providing the service. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedText.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "kind": {
+      "description": "Booked service or equipment type. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedReservationKind.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "equipment": {
+      "description": "Equipment size or service description as stated. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedText.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fromCity": {
+      "description": "Pickup or job city name only. Omit the street, postal code and state. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedText.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "toCity": {
+      "description": "Return or destination city only. Omit the street, postal code and state. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedText.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "startWindow": {
+      "description": "Equipment pickup, empty container placement, or first job date. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedDateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "endWindow": {
+      "description": "Return, collection or last job date. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedDateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "coverage": {
+      "description": "Complete product wording, including status or negation. Never infer a purchase or protection. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedText.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "hours": {
+      "description": "Booked labor hours. Do not multiply by crew size. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedNumber.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "workers": {
+      "description": "Number of helpers. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedNumber.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "total": {
+      "description": "Explicit booking total in USD. Ignore hourly rates, deposits and amounts due now. Null if missing or ambiguous.",
+      "anyOf": [
+        {
+          "$ref": "./SourcedMoney.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "vendor",
+    "kind",
+    "equipment",
+    "fromCity",
+    "toCity",
+    "startWindow",
+    "endWindow",
+    "coverage",
+    "hours",
+    "workers",
+    "total"
+  ]
+}

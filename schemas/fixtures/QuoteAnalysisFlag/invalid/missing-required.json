@@ -1,0 +1,5 @@
+{
+  "rule": "broker_only",
+  "severity": "high",
+  "sourceFactPaths": ["vendor.role"]
+}

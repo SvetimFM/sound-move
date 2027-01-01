@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/StreamType.schema.json",
+  "title": "StreamType",
+  "description": "Which kind of event-sourced aggregate an EventEnvelope belongs to. See docs/architecture/domain-model.md for what each stream holds and how long it lives.",
+  "type": "string",
+  "enum": ["household", "move", "item", "document", "claim", "capture", "box", "move_entry"]
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/ReservationTerms.schema.json",
+  "title": "ReservationTerms",
+  "description": "Terms of a transport, storage or labor booking. A missing field says nothing about who is covered or what it costs.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "vendor": {
+      "description": "Company supplying the service.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "kind": {
+      "description": "Service type.",
+      "type": "string",
+      "enum": ["truck", "trailer", "container", "labor", "storage", "other"]
+    },
+    "equipment": {
+      "description": "Equipment size or service description.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "fromCity": {
+      "description": "Origin or service city only.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "toCity": {
+      "description": "Destination or return city only.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "startWindow": {
+      "description": "Pickup, delivery of an empty container or first day of work.",
+      "anyOf": [
+        {
+          "$ref": "../common/DateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "endWindow": {
+      "description": "Equipment return, container collection or last day of work.",
+      "anyOf": [
+        {
+          "$ref": "../common/DateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "coverage": {
+      "description": "Product names and relevant wording on the reservation. No coverage is assumed.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 350
+    },
+    "hours": {
+      "description": "Booked labor hours.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 500
+    },
+    "workers": {
+      "description": "Number of workers booked.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 100
+    },
+    "total": {
+      "description": "Total stated in the booking.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "vendor",
+    "kind",
+    "equipment",
+    "fromCity",
+    "toCity",
+    "startWindow",
+    "endWindow",
+    "coverage",
+    "hours",
+    "workers",
+    "total"
+  ]
+}

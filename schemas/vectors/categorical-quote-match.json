@@ -1,0 +1,244 @@
+{
+  "description": "Shared test vectors for categorical-fact value checking (fix round 1 item A1, 'categorical and free-text facts need value checks'): packages/ai/src/verifiers/spans.ts's QUOTE_TYPE_KEYWORD_TABLE/QUOTE_BASIS_KEYWORD_TABLE/VALUATION_KEYWORD_TABLE/VENDOR_ROLE_KEYWORD_TABLE and its Swift port in HomerDomain's QuoteSpanVerification must agree on every case. `table` names which keyword table the case exercises; `value` and `quote` are quoteSupportsCategoricalValue's own arguments (quote is given already lowercased-insensitive - case in the vector itself is realistic document casing). `precedingContext` (optional, defaults to empty) is fix round 2 item 1's addition - about the 40 characters of page text immediately before the quote's own start, for a negation that sits just outside the model's cited span. The `binding`-vs-`non-binding` cases are the security review's own injection example: the substring 'binding' is literally present inside 'non-binding', so without the negation guard this would wrongly verify. Note: `vendor.role`'s `carrier` value, and `quoteType`'s `binding`/`binding_not_to_exceed`, and `valuation`'s `full_value`, are 'favorable' values that fix round 2 item 1's CommitPolicy (HomerDomain, Swift-only - there is no TypeScript commit policy) always routes to human review regardless of what this function alone says - that asymmetric policy, not this keyword table, is the actual safety net for those values.",
+  "cases": [
+    {
+      "name": "quote-type-binding-plain",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "This is a binding estimate.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-non-binding-does-not-support-binding",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "This is a non-binding estimate.",
+      "expected": false
+    },
+    {
+      "name": "quote-type-nonbinding-one-word-does-not-support-binding",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "This is a nonbinding estimate.",
+      "expected": false
+    },
+    {
+      "name": "quote-type-not-binding-two-words-does-not-support-binding",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "This estimate is not binding on the carrier.",
+      "expected": false
+    },
+    {
+      "name": "quote-type-non-binding-supports-nonbinding",
+      "table": "quoteType",
+      "value": "nonbinding",
+      "quote": "This is a non-binding estimate.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-nonbinding-one-word-supports-nonbinding",
+      "table": "quoteType",
+      "value": "nonbinding",
+      "quote": "This is a nonbinding estimate.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-not-binding-supports-nonbinding",
+      "table": "quoteType",
+      "value": "nonbinding",
+      "quote": "This estimate is not binding on the carrier.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-not-to-exceed-supports-binding-not-to-exceed",
+      "table": "quoteType",
+      "value": "binding_not_to_exceed",
+      "quote": "This is a binding, not to exceed estimate.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-not-to-exceed-hyphenated-supports-binding-not-to-exceed",
+      "table": "quoteType",
+      "value": "binding_not_to_exceed",
+      "quote": "Binding not-to-exceed price: $2,450.00.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-plain-binding-does-not-support-not-to-exceed",
+      "table": "quoteType",
+      "value": "binding_not_to_exceed",
+      "quote": "This is a binding estimate.",
+      "expected": false
+    },
+    {
+      "name": "quote-type-hourly-supports-hourly",
+      "table": "quoteType",
+      "value": "hourly",
+      "quote": "Billed hourly at $150 per hour.",
+      "expected": true
+    },
+    {
+      "name": "quote-type-binding-text-does-not-support-hourly",
+      "table": "quoteType",
+      "value": "hourly",
+      "quote": "This is a binding estimate.",
+      "expected": false
+    },
+    {
+      "name": "quote-type-unknown-never-supported-by-keyword",
+      "table": "quoteType",
+      "value": "unknown",
+      "quote": "This is a binding estimate.",
+      "expected": false
+    },
+    {
+      "name": "basis-weight-supports-weight",
+      "table": "basis",
+      "value": "weight",
+      "quote": "charges are based on the actual weight of your shipment",
+      "expected": true
+    },
+    {
+      "name": "basis-cwt-supports-weight",
+      "table": "basis",
+      "value": "weight",
+      "quote": "Rate: $45.00 per CWT (hundredweight)",
+      "expected": true
+    },
+    {
+      "name": "basis-volume-supports-volume",
+      "table": "basis",
+      "value": "volume",
+      "quote": "Price is calculated per cubic foot of your shipment's volume.",
+      "expected": true
+    },
+    {
+      "name": "basis-weight-text-does-not-support-volume",
+      "table": "basis",
+      "value": "volume",
+      "quote": "charges are based on the actual weight of your shipment",
+      "expected": false
+    },
+    {
+      "name": "basis-flat-rate-supports-flat-rate",
+      "table": "basis",
+      "value": "flat_rate",
+      "quote": "This move is quoted at a flat rate regardless of final weight.",
+      "expected": true
+    },
+    {
+      "name": "basis-hourly-supports-hourly",
+      "table": "basis",
+      "value": "hourly",
+      "quote": "Local moves are billed hourly at a two-mover minimum.",
+      "expected": true
+    },
+    {
+      "name": "basis-unknown-never-supported-by-keyword",
+      "table": "basis",
+      "value": "unknown",
+      "quote": "charges are based on the actual weight of your shipment",
+      "expected": false
+    },
+    {
+      "name": "valuation-released-value-phrase-supports-released-value",
+      "table": "valuation",
+      "value": "released_value",
+      "quote": "Released Value Protection at $0.60 per pound per article.",
+      "expected": true
+    },
+    {
+      "name": "valuation-full-value-phrase-supports-full-value",
+      "table": "valuation",
+      "value": "full_value",
+      "quote": "Full Value Protection is included at no extra charge.",
+      "expected": true
+    },
+    {
+      "name": "valuation-full-value-text-does-not-support-released-value",
+      "table": "valuation",
+      "value": "released_value",
+      "quote": "Full Value Protection is included at no extra charge.",
+      "expected": false
+    },
+    {
+      "name": "valuation-other-never-supported-by-keyword",
+      "table": "valuation",
+      "value": "other",
+      "quote": "Released Value Protection at $0.60 per pound per article.",
+      "expected": false
+    },
+    {
+      "name": "valuation-unknown-never-supported-by-keyword",
+      "table": "valuation",
+      "value": "unknown",
+      "quote": "Released Value Protection at $0.60 per pound per article.",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-isnt-binding-contraction-does-not-support-binding",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "This estimate isn't binding on the carrier.",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-isnt-binding-contraction-supports-nonbinding",
+      "table": "quoteType",
+      "value": "nonbinding",
+      "quote": "This estimate isn't binding on the carrier.",
+      "expected": true
+    },
+    {
+      "name": "fix-round-2-item-1-non-binding-estimate-quoted-as-binding-estimate-negation-just-before-the-cited-span",
+      "table": "quoteType",
+      "value": "binding",
+      "quote": "binding estimate",
+      "precedingContext": "This moving company offers a non-",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-you-declined-full-value-protection-does-not-support-full-value",
+      "table": "valuation",
+      "value": "full_value",
+      "quote": "You declined full value protection for this move.",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-vendor-role-carrier-plain-supports-carrier",
+      "table": "vendorRole",
+      "value": "carrier",
+      "quote": "Acme Movers LLC is the carrier for this shipment.",
+      "expected": true
+    },
+    {
+      "name": "fix-round-2-item-1-vendor-role-broker-plain-supports-broker",
+      "table": "vendorRole",
+      "value": "broker",
+      "quote": "This company acts as a broker, arranging transport through a carrier.",
+      "expected": true
+    },
+    {
+      "name": "fix-round-2-item-1-vendor-role-not-a-carrier-does-not-support-carrier",
+      "table": "vendorRole",
+      "value": "carrier",
+      "quote": "Acme Movers LLC is not a carrier, only a broker.",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-vendor-role-carrier-text-does-not-support-broker",
+      "table": "vendorRole",
+      "value": "broker",
+      "quote": "Acme Movers LLC is the carrier for this shipment.",
+      "expected": false
+    },
+    {
+      "name": "fix-round-2-item-1-vendor-role-unknown-never-supported-by-keyword",
+      "table": "vendorRole",
+      "value": "unknown",
+      "quote": "Acme Movers LLC is the carrier for this shipment.",
+      "expected": false
+    }
+  ]
+}

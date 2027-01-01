@@ -1,0 +1,182 @@
+/* A working letter is a separate, temporary surface. Its printed form
+   has one source of text and no navigation, report list or case notes. */
+#sheet:has(.cl-body) {
+  width: min(40rem, 100vw - 1.4rem);
+}
+.cl-body,
+.cl-body .field,
+.cl-body .pair {
+  min-width: 0;
+}
+.cl-body .field,
+.cl-body .pair,
+.cl-body .check,
+.cl-body > .outline {
+  margin-block-start: 1rem;
+}
+.cl-body .pair .field {
+  margin-block-start: 0;
+}
+#sheet .cl-body h3,
+#sheet .cl-body h4 {
+  margin-block-start: 1.4rem;
+}
+#sheet .cl-body .cl-head + h3 {
+  margin-block-start: 0;
+}
+.cl-body .cl-head {
+  margin-block-end: 0.75rem;
+  border-block-end: 1px solid var(--line);
+  padding-block-end: 0.5rem;
+  color: var(--pine);
+  font-weight: 700;
+}
+.cl-body .cl-head b {
+  display: block;
+  color: var(--umber);
+}
+.cl-body .cl-head p {
+  margin: 0;
+}
+.cl-body .cl-temporary {
+  padding-inline-start: 0.85rem;
+  border-inline-start: 3px solid var(--umber);
+  margin-block: 1rem;
+  font-weight: 600;
+}
+.cl-body .cl-law {
+  margin-block: 1rem;
+  background: var(--wash);
+  border-radius: var(--radius);
+  padding: 0.4rem 1rem;
+}
+.cl-body .cl-law + .field {
+  margin-block-start: 1.25rem;
+}
+.cl-body details .references {
+  display: grid;
+  gap: 0;
+}
+.cl-body .cl-rows {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.cl-body .cl-rows li {
+  border-block-end: 1px solid var(--line);
+  padding-block: 0.75rem 0.5rem;
+}
+.cl-body .cl-rows p {
+  margin-block: 0.25rem;
+}
+.cl-body .cl-rows .actions {
+  gap: 0.25rem 1rem;
+  margin: 0;
+}
+.cl-body .cl-price {
+  display: flex;
+  gap: 0.25rem 1.2rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.cl-body .cl-price b,
+.cl-body .cl-total {
+  color: var(--pine);
+  font-weight: 700;
+}
+.cl-body .cl-total {
+  font-size: 1.14rem;
+  margin-block: 1rem 0.5rem;
+}
+#cl-letter,
+:where(.cl-paper) > :where(p) {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+#cl-letter {
+  font: 500 1rem / 1.55 var(--sans);
+  padding: 1.1rem;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-user-select: text;
+  user-select: text;
+  unicode-bidi: plaintext;
+}
+.cl-body .cl-carrier {
+  margin-block: 1rem;
+  background: var(--warm);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+#sheet .cl-body .cl-carrier h4 {
+  margin-block-start: 0;
+  color: var(--umber);
+}
+#cl-status:not(:empty) {
+  color: var(--pine);
+  font-weight: 700;
+}
+.cl-body :is(input, select)[aria-invalid="true"] {
+  border-color: var(--alert);
+}
+.cl-body #cl-error {
+  scroll-margin-block: 2rem;
+}
+@media (max-width: 35rem) {
+  #sheet .sheet-top.cl-top {
+    flex-wrap: wrap;
+    padding: 0.7rem 1rem 0.2rem;
+  }
+  #sheet .cl-body {
+    padding: 1rem;
+  }
+  #sheet .cl-actions {
+    padding-inline: 1rem;
+    justify-content: space-between;
+    gap: 0 0.5rem;
+  }
+  .cl-actions .co-button {
+    padding: 0.55rem;
+    flex: 1 1 6rem;
+  }
+  .cl-body .cl-exports > * {
+    justify-content: center;
+    width: 100%;
+  }
+  #cl-letter {
+    padding: 0.85rem;
+  }
+}
+@media (max-height: 29rem) {
+  #sheet .cl-body {
+    overflow: visible;
+  }
+}
+@media print {
+  #print:has(.cl-paper) {
+    padding-block: 0.28in;
+    padding-inline: 0.08in;
+  }
+  #print .cl-paper {
+    color: #181818;
+    font:
+      400 11pt / 1.35 Georgia,
+      "Times New Roman",
+      serif;
+  }
+  #print .cl-paper > p {
+    break-inside: avoid;
+    margin: 0 0 11pt;
+  }
+  #print .cl-paper > p:first-child {
+    font-size: 13pt;
+    font-weight: bold;
+    break-after: avoid;
+  }
+  #print .cl-paper > p:nth-last-child(2) {
+    font-weight: bold;
+    break-after: avoid;
+  }
+}

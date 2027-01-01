@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/DimensionRange.schema.json",
+  "title": "DimensionRange",
+  "description": "An estimated length as a range rather than a bare number, in inches. Used for a single characteristic dimension of an item (for example its longest side), not a full length x width x height box - enough to answer \"will this fit through a doorway or in the truck\" without the extra precision a full 3D box would claim. Mirrors VolumeRange's and WeightRange's shape.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "lowIn": {
+      "description": "The low end of the estimated dimension, in inches. Capped well above any real single item (security review fix round 2, item 3) - untrusted text visible in a photo must never be able to inflate this into an unreasonable number.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 600
+    },
+    "highIn": {
+      "description": "The high end of the estimated dimension, in inches. Greater than or equal to `lowIn`. Capped well above any real single item (security review fix round 2, item 3) - untrusted text visible in a photo must never be able to inflate this into an unreasonable number.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 600
+    },
+    "confidence": {
+      "description": "How confident the estimate is, from 0 (no confidence) to 1 (certain). Null when the method does not produce a confidence score.",
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "method": {
+      "description": "A short label for how the range was produced (for example \"category_prior\" or \"roomplan_scan\"). Null when the method is not recorded.",
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["lowIn", "highIn", "confidence", "method"]
+}

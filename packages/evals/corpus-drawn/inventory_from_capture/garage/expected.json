@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "label": "Ladder",
+      "category": "tools",
+      "quantity": 1,
+      "volumeCuFt": 8
+    },
+    {
+      "label": "Washing machine",
+      "category": "appliance",
+      "quantity": 1,
+      "volumeCuFt": 25
+    },
+    {
+      "label": "Bicycle",
+      "category": "outdoor",
+      "quantity": 1,
+      "volumeCuFt": 14
+    },
+    {
+      "label": "Moving boxes",
+      "category": "boxes",
+      "quantity": 3,
+      "volumeCuFt": 9
+    },
+    {
+      "label": "Toolbox",
+      "category": "tools",
+      "quantity": 1,
+      "volumeCuFt": 2
+    }
+  ],
+  "roomTotalVolumeCuFt": 58
+}

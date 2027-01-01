@@ -1,0 +1,17 @@
+[[page 1]]
+SIMPLEBOX MOVING
+BINDING FLAT-RATE QUOTE #SB-1180
+
+Carrier: SimpleBox Moving, USDOT# 7701255
+Customer: Yuki Tanaka
+
+This is a BINDING flat-rate quote. The price below is fixed regardless of your shipment's
+actual weight or volume, as long as the goods and services match what you told us.
+
+Pickup window: February 9, 2026 - February 9, 2026
+Delivery window: February 12, 2026 - February 13, 2026
+
+Flat rate (studio apartment package): $1,650.00
+TOTAL: $1,650.00
+
+Valuation: Released Value Protection, included.

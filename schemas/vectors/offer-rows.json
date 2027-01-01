@@ -1,0 +1,971 @@
+{
+  "home": [
+    {
+      "id": "A",
+      "label": "Dining chair",
+      "room": "Dining",
+      "expected": 6,
+      "filled": ""
+    },
+    {
+      "id": "B",
+      "label": "Sectional",
+      "room": "Lounge",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "C",
+      "label": "Lamp",
+      "room": "Study",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "D",
+      "label": "Lamp",
+      "room": "Hall",
+      "expected": 2,
+      "filled": ""
+    },
+    {
+      "id": "E",
+      "label": "Desk",
+      "room": "Study",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "F",
+      "label": "Chest, oak",
+      "room": "Bedroom",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "G",
+      "label": "Lámpara",
+      "room": "Salón",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "H",
+      "label": "Sillas",
+      "room": "Comedor",
+      "expected": 6,
+      "filled": ""
+    },
+    {
+      "id": "I",
+      "label": "Sofá",
+      "room": "Lounge",
+      "expected": 1,
+      "filled": "2"
+    },
+    {
+      "id": "J",
+      "label": "Box spring",
+      "room": "Bedroom",
+      "expected": 1,
+      "filled": ""
+    },
+    {
+      "id": "quotedBoxes",
+      "label": "Boxes",
+      "room": "",
+      "expected": 34,
+      "filled": ""
+    }
+  ],
+  "tests": [
+    {
+      "text": "4 × Dining chairs\n18 boxes\n1 x Loveseat",
+      "links": {
+        "1": "A",
+        "2": "quotedBoxes"
+      },
+      "unused": {
+        "3": "unknown"
+      },
+      "actions": [
+        {
+          "omit": "B"
+        }
+      ],
+      "final": {
+        "A": 4,
+        "B": 0,
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "4 × Dining chairs\n18 boxes\n1 x Loveseat",
+      "links": {
+        "1": "A",
+        "2": "quotedBoxes"
+      },
+      "unused": {
+        "3": "unknown"
+      },
+      "actions": [
+        {
+          "line": 1,
+          "to": null
+        },
+        {
+          "line": 3,
+          "to": "B"
+        }
+      ],
+      "final": {
+        "B": 1,
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "Quantity,Room,Description\n1,Study,Lamp\n2,Hall,Lamp\n5,Dining,Dining chairs\n0,Lounge,Sectional\n8,,boxes",
+      "links": {
+        "2": "C",
+        "3": "D",
+        "4": "A",
+        "5": "B",
+        "6": "quotedBoxes"
+      },
+      "unused": {},
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Descripción;Cantidad;Habitación\r\nSILLA;4;Comedor\rLámpara;2;Salón\r\nSofá;0;Lounge\nCajas;18;",
+      "links": {
+        "2": "H",
+        "3": "G",
+        "5": "quotedBoxes"
+      },
+      "unused": {
+        "4": "filled"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "﻿Item\tQty\tRoom\nLamp\t1\tHall\nLamp\t2\tStudy\nDIning chairs\t6\tDining\nBox spring\t1\tBedroom",
+      "links": {
+        "2": "D",
+        "3": "C",
+        "4": "A",
+        "5": "J"
+      },
+      "unused": {},
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Artículos x 3\nDesk × 0\n2 x Sofá\n3x Lamp\n1 x Lamp\nDesk 5\n7 x Dining chair\n18 cajas",
+      "links": {
+        "2": "E",
+        "7": "A",
+        "8": "quotedBoxes"
+      },
+      "unused": {
+        "1": "unknown",
+        "3": "filled",
+        "4": "room",
+        "5": "room",
+        "6": "read"
+      },
+      "actions": [
+        {
+          "line": 4,
+          "to": "C"
+        },
+        {
+          "line": 5,
+          "to": "D"
+        },
+        {
+          "line": 2,
+          "to": null
+        }
+      ],
+      "final": {
+        "A": 7,
+        "C": 3,
+        "D": 1,
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "Room,Item,Qty\n,Desk,1\nStudy,Desk,2\nHall,Lamp,1\nHall,Lamp,2\nStudy,Lamp,1",
+      "links": {
+        "6": "C"
+      },
+      "unused": {
+        "2": "repeated",
+        "3": "repeated",
+        "4": "repeated",
+        "5": "repeated"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Room,Item,Qty\n,Desk,1\nStudy,Lamp,2\n,Lamp,1\nWrong,Dining chairs,6",
+      "links": {
+        "2": "E"
+      },
+      "unused": {
+        "3": "repeated",
+        "4": "room",
+        "5": "room"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "quantity,description,Room\n1,\"Chest, oak\",Bedroom\n6,Dining chairs,Dining\n00000,Desk,Study",
+      "links": {
+        "2": "F",
+        "3": "A",
+        "4": "E"
+      },
+      "unused": {},
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "     \n\n1 - Lamp\n18 cartons\n6 × Dining Chairs\n\n1 - Box spring\n",
+      "links": {
+        "4": "quotedBoxes",
+        "5": "A",
+        "7": "J"
+      },
+      "unused": {
+        "3": "room"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "10 x Boxes, kitchen\n8 x Boxes, books\n18 boxes\nTotal: 18 boxes",
+      "links": {},
+      "unused": {
+        "1": "part",
+        "2": "part",
+        "3": "cartons",
+        "4": "read"
+      },
+      "actions": [
+        {
+          "line": 1,
+          "to": "quotedBoxes"
+        },
+        {
+          "line": 2,
+          "to": "quotedBoxes"
+        }
+      ],
+      "final": {
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "10 boxes\n8 cartons\nTotal cartons 18",
+      "links": {},
+      "unused": {
+        "1": "cartons",
+        "2": "cartons",
+        "3": "read"
+      },
+      "actions": [
+        {
+          "line": 1,
+          "to": "quotedBoxes"
+        },
+        {
+          "line": 2,
+          "to": "quotedBoxes"
+        }
+      ],
+      "final": {
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "Cuarto,Artículo,Cantidad\nCocina,Cajas,8\nSala,Cajas,10",
+      "links": {},
+      "unused": {
+        "2": "part",
+        "3": "part"
+      },
+      "actions": [
+        {
+          "line": 2,
+          "to": "quotedBoxes"
+        },
+        {
+          "line": 3,
+          "to": "quotedBoxes"
+        }
+      ],
+      "final": {
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "Excluded items:\n4 x Dining chairs\n18 boxes\nInventory:\nDesk x 2",
+      "links": {
+        "5": "E"
+      },
+      "unused": {
+        "1": "hold",
+        "2": "hold",
+        "3": "hold",
+        "4": "read"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "No incluidos:\n0 x Sillas\nInventario:\n4 x Sillas",
+      "links": {
+        "4": "H"
+      },
+      "unused": {
+        "1": "hold",
+        "2": "hold",
+        "3": "read"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 - Box spring\nOne carton\n2 - Loveseat\n18 stairs\n1 - Desk",
+      "links": {
+        "1": "J",
+        "5": "E"
+      },
+      "unused": {
+        "2": "read",
+        "3": "unknown",
+        "4": "read"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "18 boxes\n12 boxes",
+      "links": {},
+      "unused": {
+        "1": "cartons",
+        "2": "cartons"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "0 x Dining chair\n1 x Sofá\n0 × Desk",
+      "links": {
+        "1": "A",
+        "3": "E"
+      },
+      "unused": {
+        "2": "filled"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Sillas, cantidad: 6\nLámpara x 1\n18 cajas de mudanza",
+      "links": {
+        "1": "H",
+        "2": "G",
+        "3": "quotedBoxes"
+      },
+      "unused": {},
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Qty: 2 Desk\n1 × Sofa\n18 Moving boxes",
+      "links": {
+        "1": "E",
+        "3": "quotedBoxes"
+      },
+      "unused": {
+        "2": "unknown"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nLamp,\nChair,6.0\nDesk,2\n2 x Chair,2\nDesk,3,1\nLámpara,3",
+      "links": {
+        "4": "E",
+        "7": "G"
+      },
+      "unused": {
+        "2": "columns",
+        "3": "columns",
+        "5": "columns",
+        "6": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "room,quantity,description\nStudy,1,\"Lamp\nHall,2,Lamp\nStudy,2,\"Lamp\" + more",
+      "links": {
+        "3": "D"
+      },
+      "unused": {
+        "2": "columns",
+        "4": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Desk\n1 Desk\nup to 18 boxes\n4 × 8 Rug\n3.5 x Dining chairs\n$200\n2 – Desk",
+      "links": {
+        "7": "E"
+      },
+      "unused": {
+        "1": "read",
+        "2": "read",
+        "3": "read",
+        "4": "read",
+        "5": "read",
+        "6": "read"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "18 boxes\nDining chairs x 4\nSectional, qty: 0\n1 x Blue desk",
+      "links": {
+        "1": "quotedBoxes",
+        "2": "A",
+        "3": "B"
+      },
+      "unused": {
+        "4": "unknown"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,-1",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,1.2",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,10001",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,100000",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,1 0",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,500/2",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,6?",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,N/A",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,4 (est.)",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,2e3",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,２",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,½",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,1,000",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,not included",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,0.0",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,3-5",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,2–4",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,-",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,",
+      "links": {},
+      "unused": {
+        "2": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "",
+      "error": "empty"
+    },
+    {
+      "text": "  \n  ",
+      "error": "empty"
+    },
+    {
+      "text": "Room,Item",
+      "error": "header"
+    },
+    {
+      "text": "Item,Quantity,Price\nDesk,1,70",
+      "error": "header"
+    },
+    {
+      "text": "Item\tQuantity\tQty\nDesk\t2\t2",
+      "error": "header"
+    },
+    {
+      "text": "Item,Room,Quantity\n",
+      "error": "empty"
+    },
+    {
+      "text": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "error": "long"
+    },
+    {
+      "text": "2 x Gate code 9876",
+      "error": "privacy"
+    },
+    {
+      "text": "Gate code:\n1234",
+      "error": "privacy"
+    },
+    {
+      "text": "Portón código\n1234",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x Desk\nLockbox 0426",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x 123 Example Road",
+      "error": "privacy"
+    },
+    {
+      "text": "Offer\nexample@invalid.test",
+      "error": "privacy"
+    },
+    {
+      "text": "Desk x 2\nhttps://example.org",
+      "error": "privacy"
+    },
+    {
+      "text": "Item,Quantity\nDesk,=2",
+      "error": "privacy"
+    },
+    {
+      "text": "Item,Quantity\n=Shop,4",
+      "error": "privacy"
+    },
+    {
+      "text": "Item,Quantity\n+Now,4",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x Sillón‮",
+      "error": "privacy"
+    },
+    {
+      "text": "2 x Mesa​",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x Desk\u0000",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x Desk\nPIN",
+      "error": "privacy"
+    },
+    {
+      "text": "1 x Desk\nNot included",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nEXCLUDED (see page 2)",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nNo se incluye",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nOut of scope",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nLeave behind",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nNo se transporta",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nNot part of this move",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "1 x Desk\nDo not ship",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item #\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "No. Item\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "TAG ID\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "No se transportan\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Articles to leave behind\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item ID\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Line no.\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Artículos que no se transportan\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Piece #\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Sequence number\n3 - Desk",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "2": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "4 x Dining chairs\nExcluded items:\n1 x Desk\nInventory:\n18 boxes",
+      "links": {
+        "1": "A",
+        "5": "quotedBoxes"
+      },
+      "unused": {
+        "2": "hold",
+        "3": "hold",
+        "4": "read"
+      },
+      "actions": [],
+      "final": {
+        "A": 4,
+        "quotedBoxes": 18
+      }
+    },
+    {
+      "text": "Item,Quantity\nExcluded items:,\nDesk,1\nInventory:,\nDining chairs,4",
+      "links": {
+        "5": "A"
+      },
+      "unused": {
+        "2": "columns",
+        "3": "hold",
+        "4": "columns"
+      },
+      "actions": [],
+      "final": {
+        "A": 4
+      }
+    },
+    {
+      "text": "Item,Quantity\nDesk,1\nNo incluido,",
+      "links": {},
+      "unused": {
+        "2": "hold",
+        "3": "columns"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Cantidad;Artículo\n4;Sillas\n;No se incluye\n1;Desk",
+      "links": {},
+      "unused": {
+        "2": "hold",
+        "3": "columns",
+        "4": "hold"
+      },
+      "actions": [],
+      "final": {}
+    },
+    {
+      "text": "Item,Quantity\nDesk,1\nExcluded items:,\nSectional,1",
+      "links": {
+        "2": "E"
+      },
+      "unused": {
+        "3": "columns",
+        "4": "hold"
+      },
+      "actions": [],
+      "final": {
+        "E": 1
+      }
+    },
+    {
+      "text": "1 x Desk\n\n   \t \nexcluded from this quote",
+      "links": {},
+      "unused": {
+        "1": "hold",
+        "4": "hold"
+      },
+      "actions": [],
+      "final": {}
+    }
+  ]
+}

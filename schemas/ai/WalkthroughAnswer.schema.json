@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughAnswer.schema.json",
+  "title": "WalkthroughAnswer",
+  "description": "The user's answer to an earlier `ask_user` action in this session, sent back so the model has it as context (for example \"Is this cabinet coming with you?\" -> \"No\").",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "questionId": {
+      "description": "The id of the WalkthroughAskUserAction this answers.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "question": {
+      "description": "The question as originally asked, so the model does not need to look it up elsewhere.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "answer": {
+      "description": "What the user answered - the tapped option's text, or a short free-form reply.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    }
+  },
+  "required": ["questionId", "question", "answer"]
+}

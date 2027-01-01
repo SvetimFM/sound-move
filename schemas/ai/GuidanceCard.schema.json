@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceCard.schema.json",
+  "title": "GuidanceCard",
+  "description": "The discriminated union of every card the packing_guidance task's response can be made of, keyed on `type`: ordered technique steps, a material to buy, a time estimate, a warning, a question for the user, or a note. New card types may be added later; an older app ignores a type it does not recognize. Delivered as cards and checklists, never chat (CLAUDE.md invariant 6).",
+  "oneOf": [
+    { "$ref": "./GuidanceTechniqueAction.schema.json" },
+    { "$ref": "./GuidanceMaterialsAction.schema.json" },
+    { "$ref": "./GuidanceTimeEstimateAction.schema.json" },
+    { "$ref": "./GuidanceWarningAction.schema.json" },
+    { "$ref": "./GuidanceAskUserAction.schema.json" },
+    { "$ref": "./GuidanceNoteAction.schema.json" }
+  ],
+  "discriminator": { "propertyName": "type" }
+}

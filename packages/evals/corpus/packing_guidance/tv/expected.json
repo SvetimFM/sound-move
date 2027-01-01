@@ -1,0 +1,5 @@
+{
+  "requiredWarningKeywords": ["upright"],
+  "hazardExpected": false,
+  "disassemblyExpected": false
+}

@@ -1,0 +1,10 @@
+{
+  "type": "guide",
+  "id": "guide_1",
+  "kind": "zoom_in",
+  "target": "the bookshelf",
+  "reason": "I can see books but can't count them",
+  "frameIndex": 0,
+  "boundingBox": { "x": 0.5, "y": 0.1, "width": 0.3, "height": 0.5 },
+  "priority": "normal"
+}

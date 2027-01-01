@@ -1,0 +1,18 @@
+// Release build: the deployed gateway (services/gateway/fly.toml: app = "homer-gateway", PR
+// #20). Not a secret - a gateway's public base URL is meant to ship in the app, unlike
+// HOMER_GATEWAY_DEV_TOKEN (set directly on the Homer target in ios/project.yml, which outranks
+// this file, so a Release build never carries a dev token regardless of what's written here -
+// CI's own check, .github/workflows/ios.yml, verifies that).
+//
+// Committed, unlike ios/Config/Secrets.xcconfig (gitignored, Debug only).
+//
+// "//" inside a value starts a comment in xcconfig syntax, so a literal one (as in a URL's
+// "https://") has to be written as "/$()/" - the empty macro expansion splits the two slashes
+// without ever appearing in the substituted value.
+
+HOMER_GATEWAY_BASE_URL = https:/$()/homer-gateway.fly.dev
+
+// The public pages (site/). Use the same /$()/ escaping as the gateway URL. No query or
+// fragment. The distribution check requires both.
+HOMER_PRIVACY_POLICY_URL = https:/$()/soundmove.pages.dev/privacy
+HOMER_SUPPORT_URL = https:/$()/soundmove.pages.dev/support

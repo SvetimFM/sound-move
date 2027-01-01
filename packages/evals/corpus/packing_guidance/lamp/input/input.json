@@ -1,0 +1,36 @@
+{
+  "item": {
+    "label": "Floor lamp",
+    "category": "decor",
+    "quantity": 1,
+    "quantityIsEstimate": false,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": {
+      "lowIn": 55,
+      "highIn": 65,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "volume": {
+      "lowCuFt": 3,
+      "highCuFt": 5,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 8,
+      "highLb": 15,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "roomKind": "bedroom",
+  "whoPacks": "household",
+  "moveDateWindow": {
+    "earliestOn": "2026-11-03",
+    "latestOn": "2026-11-05",
+    "flexibility": "flexible"
+  }
+}

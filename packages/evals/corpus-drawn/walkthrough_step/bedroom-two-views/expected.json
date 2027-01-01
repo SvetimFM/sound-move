@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "label": "Bed",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Nightstand",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Dresser",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Moving boxes",
+      "category": "boxes",
+      "quantity": 2
+    }
+  ]
+}

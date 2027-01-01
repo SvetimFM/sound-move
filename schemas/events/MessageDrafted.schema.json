@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MessageDrafted.schema.json",
+  "title": "MessageDrafted",
+  "description": "A \"Questions to send this mover\" email was drafted (docs/briefs/phase-2c-questions-to-send.md, journey stage 6: \"one tap drafts a short email from the structured facts\"). The draft is a deterministic template over already-committed facts - never a model call - built by HomerDomain's MessageDraftBuilder from a quote's risk flags and check notes. Lives on the quote's own document stream, like quote.extracted and quote.analyzed: one document can have many drafts over time (negotiation history), each its own event with its own messageId. A later message.sent on the same stream, carrying the same messageId, records that this particular draft actually went out.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"message.drafted\".",
+      "const": "message.drafted"
+    },
+    "messageId": {
+      "description": "This draft's own id, so a later message.sent event can reference exactly which draft went out.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "documentId": {
+      "description": "The quote document this draft's questions were built from.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "moveId": {
+      "description": "The move this quote belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "vendorName": {
+      "description": "The mover's name, as stated on the quote. Null when the quote doesn't state one.",
+      "type": ["string", "null"]
+    },
+    "subject": {
+      "description": "The drafted email's subject line.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "body": {
+      "description": "The template body for the selected questions: a greeting, the move in one line, the questions as a numbered list, and a polite close. Never the user's own edits (see `userEdited`). The template never adds a street address (recipients see only cities), and class E data is redacted at commit as a second line of defense.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    },
+    "questionIds": {
+      "description": "The stable ids of the questions the user kept ticked for this draft, in the order they appear in the body - a question the user unticked before sending is simply absent here.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "maxItems": 20
+    },
+    "recipientEmail": {
+      "description": "The mover's email address, pre-filled only when the quote states one as a verified fact. Null when the quote doesn't state one - the To field is then left empty for the user to fill in.",
+      "type": ["string", "null"],
+      "format": "email"
+    },
+    "userEdited": {
+      "description": "True when the user edited the preview before sending. Then `body` is the template text for the selected questions, not the user's edited words: those stay only in the user's own mail app. Homer never syncs free text the user typed into a message, because redaction is pattern-based and could miss a code written in an unusual way.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "type",
+    "messageId",
+    "documentId",
+    "moveId",
+    "vendorName",
+    "subject",
+    "body",
+    "questionIds",
+    "recipientEmail",
+    "userEdited"
+  ]
+}

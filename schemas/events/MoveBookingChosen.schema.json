@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveBookingChosen.schema.json",
+  "title": "MoveBookingChosen",
+  "description": "Human resolution of conflicting changes to a date. Earlier entries stay in the timeline history.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.booking_chosen"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "keepId": {
+      "description": "Active booking the household selected.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "choices": {
+      "description": "Exactly the competing versions shown at review, including the selected booking.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true,
+      "minItems": 2
+    }
+  },
+  "required": ["type", "moveId", "keepId", "choices"]
+}

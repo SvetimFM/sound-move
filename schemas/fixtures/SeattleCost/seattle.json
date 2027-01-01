@@ -1,0 +1,38 @@
+{
+  "id": "79e0c1b9-8c85-4e22-ace8-000000000031",
+  "occurredAt": "2026-12-26T12:23:31.000Z",
+  "sheet": {
+    "title": "Professional with added help",
+    "method": "professional",
+    "offerId": "a0300000-5254-427a-8230-000000000002",
+    "reservationIds": [],
+    "lines": [
+      {
+        "category": "labor",
+        "part": "pickup",
+        "basis": "worker_time",
+        "rateLow": {
+          "amountCents": 5500,
+          "currency": "USD"
+        },
+        "rateHigh": {
+          "amountCents": 5500,
+          "currency": "USD"
+        },
+        "count": 2,
+        "low": 61,
+        "high": 126,
+        "travelLow": 0,
+        "travelHigh": 15,
+        "minimum": 120,
+        "increment": 15,
+        "allowance": null,
+        "mpgLow": null,
+        "mpgHigh": null
+      }
+    ],
+    "checked": ["labor"],
+    "aligned": false
+  },
+  "changed": []
+}

@@ -1,0 +1,15 @@
+{
+  "type": "capture.added",
+  "captureId": "b2c3d4e5-f6a7-4b2c-9d3e-4f5a6b7c8d9e",
+  "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+  "roomId": "3f9a9e3e-1a2b-4c3d-9e4f-5a6b7c8d9e0f",
+  "moveId": null,
+  "mediaType": "jpeg",
+  "widthPx": 2048,
+  "heightPx": 2048,
+  "byteCount": 612044,
+  "sha256": "0d32b338b31ce9a3ba2c707196fd63863f2e40f6f2ba230225bd8ae591d88b21",
+  "takenAt": "2026-12-20T09:15:30.500Z",
+  "custodyPoint": "other",
+  "source": "photo_library"
+}

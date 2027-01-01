@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Color.schema.json",
+  "title": "Color",
+  "description": "Test fixture: a standalone, reused enum.",
+  "type": "string",
+  "enum": ["red", "green", "blue"]
+}

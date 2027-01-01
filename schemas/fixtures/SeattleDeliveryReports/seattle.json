@@ -1,0 +1,48 @@
+{
+  "reports": [
+    {
+      "id": "a1400000-5254-427a-8230-000000000001",
+      "occurredAt": "2027-01-09T14:01:02.003Z",
+      "offerId": "a0300000-5254-427a-8230-000000000002",
+      "report": {
+        "kind": "both_refused",
+        "company": "Example Transit",
+        "basis": "due_now",
+        "demanded": {
+          "amountCents": 725000,
+          "currency": "USD"
+        },
+        "offered": {
+          "amountCents": 533500,
+          "currency": "USD"
+        },
+        "paid": {
+          "amountCents": 20000,
+          "currency": "USD"
+        },
+        "note": "Asked for a written reason."
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "a1400000-5254-427a-8230-000000000002",
+      "occurredAt": "2027-01-09T14:10:02.004Z",
+      "reportId": "a1400000-5254-427a-8230-000000000001",
+      "contact": {
+        "kind": "office",
+        "detail": "A supervisor promised to check."
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "a1400000-5254-427a-8230-000000000003",
+      "occurredAt": "2027-01-09T14:15:02.004Z",
+      "entryId": "a1400000-5254-427a-8230-000000000001",
+      "state": "open",
+      "remedy": "Please confirm delivery.",
+      "amount": null
+    }
+  ]
+}

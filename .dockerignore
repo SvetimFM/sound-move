@@ -1,0 +1,19 @@
+# Build context is the repo root. Only what the gateway bundle needs goes in: never local env
+# files, the private eval corpus, the iOS app or git history.
+**/node_modules
+**/dist
+**/.turbo
+.git
+.claude
+.env
+.env.*
+**/.env
+**/.env.*
+ios
+docs
+packages/evals/corpus-private
+**/.DS_Store
+site
+training
+kit
+output

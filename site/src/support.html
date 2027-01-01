@@ -1,0 +1,26 @@
+{{head title="Support for Sound Move" about="Get help with Sound Move." path="/support" script="/support.js"}}
+<div class="lid">{{bar}}</div>
+<main id="main" class="hold plain text">
+  <h1>Support</h1>
+  <p>Write here about a problem with the app, a question or something it got wrong. If you leave an address, that's where the answer goes.</p>
+  <p><strong>In trouble with a mover right now?</strong> We can't act for you. The federal hotline for movers across state lines is <a href="tel:+18883687238">1-888-368-7238</a>. For a move within Washington State, call the state's utilities commission at <a href="tel:+18883339882">1-888-333-9882</a>. In danger, call 911.</p>
+  <form id="support" method="post" action="/api/support">
+    <label class="field" for="message">What happened?</label>
+    <textarea id="message" name="message" rows="7" maxlength="3000" required aria-describedby="care"></textarea>
+    <p class="quiet small" id="care" style="margin-top:.5rem">Leave out addresses, codes, card numbers and other people's names.</p>
+    <label class="field" for="device">Device and app version <span class="quiet">(if it's about the app)</span></label>
+    <input type="text" id="device" name="device" maxlength="120" autocomplete="off">
+    <label class="field" for="reply">Your email <span class="quiet">(only if you want an answer)</span></label>
+    <input type="email" id="reply" name="reply" maxlength="200" autocomplete="email">
+    <p hidden><label>Leave empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+    <div class="acts"><button class="go" type="submit">Send</button><span id="said" role="status"></span></div>
+  </form>
+  <h2>Common questions</h2>
+  <h3>It says online tools are paused</h3>
+  <p>Open Online tools in the app and turn them on. Everything on your own lists works without them.</p>
+  <h3>Homer can't find my mover</h3>
+  <p>Check the USDOT number on the estimate. Movers that stay inside one state may only be licensed by that state, and won't be in the federal records.</p>
+  <h3>How do I delete my move?</h3>
+  <p>In the app, open the move and choose to delete it. Deleting the app removes what's on the device. A copy in your iCloud is under Settings, your name, iCloud, Manage Storage.</p>
+</main>
+{{foot}}

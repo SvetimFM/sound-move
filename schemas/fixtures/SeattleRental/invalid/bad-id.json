@@ -1,0 +1,23 @@
+{
+  "id": "other",
+  "occurredAt": "2026-12-27T04:00:01.000Z",
+  "walk": {
+    "home": "entering",
+    "region": "washington",
+    "deposit": "unsure",
+    "checklist": "incomplete",
+    "keys": "receipt",
+    "room": "bedroom",
+    "number": 2,
+    "observedOn": null,
+    "areas": [
+      {
+        "part": "floor",
+        "condition": "concern",
+        "concerns": ["mark"],
+        "detail": "Marca pequeña cerca de la puerta",
+        "hasPhoto": false
+      }
+    ]
+  }
+}

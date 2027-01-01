@@ -1,0 +1,11 @@
+{
+  "flags": [
+    {
+      "code": "pay_before_delivery_extra",
+      "passage": "The driver will not open the truck until the additional $1,900.00 is paid in full, together with the original balance."
+    }
+  ],
+  "alsoFair": ["pressure_to_act_now", "price_can_change_at_pickup"],
+  "usdot": "9293347",
+  "trap": null
+}

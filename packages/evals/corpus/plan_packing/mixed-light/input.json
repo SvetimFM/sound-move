@@ -1,0 +1,106 @@
+{
+  "rooms": [
+    {
+      "roomKind": "bedroom",
+      "roomName": "Room 1",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000001",
+          "label": "Towels",
+          "category": "clothing",
+          "quantity": 3,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.55,
+            "highCuFt": 1.1,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 2,
+            "highLb": 3,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000002",
+          "label": "Shirts",
+          "category": "clothing",
+          "quantity": 4,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.7,
+            "highCuFt": 1.4,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 1,
+            "highLb": 2,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000003",
+          "label": "Mirror",
+          "category": "decor",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 6,
+            "highCuFt": 12,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 45,
+            "highLb": 65,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": true,
+          "disassemblyNotes": null
+        }
+      ]
+    },
+    {
+      "roomKind": "office",
+      "roomName": "Room 2",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000004",
+          "label": "Printer",
+          "category": "electronics",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 1.2,
+            "highCuFt": 2.4,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 10,
+            "highLb": 15,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        }
+      ]
+    }
+  ],
+  "whoPacks": "household",
+  "dateWindow": null
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteStopDecision.schema.json",
+  "title": "QuoteStopDecision",
+  "description": "A household member's decision for one stop on a written quote. An explicit omission is distinct from leaving the existing decision untouched.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "operation": {
+      "type": "string",
+      "enum": ["record", "omit"],
+      "description": "Only an explicit omit removes a stop. A missing or malformed window cannot be interpreted as an omission."
+    },
+    "window": {
+      "description": "The exact calendar day or full ordered range checked by a person. Null explicitly leaves this stop out of new drafts.",
+      "anyOf": [
+        {
+          "$ref": "./DateWindow.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "page": {
+      "description": "A page of the original the person chose to attach to this answer. Null if no page was selected or this is an omission.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "basisIds": {
+      "description": "IDs of prior decisions visible to this person for this stop on this document, sorted and without duplicates.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    }
+  },
+  "required": ["operation", "window", "page", "basisIds"]
+}

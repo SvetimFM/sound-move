@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleDeliveryReports.schema.json",
+  "title": "SeattleDeliveryReports",
+  "description": "Release records in a later portable format.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "reports": {
+      "description": "Resident's delivery reports, in entry order.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleRelease.schema.json"
+      },
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "contacts": {
+      "description": "Follow-ups for the delivery reports only.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleReleaseContact.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 500
+    },
+    "outcomes": {
+      "description": "Status and requested remedies for the delivery reports only.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleOutcome.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 500
+    }
+  },
+  "required": ["reports", "contacts", "outcomes"]
+}

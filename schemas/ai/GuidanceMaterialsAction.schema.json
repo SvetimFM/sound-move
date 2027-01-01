@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceMaterialsAction.schema.json",
+  "title": "GuidanceMaterialsAction",
+  "description": "A packing material this item needs, with how much and why. Quantities are always a range (CLAUDE.md invariant 7) - an exact count is never known until packing is underway.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"materials\".",
+      "const": "materials"
+    },
+    "name": {
+      "description": "The material's name (for example \"Medium boxes\", \"Bubble wrap\", \"Packing paper\", \"Furniture blankets\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "quantity": {
+      "description": "How much of this material this item is likely to need.",
+      "$ref": "../common/QuantityRange.schema.json"
+    },
+    "reason": {
+      "description": "Why this item needs this material, in plain words.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": ["type", "name", "quantity", "reason"]
+}

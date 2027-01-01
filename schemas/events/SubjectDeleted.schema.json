@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/SubjectDeleted.schema.json",
+  "title": "SubjectDeleted",
+  "description": "A content-free tombstone recording that a subject was deleted (ADR-0007). The local transaction removes its content and queues any remote copies for deletion. Other records can retain an ID-only reference.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"subject.deleted\".",
+      "const": "subject.deleted"
+    },
+    "subjectType": {
+      "description": "What kind of subject was deleted. Captures, documents, boxes, inventory items and individual move entries can be erased.",
+      "type": "string",
+      "enum": ["capture", "document", "box", "move_entry", "item"]
+    },
+    "subjectId": {
+      "description": "The id of the deleted subject.",
+      "type": "string",
+      "format": "uuid"
+    }
+  },
+  "required": ["type", "subjectType", "subjectId"]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/QuoteAnalyzed.schema.json",
+  "title": "QuoteAnalyzed",
+  "description": "A quote's analysis against the household's own inventory, the risk rules and the realistic cost range (docs/briefs/phase-1d-diff-and-risk.md; docs/briefs/phase-1d-wiring.md deliverable 2). Recomputed whenever a quote is committed or corrected, items change, or a vendor is verified - but committed only when the result differs from the last one (deterministic and idempotent), so this event never fires on every recompute. Lives on the quote's own document stream, like quote.extracted.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"quote.analyzed\".",
+      "const": "quote.analyzed"
+    },
+    "documentId": {
+      "description": "The document whose quote this analysis is for.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "analysis": {
+      "description": "The analysis itself.",
+      "$ref": "../common/QuoteAnalysis.schema.json"
+    }
+  },
+  "required": ["type", "documentId", "analysis"]
+}

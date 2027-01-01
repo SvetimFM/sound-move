@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/QuoteScheduleReviewed.schema.json",
+  "title": "QuoteScheduleReviewed",
+  "description": "One human review of pickup, delivery or both for a single reading. Both changes are applied together. This never books a mover.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "const": "quote.schedule_reviewed",
+      "description": "The discriminator for recording or omitting a quoted appointment."
+    },
+    "documentId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The document containing the printed offer."
+    },
+    "readingId": {
+      "type": "string",
+      "format": "uuid",
+      "description": "The exact quote.extracted event visible to this household member."
+    },
+    "pickup": {
+      "description": "Decision about pickup. Null leaves pickup unchanged.",
+      "anyOf": [{ "$ref": "../common/QuoteStopDecision.schema.json" }, { "type": "null" }]
+    },
+    "delivery": {
+      "description": "Decision about delivery. Null leaves delivery unchanged. At least one stop must have a decision.",
+      "anyOf": [{ "$ref": "../common/QuoteStopDecision.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["type", "documentId", "readingId", "pickup", "delivery"]
+}

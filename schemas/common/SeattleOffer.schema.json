@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleOffer.schema.json",
+  "title": "SeattleOffer",
+  "description": "A representation entered by a person. Earlier versions retain their identity.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "kind": {
+      "description": "Whether this is an initial quote, draft change or accepted terms.",
+      "type": "string",
+      "enum": ["estimate", "proposed", "agreed"]
+    },
+    "baselineId": {
+      "description": "Original move entry used for comparison.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "terms": {
+      "description": "Terms confirmed on device.",
+      "$ref": "../common/MoveTerms.schema.json"
+    }
+  },
+  "required": ["id", "occurredAt", "kind", "baselineId", "terms"]
+}

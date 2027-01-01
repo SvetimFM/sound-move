@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleContact.schema.json",
+  "title": "SeattleContact",
+  "description": "Manual follow-up log. No sent message, receipt, phone number, request text or authority claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Unique identity within this portable file.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Household-reported time to millisecond precision.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "leadId": {
+      "description": "Prospective business.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "kind": {
+      "description": "Activity the resident recorded.",
+      "type": "string",
+      "enum": ["called", "survey", "awaiting", "replied", "declined", "unavailable", "reopen"]
+    },
+    "route": {
+      "description": "Route at the time of contact.",
+      "type": "string",
+      "enum": ["washington", "interstate", "other_state", "unknown"]
+    },
+    "surveyOn": {
+      "description": "Day chosen for a survey.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "followUpOn": {
+      "description": "Optional reminder to follow up.",
+      "type": ["string", "null"],
+      "format": "date"
+    }
+  },
+  "required": ["id", "occurredAt", "leadId", "kind", "route", "surveyOn", "followUpOn"]
+}

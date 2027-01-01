@@ -1,0 +1,25 @@
+{
+  "type": "move.reservation_recorded",
+  "supersedesId": null,
+  "documentId": null,
+  "terms": {
+    "vendor": "Sample Rental",
+    "kind": "truck",
+    "equipment": "15 ft moving truck",
+    "fromCity": "Seattle",
+    "toCity": "Tacoma",
+    "startWindow": {
+      "earliestOn": "2027-06-17",
+      "latestOn": "2027-06-17",
+      "flexibility": "exact"
+    },
+    "endWindow": null,
+    "coverage": null,
+    "hours": null,
+    "workers": null,
+    "total": {
+      "amountCents": 14650,
+      "currency": "USD"
+    }
+  }
+}

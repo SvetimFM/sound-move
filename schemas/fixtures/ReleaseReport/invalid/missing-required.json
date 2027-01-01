@@ -1,0 +1,17 @@
+{
+  "company": "Example Transit",
+  "basis": "due_now",
+  "demanded": {
+    "amountCents": 725000,
+    "currency": "USD"
+  },
+  "offered": {
+    "amountCents": 533500,
+    "currency": "USD"
+  },
+  "paid": {
+    "amountCents": 20000,
+    "currency": "USD"
+  },
+  "note": "Asked for a written reason."
+}

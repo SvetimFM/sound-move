@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/ItemPackingSet.schema.json",
+  "title": "ItemPackingSet",
+  "description": "A person confirmed the total size and weight of an item line for this quantity, any long dimension, fragile handling and whether to check a valuable. No price or assurance of coverage.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "item.packing_set"
+    },
+    "itemId": {
+      "description": "Item that was reviewed.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "quantity": {
+      "description": "How many of this item this entry represents. A counted group (books, boxes) is one entry with a quantity greater than 1, not one entry per item.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "quantityIsEstimate": {
+      "description": "True when `quantity` is a visual estimate rather than an exact count.",
+      "type": "boolean"
+    },
+    "volume": {
+      "description": "The item's estimated volume, for the whole quantity.",
+      "$ref": "../common/VolumeRange.schema.json"
+    },
+    "weight": {
+      "description": "The item's estimated weight, for the whole quantity.",
+      "$ref": "../common/WeightRange.schema.json"
+    },
+    "dimensionRange": {
+      "description": "The item's longest single dimension, when estimable. Null when there is not enough information to estimate it.",
+      "anyOf": [
+        {
+          "$ref": "../common/DimensionRange.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fragile": {
+      "description": "True when the item should be flagged for careful packing (glass, electronics, ceramics, framed art).",
+      "type": "boolean"
+    },
+    "highValue": {
+      "description": "Household marked the line as valuable for a private coverage review. Do not print on external labels.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "type",
+    "itemId",
+    "quantity",
+    "quantityIsEstimate",
+    "volume",
+    "weight",
+    "dimensionRange",
+    "fragile",
+    "highValue"
+  ]
+}

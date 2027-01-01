@@ -1,0 +1,10 @@
+{
+  "frameIndex": 0,
+  "fullness": "half_full",
+  "estimatedWeight": {
+    "lowLb": 2,
+    "highLb": 6,
+    "confidence": 0.5,
+    "method": "Visual estimate"
+  }
+}

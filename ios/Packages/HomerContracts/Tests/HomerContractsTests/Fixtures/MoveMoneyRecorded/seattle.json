@@ -1,0 +1,11 @@
+{
+  "type": "move.money_recorded",
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "kind": "extra_requested",
+  "amount": {
+    "amountCents": 240000,
+    "currency": "USD"
+  },
+  "reason": "Long carry",
+  "offerId": null
+}

@@ -1,0 +1,10 @@
+{
+  "vendorRole": "broker",
+  "quoteType": "nonbinding",
+  "valuation": "full_value",
+  "totalCents": 615000,
+  "pickupEarliestOn": "2027-01-05",
+  "deliveryEarliestOn": "2027-01-10",
+  "pickupLatestOn": "2027-01-06",
+  "deliveryLatestOn": "2027-01-13"
+}

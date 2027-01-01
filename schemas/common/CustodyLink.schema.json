@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CustodyLink.schema.json",
+  "title": "CustodyLink",
+  "description": "A writing device's continuity check for one saved move entry. It omits the later server acknowledgement. It provides no signature, third-party time or proof of physical custody.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "description": "Version of the deterministic representation. A reader must understand the version before checking it.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "moveId": {
+      "description": "Move being checked. The event and its live subject must also belong to this move.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "position": {
+      "description": "One-based position in this writing device's sequence for the move and household.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "previousSha256": {
+      "description": "Digest of the preceding entry on that device, or null at the start.",
+      "type": ["string", "null"],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sha256": {
+      "description": "Digest of the normalized entry and link as specified in the custody record decision.",
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": ["version", "moveId", "position", "previousSha256", "sha256"]
+}

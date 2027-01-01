@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RoomKind.schema.json",
+  "title": "RoomKind",
+  "description": "What kind of room a room is, chosen when the room is added. Groups its captures and its inventory for the walkthrough and for review.",
+  "type": "string",
+  "enum": [
+    "living",
+    "kitchen",
+    "dining",
+    "bedroom",
+    "bathroom",
+    "office",
+    "garage",
+    "storage",
+    "outdoor",
+    "other"
+  ]
+}

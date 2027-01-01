@@ -1,0 +1,91 @@
+name: HomerCameraCheck
+options:
+  createIntermediateGroups: true
+  defaultConfig: Debug
+  deploymentTarget:
+    iOS: "26.0"
+configs:
+  Debug: debug
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG HOMER_CAMERA_CHECK"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    SKIP_INSTALL: YES
+    DEVELOPMENT_TEAM: ""
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SUPPORTS_MACCATALYST: NO
+    DEAD_CODE_STRIPPING: YES
+    SWIFT_COMPILATION_MODE: wholemodule
+    SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+targets:
+  HomerContracts:
+    type: library.static
+    platform: iOS
+    sources: [Modules/HomerContracts]
+    settings:
+      base:
+        DEFINES_MODULE: YES
+        SWIFT_INSTALL_OBJC_HEADER: NO
+  HomerDomain:
+    type: library.static
+    platform: iOS
+    sources: [Modules/HomerDomain]
+    settings:
+      base:
+        DEFINES_MODULE: YES
+        SWIFT_INSTALL_OBJC_HEADER: NO
+    dependencies:
+      - target: HomerContracts
+  HomerData:
+    type: library.static
+    platform: iOS
+    sources: [Modules/HomerData]
+    settings:
+      base:
+        DEFINES_MODULE: YES
+        SWIFT_INSTALL_OBJC_HEADER: NO
+    dependencies:
+      - target: HomerContracts
+      - target: HomerDomain
+  HomerCameraCheck:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - path: PrivacyInfo.xcprivacy
+        buildPhase: resources
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        PRODUCT_BUNDLE_IDENTIFIER: local.homer.camera-check
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+    dependencies:
+      - target: HomerContracts
+      - target: HomerDomain
+      - target: HomerData
+schemes:
+  HomerCameraCheck:
+    build:
+      targets:
+        HomerCameraCheck: [run]
+    run:
+      config: Debug
+
+    # Keep every Xcode action on the only available build configuration.
+    test:
+      config: Debug
+    analyze:
+      config: Debug
+    archive:
+      config: Debug
+      revealArchiveInOrganizer: false
+    profile:
+      config: Debug

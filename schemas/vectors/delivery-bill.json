@@ -1,0 +1,302 @@
+{
+  "cases": [
+    {
+      "bill": "7,250.00",
+      "credit": "200",
+      "requested": "7,050.00",
+      "linked": 20000,
+      "net": 705000,
+      "difference": 0,
+      "creditDifference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "7250",
+      "credit": "0",
+      "requested": "7250",
+      "linked": 20000,
+      "net": 725000,
+      "difference": 0,
+      "creditDifference": -20000,
+      "entry": "credits"
+    },
+    {
+      "bill": "7250",
+      "credit": "",
+      "requested": "2400",
+      "linked": 20000,
+      "entry": "incomplete"
+    },
+    {
+      "bill": "",
+      "credit": "100.00",
+      "requested": "2400",
+      "linked": 10000,
+      "entry": "incomplete",
+      "creditDifference": 0
+    },
+    {
+      "bill": "1000",
+      "credit": "125",
+      "requested": "",
+      "linked": 12500,
+      "net": 87500,
+      "creditDifference": 0,
+      "entry": "incomplete"
+    },
+    {
+      "bill": "1000",
+      "credit": "0",
+      "requested": "1000",
+      "net": 100000,
+      "difference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "1000",
+      "credit": "125",
+      "requested": "875",
+      "net": 87500,
+      "difference": 0,
+      "entry": "credits"
+    },
+    {
+      "bill": "1000",
+      "credit": "125",
+      "requested": "1095",
+      "linked": 12500,
+      "net": 87500,
+      "difference": 22000,
+      "creditDifference": 0,
+      "entry": "above"
+    },
+    {
+      "bill": "1000",
+      "credit": "125",
+      "requested": "750",
+      "linked": 12500,
+      "net": 87500,
+      "difference": -12500,
+      "creditDifference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "1000",
+      "credit": "1050",
+      "requested": "0",
+      "linked": 105000,
+      "net": -5000,
+      "creditDifference": 0,
+      "entry": "over"
+    },
+    {
+      "bill": "1000",
+      "credit": "0",
+      "requested": "0",
+      "linked": -2500,
+      "net": 100000,
+      "difference": -100000,
+      "creditDifference": 2500,
+      "entry": "credits"
+    },
+    {
+      "bill": "0",
+      "credit": "0",
+      "requested": "0",
+      "net": 0,
+      "difference": 0,
+      "entry": "zero"
+    },
+    {
+      "bill": "0.01",
+      "credit": "0",
+      "requested": "0",
+      "net": 1,
+      "difference": -1,
+      "entry": "consistent"
+    },
+    {
+      "bill": "9,999,999.99",
+      "credit": "$9,999,999.98",
+      "requested": "$0.01",
+      "linked": 999999998,
+      "net": 1,
+      "difference": 0,
+      "creditDifference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "120.00",
+      "credit": "0",
+      "requested": "119.9",
+      "linked": 0,
+      "net": 12000,
+      "difference": -10,
+      "creditDifference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "  $1275 ",
+      "credit": "0.01",
+      "requested": "1,234.56",
+      "linked": 1,
+      "net": 127499,
+      "difference": -4043,
+      "creditDifference": 0,
+      "entry": "consistent"
+    },
+    {
+      "bill": "1,024.49",
+      "credit": "250",
+      "requested": "774.49",
+      "linked": 26000,
+      "net": 77449,
+      "difference": 0,
+      "creditDifference": -1000,
+      "entry": "credits"
+    },
+    {
+      "bill": "1,2,3",
+      "credit": "0",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "0",
+      "credit": "-50",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "10000000",
+      "credit": "0",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "123.000",
+      "credit": "0",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "USD 1200",
+      "credit": "0",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "1.25",
+      "credit": "5e2",
+      "requested": "0",
+      "entry": "invalid"
+    },
+    {
+      "bill": "£25",
+      "credit": "0",
+      "requested": "25",
+      "entry": "invalid"
+    },
+    {
+      "bill": "50",
+      "credit": "0",
+      "requested": ".50",
+      "entry": "invalid"
+    },
+    {
+      "bill": "50",
+      "credit": "0",
+      "requested": "NaN",
+      "entry": "invalid"
+    },
+    {
+      "bill": "100.01",
+      "credit": "010",
+      "requested": "90.01",
+      "linked": 1000,
+      "net": 9001,
+      "difference": 0,
+      "creditDifference": 0,
+      "entry": "consistent"
+    }
+  ],
+  "examples": [
+    {
+      "estimate": 485000,
+      "gross": 725000,
+      "low": 533500,
+      "high": 533500,
+      "comparison": "more"
+    },
+    {
+      "estimate": 485000,
+      "gross": 533500,
+      "low": 533500,
+      "high": 533500,
+      "comparison": "same"
+    },
+    {
+      "estimate": 485000,
+      "gross": 500000,
+      "low": 533500,
+      "high": 533500,
+      "comparison": "less"
+    },
+    {
+      "estimate": 1,
+      "gross": 1,
+      "low": 1,
+      "high": 2,
+      "comparison": "rounding"
+    },
+    {
+      "estimate": 1,
+      "gross": 2,
+      "low": 1,
+      "high": 2,
+      "comparison": "rounding"
+    },
+    {
+      "estimate": 1,
+      "gross": 3,
+      "low": 1,
+      "high": 2,
+      "comparison": "more"
+    },
+    {
+      "estimate": 13799,
+      "gross": 15177,
+      "low": 15178,
+      "high": 15179,
+      "comparison": "less"
+    },
+    {
+      "estimate": 13799,
+      "gross": 15178,
+      "low": 15178,
+      "high": 15179,
+      "comparison": "rounding"
+    },
+    {
+      "estimate": 13799,
+      "gross": 15180,
+      "low": 15178,
+      "high": 15179,
+      "comparison": "more"
+    },
+    {
+      "estimate": 999999999,
+      "gross": 999999999,
+      "low": 1099999998,
+      "high": 1099999999,
+      "comparison": "less"
+    },
+    {
+      "estimate": 128,
+      "gross": 140,
+      "low": 140,
+      "high": 141,
+      "comparison": "rounding"
+    }
+  ]
+}

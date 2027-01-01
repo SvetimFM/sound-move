@@ -1,0 +1,19 @@
+{
+  "type": "propose_item",
+  "ref": "itm_boxes_1",
+  "label": "Moving boxes, medium",
+  "category": "boxes",
+  "quantity": 6,
+  "quantityIsEstimate": true,
+  "volume": { "lowCuFt": 9, "highCuFt": 18, "confidence": 0.5, "method": "category_prior" },
+  "weight": { "lowLb": 60, "highLb": 120, "confidence": 0.5, "method": "category_prior" },
+  "dimensionRange": null,
+  "fragile": false,
+  "disassemblyNotes": null,
+  "confidence": 0.6,
+  "basis": "seen",
+  "basisReason": null,
+  "frameIndex": 0,
+  "boundingBox": null,
+  "refines": null
+}

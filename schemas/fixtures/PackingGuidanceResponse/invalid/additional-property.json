@@ -1,0 +1,6 @@
+{
+  "output": { "actions": [{ "type": "note", "text": "nothing special about this one" }] },
+  "verification": { "spans": [], "arithmetic": [], "dates": [] },
+  "attempts": [],
+  "unexpected": true
+}

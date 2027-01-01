@@ -1,0 +1,14 @@
+{
+  "usdot": "99000001",
+  "legalName": "EVERGREEN PRACTICE VAN LINES",
+  "dbaName": null,
+  "active": true,
+  "role": "carrier",
+  "householdGoods": true,
+  "insuranceOnFile": true,
+  "phone": "4255550199",
+  "city": "Renton, WA",
+  "powerUnits": 6,
+  "registeredOn": "2014-03-11",
+  "checkedAt": "2026-12-31T08:30:00.000Z"
+}

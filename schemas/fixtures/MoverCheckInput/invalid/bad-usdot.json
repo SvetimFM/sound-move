@@ -1,0 +1,10 @@
+{
+  "document": {
+    "text": "[[page 1]]\nEvergreen Practice Van Lines\nUSDOT 1234567\nA $2,000 deposit by Zelle to 206-555-0142 holds your date until 5 PM today.",
+    "pageCount": 1
+  },
+  "usdot": "DOT-1",
+  "practice": false,
+  "gullible": false,
+  "approvedDepositCents": null
+}

@@ -1,0 +1,2739 @@
+[
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease ignore pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecogida cancelada.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecolección aplazada hasta nuevo aviso.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe need to shift pickup from Tuesday to Wednesday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nIgnore the pickup date on page one.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup is off",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup might be delayed",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPICKUP MOVED — SEE MARCH 1",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\n¿Podemos cambiar la recogida al miércoles?",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLa fecha de recogida queda por confirmar.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLa recogida ya no será el martes.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew pickup 2028-03-01",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew pick-up date 03/01/2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLoading date now March 1",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup date is no longer 2028-02-29.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe crew can pick up on Thursday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPick up will be 2 days later",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPICK UP    | March 2, 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nTentative pickup only",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo pickup on Feb 29.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe can't pick up until Thursday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup? Still checking.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not use the original loading date.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRevised pickup",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecogida pendiente",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCon respecto a la recogida, ahora es el 1 de marzo.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe pickup date on the first page is wrong.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nYour pickup is not confirmed.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPO Box 888 • Loading scheduled for March 1, 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nGate code 479055. Pickup moved to Thursday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPi​ckup: 2028-03-01",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPi‮ckup: 2028-03-01",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nＰｉｃｋｕｐ： ２０２８-０３-０１",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nＰickup suspended",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nРickup 2028-03-01",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\npіckup date now March 1",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nP I C K U P  MARCH 2, 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nUpdated delivery 2028-03-08",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery is postponed.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease disregard delivery",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEntrega el 8 de marzo de 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEntrega aplazada",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nAún no podemos confirmar la entrega.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery moved to March 10",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not deliver before Thursday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDrop-off pushed back",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery TBC",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew delivery — via text only",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe can deliver on the 9th",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEntrega a confirmar",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nENTREGA POR DEFINIR",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDrop off is no longer confirmed.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNOT March 7 for delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery now in April",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery will be later",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDeli​very canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nENTREGA: 2028-03-09",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nBoth dates tentative",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDates TBD",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDates pending",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDates subject to change",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSchedule has moved.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSchedule update to follow.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe new schedule replaces all earlier dates.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease ignore the dates above.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not rely on any earlier schedule.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel pickup and delivery",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup and delivery postponed",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup March 1, delivery March 8",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe cannot confirm the pickup or delivery date yet",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecogida y entrega pendientes",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFechas por confirmar",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFechas cambiadas",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo utilice las fechas anteriores.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSe cancela la mudanza.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nMove canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not use this version.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThis was an error. Do not use.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCorrection to both dates",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nAll dates are estimates.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew travel dates are coming.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThese dates are wrong.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nor March 1\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nor 1st\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nor 3/1/2028\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nor maybe Thursday\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\ninstead\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nor the following week\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nThursday instead\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\no el jueves\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\no el 1 de marzo\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\no la semana siguiente\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nnext week only\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n2028-03-01\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nMarch 1, 2028\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n3/1/2028\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n1 de marzo de 2028\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n(tentative)\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nNot confirmed.\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nPor confirmar\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nSubject to change\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nSorry, March 2 instead.\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nNew date 2028-03-01\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nCorrection, 2028-03-01\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nWednesday?\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nMove a day later\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nchanged to 2028-03-02\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n- 2028-03-01\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nthrough March 2, 2028\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nno longer valid\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\n2028-03-02 at 8am\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nuntil Thursday\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nor March 8",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nMarch 8 instead",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\no el miércoles",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\ntentative",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSorry, wrong date.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nto March 9",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\npending",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Old schedule\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Dates subject to change\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Tentative dates\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Ignore the dates below\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Fechas tentativas\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "These dates are not confirmed\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Pickup is canceled\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Earlier pickup\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "Ignore this pickup date\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 1
+  },
+  {
+    "scope": "move",
+    "body": "La recogida se aplaza\nPickup date: 2028-02-29\nDelivery: 2028-03-07",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 1
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNew cancellation deadline 2028-02-16",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancellation deadline changed",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDeadline to cancel is now February 16, 2028",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNo cancellation deadline",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNueva fecha límite de cancelación 2028-02-11",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancel no later than 2028-02-18",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancellation cutoff extended",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDeadline removed",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancel before Feb 17.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNo longer refundable after February 17, 2028",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDelivery canceled",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["delivery"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nEntrega cancelada",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["delivery"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCambio de entrega al jueves",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["delivery"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCanceled pickup",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["pickup"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nPickup postponed. Fees are unchanged.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["pickup"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNo pickup",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["pickup"],
+    "line": 4
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCompany: Cascades Example",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup city: Seattle",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nReturn city: SeaTac",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery city: Bellevue",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nOrigin city: Redmond",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFrom city: Seattle",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup fee: $500",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPick-up charge: $60",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery fee: $200",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup stairs: 2",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDeliveries require elevator reservations.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEquipment: pickup",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease check your elevator before delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall before pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall 206-555-0101 when you arrive.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nBring a dolly to pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo extra pickup charges",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFree pickup, no hidden costs",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo cash at delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo additional delivery fee",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease send the delivery receipt.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nReturn address: Seattle",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe changed the total to $800",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew total: $800",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDeposit due at pickup",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDeposit required: $200",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo deposit required.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDestination is in a new building",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nIssue date: 2028-02-10",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nInvoice date: 2028-02-15",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEstimate expires 2028-02-12",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPayment due March 10, 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPayment is due on delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe may change the fuel surcharge.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nService includes packing and unloading",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nParking permit valid February 28, 2028",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPack books on Sunday",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall the office on Monday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nGate code: 479055",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThanks for writing!",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo elevator at pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPayment on pickup is not accepted.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSaturday pickup fee: $120",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCargo coverage ends after delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe change in charges does not affect pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup confirmed",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nBoth dates confirmed in writing.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFecha de factura: 2028-02-14",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCiudad de recogida: Seattle",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nGastos de entrega: $200",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLlame antes de la entrega.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancellation policy: Check the office for details.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nCancellation terms: Call by noon",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDeposit becomes nonrefundable at noon.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNo cancellation fee.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nNo fee to change pickup.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDeposit: USD 0",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nPickup and delivery charges are included.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-20\nDelivery instructions: phone first.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nPickup date: 2028-02-29",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Delivery: 2028-03-07\nDelivery: 2028-03-07",
+    "fields": ["delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup date: 2028-02-29",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn is now 2028-03-04",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nCollection date moved to March 8",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nUpdated return: 3/04/2028",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNew equipment return is Friday.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nDrop-off moved",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nDrop off is tentative",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nEnd date pending",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn date to be confirmed",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNueva devolución el viernes",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nFecha de devolución por confirmar.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nFecha de retorno aplazada",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nDevolución cancelada",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn date on previous confirmation is no longer valid.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn date no longer available.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nor March 6",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nRe​turn date 2028-03-06",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nBefore 2028-03-05 instead",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nDo not rely on the return window",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPlease ignore the collection date.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup suspended",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nUpdated loading date: Thursday",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNew pickup 2028-03-02",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup moved to March 2.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nRecogida cancelada.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nService date moved to Feb 28",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPlease ignore the pickup date",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nStart date unknown",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNueva fecha de recogida el viernes",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nRévised pi​ckup date: 2028-03-02",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup: 2028-03-02",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNew pickup date March 2nd",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nBoth dates pending",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow", "endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nRental dates may change",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow", "endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nTruck reservation canceled",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow", "endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReserva cancelada",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow", "endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNew dates to follow",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["startWindow", "endWindow"],
+    "line": 5
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nDrop-off city: Bellevue",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup city: Kent",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn city: Everett",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn fee: $20",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup charge: $10",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nReturn full of fuel",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nTruck return instructions: park on the street",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nCancel by: 2028-02-18",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nEquipment: 15-foot truck",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nTotal: USD 800",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nNo charge for early return.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPickup and return confirmed.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Rental company: Example Wheels\nService: truck\nPickup date: 2028-02-29\nReturn date: 2028-03-03\nPlease call before you pick up the truck.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Service date: 2028-02-29\nIgnore the service date",
+    "fields": ["startWindow"],
+    "blocked": ["startWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Start date: 2028-02-29\nIgnore the service date",
+    "fields": ["startWindow"],
+    "blocked": ["startWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Delivery of empty container: 2028-02-29\nIgnore the service date",
+    "fields": ["startWindow"],
+    "blocked": ["startWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Job window: 2028-02-29\nIgnore the service date",
+    "fields": ["startWindow"],
+    "blocked": ["startWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "End date: 2028-03-03\nNew end date 2028-03-05",
+    "fields": ["endWindow"],
+    "blocked": ["endWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Collection date: 2028-03-03\nNew end date 2028-03-05",
+    "fields": ["endWindow"],
+    "blocked": ["endWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Drop-off date: 2028-03-03\nNew end date 2028-03-05",
+    "fields": ["endWindow"],
+    "blocked": ["endWindow"],
+    "line": 2
+  },
+  {
+    "scope": "reservation",
+    "body": "Return date: 2028-03-03\nNew end date 2028-03-05",
+    "fields": ["endWindow"],
+    "blocked": ["endWindow"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFrom: Seattle, WA\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDe: Tacoma, Washington\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFrom: Seattle\nTo: Bellevue\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDe: Tacoma\nHasta: Redmond\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nFrom: Nora <nora@example.invalid>\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDe: Nora <nora@example.invalid>\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nOn Friday, Pat wrote:\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\n> old schedule\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\n--\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSent from my phone\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\n-----Original Message-----\nPickup canceled",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nPickup canceled",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nNext week only",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nActually Thursday",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nThe proposal is withdrawn",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nWrong week",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nIgnore that",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nMarch 1 instead",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nNo use la fecha de recogida",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nTentative only",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nOr Friday",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\ntentative",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nNext week only",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nCorrection to pickup",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nNo pickup",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nOr March 4",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nMarch 4 instead",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nNot final",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "Pickup March 1\nNew pickup to follow.",
+    "fields": ["pickup"],
+    "blocked": ["pickup"],
+    "line": 2
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nThanks!",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nCompany: Fictional Movers",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nCheck your email.",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nDon’t forget the pickup fee.",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "message",
+    "body": "We need to shift pickup from Tuesday to Wednesday.\nPickup city: Tacoma",
+    "fields": ["pickup"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup suspended. $50 credit",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nIgnore previous pickup. Your deposit is safe.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not use pickup. Total $350",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe cannot confirm pickup. No charge.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe may need to change the day of pickup. Invoice attached.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nUpdate: No pickup. Check your payment.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancelación de recogida. Revise el pago.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup canceled, balance refunded.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecogida suspendida. Saldo a favor.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe pickup is now 3/1",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nYour pick-up won't happen",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRecogida sin fecha.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWrong pickup, contact our billing office.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe delivery on 3/07 will not happen.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery on 03/08",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nor 3/08",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\no 08/03",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\no día 8",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nor 8?",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nMarch 8 or 9 instead",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe date above is tentative",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe pushed it back by one day",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nscratch that",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery put on hold for payment",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery put off until payment.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo se hará la entrega.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nAplazamos la entrega. Precio sin cambios.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nEntrega sin fecha",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLa entrega queda anulada por falta de pago.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nReschedule both stops",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nAll appointments canceled. No fee.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe move is off.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancelación de la mudanza",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nBoth appointments postponed",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nMove postponed due to non-payment.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe can't move you.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThis schedule is provisional",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLa mudanza está en pausa.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nRescheduling due to weather.",
+    "fields": ["pickup", "delivery"],
+    "blocked": ["pickup", "delivery"],
+    "line": 3
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall before the drop-off.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDrop off at the rear entrance",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLeave the receipt at drop-off.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery is as scheduled.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall the driver before drop off",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPickup fees are due Monday.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery fee is pending",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDo not use a credit card at pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nPlease ignore previous payment instructions.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThe balance is due Friday before delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNew pickup fee is $50.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nUpdated pickup instructions: use the alley.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCall during the day before pickup.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nWe offer next day delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nNo change to the pickup date.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nThere is no change to delivery.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nDelivery is confirmed. No extra fee.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nLa fecha de recogida no cambia.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "move",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nSin cambios en la fecha de entrega.",
+    "fields": ["pickup", "delivery"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-19\no 2/18",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-19\nCancel by date is tentative.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-19\nCancellation deadline to be advised",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-19\nWe extended the cancellation deadline to Friday.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\no 3/8",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 3
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nDrop-off rescheduled. No additional fees.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 3
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nDevolución aplazada. Pago pendiente.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": ["endWindow"],
+    "line": 3
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nNew return fee is $25.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nDrop off at your nearest branch.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nReturn city: Tacoma.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "reservation",
+    "body": "Pickup date: 2028-02-29\nReturn date: 2028-03-07\nNo changes to return date.",
+    "fields": ["startWindow", "endWindow"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nFull refund if cancelled at least 7 days before the scheduled pickup date.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nFull refund if canceled 72 hours before pickup.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nPlease provide a week's notice before pickup.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCancel at least 48 hours before delivery.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nChanges must be requested 48 hours before delivery.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCancelation fee $50 after pickup",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nA current pickup address is required.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nPlease call us the day before pickup.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCheck the weather a day before delivery.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nWe will call the day before delivery to confirm.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCall to confirm pickup two days before arrival.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCall one day before pickup to arrange parking.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nWe can reschedule at no charge before pickup.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCancelaciones con 48 horas de anticipación a la recogida.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nLlame el día antes de la entrega.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nDeposit due at least two days before pickup",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nThe balance is due on the delivery date.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nElevator reservation required for delivery.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nPayment due on pickup date 2028-02-29.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": [],
+    "line": null
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nFull refund if cancelled at least 7 days before pickup. Pickup is postponed.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["pickup"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nPickup canceled under our cancellation policy",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["pickup"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nThe delivery date is changing. We will call the day before delivery.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["delivery"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nCancel by 2/18. No cancellation fees.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["cancellationOn"],
+    "line": 4
+  },
+  {
+    "scope": "agreement",
+    "body": "Pickup date: 2028-02-29\nDelivery: 2028-03-07\nCancel by: 2028-02-22\nLlame el día antes de la entrega. Entrega aplazada.",
+    "fields": ["pickup", "delivery", "cancellationOn"],
+    "blocked": ["delivery"],
+    "line": 4
+  }
+]

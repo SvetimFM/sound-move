@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/MoveCostLine.schema.json",
+  "title": "MoveCostLine",
+  "description": "One resident-entered rate calculation. Quantities are whole units. Fields that do not apply to the selected method must be null.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "description": "Cost area to which this entry belongs.",
+      "$ref": "../common/MoveCostCategory.schema.json"
+    },
+    "part": {
+      "description": "Stage the charge covers.",
+      "type": "string",
+      "enum": ["whole_move", "packing", "pickup", "trip", "delivery", "unpacking"]
+    },
+    "basis": {
+      "description": "Unit used by the written rate. One time entry describes a single shift. Crew and worker time use whole minutes or round up. Their quarter variants round to the nearest 15 minutes. A daily allowance in a pooled mileage package does not reset a per-day cap.",
+      "type": "string",
+      "enum": [
+        "fixed",
+        "crew_time",
+        "worker_time",
+        "crew_quarter",
+        "worker_quarter",
+        "day",
+        "month",
+        "mile",
+        "daily_miles",
+        "fuel"
+      ]
+    },
+    "rateLow": {
+      "description": "Single or lower USD price per unit.",
+      "$ref": "../common/Money.schema.json"
+    },
+    "rateHigh": {
+      "description": "Upper USD price per unit. Equal to the lower price for an exact rate.",
+      "$ref": "../common/Money.schema.json"
+    },
+    "count": {
+      "description": "Workers at an individual hourly rate, items rented per billed period, or billed days for a pooled daily allowance.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 366
+    },
+    "low": {
+      "description": "Lower work minutes, billed days or months, or actual total miles driven.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "high": {
+      "description": "Upper work minutes, billed days or months, or actual total miles driven.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "travelLow": {
+      "description": "Additional billed travel minutes for this shift. Zero if included.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 10080
+    },
+    "travelHigh": {
+      "description": "Upper additional travel minutes for this shift.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 10080
+    },
+    "minimum": {
+      "description": "Minimum chargeable minutes for this shift. Zero for no minimum.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 10080
+    },
+    "increment": {
+      "description": "Minutes per increment on combined work and travel, followed by the minimum. One for minute billing. Both quarter variants require 15.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 1440
+    },
+    "allowance": {
+      "description": "Miles included for the entire rental or per day under a pooled allowance.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "mpgLow": {
+      "description": "Lower expected miles per US gallon.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 150
+    },
+    "mpgHigh": {
+      "description": "Upper expected miles per US gallon.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 150
+    }
+  },
+  "required": [
+    "category",
+    "part",
+    "basis",
+    "rateLow",
+    "rateHigh",
+    "count",
+    "low",
+    "high",
+    "travelLow",
+    "travelHigh",
+    "minimum",
+    "increment",
+    "allowance",
+    "mpgLow",
+    "mpgHigh"
+  ]
+}

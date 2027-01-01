@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "type": "technique",
+      "steps": [
+        "Tape an X across the glass with painter's tape.",
+        "Wrap the mirror in a moving blanket or glass-safe bubble wrap.",
+        "Stand it upright inside a mirror box, never flat."
+      ]
+    },
+    {
+      "type": "materials",
+      "name": "Mirror/picture box",
+      "quantity": { "lowCount": 1, "highCount": 1, "confidence": 0.8, "method": "model_estimate" },
+      "reason": "Keeps the glass flat and upright so it can't flex or get struck edge-on."
+    },
+    {
+      "type": "warning",
+      "text": "Keep the mirror upright - laying it flat under other boxes risks cracking it."
+    }
+  ]
+}

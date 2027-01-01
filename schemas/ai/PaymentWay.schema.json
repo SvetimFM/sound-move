@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PaymentWay.schema.json",
+  "title": "PaymentWay",
+  "description": "How a payment is asked for in moving paperwork.",
+  "type": "string",
+  "enum": [
+    "credit_card",
+    "debit_card",
+    "check",
+    "cash",
+    "zelle",
+    "wire",
+    "cash_app",
+    "gift_card",
+    "crypto",
+    "money_order",
+    "other"
+  ]
+}

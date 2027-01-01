@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/BoundingBox.schema.json",
+  "title": "BoundingBox",
+  "description": "A rectangle within one image, normalized to the image's own width and height so it does not depend on the image's actual pixel dimensions: (0,0) is the top-left corner and (1,1) is the bottom-right corner. `x + width` and `y + height` must each be at most 1 (the box stays inside the image) - checked by code, since JSON Schema cannot express a sum of two fields.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "x": {
+      "description": "The box's left edge, as a fraction of the image width (0 = left edge, 1 = right edge).",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "y": {
+      "description": "The box's top edge, as a fraction of the image height (0 = top edge, 1 = bottom edge).",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "width": {
+      "description": "The box's width, as a fraction of the image width.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "height": {
+      "description": "The box's height, as a fraction of the image height.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": ["x", "y", "width", "height"]
+}

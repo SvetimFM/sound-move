@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleReservation.schema.json",
+  "title": "SeattleReservation",
+  "description": "Equipment, storage or labor bookings and revisions.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "supersedesId": {
+      "description": "Earlier reservation in this same move.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "terms": {
+      "description": "User-reviewed reservation.",
+      "$ref": "../common/ReservationTerms.schema.json"
+    }
+  },
+  "required": ["id", "occurredAt", "supersedesId", "terms"]
+}

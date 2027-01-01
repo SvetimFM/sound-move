@@ -1,0 +1,36 @@
+{
+  "item": {
+    "label": "55-inch flat-screen TV",
+    "category": "electronics",
+    "quantity": 1,
+    "quantityIsEstimate": false,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": {
+      "lowIn": 48,
+      "highIn": 52,
+      "confidence": 0.7,
+      "method": "inventory"
+    },
+    "volume": {
+      "lowCuFt": 6,
+      "highCuFt": 9,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 25,
+      "highLb": 40,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "roomKind": "living",
+  "whoPacks": "mover",
+  "moveDateWindow": {
+    "earliestOn": "2026-11-03",
+    "latestOn": "2026-11-05",
+    "flexibility": "flexible"
+  }
+}

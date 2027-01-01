@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RoomPlanSurface.schema.json",
+  "title": "RoomPlanSurface",
+  "description": "One wall, door, window or opening RoomPlan found while scanning a room, with its size. Walls bound the room; doors, windows and openings are gaps RoomPlan found within a wall.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "What kind of surface this is.",
+      "type": "string",
+      "enum": ["wall", "door", "window", "opening"]
+    },
+    "widthFt": {
+      "description": "The surface's width, in feet.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 200
+    },
+    "heightFt": {
+      "description": "The surface's height, in feet.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60
+    }
+  },
+  "required": ["kind", "widthFt", "heightFt"]
+}

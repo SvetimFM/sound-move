@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingNoteAction.schema.json",
+  "title": "PackingNoteAction",
+  "description": "A short free-text note about the plan overall (ADR-0009's note action) - for example a caveat about a room the model had little information on. Shown to the user, never committed as a fact. One of PackingPlan's four parallel action lists (see PlanBoxAction's doc comment for why there is no discriminated union).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "description": "The note's text.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "required": ["text"]
+}

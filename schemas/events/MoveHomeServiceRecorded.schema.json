@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveHomeServiceRecorded.schema.json",
+  "title": "MoveHomeServiceRecorded",
+  "description": "A resident-reported service or repair of an item at home. Distinct from moving expenses, warranty coverage and future appointments.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.home_service_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "itemId": {
+      "description": "Inventory item at the destination.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "cardId": {
+      "description": "Home card that existed when the household recorded the work.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "jobId": {
+      "description": "Logical work record. Independent corrections of the same job retain this ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "previousIds": {
+      "description": "All versions of this job the resident reviewed and replaced.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    },
+    "kind": {
+      "description": "What the household reports as completed work.",
+      "type": "string",
+      "enum": ["maintenance", "repair", "inspection", "installation", "warranty"]
+    },
+    "performedOn": {
+      "description": "Day the work took place, as reported by the household.",
+      "type": "string",
+      "format": "date"
+    },
+    "provider": {
+      "description": "Business that performed the work, if known. Keep personal contacts out.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "paid": {
+      "description": "Amount paid for the completed work in USD. A zero reports no charge. Null preserves an unknown cost.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "receipt": {
+      "description": "Private reference for the service paperwork.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "note": {
+      "description": "A private description of the completed work, without access or account details.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "itemId",
+    "cardId",
+    "jobId",
+    "previousIds",
+    "kind",
+    "performedOn",
+    "provider",
+    "paid",
+    "receipt",
+    "note"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveRentalRecorded.schema.json",
+  "title": "MoveRentalRecorded",
+  "description": "One immutable personal walkthrough in a move. A second visit is a new record.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.rental_recorded"
+    },
+    "moveId": {
+      "description": "The move that owns this observation.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "walk": {
+      "description": "The resident’s reviewed record for one room.",
+      "$ref": "../common/RentalWalk.schema.json"
+    }
+  },
+  "required": ["type", "moveId", "walk"]
+}

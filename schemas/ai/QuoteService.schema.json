@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/QuoteService.schema.json",
+  "title": "QuoteService",
+  "description": "One service a moving quote explicitly says is included or excluded (for example \"packing materials\", \"appliance disconnection\", or \"shuttle service\"). Used for both the included and excluded service lists on QuoteExtraction - which list an instance belongs to is determined by where it is placed, not by a field on this type.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "A short label for the service, as written or lightly cleaned up from the document.",
+      "type": "string"
+    },
+    "span": {
+      "description": "Where this service was found in the source document. Null when no specific supporting quote is available.",
+      "anyOf": [{ "$ref": "./Span.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["description", "span"]
+}

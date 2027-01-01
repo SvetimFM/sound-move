@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/HomeKind.schema.json",
+  "title": "HomeKind",
+  "description": "The kind of dwelling a home is. Used on the home itself and wherever a fact depends on dwelling type (for example access and parking questions).",
+  "type": "string",
+  "enum": ["apartment", "house", "condo", "townhouse", "storage_unit", "other"]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "move.date_window_changed",
+  "moveId": "da5ddaa8-5684-4ce8-b261-dce64b680f5f",
+  "dateWindow": {
+    "earliestOn": "2026-11-10",
+    "latestOn": "2026-11-10",
+    "flexibility": "exact"
+  },
+  "reason": "vendor confirmed pickup date"
+}

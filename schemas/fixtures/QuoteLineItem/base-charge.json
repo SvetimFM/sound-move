@@ -1,0 +1,5 @@
+{
+  "description": "Base transportation charge",
+  "amount": { "amountCents": 200000, "currency": "USD" },
+  "span": { "page": 2, "quote": "Base transportation charge .......... $2,000.00" }
+}

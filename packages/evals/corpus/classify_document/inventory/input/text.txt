@@ -1,0 +1,17 @@
+[[page 1]]
+HOUSEHOLD GOODS DESCRIPTIVE INVENTORY
+
+Shipper: Omar Keita   Shipment #: 77231
+Carrier: Pine State Movers
+
+Item No.  Description                  Condition Code
+1         Sofa, 3-seat, gray fabric      PM (previously marked - minor wear)
+2         Dining table, wood            NS (no scratches noted)
+3         Box - Kitchen (1 of 14)       NM
+4         Box - Kitchen (2 of 14)       NM
+5         TV, 55in, flat screen         SC (scratch, upper right corner)
+
+Condition code key: NM = no mark, NS = no scratch, SC = scratch, PM = previously marked.
+
+Signed at origin by shipper and carrier representative to confirm the condition of each item
+before loading.

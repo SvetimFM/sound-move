@@ -1,0 +1,7 @@
+{
+  "part": "floor",
+  "condition": "concern",
+  "concerns": ["mark", "mark"],
+  "detail": "Gray line along the rug by the window",
+  "hasPhoto": true
+}

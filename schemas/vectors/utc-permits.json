@@ -1,0 +1,575 @@
+{
+  "source": "Basic Information\nUTC ID|Company Name|UBI|DBA(s)|Industries (code)|Status\n41234|Río Example Moving LLC|900123456|Brisa Example|Household Goods Carriers (207)|Active\nCompany Contacts\nContact Type|Name|Title|Phone|Fax|Email\nAnnual Report|Marker One||425-555-0188||office@example.invalid\nPrimary|Marker Two|Main Contact|206-555-0138|206-555-0119|marker@example.invalid\nAuthorized Representative|Marker Three||253-555-0170||\nCompany Address\nAddress Type|Address\nPhysical Address|10 Example Way, Sample WA\nMailing Address|P.O. Box 777, Sample WA\nPermits / Industry\nCode|Industry|Status|USDOT|Active Permit(s)|Perm or Temp\n",
+  "cases": [
+    {
+      "title": "prefix",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [
+        [
+          "Household Goods Carriers (207)|Active",
+          "Motor Freight Carrier (200)\nHousehold Goods Carriers (207)\n|Active"
+        ]
+      ],
+      "expected": ["CC000719/canceled", "HG000719/active"],
+      "accountInactive": false
+    },
+    {
+      "title": "reversed",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent",
+      "edits": [],
+      "expected": ["HG000719/active", "CC000719/canceled"],
+      "accountInactive": false
+    },
+    {
+      "title": "different terms",
+      "end": "207|Household Goods Carriers|Cancelled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active||THG000719|Temporary\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [],
+      "expected": ["CC000719/canceled", "THG000719/active", "HG000719/active"],
+      "accountInactive": false
+    },
+    {
+      "title": "same number",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|HG000719|Permanent",
+      "edits": [],
+      "expected": ["HG000719/active", "HG000719/canceled"],
+      "accountInactive": false
+    },
+    {
+      "title": "six",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Inactive|1134|HG12345678|Permanent\n207|Household Goods Carriers|Suspended||CC043|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Revoked|123|HG00414|Permanent\n207|Household Goods Carriers|Active||THG000719|Temporary",
+      "edits": [],
+      "expected": [
+        "CC000719/canceled",
+        "HG12345678/inactive",
+        "CC043/suspended",
+        "HG000719/active",
+        "HG00414/revoked",
+        "THG000719/active"
+      ],
+      "accountInactive": false
+    },
+    {
+      "title": "freight",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n200|Motor Freight Carrier|Active|9807643|CC003456|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [
+        [
+          "Household Goods Carriers (207)",
+          "Motor Freight Carrier (200)\nHousehold Goods Carriers (207)"
+        ]
+      ],
+      "expected": ["CC000719/canceled", "HG000719/active"],
+      "accountInactive": false
+    },
+    {
+      "title": "inactive account",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent",
+      "edits": [["Carriers (207)|Active", "Carriers (207)|Suspended"]],
+      "expected": ["HG000719/active", "CC000719/canceled"],
+      "accountInactive": true
+    },
+    {
+      "title": "extra permit",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Inactive|1134|HG12345678|Permanent\n207|Household Goods Carriers|Suspended||CC043|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Revoked|123|HG00414|Permanent\n207|Household Goods Carriers|Active||THG000719|Temporary\n207|Household Goods Carriers|Active|9807643|HG173|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "freight without industry",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n200|Motor Freight Carrier|Active|9807643|CC003456|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "wrong freight status",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n200|Motor Freight Carrier|X|9807643|CC003456|Permanent",
+      "edits": [
+        [
+          "Household Goods Carriers (207)",
+          "Motor Freight Carrier (200) Household Goods Carriers (207)"
+        ]
+      ],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "duplicate freight",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n200|Motor Freight Carrier|Active|9807643|CC003456|Permanent\n200|Motor Freight Carrier|Active|9807643|CC003456|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent",
+      "edits": [
+        [
+          "Household Goods Carriers (207)",
+          "Motor Freight Carrier (200) Household Goods Carriers (207)"
+        ]
+      ],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "same status",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Cancelled|9807643|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "duplicate line",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "unknown row",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n209|Household Goods Carriers|Canceled|9807643|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "tiny",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC10|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "extra digits",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC100000000|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "all zeros",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000000|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "extra prefix",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|TCC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "no prefix",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "agency id",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|UBI000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "token",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719 http://example.invalid|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "inner split",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000\n719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "invisible",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC00​0719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "direction",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|‮HG715|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "edited prefix",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|ℂC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "missing",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643||Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "embedded",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|HG 000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "term",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Temporary",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "name",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Motor Freight Carrier|Canceled|9807643|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "status",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Not Active|9807643|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "number",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|1B12|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "long USDOT",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|11111111111|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "missing row cell",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "contact number",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|(425) 555-0188|CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "extra column",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643||CC000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "unknown prefix",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|US DOT 000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "temporary wrong",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Active||THG000719|Permanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "mixed tab",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207\tHousehold Goods Carriers\tActive\t9807643\tHG000719\tPermanent",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "broken account",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["(207)|Active", "(207)|Unknown"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "unknown table",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["Contact Type|Name", "Number|Name"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "duplicate primary",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["Annual Report|", "Primary|"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "no agency",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["UTC ID|Company Name", "Company|Company Name"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "web text",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["Río Example Moving LLC", "example.invalid.com"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "unknown address",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+      "edits": [["Mailing Address", "Street address"]],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "not latest",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\nRevised",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "extra table",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\nBasic Information",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "missing term",
+      "end": "207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n207|Household Goods Carriers|Active|9807643|HG000719",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "line too long",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    },
+    {
+      "title": "many lines",
+      "end": "207|Household Goods Carriers|Active|9807643|HG000719|Permanent\n207|Household Goods Carriers|Canceled|9807643|CC000719|Permanent\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "edits": [],
+      "expected": null,
+      "accountInactive": false
+    }
+  ],
+  "checks": [
+    {
+      "title": "prefix",
+      "input": "",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": " 109000719 ",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "CC000719",
+      "note": "severalRestricted",
+      "indices": [0]
+    },
+    {
+      "title": "prefix",
+      "input": "hg-000719",
+      "note": "severalFound",
+      "indices": [1]
+    },
+    {
+      "title": "prefix",
+      "input": "CC # 000719",
+      "note": "severalRestricted",
+      "indices": [0]
+    },
+    {
+      "title": "prefix",
+      "input": "  HG    000719 ",
+      "note": "severalFound",
+      "indices": [1]
+    },
+    {
+      "title": "prefix",
+      "input": "HG719",
+      "note": "severalAbsent",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG00719",
+      "note": "severalAbsent",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "THG000719",
+      "note": "severalAbsent",
+      "indices": []
+    },
+    {
+      "title": "same number",
+      "input": "HG000719",
+      "note": "severalConflict",
+      "indices": [0, 1]
+    },
+    {
+      "title": "different terms",
+      "input": "THG000719",
+      "note": "severalFound",
+      "indices": [1]
+    },
+    {
+      "title": "inactive account",
+      "input": "HG000719",
+      "note": "severalFound",
+      "indices": [0]
+    },
+    {
+      "title": "reversed",
+      "input": "HG000719",
+      "note": "severalFound",
+      "indices": [0]
+    },
+    {
+      "title": "freight",
+      "input": "CC003456",
+      "note": "severalAbsent",
+      "indices": []
+    },
+    {
+      "title": "six",
+      "input": "HG00414",
+      "note": "severalRestricted",
+      "indices": [4]
+    },
+    {
+      "title": "six",
+      "input": "CC043",
+      "note": "severalRestricted",
+      "indices": [2]
+    },
+    {
+      "title": "six",
+      "input": "HG12345678",
+      "note": "severalRestricted",
+      "indices": [1]
+    },
+    {
+      "title": "prefix",
+      "input": "HG000719\n",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "CC000719\t",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG000⁠719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "000719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "USDOT000719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "MC000719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "CC000-719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "207 000719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "CC000719#",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG000000",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG123456789",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "THG01",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG 000719 Active",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "ℍG000719",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG000719 • HG000042",
+      "note": "severalPaper",
+      "indices": []
+    },
+    {
+      "title": "prefix",
+      "input": "HG                                        000719",
+      "note": "severalPaper",
+      "indices": []
+    }
+  ]
+}

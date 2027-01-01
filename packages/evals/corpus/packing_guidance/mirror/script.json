@@ -1,0 +1,21 @@
+{
+  "actions": [
+    {
+      "type": "warning",
+      "text": "Check the glass and frame for damage first."
+    },
+    {
+      "type": "ask_user",
+      "id": "q1",
+      "question": "Do you have a carton that fits the mirror with padding?",
+      "options": ["Yes", "No", "Unsure"]
+    },
+    {
+      "type": "technique",
+      "steps": [
+        "Protect the corners and the face with suitable padding.",
+        "Keep adhesive off the glass."
+      ]
+    }
+  ]
+}

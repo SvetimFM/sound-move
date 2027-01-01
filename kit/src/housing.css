@@ -1,0 +1,343 @@
+/* Housing help also runs as a public page without the app. Keep selectors
+   scoped and every contact readable as text with links disabled. */
+#sheet:has(.rent-hub)::backdrop {
+  background: var(--paper);
+  opacity: 1;
+}
+#sheet .rent-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 0.25rem 1rem;
+}
+#sheet .rent-top h2 {
+  font-size: clamp(1.35rem, 4vw, 1.8rem);
+  overflow-wrap: anywhere;
+}
+.rent-hub {
+  line-height: 1.52;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  font-size: 1rem;
+}
+.rent-hub p {
+  margin: 0 0 0.9rem;
+  font-size: 1em;
+  color: inherit;
+}
+.rent-hub :is(button, a, summary) {
+  min-height: 44px;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.rent-hub :is(button, a, summary):focus-visible {
+  outline: 0.18rem solid var(--ring);
+  outline-offset: 2px;
+  border-radius: 0.16rem;
+}
+.rent-hub p.rent-danger {
+  color: var(--umber);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.rent-hub .rent-now {
+  border-block: 2px solid var(--ink);
+  margin-block: 0.95rem 1.65rem;
+}
+.rent-hub .rent-now section {
+  margin: 0;
+  padding: 1.08rem 0;
+  flex: 1;
+  min-width: 0;
+}
+.rent-hub .rent-now section + section {
+  border-top: 1px solid var(--edge);
+}
+:where(.rent-hub .rent-now) section p:last-child {
+  margin: 0.22rem 0 0;
+}
+.rent-hub .rent-now :is(h2, h3),
+.rent-hub > h3:not(.rent-scope) {
+  font-family: var(--serif);
+  font-size: 1.52em;
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.018em;
+  margin: 0 0 0.35rem;
+}
+.rent-hub .rent-scope,
+.rent-hub > h3.rent-scope:not(:first-child) {
+  color: var(--secondary);
+  font-size: 1em;
+  line-height: 1.38;
+  font-family: var(--sans);
+  font-weight: 650;
+  margin: 0.6rem 0 0.24rem;
+}
+.rent-hub .rent-call,
+.rent-hub .rent-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.13rem 0.9rem;
+  padding: 0.5rem 0;
+  color: var(--pine);
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1.32;
+}
+.rent-hub .rent-call span {
+  color: var(--ink);
+}
+.rent-hub .rent-call strong {
+  font-size: 1.17em;
+  line-height: 1.4;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-underline-offset: 0.19em;
+  text-decoration-thickness: 1.5px;
+}
+.rent-hub .rent-source {
+  align-items: baseline;
+  flex-wrap: nowrap;
+  padding: 0.69rem 0;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.rent-source small {
+  font: inherit;
+  font-weight: 500;
+}
+.rent-contacts,
+.rent-links,
+.rent-menu {
+  margin-block: 0.75rem;
+  border-block: 1px solid var(--edge);
+}
+.rent-call + .rent-call,
+.rent-source + .rent-source,
+:where(.rent-hub .rent-topic) + .rent-topic {
+  border-top: 1px solid var(--line);
+}
+.rent-hub .rent-topic,
+.rent-index summary {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--pine);
+  gap: 1rem;
+  padding: 1.05rem 0.18rem 1.05rem 0;
+  line-height: 1.35;
+  font-size: 1em;
+  font-weight: 500;
+  border-radius: 0;
+  cursor: pointer;
+  background: transparent;
+}
+.rent-hub .rent-topic > span > strong,
+.rent-hub .rent-index summary > span > strong {
+  display: block;
+  font-size: 1.13em;
+  font-weight: 700;
+  text-wrap: pretty;
+}
+.rent-hub .rent-topic > span > span,
+.rent-hub .rent-index summary > span > span {
+  display: block;
+  margin-top: 0.16rem;
+  color: var(--secondary);
+}
+.rent-hub .rent-topic .icon {
+  flex: none;
+  align-self: center;
+}
+.rent-hub .rent-details {
+  margin-top: 0.38rem;
+}
+.rent-hub .rent-details h4 {
+  margin: 1.35rem 0 0.25rem;
+  font: 700 1.06em / 1.35 var(--sans);
+  color: var(--ink);
+}
+.rent-hub .rent-script {
+  margin: 1.22rem 0;
+  border-inline-start: 0.19rem solid var(--pine);
+  padding: 0.1rem 0.1rem 0.1rem 1rem;
+}
+.rent-hub .rent-script h4 {
+  margin: 0 0 0.3rem;
+  color: var(--pine);
+  font-size: 1em;
+}
+.rent-hub .rent-script q {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.28em;
+  line-height: 1.36;
+}
+.rent-hub p.rent-voice {
+  color: var(--secondary);
+}
+.rent-hub .rent-voice q {
+  font-weight: 700;
+  color: var(--ink);
+}
+.rent-hub p.rent-minor {
+  color: var(--secondary);
+  margin-bottom: 0.3rem;
+}
+.rent-hub .rent-actions {
+  margin-top: 1.35rem;
+  border-top: 2px solid var(--edge);
+}
+.rent-actions button {
+  margin: 0.55rem 0.7rem 0.55rem 0;
+  max-width: 100%;
+}
+.rent-hub #rent-saved:empty {
+  margin: 0;
+}
+.rent-foot {
+  margin-top: 1rem;
+  color: var(--secondary);
+}
+.rent-hub .rent-foot > p:last-child {
+  margin-bottom: 0;
+}
+.rent-paper {
+  display: none;
+}
+@media (hover: hover) {
+  .rent-hub :is(.rent-call, .rent-topic, .rent-source, summary):hover {
+    background: var(--wash);
+  }
+}
+@media screen and (max-width: 31rem) {
+  #sheet .rent-top {
+    padding: 0.6rem 1rem;
+    gap: 0.2rem 0.5rem;
+  }
+  #sheet .rent-hub {
+    padding: 1.1rem 1rem;
+  }
+}
+@media screen and (max-width: 24rem) {
+  #sheet .rent-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #sheet .rent-top h2 {
+    grid-column: 1 / -1;
+  }
+}
+@media screen and (max-height: 32rem), screen and (max-width: 20rem) {
+  #sheet[open]:has(.rent-hub) {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  #sheet .rent-hub {
+    overflow: visible;
+  }
+}
+@media (forced-colors: active) {
+  .rent-hub .rent-call strong,
+  .rent-hub .rent-source {
+    color: LinkText;
+  }
+  .rent-hub :is(.rent-topic, summary) > span > strong {
+    color: ButtonText;
+  }
+}
+@media print {
+  .rent-paper {
+    font:
+      normal 10.7pt / 1.18 Arial,
+      Helvetica,
+      sans-serif;
+    display: block;
+    color: black;
+    overflow: visible;
+  }
+  .rent-paper * {
+    border: 0;
+    color: inherit;
+    box-shadow: none;
+    background: none;
+  }
+  .rent-paper .rent-leaf {
+    display: block;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    max-width: none;
+    break-inside: auto;
+  }
+  .rent-leaf + .rent-leaf {
+    break-before: page;
+    page-break-before: always;
+  }
+  .rent-paper .rent-leaf :is(header, footer, p, h1, h2, section, div) {
+    margin: 0;
+    padding: 0;
+    min-height: 0;
+    font: inherit;
+    text-align: left;
+    letter-spacing: normal;
+    position: static;
+    break-inside: avoid;
+  }
+  .rent-paper .rent-leaf header {
+    display: block;
+    margin: 0 0 5pt;
+  }
+  .rent-paper .rent-leaf h1 {
+    font:
+      700 19pt / 1.06 Georgia,
+      serif;
+    margin: 2pt 0 4pt;
+  }
+  .rent-paper .rent-leaf .rent-danger {
+    font-weight: 700;
+  }
+  .rent-paper .rent-leaf .rent-lines {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5pt 9pt;
+    border-block: 1pt solid;
+    margin-bottom: 6pt;
+    padding: 6pt 0;
+  }
+  .rent-leaf .rent-lines strong {
+    display: block;
+    font:
+      700 12pt / 1.14 Arial,
+      sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  .rent-paper .rent-leaf .rent-brief {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 7pt 14pt;
+    margin-block: 7pt;
+    break-inside: auto;
+  }
+  .rent-paper .rent-leaf h2 {
+    font-weight: 700;
+    font-size: 11pt;
+    margin-bottom: 1.5pt;
+  }
+  .rent-paper .rent-leaf footer {
+    display: block;
+    padding-top: 5pt;
+    border-top: 0.75pt solid;
+    font-size: 9.5pt;
+    line-height: 1.25;
+  }
+  .rent-paper .rent-leaf footer p {
+    margin-bottom: 3pt;
+  }
+}

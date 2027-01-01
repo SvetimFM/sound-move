@@ -1,0 +1,25 @@
+{
+  "type": "item.added",
+  "itemId": "c7d8e9f0-1a2b-4c3d-8e4f-5a6b7c8d9e0f",
+  "label": "Blue sofa",
+  "category": "furniture",
+  "quantity": 1,
+  "quantityIsEstimate": false,
+  "volume": {
+    "lowCuFt": 35,
+    "highCuFt": 45,
+    "confidence": 0.8,
+    "method": "inventory_from_capture"
+  },
+  "weight": { "lowLb": 120, "highLb": 180, "confidence": 0.7, "method": "inventory_from_capture" },
+  "dimensionRange": {
+    "lowIn": 78,
+    "highIn": 84,
+    "confidence": 0.6,
+    "method": "inventory_from_capture"
+  },
+  "fragile": false,
+  "disassemblyNotes": null,
+  "homeId": "8e0abf02-5a6f-4602-9253-cd5c52cb1895",
+  "roomId": "3f9a9e3e-1a2b-4c3d-9e4f-5a6b7c8d9e0f"
+}

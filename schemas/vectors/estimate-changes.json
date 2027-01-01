@@ -1,0 +1,394 @@
+[
+  {
+    "path": ["wa", "waBefore", "items"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "itemsAsk", "only"],
+    "notes": ["waStandard", "waRates", "itemsCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "paperwork"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "paperAsk", "only"],
+    "notes": ["waStandard", "waRates", "paperCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "size"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "sizeAsk", "only"],
+    "notes": ["waStandard", "waRates", "sizeCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "requested"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "requestedAsk", "only"],
+    "notes": ["waStandard", "waRates", "requestCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "required"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "requiredAsk", "only"],
+    "notes": ["waStandard", "waRates", "accessCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "bill"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "billAsk", "only"],
+    "notes": ["waStandard", "waRates", "billCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waBefore", "unknown"],
+    "lead": "waCheckBefore",
+    "ask": ["waBeforeAsk", "unknownAsk", "only"],
+    "notes": ["waStandard", "waRates", "unknownCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "items"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "itemsAsk", "only"],
+    "notes": ["waStandard", "waRates", "itemsCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "paperwork"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "paperAsk", "only"],
+    "notes": ["waStandard", "waRates", "paperCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "size"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "sizeAsk", "only"],
+    "notes": ["waStandard", "waRates", "sizeCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "requested"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "requestedAsk", "only"],
+    "notes": ["waStandard", "waRates", "requestCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "required"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "requiredAsk", "only"],
+    "notes": ["waStandard", "waRates", "accessCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "bill"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "billAsk", "only"],
+    "notes": ["waStandard", "waRates", "billCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waStarted", "unknown"],
+    "lead": "waCheckStarted",
+    "ask": ["waStartedAsk", "unknownAsk", "only"],
+    "notes": ["waStandard", "waRates", "unknownCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "items"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "itemsAsk", "only"],
+    "notes": ["waStandard", "waRates", "itemsCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "paperwork"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "paperAsk", "only"],
+    "notes": ["waStandard", "waRates", "paperCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "size"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "sizeAsk", "only"],
+    "notes": ["waStandard", "waRates", "sizeCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "requested"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "requestedAsk", "only"],
+    "notes": ["waStandard", "waRates", "requestCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "required"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "requiredAsk", "only"],
+    "notes": ["waStandard", "waRates", "accessCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "bill"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "billAsk", "only"],
+    "notes": ["waStandard", "waRates", "billCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["wa", "waUnknown", "unknown"],
+    "lead": "waCheckUnknown",
+    "ask": ["waUnknownAsk", "unknownAsk", "only"],
+    "notes": ["waStandard", "waRates", "unknownCheck"],
+    "links": ["waRule"]
+  },
+  {
+    "path": ["us", "usBefore", "items"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "usItemsAsk", "only"],
+    "notes": ["usStandard", "usItems"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "paperwork"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "paperAsk", "only"],
+    "notes": ["usStandard", "usPaper"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "size"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "usSizeAsk", "only"],
+    "notes": ["usStandard", "usVolume", "sizeCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "requested"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "requestedAsk", "only"],
+    "notes": ["usStandard", "usRequest"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "required"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "requiredAsk", "only"],
+    "notes": ["usStandard", "usNotice", "usLater"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "bill"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "billAsk", "only"],
+    "notes": ["usStandard", "billCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usBefore", "unknown"],
+    "lead": "usCheckBefore",
+    "ask": ["usBeforeAsk", "unknownAsk", "only"],
+    "notes": ["usStandard", "unknownCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "items"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "usItemsAsk", "only"],
+    "notes": ["usStandard", "usItems"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "paperwork"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "paperAsk", "only"],
+    "notes": ["usStandard", "usPaper"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "size"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "usSizeAsk", "only"],
+    "notes": ["usStandard", "usVolume", "sizeCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "requested"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "requestedAsk", "only"],
+    "notes": ["usStandard", "usRequest"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "required"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "requiredAsk", "only"],
+    "notes": ["usStandard", "usNotice", "usLater"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "bill"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "billAsk", "only"],
+    "notes": ["usStandard", "billCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usPart", "unknown"],
+    "lead": "usCheckPart",
+    "ask": ["usPartAsk", "unknownAsk", "only"],
+    "notes": ["usStandard", "unknownCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "items"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "usItemsAsk", "only"],
+    "notes": ["usStandard", "usItems"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "paperwork"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "paperAsk", "only"],
+    "notes": ["usStandard", "usPaper"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "size"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "usSizeAsk", "only"],
+    "notes": ["usStandard", "usVolume", "sizeCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "requested"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "requestedAsk", "only"],
+    "notes": ["usStandard", "usRequest"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "required"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "requiredAsk", "only"],
+    "notes": ["usStandard", "usNotice", "usLater"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "bill"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "billAsk", "only"],
+    "notes": ["usStandard", "billCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usAfter", "unknown"],
+    "lead": "usCheckAfter",
+    "ask": ["usAfterAsk", "unknownAsk", "only"],
+    "notes": ["usStandard", "unknownCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "items"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "usItemsAsk", "only"],
+    "notes": ["usStandard", "usItems"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "paperwork"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "paperAsk", "only"],
+    "notes": ["usStandard", "usPaper"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "size"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "usSizeAsk", "only"],
+    "notes": ["usStandard", "usVolume", "sizeCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "requested"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "requestedAsk", "only"],
+    "notes": ["usStandard", "usRequest"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "required"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "requiredAsk", "only"],
+    "notes": ["usStandard", "usNotice", "usLater"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "bill"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "billAsk", "only"],
+    "notes": ["usStandard", "billCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["us", "usUnknown", "unknown"],
+    "lead": "usCheckUnknown",
+    "ask": ["usUnknownAsk", "unknownAsk", "only"],
+    "notes": ["usStandard", "unknownCheck"],
+    "links": ["usGuide", "usForms", "usRule", "usBinding", "usOpen"]
+  },
+  {
+    "path": ["other", "items"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "itemsAsk", "only"],
+    "notes": ["otherScope", "itemsCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "paperwork"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "paperAsk", "only"],
+    "notes": ["otherScope", "paperCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "size"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "sizeAsk", "only"],
+    "notes": ["otherScope", "sizeCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "requested"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "requestedAsk", "only"],
+    "notes": ["otherScope", "requestCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "required"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "requiredAsk", "only"],
+    "notes": ["otherScope", "accessCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "bill"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "billAsk", "only"],
+    "notes": ["otherScope", "billCheck"],
+    "links": []
+  },
+  {
+    "path": ["other", "unknown"],
+    "lead": "otherCheck",
+    "ask": ["otherAsk", "unknownAsk", "only"],
+    "notes": ["otherScope", "unknownCheck"],
+    "links": []
+  }
+]

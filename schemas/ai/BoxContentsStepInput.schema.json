@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxContentsStepInput.schema.json",
+  "title": "BoxContentsStepInput",
+  "description": "Newest prepared images of a single open carton plus bounded, device-held context. No stable household identifiers.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "boxNumber": {
+      "description": "The household's box number, 1 through 9999.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "roomKind": {
+      "description": "Type of room being packed.",
+      "$ref": "../common/RoomKind.schema.json"
+    },
+    "stepIndex": {
+      "description": "Zero-based position in this session.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 200
+    },
+    "frames": {
+      "description": "Downsampled images in capture order.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/WalkthroughFrame.schema.json"
+      },
+      "maxItems": 4,
+      "minItems": 1
+    },
+    "planned": {
+      "description": "Planned contents.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/BoxPlannedItem.schema.json"
+      },
+      "maxItems": 80
+    },
+    "seenRefs": {
+      "description": "Planned lines already seen this session.",
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 80
+      },
+      "maxItems": 80,
+      "uniqueItems": true
+    },
+    "looseDescriptions": {
+      "description": "Unplanned observations so far.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      },
+      "maxItems": 50
+    },
+    "guidanceHistory": {
+      "description": "Previous packing tips and their outcomes.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240
+      },
+      "maxItems": 20
+    },
+    "answers": {
+      "description": "Responses selected in this session.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/WalkthroughAnswer.schema.json"
+      },
+      "maxItems": 12
+    },
+    "notes": {
+      "description": "Prior short notes.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 12
+    }
+  },
+  "required": [
+    "boxNumber",
+    "roomKind",
+    "stepIndex",
+    "frames",
+    "planned",
+    "seenRefs",
+    "looseDescriptions",
+    "guidanceHistory",
+    "answers",
+    "notes"
+  ]
+}

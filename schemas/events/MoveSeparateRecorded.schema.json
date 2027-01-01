@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveSeparateRecorded.schema.json",
+  "title": "MoveSeparateRecorded",
+  "description": "A reviewed household check tied to one off-load decision. A personal arrival leaves the carrier handoff unchanged.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.separate_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "subject": {
+      "description": "Kind of inventory line.",
+      "type": "string",
+      "enum": ["item", "box"]
+    },
+    "subjectId": {
+      "description": "The item or carton the household kept off the load.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "pickupId": {
+      "description": "The particular pickup observation that kept this line off the load.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "expected": {
+      "description": "The complete number of pieces checked against the original line.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "choice": {
+      "description": "What the household confirmed after reviewing this record.",
+      "$ref": "../common/SeparateChoice.schema.json"
+    },
+    "previousIds": {
+      "description": "All current separate check versions reviewed for this pickup and this subject.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 3000,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "subject",
+    "subjectId",
+    "pickupId",
+    "expected",
+    "choice",
+    "previousIds"
+  ]
+}

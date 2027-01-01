@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/QuoteAnalysisInventoryCount.schema.json",
+  "title": "QuoteAnalysisInventoryCount",
+  "description": "One household inventory concept (a synonym group's canonical member, e.g. 'sofa') compared against the quote's listed inventory - used for both the matched and the missing side of a QuoteAnalysisInventoryComparison (docs/briefs/phase-1d-diff-and-risk.md deliverable 2). Mirrors HomerDomain's own MatchedInventoryItem/MissingInventoryItem, which share this same shape.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "label": {
+      "description": "The household's own label for this concept (for example \"Sofa\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "category": {
+      "description": "The item's broad category.",
+      "$ref": "./ItemCategory.schema.json"
+    },
+    "householdQuantity": {
+      "description": "How many of this concept the household has.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    },
+    "quotedQuantity": {
+      "description": "How many of this concept the quote lists. Less than householdQuantity for a missing entry (zero when the quote doesn't list it at all); greater than or equal to householdQuantity for a matched entry.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 500
+    }
+  },
+  "required": ["label", "category", "householdQuantity", "quotedQuantity"]
+}

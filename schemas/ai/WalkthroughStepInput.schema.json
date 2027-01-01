@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughStepInput.schema.json",
+  "title": "WalkthroughStepInput",
+  "description": "The input to one step of the walkthrough_step task (ADR-0009, \"guided capture: the model leads, the harness equips\"): the newest keyframes from walking one room, plus the compact session context the app carries between steps (what's known, guidance already given, answers, the model's own notes) and RoomPlan as a hint. Each step is stateless on the gateway - the app sends everything the model needs to pick up where the last step left off.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "roomKind": {
+      "description": "The kind of room this walkthrough is covering.",
+      "$ref": "../common/RoomKind.schema.json"
+    },
+    "roomLabel": {
+      "description": "This room's own label (for example \"Primary bedroom\"), so guidance and questions can refer to it naturally.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "stepIndex": {
+      "description": "This step's 0-based position in the session, for logging and pacing only - the model does not need to count steps itself.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "frames": {
+      "description": "The newest keyframes, 1 to 4 of them, in capture order.",
+      "type": "array",
+      "items": { "$ref": "./WalkthroughFrame.schema.json" },
+      "minItems": 1,
+      "maxItems": 4
+    },
+    "knownItems": {
+      "description": "Everything already known in this room's session so far - do not repeat identifying these; propose a `refines` update instead when a new frame changes one.",
+      "type": "array",
+      "items": { "$ref": "./WalkthroughKnownItem.schema.json" },
+      "maxItems": 300
+    },
+    "guidanceHistory": {
+      "description": "Every guidance prompt already given in this session and its outcome. Never repeat a prompt for the same kind and target once it is \"done\" or \"skipped\" here.",
+      "type": "array",
+      "items": { "$ref": "./WalkthroughGuidanceRecord.schema.json" },
+      "maxItems": 40
+    },
+    "answers": {
+      "description": "The user's answers to earlier questions in this session.",
+      "type": "array",
+      "items": { "$ref": "./WalkthroughAnswer.schema.json" },
+      "maxItems": 20
+    },
+    "notes": {
+      "description": "The model's own notes from earlier steps in this session (from `note` actions), returned verbatim as memory - nothing else writes to this list.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 280 },
+      "maxItems": 20
+    },
+    "roomPlanSummary": {
+      "description": "A structured summary of an on-device RoomPlan scan of this room, when one is available, as a hint only - never re-report an object RoomPlan already measured. Null when no scan was taken.",
+      "anyOf": [{ "$ref": "../common/RoomPlanSummary.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": [
+    "roomKind",
+    "roomLabel",
+    "stepIndex",
+    "frames",
+    "knownItems",
+    "guidanceHistory",
+    "answers",
+    "notes",
+    "roomPlanSummary"
+  ]
+}

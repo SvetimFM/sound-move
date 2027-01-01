@@ -1,0 +1,15 @@
+{
+  "type": "mover.lead_recorded",
+  "leadId": null,
+  "previousIds": [],
+  "profile": {
+    "name": "Fictional Fir Movers",
+    "tradeName": null,
+    "role": "carrier",
+    "origin": "state_directory",
+    "utcId": "99998",
+    "permit": "HG099999",
+    "usdot": "99999001",
+    "mc": null
+  }
+}

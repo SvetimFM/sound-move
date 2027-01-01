@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/ReleaseReport.schema.json",
+  "title": "ReleaseReport",
+  "description": "A resident's account of a delivery problem. All amounts are recollections at this point in time and are excluded from the ledger.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "description": "What the resident observed. A delay or no reply is distinct from an explicit refusal.",
+      "type": "string",
+      "enum": ["late", "no_reply", "delivery_refused", "location_refused", "both_refused"]
+    },
+    "company": {
+      "description": "Optional public company name as reported.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "basis": {
+      "description": "What the mover said the demand represents. Leave unknown if unclear or no amount is known.",
+      "type": "string",
+      "enum": ["unknown", "invoice", "due_now", "extra"]
+    },
+    "demanded": {
+      "description": "Amount requested by the company, when known.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "offered": {
+      "description": "Amount the resident offered, possibly overlapping with payments.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "paid": {
+      "description": "Amount the resident reports paying. Never added to payments.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "note": {
+      "description": "Private note. Leave out account details and access information.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "required": ["kind", "company", "basis", "demanded", "offered", "paid", "note"]
+}

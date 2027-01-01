@@ -1,0 +1,22 @@
+{
+  "part": "pickup",
+  "basis": "worker_time",
+  "rateLow": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "rateHigh": {
+    "amountCents": 5500,
+    "currency": "USD"
+  },
+  "count": 2,
+  "low": 61,
+  "high": 126,
+  "travelLow": 0,
+  "travelHigh": 15,
+  "minimum": 120,
+  "increment": 15,
+  "allowance": null,
+  "mpgLow": null,
+  "mpgHigh": null
+}

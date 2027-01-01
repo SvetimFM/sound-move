@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/OfferServiceTerm.schema.json",
+  "title": "OfferServiceTerm",
+  "description": "How one service appears in a specific offer. The amounts describe a separate charge for the whole service if stated.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "service": {
+      "description": "Which charge or access detail.",
+      "$ref": "../common/MovingService.schema.json"
+    },
+    "treatment": {
+      "description": "Whether it is included, priced separately, excluded or unclear.",
+      "type": "string",
+      "enum": ["included", "extra", "excluded", "unclear"]
+    },
+    "low": {
+      "description": "Low end of a stated separate charge. A flat price has equal endpoints.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "high": {
+      "description": "High end of the stated charge. No assumptions about unstated costs.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["service", "treatment", "low", "high"]
+}

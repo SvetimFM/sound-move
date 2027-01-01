@@ -1,0 +1,18 @@
+{
+  "source": "fmcsa_qcmobile",
+  "usdot": "44110",
+  "legalName": "GREYHOUND LINES INC",
+  "dbaName": null,
+  "mcNumbers": ["1515"],
+  "allowedToOperate": true,
+  "operatingStatus": "active",
+  "authorities": [
+    { "kind": "carrier_common", "status": "active" },
+    { "kind": "carrier_contract", "status": "none" },
+    { "kind": "broker", "status": "none" }
+  ],
+  "householdGoods": true,
+  "outOfServiceOn": null,
+  "safetyRating": "Satisfactory",
+  "checkedAt": "2026-10-09T12:00:00.000Z"
+}

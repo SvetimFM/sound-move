@@ -1,0 +1,10 @@
+{
+  "occurredAt": "2026-12-26T00:07:00.000Z",
+  "number": 1,
+  "label": "Mugs",
+  "room": "Kitchen",
+  "type": "box",
+  "fragile": true,
+  "packed": true,
+  "disposition": "move"
+}

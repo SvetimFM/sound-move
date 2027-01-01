@@ -1,0 +1,8 @@
+{
+  "fromState": "WA",
+  "toCity": "Bellevue",
+  "toState": "WA",
+  "pickupOn": "2027-01-08",
+  "deliveryOn": "2027-01-09",
+  "method": "professional"
+}

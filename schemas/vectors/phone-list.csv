@@ -1,0 +1,5 @@
+Room,Item,Quantity,Type,Plan,Fragile
+"Comedor","Chair",6,item,move,no
+"Comedor","Table, ""Maple""",1,item,move,yes
+"Room B","Bookcase",2,item,donate,no
+"Cocina","Phone carton 7 · Café",1,box,move,yes

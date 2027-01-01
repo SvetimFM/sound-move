@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/ExtractRentalReservationResponse.schema.json",
+  "title": "ExtractRentalReservationResponse",
+  "description": "Routed booking proposals, their checks and run metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "Only grounded review candidates.",
+      "$ref": "../ai/RentalReservationExtraction.schema.json"
+    },
+    "verification": {
+      "description": "One source check per proposed fact and any date checks.",
+      "$ref": "./VerificationReport.schema.json"
+    },
+    "attempts": {
+      "description": "Attempts in execution order.",
+      "type": "array",
+      "items": {
+        "$ref": "./GatewayAttempt.schema.json"
+      },
+      "minItems": 1
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/VerificationReport.schema.json",
+  "title": "VerificationReport",
+  "description": "The deterministic checks run on a task's output after schema validation (docs/architecture/ai-layer.md, \"Structured outputs and verification\"): one entry per fact for spans, plus arithmetic and date consistency checks. Empty arrays mean the task's output has nothing of that kind to check (for example classify_document's output has no spans, arithmetic or dates at all).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "spans": {
+      "description": "One span check per fact-bearing field in the output.",
+      "type": "array",
+      "items": { "$ref": "./FactSpanCheck.schema.json" }
+    },
+    "arithmetic": {
+      "description": "Arithmetic consistency checks (for example line items vs total).",
+      "type": "array",
+      "items": { "$ref": "./ArithmeticCheck.schema.json" }
+    },
+    "dates": {
+      "description": "Date consistency checks (for example a window's earliest date not after its latest, or pickup not after delivery).",
+      "type": "array",
+      "items": { "$ref": "./DateCheck.schema.json" }
+    }
+  },
+  "required": ["spans", "arithmetic", "dates"]
+}

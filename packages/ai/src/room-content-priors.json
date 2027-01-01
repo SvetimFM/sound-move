@@ -1,0 +1,51 @@
+{
+  "living": [
+    "sofa or sectional",
+    "coffee table",
+    "TV and media stand",
+    "bookshelf",
+    "armchairs and side tables",
+    "rugs, lamps and decor"
+  ],
+  "kitchen": [
+    "refrigerator",
+    "small appliances (microwave, toaster, blender)",
+    "dishes, pots and pans",
+    "pantry items and boxed goods",
+    "kitchen table and chairs"
+  ],
+  "dining": ["dining table", "dining chairs", "china cabinet or buffet", "serving ware"],
+  "bedroom": [
+    "bed frame and mattress",
+    "dresser and nightstands",
+    "closet contents (clothes, shoes, boxes)",
+    "mirror",
+    "lamps"
+  ],
+  "bathroom": [
+    "toiletries and medicine cabinet contents",
+    "towels and linens",
+    "scale and hamper",
+    "small storage bins"
+  ],
+  "office": [
+    "desk and office chair",
+    "bookshelf and filing boxes",
+    "computer, monitor and cables",
+    "printer"
+  ],
+  "garage": [
+    "tools and tool chests",
+    "bikes and sports gear",
+    "seasonal storage boxes",
+    "lawn and garden equipment"
+  ],
+  "storage": [
+    "boxes of varying sizes",
+    "seasonal and holiday items",
+    "luggage",
+    "rarely-used household items"
+  ],
+  "outdoor": ["patio furniture", "grill", "planters", "garden tools"],
+  "other": ["miscellaneous household items"]
+}

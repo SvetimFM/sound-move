@@ -1,0 +1,2189 @@
+{
+  "rates": {
+    "fixed": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "free": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "delivery",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 0,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 0,
+        "currency": "USD"
+      }
+    },
+    "crew": {
+      "low": 61,
+      "high": 240,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "workers": {
+      "low": 61,
+      "high": 126,
+      "count": 2,
+      "travelLow": 0,
+      "travelHigh": 15,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 5500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 5500,
+        "currency": "USD"
+      }
+    },
+    "unload": {
+      "low": 82,
+      "high": 97,
+      "count": 3,
+      "travelLow": 15,
+      "travelHigh": 29,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "delivery",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 3999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 4599,
+        "currency": "USD"
+      }
+    },
+    "one": {
+      "low": 61,
+      "high": 61,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 10001,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 10001,
+        "currency": "USD"
+      }
+    },
+    "third": {
+      "low": 20,
+      "high": 20,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 0,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "truck": {
+      "low": 2,
+      "high": 3,
+      "count": 1,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "transport",
+      "part": "whole_move",
+      "basis": "day",
+      "rateLow": {
+        "amountCents": 8500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9500,
+        "currency": "USD"
+      }
+    },
+    "container": {
+      "low": 2,
+      "high": 3,
+      "count": 2,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "storage",
+      "part": "whole_move",
+      "basis": "month",
+      "rateLow": {
+        "amountCents": 9001,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9001,
+        "currency": "USD"
+      }
+    },
+    "miles": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 100,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "pooled": {
+      "low": 102,
+      "high": 205,
+      "count": 3,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 50,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "daily_miles",
+      "rateLow": {
+        "amountCents": 89,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 109,
+        "currency": "USD"
+      }
+    },
+    "included": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 205,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 129,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "fuel": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 8,
+      "mpgHigh": 12,
+      "category": "travel",
+      "part": "trip",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 405,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 468,
+        "currency": "USD"
+      }
+    },
+    "cap": {
+      "low": 100000,
+      "high": 100000,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 0,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 9999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9999,
+        "currency": "USD"
+      }
+    },
+    "residue0": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 3,
+      "mpgHigh": 3,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance0": {
+      "low": 2,
+      "high": 2,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 3,
+      "mpgHigh": 3,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue1": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 7,
+      "mpgHigh": 7,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance1": {
+      "low": 6,
+      "high": 6,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 7,
+      "mpgHigh": 7,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue2": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 11,
+      "mpgHigh": 11,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance2": {
+      "low": 10,
+      "high": 10,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 11,
+      "mpgHigh": 11,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue3": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 17,
+      "mpgHigh": 17,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance3": {
+      "low": 16,
+      "high": 16,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 17,
+      "mpgHigh": 17,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue4": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 19,
+      "mpgHigh": 19,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance4": {
+      "low": 18,
+      "high": 18,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 19,
+      "mpgHigh": 19,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue5": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 23,
+      "mpgHigh": 23,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance5": {
+      "low": 22,
+      "high": 22,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 23,
+      "mpgHigh": 23,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue6": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 29,
+      "mpgHigh": 29,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance6": {
+      "low": 28,
+      "high": 28,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 29,
+      "mpgHigh": 29,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue7": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 31,
+      "mpgHigh": 31,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance7": {
+      "low": 30,
+      "high": 30,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 31,
+      "mpgHigh": 31,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue8": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 37,
+      "mpgHigh": 37,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance8": {
+      "low": 36,
+      "high": 36,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 37,
+      "mpgHigh": 37,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue9": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 41,
+      "mpgHigh": 41,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance9": {
+      "low": 40,
+      "high": 40,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 41,
+      "mpgHigh": 41,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue10": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 43,
+      "mpgHigh": 43,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance10": {
+      "low": 42,
+      "high": 42,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 43,
+      "mpgHigh": 43,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue11": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 47,
+      "mpgHigh": 47,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance11": {
+      "low": 46,
+      "high": 46,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 47,
+      "mpgHigh": 47,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue12": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 53,
+      "mpgHigh": 53,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance12": {
+      "low": 52,
+      "high": 52,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 53,
+      "mpgHigh": 53,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue13": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 59,
+      "mpgHigh": 59,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance13": {
+      "low": 58,
+      "high": 58,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 59,
+      "mpgHigh": 59,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "residue14": {
+      "low": 1,
+      "high": 1,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 61,
+      "mpgHigh": 61,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "balance14": {
+      "low": 60,
+      "high": 60,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 61,
+      "mpgHigh": 61,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 1,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1,
+        "currency": "USD"
+      }
+    },
+    "foreign": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "currency": "EUR",
+        "amountCents": 13099
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "negative": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": -25,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "reversed": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 14999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "unbounded": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 1000000000,
+        "currency": "USD"
+      }
+    },
+    "unsafe": {
+      "low": 100000,
+      "high": 100000,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 100,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 999999999,
+        "currency": "USD"
+      }
+    },
+    "workzero": {
+      "low": 0,
+      "high": 97,
+      "count": 3,
+      "travelLow": 15,
+      "travelHigh": 29,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "delivery",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 3999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 4599,
+        "currency": "USD"
+      }
+    },
+    "travelblank": {
+      "low": 82,
+      "high": 97,
+      "count": 3,
+      "travelLow": null,
+      "travelHigh": 29,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "delivery",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 3999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 4599,
+        "currency": "USD"
+      }
+    },
+    "travelrange": {
+      "low": 82,
+      "high": 97,
+      "count": 3,
+      "travelLow": 15,
+      "travelHigh": 2,
+      "minimum": 0,
+      "increment": 1,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "delivery",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 3999,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 4599,
+        "currency": "USD"
+      }
+    },
+    "timereversed": {
+      "low": 61,
+      "high": 59,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "minuteoverflow": {
+      "low": 61,
+      "high": 10081,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "traveloverflow": {
+      "low": 61,
+      "high": 240,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 10081,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "zerostep": {
+      "low": 61,
+      "high": 240,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 0,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "oddstep": {
+      "low": 61,
+      "high": 240,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 17,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "missingworker": {
+      "low": 61,
+      "high": 126,
+      "count": null,
+      "travelLow": 0,
+      "travelHigh": 15,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 5500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 5500,
+        "currency": "USD"
+      }
+    },
+    "extraworker": {
+      "low": 61,
+      "high": 240,
+      "count": 2,
+      "travelLow": 0,
+      "travelHigh": 20,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "crew_time",
+      "rateLow": {
+        "amountCents": 17500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 18500,
+        "currency": "USD"
+      }
+    },
+    "nocrew": {
+      "low": 61,
+      "high": 126,
+      "count": 0,
+      "travelLow": 0,
+      "travelHigh": 15,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 5500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 5500,
+        "currency": "USD"
+      }
+    },
+    "toomany": {
+      "low": 61,
+      "high": 126,
+      "count": 101,
+      "travelLow": 0,
+      "travelHigh": 15,
+      "minimum": 120,
+      "increment": 15,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "labor",
+      "part": "pickup",
+      "basis": "worker_time",
+      "rateLow": {
+        "amountCents": 5500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 5500,
+        "currency": "USD"
+      }
+    },
+    "zerodays": {
+      "low": 0,
+      "high": 3,
+      "count": 1,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "transport",
+      "part": "whole_move",
+      "basis": "day",
+      "rateLow": {
+        "amountCents": 8500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9500,
+        "currency": "USD"
+      }
+    },
+    "periodreversed": {
+      "low": 2,
+      "high": 1,
+      "count": 1,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "transport",
+      "part": "whole_move",
+      "basis": "day",
+      "rateLow": {
+        "amountCents": 8500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9500,
+        "currency": "USD"
+      }
+    },
+    "toolong": {
+      "low": 2,
+      "high": 367,
+      "count": 1,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "transport",
+      "part": "whole_move",
+      "basis": "day",
+      "rateLow": {
+        "amountCents": 8500,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9500,
+        "currency": "USD"
+      }
+    },
+    "months": {
+      "low": 2,
+      "high": 121,
+      "count": 2,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "storage",
+      "part": "whole_move",
+      "basis": "month",
+      "rateLow": {
+        "amountCents": 9001,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 9001,
+        "currency": "USD"
+      }
+    },
+    "dailywithoutcount": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 50,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "daily_miles",
+      "rateLow": {
+        "amountCents": 89,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 109,
+        "currency": "USD"
+      }
+    },
+    "wholetripwithcount": {
+      "low": 102,
+      "high": 205,
+      "count": 1,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 100,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "includemissing": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "excessmiles": {
+      "low": 102,
+      "high": 100001,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 100,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "negativeallowance": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": -1,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "travel",
+      "part": "trip",
+      "basis": "mile",
+      "rateLow": {
+        "amountCents": 99,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 129,
+        "currency": "USD"
+      }
+    },
+    "nompg": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 0,
+      "mpgHigh": 12,
+      "category": "travel",
+      "part": "trip",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 405,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 468,
+        "currency": "USD"
+      }
+    },
+    "orderedmpg": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 8,
+      "mpgHigh": 7,
+      "category": "travel",
+      "part": "trip",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 405,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 468,
+        "currency": "USD"
+      }
+    },
+    "mpglimit": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": 8,
+      "mpgHigh": 151,
+      "category": "travel",
+      "part": "trip",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 405,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 468,
+        "currency": "USD"
+      }
+    },
+    "doubled": {
+      "low": 102,
+      "high": 205,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": 10,
+      "mpgLow": 8,
+      "mpgHigh": 12,
+      "category": "travel",
+      "part": "trip",
+      "basis": "fuel",
+      "rateLow": {
+        "amountCents": 405,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 468,
+        "currency": "USD"
+      }
+    },
+    "unused": {
+      "low": 0,
+      "high": 0,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "wrongpart": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "future",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "wrongbasis": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "supplies",
+      "part": "packing",
+      "basis": "other",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    },
+    "wrongcategory": {
+      "low": null,
+      "high": null,
+      "count": null,
+      "travelLow": null,
+      "travelHigh": null,
+      "minimum": null,
+      "increment": null,
+      "allowance": null,
+      "mpgLow": null,
+      "mpgHigh": null,
+      "category": "future",
+      "part": "packing",
+      "basis": "fixed",
+      "rateLow": {
+        "amountCents": 13099,
+        "currency": "USD"
+      },
+      "rateHigh": {
+        "amountCents": 14500,
+        "currency": "USD"
+      }
+    }
+  },
+  "cases": [
+    {
+      "name": "Supplies",
+      "lines": ["fixed"],
+      "low": 13099,
+      "high": 14500
+    },
+    {
+      "name": "Friends help for free",
+      "lines": ["free"],
+      "low": 0,
+      "high": 0
+    },
+    {
+      "name": "Whole crew",
+      "lines": ["crew"],
+      "low": 35000,
+      "high": 83250
+    },
+    {
+      "name": "Help loading for two or two and a half hours",
+      "lines": ["workers"],
+      "low": 22000,
+      "high": 27500
+    },
+    {
+      "name": "Three workers and travel",
+      "lines": ["unload"],
+      "low": 19395,
+      "high": 28974
+    },
+    {
+      "name": "Sixty-one minutes",
+      "lines": ["one"],
+      "low": 10167,
+      "high": 10168
+    },
+    {
+      "name": "Fractional cent",
+      "lines": ["third"],
+      "low": 0,
+      "high": 1
+    },
+    {
+      "name": "Combine partial cents exactly",
+      "lines": ["third", "third", "third"],
+      "low": 1,
+      "high": 1
+    },
+    {
+      "name": "Rental days",
+      "lines": ["truck"],
+      "low": 17000,
+      "high": 28500
+    },
+    {
+      "name": "Storage by billed month",
+      "lines": ["container"],
+      "low": 36004,
+      "high": 54006
+    },
+    {
+      "name": "Miles over trip allowance",
+      "lines": ["miles"],
+      "low": 198,
+      "high": 13545
+    },
+    {
+      "name": "Pooled days",
+      "lines": ["pooled"],
+      "low": 0,
+      "high": 5995
+    },
+    {
+      "name": "No miles over",
+      "lines": ["included"],
+      "low": 0,
+      "high": 0
+    },
+    {
+      "name": "Fuel range",
+      "lines": ["fuel"],
+      "low": 3442,
+      "high": 11993
+    },
+    {
+      "name": "Seattle renter with help at both ends",
+      "lines": ["truck", "miles", "fuel", "workers", "unload", "fixed"],
+      "low": 75134,
+      "high": 125012
+    },
+    {
+      "name": "Large valid rate",
+      "lines": ["cap"],
+      "low": 999900000,
+      "high": 999900000
+    },
+    {
+      "name": "Below total limit",
+      "lines": ["cap", "fixed"],
+      "low": 999913099,
+      "high": 999914500
+    },
+    {
+      "name": "Over total limit",
+      "lines": ["cap", "cap"]
+    },
+    {
+      "name": "Over 30 lines",
+      "lines": [
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free",
+        "free"
+      ]
+    },
+    {
+      "name": "Thirty partial cents over different divisors",
+      "lines": [
+        "residue0",
+        "residue1",
+        "residue2",
+        "residue3",
+        "residue4",
+        "residue5",
+        "residue6",
+        "residue7",
+        "residue8",
+        "residue9",
+        "residue10",
+        "residue11",
+        "residue12",
+        "residue13",
+        "residue14",
+        "balance0",
+        "balance1",
+        "balance2",
+        "balance3",
+        "balance4",
+        "balance5",
+        "balance6",
+        "balance7",
+        "balance8",
+        "balance9",
+        "balance10",
+        "balance11",
+        "balance12",
+        "balance13",
+        "balance14"
+      ],
+      "low": 15,
+      "high": 15
+    },
+    {
+      "name": "Below a cent boundary",
+      "lines": [
+        "residue0",
+        "residue1",
+        "residue2",
+        "residue3",
+        "residue4",
+        "residue5",
+        "residue6",
+        "residue7",
+        "residue8",
+        "residue9",
+        "residue10",
+        "residue11",
+        "residue12",
+        "residue13",
+        "free",
+        "balance0",
+        "balance1",
+        "balance2",
+        "balance3",
+        "balance4",
+        "balance5",
+        "balance6",
+        "balance7",
+        "balance8",
+        "balance9",
+        "balance10",
+        "balance11",
+        "balance12",
+        "balance13",
+        "balance14"
+      ],
+      "low": 14,
+      "high": 15
+    },
+    {
+      "name": "Above a cent boundary",
+      "lines": [
+        "residue0",
+        "residue1",
+        "residue2",
+        "residue3",
+        "residue4",
+        "residue5",
+        "residue6",
+        "residue7",
+        "residue8",
+        "residue9",
+        "residue10",
+        "residue11",
+        "residue12",
+        "residue13",
+        "third",
+        "balance0",
+        "balance1",
+        "balance2",
+        "balance3",
+        "balance4",
+        "balance5",
+        "balance6",
+        "balance7",
+        "balance8",
+        "balance9",
+        "balance10",
+        "balance11",
+        "balance12",
+        "balance13",
+        "balance14"
+      ],
+      "low": 15,
+      "high": 16
+    },
+    {
+      "name": "foreign",
+      "lines": ["foreign"]
+    },
+    {
+      "name": "negative",
+      "lines": ["negative"]
+    },
+    {
+      "name": "reversed",
+      "lines": ["reversed"]
+    },
+    {
+      "name": "unbounded",
+      "lines": ["unbounded"]
+    },
+    {
+      "name": "unsafe",
+      "lines": ["unsafe"]
+    },
+    {
+      "name": "workzero",
+      "lines": ["workzero"]
+    },
+    {
+      "name": "travelblank",
+      "lines": ["travelblank"]
+    },
+    {
+      "name": "travelrange",
+      "lines": ["travelrange"]
+    },
+    {
+      "name": "timereversed",
+      "lines": ["timereversed"]
+    },
+    {
+      "name": "minuteoverflow",
+      "lines": ["minuteoverflow"]
+    },
+    {
+      "name": "traveloverflow",
+      "lines": ["traveloverflow"]
+    },
+    {
+      "name": "zerostep",
+      "lines": ["zerostep"]
+    },
+    {
+      "name": "oddstep",
+      "lines": ["oddstep"]
+    },
+    {
+      "name": "missingworker",
+      "lines": ["missingworker"]
+    },
+    {
+      "name": "extraworker",
+      "lines": ["extraworker"]
+    },
+    {
+      "name": "nocrew",
+      "lines": ["nocrew"]
+    },
+    {
+      "name": "toomany",
+      "lines": ["toomany"]
+    },
+    {
+      "name": "zerodays",
+      "lines": ["zerodays"]
+    },
+    {
+      "name": "periodreversed",
+      "lines": ["periodreversed"]
+    },
+    {
+      "name": "toolong",
+      "lines": ["toolong"]
+    },
+    {
+      "name": "months",
+      "lines": ["months"]
+    },
+    {
+      "name": "dailywithoutcount",
+      "lines": ["dailywithoutcount"]
+    },
+    {
+      "name": "wholetripwithcount",
+      "lines": ["wholetripwithcount"]
+    },
+    {
+      "name": "includemissing",
+      "lines": ["includemissing"]
+    },
+    {
+      "name": "excessmiles",
+      "lines": ["excessmiles"]
+    },
+    {
+      "name": "negativeallowance",
+      "lines": ["negativeallowance"]
+    },
+    {
+      "name": "nompg",
+      "lines": ["nompg"]
+    },
+    {
+      "name": "orderedmpg",
+      "lines": ["orderedmpg"]
+    },
+    {
+      "name": "mpglimit",
+      "lines": ["mpglimit"]
+    },
+    {
+      "name": "doubled",
+      "lines": ["doubled"]
+    },
+    {
+      "name": "unused",
+      "lines": ["unused"]
+    },
+    {
+      "name": "wrongpart",
+      "lines": ["wrongpart"]
+    },
+    {
+      "name": "wrongbasis",
+      "lines": ["wrongbasis"]
+    },
+    {
+      "name": "wrongcategory",
+      "lines": ["wrongcategory"]
+    }
+  ]
+}

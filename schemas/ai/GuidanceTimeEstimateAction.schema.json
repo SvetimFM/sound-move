@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/GuidanceTimeEstimateAction.schema.json",
+  "title": "GuidanceTimeEstimateAction",
+  "description": "How long packing this item is likely to take, as a range (CLAUDE.md invariant 7) - never a bare number.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"time_estimate\".",
+      "const": "time_estimate"
+    },
+    "label": {
+      "description": "What the estimate covers, in a few words (for example \"Wrapping and boxing\" or \"Disassembly\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "minutes": {
+      "description": "The estimated time, in minutes.",
+      "$ref": "../common/DurationRange.schema.json"
+    }
+  },
+  "required": ["type", "label", "minutes"]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxPackingStatus.schema.json",
+  "title": "BoxPackingStatus",
+  "description": "How full the selected carton appears to be and an optional rough weight range.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "boxNumber": {
+      "description": "The household's box number, 1 through 9999.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9999
+    },
+    "frameIndex": {
+      "description": "Position of the supporting frame in the current step.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "fullness": {
+      "description": "Visual fullness category.",
+      "type": "string",
+      "enum": ["empty", "started", "half_full", "nearly_full", "full", "unknown"]
+    },
+    "estimatedWeight": {
+      "description": "Rough range for the whole carton, when available.",
+      "anyOf": [
+        {
+          "$ref": "../common/WeightRange.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["boxNumber", "frameIndex", "fullness", "estimatedWeight"]
+}

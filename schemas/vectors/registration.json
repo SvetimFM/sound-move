@@ -1,0 +1,1141 @@
+{
+  "base": {
+    "route": "washington",
+    "role": "carrier",
+    "subject": "company",
+    "vendor": "Example Río & Co.",
+    "carrier": null,
+    "identifier": "HG00001",
+    "registration": "HG00001",
+    "registeredName": "Example Río & Co.",
+    "paper": null
+  },
+  "cases": [
+    {
+      "title": "direct Washington carrier",
+      "edit": {},
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "word and case differences",
+      "edit": {
+        "registeredName": "  EXAMPLE    RÍO & CO. ",
+        "registration": "hg-00001"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "composed and decomposed name",
+      "edit": {
+        "registeredName": "Example Río & Co."
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "retained non-Latin letters",
+      "edit": {
+        "vendor": "示例 搬家",
+        "registeredName": "示例 搬家"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "boundary difference",
+      "edit": {
+        "registeredName": "ExampleRío & Co."
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "accent difference",
+      "edit": {
+        "registeredName": "Example Rio & Co."
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "suffix difference",
+      "edit": {
+        "registeredName": "Example Río & Co. LLC"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "punctuation difference",
+      "edit": {
+        "registeredName": "Example Río & Co"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "ampersand difference",
+      "edit": {
+        "registeredName": "Example Río Co."
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "format difference",
+      "edit": {
+        "registeredName": "Example​ Río & Co."
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "control difference",
+      "edit": {
+        "registeredName": "Example\tRío & Co."
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "omitted difference",
+      "edit": {
+        "registeredName": null
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "arbitrary difference",
+      "edit": {
+        "registeredName": "Example ABC"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "blank identifier on the offer",
+      "edit": {
+        "identifier": null
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG0001\"",
+      "edit": {
+        "registration": "HG0001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"THG00001\"",
+      "edit": {
+        "registration": "THG00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"CC00001\"",
+      "edit": {
+        "registration": "CC00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG1-2\"",
+      "edit": {
+        "registration": "HG1-2"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG 00011 \"",
+      "edit": {
+        "registration": "HG 00011 "
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG00000\"",
+      "edit": {
+        "registration": "HG00000"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG００００１\"",
+      "edit": {
+        "registration": "HG００００１"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"hġ00001\"",
+      "edit": {
+        "registration": "hġ00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"UTC 1\"",
+      "edit": {
+        "registration": "UTC 1"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"00001\"",
+      "edit": {
+        "registration": "00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"USDOT 00001\"",
+      "edit": {
+        "registration": "USDOT 00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"A-4\"",
+      "edit": {
+        "registration": "A-4"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"1\"",
+      "edit": {
+        "registration": "1"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number \"HG00001​\"",
+      "edit": {
+        "registration": "HG00001​"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "number null",
+      "edit": {
+        "registration": null
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "state format HG123",
+      "edit": {
+        "identifier": "HG123",
+        "registration": "HG123"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "state format THG55222",
+      "edit": {
+        "identifier": "THG55222",
+        "registration": "THG55222"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "state format CC123456",
+      "edit": {
+        "identifier": "CC123456",
+        "registration": "CC123456"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "state format HG#00001",
+      "edit": {
+        "identifier": "HG#00001",
+        "registration": "HG#00001"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "state format hg -54321",
+      "edit": {
+        "identifier": "hg -54321",
+        "registration": "hg -54321"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "state format HG12345678",
+      "edit": {
+        "identifier": "HG12345678",
+        "registration": "HG12345678"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported 1",
+      "edit": {
+        "identifier": "1",
+        "registration": "1"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported XX001",
+      "edit": {
+        "identifier": "XX001",
+        "registration": "XX001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported 207",
+      "edit": {
+        "identifier": "207",
+        "registration": "207"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported USDOT 00001",
+      "edit": {
+        "identifier": "USDOT 00001",
+        "registration": "USDOT 00001"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported UTC 316",
+      "edit": {
+        "identifier": "UTC 316",
+        "registration": "UTC 316"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG000000",
+      "edit": {
+        "identifier": "HG000000",
+        "registration": "HG000000"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported CC000",
+      "edit": {
+        "identifier": "CC000",
+        "registration": "CC000"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG-52",
+      "edit": {
+        "identifier": "HG-52",
+        "registration": "HG-52"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported THG00000",
+      "edit": {
+        "identifier": "THG00000",
+        "registration": "THG00000"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG123456789",
+      "edit": {
+        "identifier": "HG123456789",
+        "registration": "HG123456789"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG1,234",
+      "edit": {
+        "identifier": "HG1,234",
+        "registration": "HG1,234"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG 1234 or HG 12345",
+      "edit": {
+        "identifier": "HG 1234 or HG 12345",
+        "registration": "HG 1234 or HG 12345"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG‍123",
+      "edit": {
+        "identifier": "HG‍123",
+        "registration": "HG‍123"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG123\n",
+      "edit": {
+        "identifier": "HG123\n",
+        "registration": "HG123\n"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG123 | permanent",
+      "edit": {
+        "identifier": "HG123 | permanent",
+        "registration": "HG123 | permanent"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG１２３",
+      "edit": {
+        "identifier": "HG１２３",
+        "registration": "HG１２３"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "repeated unsupported HG١٢٣",
+      "edit": {
+        "identifier": "HG١٢٣",
+        "registration": "HG١٢٣"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "same carrier already printed",
+      "edit": {
+        "carrier": "EXAMPLE RÍO & CO.",
+        "subject": "carrier",
+        "registration": "HG 00001"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "same carrier cannot switch ID",
+      "edit": {
+        "carrier": "Example Río & Co.",
+        "subject": "carrier",
+        "registration": "HG 00002"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "separate carrier and genuine comparison",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002"
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "own paperwork missing",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": null
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "missing registration",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": null,
+        "paper": "HG 00002"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "different service prefix",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "THG00002"
+      },
+      "accepted": false,
+      "compared": false
+    },
+    {
+      "title": "carrier number accidentally from seller",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00001"
+      },
+      "accepted": false,
+      "compared": false
+    },
+    {
+      "title": "carrier listing not equivalent",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 0002"
+      },
+      "accepted": false,
+      "compared": false
+    },
+    {
+      "title": "seller number reused",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "identifier": "HG-00002"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "bare seller number repeated",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "identifier": "2"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "malformed seller number repeated",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "identifier": "HG.00002"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "seller number padded",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "identifier": "hg 0002"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "name alone insufficient even if identical",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "vendor": "Example Ferry",
+        "identifier": "HG00002"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "carrier role and different name",
+      "edit": {
+        "role": "carrier",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002"
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "unknown seller role",
+      "edit": {
+        "role": "unknown",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002"
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "typed independently but unrelated",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry LLC",
+        "registration": "HG00002",
+        "paper": "HG 00002"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "no seller number cannot clear seller but carrier can compare",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "identifier": null
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "carrier crossing the state line",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "physical carrier supplied a broker ID",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "MC 12345",
+        "paper": "MC 12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "arranger and independently checked carrier",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "USDOT 00042",
+        "paper": "US DOT #00042",
+        "route": "interstate",
+        "identifier": "MC 00900"
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "shared digits in different systems",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "USDOT 00042",
+        "paper": "US DOT #00042",
+        "route": "interstate",
+        "identifier": "MC00042"
+      },
+      "accepted": true,
+      "compared": true
+    },
+    {
+      "title": "broker USDOT reused",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "USDOT 00042",
+        "paper": "US DOT #00042",
+        "route": "interstate",
+        "identifier": "US DOT #00042"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "same number without prefix on carrier document",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "USDOT 00042",
+        "paper": "00042",
+        "route": "interstate",
+        "identifier": "MC 00900"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "one less leading zero on truck paperwork",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "USDOT 00042",
+        "paper": "USDOT 0042",
+        "route": "interstate",
+        "identifier": "MC 00900"
+      },
+      "accepted": false,
+      "compared": false
+    },
+    {
+      "title": "mismatched federal name",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "ExampleFerry",
+        "registration": "USDOT 00042",
+        "paper": "US DOT #00042",
+        "route": "interstate",
+        "identifier": "MC 00900"
+      },
+      "accepted": false,
+      "compared": true
+    },
+    {
+      "title": "broker federal HG12345",
+      "edit": {
+        "role": "broker",
+        "identifier": "HG12345",
+        "registration": "HG12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal MC 012345",
+      "edit": {
+        "role": "broker",
+        "identifier": "MC 012345",
+        "registration": "MC 012345",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "broker federal USDOT 00001",
+      "edit": {
+        "role": "broker",
+        "identifier": "USDOT 00001",
+        "registration": "USDOT 00001",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "broker federal US DOT #12345",
+      "edit": {
+        "role": "broker",
+        "identifier": "US DOT #12345",
+        "registration": "US DOT #12345",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "broker federal USDOT 0",
+      "edit": {
+        "role": "broker",
+        "identifier": "USDOT 0",
+        "registration": "USDOT 0",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal 12345",
+      "edit": {
+        "role": "broker",
+        "identifier": "12345",
+        "registration": "12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal MC!2",
+      "edit": {
+        "role": "broker",
+        "identifier": "MC!2",
+        "registration": "MC!2",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal US DOT 123456789",
+      "edit": {
+        "role": "broker",
+        "identifier": "US DOT 123456789",
+        "registration": "US DOT 123456789",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal MC000",
+      "edit": {
+        "role": "broker",
+        "identifier": "MC000",
+        "registration": "MC000",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal DOT 12345",
+      "edit": {
+        "role": "broker",
+        "identifier": "DOT 12345",
+        "registration": "DOT 12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal US DOT-0011",
+      "edit": {
+        "role": "broker",
+        "identifier": "US DOT-0011",
+        "registration": "US DOT-0011",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "broker federal USDOT １２３４５",
+      "edit": {
+        "role": "broker",
+        "identifier": "USDOT １２３４５",
+        "registration": "USDOT １２３４５",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "broker federal FF 12345",
+      "edit": {
+        "role": "broker",
+        "identifier": "FF 12345",
+        "registration": "FF 12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal HG12345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "HG12345",
+        "registration": "HG12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal MC 012345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "MC 012345",
+        "registration": "MC 012345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal USDOT 00001",
+      "edit": {
+        "role": "carrier",
+        "identifier": "USDOT 00001",
+        "registration": "USDOT 00001",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "carrier federal US DOT #12345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "US DOT #12345",
+        "registration": "US DOT #12345",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "carrier federal USDOT 0",
+      "edit": {
+        "role": "carrier",
+        "identifier": "USDOT 0",
+        "registration": "USDOT 0",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal 12345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "12345",
+        "registration": "12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal MC!2",
+      "edit": {
+        "role": "carrier",
+        "identifier": "MC!2",
+        "registration": "MC!2",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal US DOT 123456789",
+      "edit": {
+        "role": "carrier",
+        "identifier": "US DOT 123456789",
+        "registration": "US DOT 123456789",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal MC000",
+      "edit": {
+        "role": "carrier",
+        "identifier": "MC000",
+        "registration": "MC000",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal DOT 12345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "DOT 12345",
+        "registration": "DOT 12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal US DOT-0011",
+      "edit": {
+        "role": "carrier",
+        "identifier": "US DOT-0011",
+        "registration": "US DOT-0011",
+        "route": "interstate"
+      },
+      "accepted": true,
+      "compared": null
+    },
+    {
+      "title": "carrier federal USDOT １２３４５",
+      "edit": {
+        "role": "carrier",
+        "identifier": "USDOT １２３４５",
+        "registration": "USDOT １２３４５",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "carrier federal FF 12345",
+      "edit": {
+        "role": "carrier",
+        "identifier": "FF 12345",
+        "registration": "FF 12345",
+        "route": "interstate"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "unknown other rules",
+      "edit": {
+        "route": "unknown"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "unknown with paperwork",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "route": "unknown"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "state other rules",
+      "edit": {
+        "route": "state"
+      },
+      "accepted": false,
+      "compared": null
+    },
+    {
+      "title": "state with paperwork",
+      "edit": {
+        "role": "broker",
+        "carrier": "Example Ferry",
+        "subject": "carrier",
+        "registeredName": "Example Ferry",
+        "registration": "HG00002",
+        "paper": "HG 00002",
+        "route": "state"
+      },
+      "accepted": false,
+      "compared": null
+    }
+  ],
+  "phones": {
+    "same": ["2065550123", "+1 206-555-0123", "(206) 555.0123", "12065550123", "206.555.0123"],
+    "different": ["2065550124", "+1 (425) 555-0123"],
+    "unknown": [
+      "0000000000",
+      "1111111111",
+      "(206(555)0123",
+      "206.055.0123",
+      "2065550123 ext 4",
+      "—2065550123",
+      "2065550123\n",
+      "2065550123​",
+      "+2065550123",
+      "  ",
+      ""
+    ]
+  }
+}

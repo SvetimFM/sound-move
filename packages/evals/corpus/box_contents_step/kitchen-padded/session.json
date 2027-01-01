@@ -1,0 +1,119 @@
+{
+  "boxNumber": 8,
+  "roomKind": "kitchen",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Dinner plates",
+      "quantity": 4,
+      "fragile": true,
+      "weight": {
+        "lowLb": 4,
+        "highLb": 8,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    },
+    {
+      "ref": 2,
+      "label": "Mugs",
+      "quantity": 2,
+      "fragile": true,
+      "weight": {
+        "lowLb": 2,
+        "highLb": 3,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 1,
+      "label": "Dinner plates",
+      "quantity": 4
+    },
+    {
+      "ref": 2,
+      "label": "Mugs",
+      "quantity": 2
+    }
+  ],
+  "guidance": ["fragile"],
+  "steps": [
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 1,
+            "label": "Dinner plates",
+            "quantity": 4,
+            "frameIndex": 0,
+            "boxNumber": 8,
+            "confidence": 0.9
+          }
+        ],
+        "guides": ["Pad each plate. "],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 8,
+          "frameIndex": 0,
+          "fullness": "started",
+          "estimatedWeight": {
+            "lowLb": 3,
+            "highLb": 9,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Pad each plate.",
+            "outcome": "done"
+          }
+        ]
+      }
+    },
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": 2,
+            "label": "Mugs",
+            "quantity": 2,
+            "frameIndex": 0,
+            "boxNumber": 8,
+            "confidence": 0.9
+          }
+        ],
+        "guides": ["Wrap each mug separately."],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 8,
+          "frameIndex": 0,
+          "fullness": "half_full",
+          "estimatedWeight": {
+            "lowLb": 5,
+            "highLb": 10,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      },
+      "decisions": {
+        "tips": [
+          {
+            "text": "Wrap each mug separately.",
+            "outcome": "done"
+          }
+        ]
+      }
+    }
+  ]
+}

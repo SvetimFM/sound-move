@@ -1,0 +1,36 @@
+{
+  "name": "homer",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "codegen": "tsx tools/codegen/src/cli.ts",
+    "evals": "tsx packages/evals/src/cli.ts",
+    "check": "biome check . && pnpm kit:test && pnpm site:test && turbo run typecheck test",
+    "test": "pnpm kit:test && pnpm site:test && turbo run test",
+    "training": "tsx training/mover-paperwork/src/cli.ts",
+    "kit:build": "node kit/build.mjs",
+    "kit:cleanout": "node kit/build-cleanout.mjs --both",
+    "kit:pack": "python3 kit/distribute.py",
+    "kit:test": "node --test --test-concurrency=2 kit/test/*.test.mjs",
+    "kit:verify": "python3 -B scripts/check-seattle.py",
+    "site:build": "node site/build.mjs",
+    "site:test": "node site/build.mjs --draft && node --test site/test/*.test.mjs scripts/*.test.mjs",
+    "ios:test": "bash scripts/ios-test.sh",
+    "ios:handoffs": "python3 -B scripts/check-handoffs.py",
+    "ios:rehearse": "bash scripts/ios-rehearse.sh",
+    "ios:project": "xcodegen generate --spec ios/project.yml",
+    "ios:build": "bash scripts/ios-build.sh",
+    "gateway:deploy": "fly deploy --config services/gateway/fly.toml --dockerfile services/gateway/Dockerfile --ha=false ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "26.6.4",
+    "turbo": "2.11.7",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.0.3"
+  }
+}

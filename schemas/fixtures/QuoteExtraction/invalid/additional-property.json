@@ -1,0 +1,23 @@
+{
+  "vendor": {
+    "name": null,
+    "usdot": null,
+    "mcNumber": null,
+    "role": { "value": "unknown", "span": null }
+  },
+  "quoteType": { "value": "unknown", "span": null },
+  "total": null,
+  "lineItems": [],
+  "includedServices": [],
+  "excludedServices": [],
+  "inventory": [],
+  "basis": { "value": "unknown", "span": null },
+  "estimatedWeightLb": null,
+  "estimatedVolumeCuFt": null,
+  "valuation": { "value": "unknown", "span": null },
+  "pickupWindow": null,
+  "deliveryWindow": null,
+  "deposit": null,
+  "cancellationTerms": null,
+  "extraField": "not part of the schema"
+}

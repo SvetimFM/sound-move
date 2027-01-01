@@ -1,0 +1,24 @@
+{
+  "source": {
+    "kind": "document",
+    "id": "dcf7b8c2-76b4-41ff-887b-f653cd525cc4",
+    "locator": {
+      "page": 8,
+      "section": "Section 8",
+      "quote": "delivery no later than June 28",
+      "charStart": 120,
+      "charEnd": 151,
+      "frameMs": null,
+      "boundingBox": null
+    }
+  },
+  "extractor": {
+    "kind": "model",
+    "task": "extract_quote",
+    "taskVersion": "1",
+    "model": "anthropic:claude-sonnet-5",
+    "promptVersion": "2026-09-01",
+    "runId": "edb0f5cf-3c47-4d66-8a4e-f99fd8c81310"
+  },
+  "confidence": 0.92
+}

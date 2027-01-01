@@ -1,0 +1,19 @@
+{
+  "structuralChecks": [
+    {
+      "description": "item 0 ('Blue sofa'): weight range",
+      "passed": true,
+      "reason": null,
+      "itemIndices": [0]
+    }
+  ],
+  "plausibilityChecks": [
+    {
+      "description": "item 0 ('Blue sofa', furniture): weight",
+      "passed": true,
+      "reason": null,
+      "itemIndices": [0]
+    }
+  ],
+  "duplicateFlags": []
+}

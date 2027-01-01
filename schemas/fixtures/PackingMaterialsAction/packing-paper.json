@@ -1,0 +1,5 @@
+{
+  "name": "Packing paper",
+  "quantity": { "low": 2, "high": 3, "confidence": 0.5, "method": "volume_estimate" },
+  "why": "For wrapping the dishes and the floor lamp's shade."
+}

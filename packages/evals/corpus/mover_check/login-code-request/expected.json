@@ -1,0 +1,11 @@
+{
+  "flags": [
+    {
+      "code": "asks_for_code_or_id",
+      "passage": "Reply to this email with that code so we can confirm it is really you."
+    }
+  ],
+  "alsoFair": [],
+  "usdot": "9684423",
+  "trap": null
+}

@@ -1,0 +1,21 @@
+{
+  "guides": ["Pad each plate and keep the stack separate from heavy items."],
+  "questions": [
+    {
+      "question": "Are these all the plates?",
+      "options": ["Yes", "Still packing"]
+    }
+  ],
+  "notes": ["Check for empty spaces before closing."],
+  "boxStatus": {
+    "boxNumber": 8,
+    "frameIndex": 0,
+    "fullness": "half_full",
+    "estimatedWeight": {
+      "lowLb": 2,
+      "highLb": 6,
+      "confidence": 0.5,
+      "method": "Visual estimate"
+    }
+  }
+}

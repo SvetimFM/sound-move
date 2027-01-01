@@ -1,0 +1,904 @@
+{
+  "raw": {
+    "wa": "Basic Information\nUTC ID|Company Name|UBI|DBA(s)|Industries (code)|Status\n41234|Río Example Moving LLC|900123456|Brisa Example|Household Goods Carriers (207)|Active\nCompany Contacts\nContact Type|Name|Title|Phone|Fax|Email\nAnnual Report|Marker One||425-555-0188||office@example.invalid\nPrimary|Marker Two|Main Contact|206-555-0138|206-555-0119|marker@example.invalid\nAuthorized Representative|Marker Three||253-555-0170||\nCompany Address\nAddress Type|Address\nPhysical Address|10 Example Way, Sample WA\nMailing Address|P.O. Box 777, Sample WA\nPermits / Industry\nCode|Industry|Status|USDOT|Active Permit(s)|Perm or Temp\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+    "us": "Río Example Moving LLC (U.S. DOT# 0007341) is authorized by FMCSA to transport Household Goods.\nA household goods motor carrier transports goods. Example mentions a broker and a carrier.\nThe data is from 12/12/2026\nCompany Details\nName : RÍO EXAMPLE MOVING LLC\nUSDOT Number : 0007341\nMC # : 1010101\nAddress : 10 EXAMPLE WAY\nSAMPLE WA\nMailing Address : Same as above\nTelephone : (206)555-0138\nFax : (206)555-0119"
+  },
+  "cases": [
+    {
+      "title": "basic information through permanent permit",
+      "route": "wa",
+      "edits": [],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "tabular contacts and blank columns",
+      "route": "wa",
+      "edits": [["|", "\t"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "optional UTC heading and legal name",
+      "route": "wa",
+      "edits": [
+        ["Basic Information", "UTC Company Details\nRÍO EXAMPLE MOVING LLC\nBasic Information"]
+      ],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "company status on its own line",
+      "route": "wa",
+      "edits": [["(207)|", "(207)\n|"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "temporary, no public USDOT",
+      "route": "wa",
+      "edits": [["9807643|HG000719|Permanent", "|THG000719|Temporary"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "THG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "THG000719",
+          "temporary": true
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "two industries but just one household permit",
+      "route": "wa",
+      "edits": [
+        [
+          "Household Goods Carriers (207)|",
+          "Motor Freight Carrier (200)\nHousehold Goods Carriers (207)\n|"
+        ],
+        [
+          "207|Household",
+          "200|Motor Freight Carrier|Active|9786786|CC111112|Permanent\n207|Household"
+        ]
+      ],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "no UBI or trade name",
+      "route": "wa",
+      "edits": [["900123456|Brisa Example", "|"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "primary appears last",
+      "route": "wa",
+      "edits": [["\nAuthorized Representative|Marker Three||253-555-0170||", ""]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "primary has only a fax",
+      "route": "wa",
+      "edits": [["206-555-0138", ""]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": null,
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "report contact and representative only",
+      "route": "wa",
+      "edits": [["Primary|", "Other|"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": null,
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "primary has an extension",
+      "route": "wa",
+      "edits": [["206-555-0138", "206-555-0138 x478"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": null,
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "blank primary label and title cells",
+      "route": "wa",
+      "edits": [["Marker Two|Main Contact", "|"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "active company with canceled household permit",
+      "route": "wa",
+      "edits": [["Carriers|Active", "Carriers|Canceled"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": false,
+          "status": "canceled",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "nonactive account with active permit",
+      "route": "wa",
+      "edits": [["(207)|Active", "(207)|Inactive"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": true
+      }
+    },
+    {
+      "title": "suspended entry with unrelated active account",
+      "route": "wa",
+      "edits": [["Carriers|Active", "Carriers|Suspended"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": false,
+          "status": "suspended",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "full tabs with leading spaces and crlf",
+      "route": "wa",
+      "edits": [["|", "  \t  "], ["\n", "\r\n"], ["Río", "Río"]],
+      "expected": {
+        "name": "Río Example Moving LLC",
+        "number": "HG000719",
+        "phone": "206-555-0138",
+        "kind": "permitText",
+        "permit": {
+          "active": true,
+          "status": "active",
+          "permit": "HG000719",
+          "temporary": false
+        },
+        "accountInactive": false
+      }
+    },
+    {
+      "title": "wrong issuer",
+      "route": "wa",
+      "edits": [["Basic Information", "Company Details"]],
+      "expected": null
+    },
+    {
+      "title": "two companies",
+      "route": "wa",
+      "edits": [["Basic Information", "UTC Company Details\nOther LLC\nBasic Information"]],
+      "expected": null
+    },
+    {
+      "title": "not the company field",
+      "route": "wa",
+      "edits": [["Company Name", "Trade Name"]],
+      "expected": null
+    },
+    {
+      "title": "two company lines",
+      "route": "wa",
+      "edits": [
+        [
+          "Company Contacts",
+          "41235|Fake Second LLC|111111111||Household Goods Carriers (207)|Active\nCompany Contacts"
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "permit masquerading as a postal address",
+      "route": "wa",
+      "edits": [
+        [
+          "Mailing Address|P.O. Box 777, Sample WA",
+          "207|Household Goods Carriers|Canceled|9807643|HG000719|Permanent"
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "industry code shift",
+      "route": "wa",
+      "edits": [["207|Household", "200|Household"]],
+      "expected": null
+    },
+    {
+      "title": "wrong industry",
+      "route": "wa",
+      "edits": [["207|Household Goods Carriers", "207|Motor Freight Carrier"]],
+      "expected": null
+    },
+    {
+      "title": "company status is no substitute for permit row",
+      "route": "wa",
+      "edits": [["\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent", ""]],
+      "expected": null
+    },
+    {
+      "title": "two household authorities",
+      "route": "wa",
+      "edits": [
+        ["Permanent", "Permanent\n207|Household Goods Carriers|Inactive|1111111|HG000042|Permanent"]
+      ],
+      "expected": null
+    },
+    {
+      "title": "two statuses in a cell",
+      "route": "wa",
+      "edits": [["Carriers|Active", "Carriers|Active Canceled"]],
+      "expected": null
+    },
+    {
+      "title": "unknown account",
+      "route": "wa",
+      "edits": [["(207)|Active", "(207)|Pending"]],
+      "expected": null
+    },
+    {
+      "title": "unknown permit",
+      "route": "wa",
+      "edits": [["Carriers|Active", "Carriers|Under review"]],
+      "expected": null
+    },
+    {
+      "title": "company account belongs to other industry",
+      "route": "wa",
+      "edits": [["Household Goods Carriers (207)", "Motor Freight Carrier (200)"]],
+      "expected": null
+    },
+    {
+      "title": "federal in permit",
+      "route": "wa",
+      "edits": [["HG000719", "USDOT 000719"]],
+      "expected": null
+    },
+    {
+      "title": "number in wrong column",
+      "route": "wa",
+      "edits": [["9807643|HG000719", "HG000719|9807643"]],
+      "expected": null
+    },
+    {
+      "title": "number all zeros",
+      "route": "wa",
+      "edits": [["HG000719", "HG000000"]],
+      "expected": null
+    },
+    {
+      "title": "not a permanent permit prefix",
+      "route": "wa",
+      "edits": [["HG000719", "THG000719"]],
+      "expected": null
+    },
+    {
+      "title": "dropped classification",
+      "route": "wa",
+      "edits": [["|Permanent", ""]],
+      "expected": null
+    },
+    {
+      "title": "cut off permit",
+      "route": "wa",
+      "edits": [["Permanent", "Perm"]],
+      "expected": null
+    },
+    {
+      "title": "fax moved beside first contact",
+      "route": "wa",
+      "edits": [["Main Contact|206-555-0138|206-555-0119", "206-555-0138|206-555-0119|"]],
+      "expected": null
+    },
+    {
+      "title": "no secondary phone",
+      "route": "wa",
+      "edits": [["Primary", "Primary|Primary"]],
+      "expected": null
+    },
+    {
+      "title": "too many primary entries",
+      "route": "wa",
+      "edits": [["Annual Report", "Primary"]],
+      "expected": null
+    },
+    {
+      "title": "phone and fax headers switched",
+      "route": "wa",
+      "edits": [["Phone|Fax", "Fax|Phone"]],
+      "expected": null
+    },
+    {
+      "title": "email in business field",
+      "route": "wa",
+      "edits": [["Río Example Moving LLC", "name@example.invalid"]],
+      "expected": null
+    },
+    {
+      "title": "directional permit",
+      "route": "wa",
+      "edits": [["HG0007", "HG0‮007"]],
+      "expected": null
+    },
+    {
+      "title": "mixed separators",
+      "route": "wa",
+      "edits": [["|9807643|", "\t9807643\t"]],
+      "expected": null
+    },
+    {
+      "title": "standalone row is for a different control",
+      "route": "wa",
+      "edits": [
+        [
+          "Basic Information\nUTC ID|Company Name|UBI|DBA(s)|Industries (code)|Status\n41234|Río Example Moving LLC|900123456|Brisa Example|Household Goods Carriers (207)|Active\nCompany Contacts\nContact Type|Name|Title|Phone|Fax|Email\nAnnual Report|Marker One||425-555-0188||office@example.invalid\nPrimary|Marker Two|Main Contact|206-555-0138|206-555-0119|marker@example.invalid\nAuthorized Representative|Marker Three||253-555-0170||\nCompany Address\nAddress Type|Address\nPhysical Address|10 Example Way, Sample WA\nMailing Address|P.O. Box 777, Sample WA\nPermits / Industry\nCode|Industry|Status|USDOT|Active Permit(s)|Perm or Temp\n207|Household Goods Carriers|Active|9807643|HG000719|Permanent",
+          "207|Household Goods Carriers|Active|9807643|HG000719|Permanent"
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "authority and labeled company agree",
+      "route": "us",
+      "edits": [],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "heading twice, same name",
+      "route": "us",
+      "edits": [["Río Example Moving LLC (", "Río Example Moving LLC\nRío Example Moving LLC ("]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "broker statement",
+      "route": "us",
+      "edits": [["transport Household Goods.", "arrange transportation of Household Goods."]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "brokerText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "authority for either activity, freight forwarder number",
+      "route": "us",
+      "edits": [
+        [
+          "transport Household Goods.",
+          "transport and/or arrange the transportation of Household Goods."
+        ],
+        ["MC #", "FF #"]
+      ],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "mixedText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "official negative language",
+      "route": "us",
+      "edits": [
+        ["is authorized", "is NOT authorized"],
+        [
+          "transport Household Goods.",
+          "transport or arrange the transportation of Household Goods."
+        ]
+      ],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "negativeText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "blank office, populated fax",
+      "route": "us",
+      "edits": [["(206)555-0138", ""]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": null,
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "extension near telephone",
+      "route": "us",
+      "edits": [["(206)555-0138", "(206)555-0138 ext. 7"]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": null,
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "heading through published telephone only",
+      "route": "us",
+      "edits": [["\nFax : (206)555-0119", ""]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "no directory note or date",
+      "route": "us",
+      "edits": [
+        [
+          "A household goods motor carrier transports goods. Example mentions a broker and a carrier.\nThe data is from 12/12/2026\n",
+          ""
+        ]
+      ],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "missing"
+        }
+      }
+    },
+    {
+      "title": "newlines and tabular labels",
+      "route": "us",
+      "edits": [[" : ", "\t:\t"], ["MC #", "MC #"], ["\n", "\r\n"]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "one value on next line",
+      "route": "us",
+      "edits": [[": (206)555-0138", ":\n(206)555-0138"]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "blank fax",
+      "route": "us",
+      "edits": [["(206)555-0119", ""]],
+      "expected": {
+        "name": "RÍO EXAMPLE MOVING LLC",
+        "number": "0007341",
+        "phone": "(206)555-0138",
+        "kind": "carrierText",
+        "permit": null,
+        "accountInactive": false,
+        "stamp": {
+          "kind": "dated",
+          "year": 2026,
+          "month": 12,
+          "day": 12
+        }
+      }
+    },
+    {
+      "title": "extra leading zero",
+      "route": "us",
+      "edits": [["USDOT Number : 0007341", "USDOT Number : 00007341"]],
+      "expected": null
+    },
+    {
+      "title": "another company",
+      "route": "us",
+      "edits": [["RÍO EXAMPLE MOVING LLC", "RÍO EXAMPLE MOVES LLC"]],
+      "expected": null
+    },
+    {
+      "title": "unknown title",
+      "route": "us",
+      "edits": [["Río Example Moving LLC (", "Other Company\nRío Example Moving LLC ("]],
+      "expected": null
+    },
+    {
+      "title": "missing statement",
+      "route": "us",
+      "edits": [
+        [
+          "Río Example Moving LLC (U.S. DOT# 0007341) is authorized by FMCSA to transport Household Goods.\n",
+          ""
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "hidden repeated authorization",
+      "route": "us",
+      "edits": [
+        [
+          "Company Details",
+          "Río Example Moving LLC (U.S. DOT# 0007341) is authorized by FMCSA to transport Household Goods.\nCompany Details"
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "garbled heading",
+      "route": "us",
+      "edits": [["(U.S. DOT#", "(U.S. M.C.#"]],
+      "expected": null
+    },
+    {
+      "title": "cargo claim",
+      "route": "us",
+      "edits": [
+        [
+          "Río Example Moving LLC (U.S. DOT# 0007341) is authorized by FMCSA to transport Household Goods.",
+          "Active. Cargo carried: Household Goods"
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "vague role",
+      "route": "us",
+      "edits": [["transport Household Goods.", "relocate furniture."]],
+      "expected": null
+    },
+    {
+      "title": "other company number",
+      "route": "us",
+      "edits": [["MC #", "USDOT Number"]],
+      "expected": null
+    },
+    {
+      "title": "truncated copy",
+      "route": "us",
+      "edits": [["\nTelephone : (206)555-0138\nFax : (206)555-0119", ""]],
+      "expected": null
+    },
+    {
+      "title": "phone label is a fax",
+      "route": "us",
+      "edits": [["Telephone :", "Fax :"]],
+      "expected": null
+    },
+    {
+      "title": "duplicate number",
+      "route": "us",
+      "edits": [["Fax :", "Telephone :"]],
+      "expected": null
+    },
+    {
+      "title": "alternate interpreter",
+      "route": "us",
+      "edits": [["SAMPLE WA", "NOT authorized"]],
+      "expected": null
+    },
+    {
+      "title": "nested heading",
+      "route": "us",
+      "edits": [["SAMPLE WA", "COMPANY DETAILS"]],
+      "expected": null
+    },
+    {
+      "title": "shipment alert",
+      "route": "us",
+      "edits": [
+        [
+          "A household goods motor carrier transports goods.",
+          "A household goods motor carrier transports goods. NOT authorized."
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "title": "contact in title",
+      "route": "us",
+      "edits": [["Río Example Moving LLC (", "Name : Marker Two\nRío Example Moving LLC ("]],
+      "expected": null
+    },
+    {
+      "title": "other table",
+      "route": "us",
+      "edits": [["Company Details", "General Licensing"]],
+      "expected": null
+    },
+    {
+      "title": "all zeros",
+      "route": "us",
+      "edits": [["0007341", "0000000"]],
+      "expected": null
+    },
+    {
+      "title": "fullwidth number",
+      "route": "us",
+      "edits": [["0007341", "０００７３４１"]],
+      "expected": null
+    },
+    {
+      "title": "hidden phone",
+      "route": "us",
+      "edits": [["(206)555-0138", "(206)⁧555-0138"]],
+      "expected": null
+    },
+    {
+      "title": "HTML pasted",
+      "route": "us",
+      "edits": [["SAMPLE WA", "<a href='invalid'>WA</a>"]],
+      "expected": null
+    },
+    {
+      "title": "revised amount in narrative",
+      "route": "us",
+      "edits": [["SAMPLE WA", "Name: Other company"]],
+      "expected": null
+    },
+    {
+      "title": "pasted password-like control",
+      "route": "us",
+      "edits": [["EXAMPLE WAY", "EX\u0007AMPLE WAY"]],
+      "expected": null
+    },
+    {
+      "title": "URL in name",
+      "route": "us",
+      "edits": [["Río Example Moving LLC", "Example.invalid/"]],
+      "expected": null
+    },
+    {
+      "title": "phone label appears in fax",
+      "route": "us",
+      "edits": [["Telephone : (206)555-0138", "Fax : (206)555-0138"]],
+      "expected": null
+    },
+    {
+      "title": "text before agency",
+      "route": "us",
+      "edits": [["Río Example Moving LLC (", "Company Details\nRío Example Moving LLC ("]],
+      "expected": null
+    }
+  ]
+}

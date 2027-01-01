@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleJournal.schema.json",
+  "title": "SeattleJournal",
+  "description": "Timed note from the day of a move.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "kind": {
+      "description": "Type of milestone.",
+      "type": "string",
+      "enum": ["crew", "paperwork", "loading_started", "loading_finished", "promise", "note"]
+    },
+    "detail": {
+      "description": "Brief record without access credentials.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "required": ["id", "occurredAt", "kind", "detail"]
+}

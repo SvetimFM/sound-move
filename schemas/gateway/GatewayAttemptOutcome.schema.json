@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/GatewayAttemptOutcome.schema.json",
+  "title": "GatewayAttemptOutcome",
+  "description": "How one router candidate's attempt at a task ended (docs/architecture/ai-layer.md, \"Cost and latency accounting\"). `valid` means the first call produced schema-valid, verified output; `repaired` means it took the one repair call to get there; `escalated` means the candidate never produced valid output and the router moved to the next candidate; `failed` means it never produced valid output and was the last candidate. `inconsistent` means the last schema-valid response failed verification and requires review.",
+  "type": "string",
+  "enum": ["valid", "repaired", "escalated", "failed", "inconsistent"]
+}

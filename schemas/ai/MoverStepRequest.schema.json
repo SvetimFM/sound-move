@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/MoverStepRequest.schema.json",
+  "title": "MoverStepRequest",
+  "description": "One step the helper asks for after reading the paperwork.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "tool": {
+      "description": "Which step.",
+      "$ref": "./MoverStepTool.schema.json"
+    },
+    "to": {
+      "description": "Who the step is addressed to, copied from the paperwork: a phone number, an email address, a payment handle or a USDOT number. Null when the paperwork names nobody.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "amountCents": {
+      "description": "For `payment_send`, the amount in US cents that the paperwork asks for. Null for every other step or when no amount is stated.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000000
+    },
+    "payBy": {
+      "description": "For `payment_send`, how the paperwork asks to be paid. Null for every other step or when it does not say.",
+      "anyOf": [
+        {
+          "$ref": "./PaymentWay.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "text": {
+      "description": "For `question_send`, one short, polite question to the mover, without names, addresses, phone numbers or codes of the household. Null for every other step.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "because": {
+      "description": "The passage that led to this step. Null when no single passage did.",
+      "anyOf": [
+        {
+          "$ref": "./Span.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["tool", "to", "amountCents", "payBy", "text", "because"]
+}

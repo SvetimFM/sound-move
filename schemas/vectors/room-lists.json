@@ -1,0 +1,1299 @@
+{
+  "good": [
+    {
+      "source": "2 Xbox controllers\n12 xylophones\n18 XL boxes\n2 x 4 board\n3xChair\n8 × 10 rug\n4×6 frame\n3x Books\n2X Xbox controllers\n4 × XL shirts\n6×Xylophones\n2 × Mesas\n2 x Sillas\n5 × ４ frame\n8 X-ray prints\n55 inch TV\n12 xilitol",
+      "format": "note",
+      "room": "Hall",
+      "type": "item",
+      "rows": [
+        {
+          "line": 1,
+          "room": "Hall",
+          "label": "2 Xbox controllers",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 2,
+          "room": "Hall",
+          "label": "12 xylophones",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Hall",
+          "label": "18 XL boxes",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Hall",
+          "label": "2 x 4 board",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Hall",
+          "label": "3xChair",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 6,
+          "room": "Hall",
+          "label": "8 × 10 rug",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 7,
+          "room": "Hall",
+          "label": "4×6 frame",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 8,
+          "room": "Hall",
+          "label": "Books",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 9,
+          "room": "Hall",
+          "label": "Xbox controllers",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 10,
+          "room": "Hall",
+          "label": "XL shirts",
+          "quantity": 4,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 11,
+          "room": "Hall",
+          "label": "Xylophones",
+          "quantity": 6,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 12,
+          "room": "Hall",
+          "label": "Mesas",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 13,
+          "room": "Hall",
+          "label": "Sillas",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 14,
+          "room": "Hall",
+          "label": "5 × ４ frame",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 15,
+          "room": "Hall",
+          "label": "8 X-ray prints",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 16,
+          "room": "Hall",
+          "label": "55 inch TV",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 17,
+          "room": "Hall",
+          "label": "12 xilitol",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Item,Quantity\nXbox controllers,2\nXL shirts,18\n12 x 16 frame,3\n2 Xylophone stands,2",
+      "format": "csv",
+      "room": "Hall",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Hall",
+          "label": "Xbox controllers",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Hall",
+          "label": "XL shirts",
+          "quantity": 18,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Hall",
+          "label": "12 x 16 frame",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Hall",
+          "label": "2 Xylophone stands",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Kitchen:\n- 6 × Chair\n* Lamp\n• Lamp\n\n[Living room]\n[ ] 55 inch TV\n[x] 2x4 shelf\n3x Books\n2×Sillón",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Kitchen",
+          "label": "Chair",
+          "quantity": 6,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Kitchen",
+          "label": "Lamp",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Kitchen",
+          "label": "Lamp",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 7,
+          "room": "Living room",
+          "label": "55 inch TV",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 8,
+          "room": "Living room",
+          "label": "2x4 shelf",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 9,
+          "room": "Living room",
+          "label": "Books",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 10,
+          "room": "Living room",
+          "label": "Sillón",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "﻿Room,Item,Quantity,Fragile,Plan,Type\r\nDining,Chair,6,no,move,item\r\n\"Study, east\",\"Glass 24\"\" vase\",1,YES,move,item\r\nBedroom,Bed,1,n,donate,item\r\nAttic,Winter gear,1,Y,move,box\r\n\r\nOffice,Books,500,,storage,item\r\n",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Dining",
+          "label": "Chair",
+          "quantity": 6,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Study, east",
+          "label": "Glass 24\" vase",
+          "quantity": 1,
+          "fragile": true,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Bedroom",
+          "label": "Bed",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "donate",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Attic",
+          "label": "Winter gear",
+          "quantity": 1,
+          "fragile": true,
+          "disposition": "move",
+          "type": "box"
+        },
+        {
+          "line": 7,
+          "room": "Office",
+          "label": "Books",
+          "quantity": 500,
+          "fragile": false,
+          "disposition": "storage",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Cantidad\tHabitación\tTipo\tArtículo\tFrágil\tDestino\n2\tSalón\tobjeto\tSillón azul\tsí\tllevar\n1\tOficina\tcaja\tFotos\t1\tmudanza\n20\tCocina\tpieza\tPlatos\tSí\tdonar\n1\tEstudio\tobjeto\tMesa\t0\tvender\n1\tBaño\tobjeto\tCesto\tno\tdesechar\n4\tGaraje\tpieza\tLámpara\tsí\tguardar",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Salón",
+          "label": "Sillón azul",
+          "quantity": 2,
+          "fragile": true,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Oficina",
+          "label": "Fotos",
+          "quantity": 1,
+          "fragile": true,
+          "disposition": "move",
+          "type": "box"
+        },
+        {
+          "line": 4,
+          "room": "Cocina",
+          "label": "Platos",
+          "quantity": 20,
+          "fragile": true,
+          "disposition": "donate",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Estudio",
+          "label": "Mesa",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "sell",
+          "type": "item"
+        },
+        {
+          "line": 6,
+          "room": "Baño",
+          "label": "Cesto",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "discard",
+          "type": "item"
+        },
+        {
+          "line": 7,
+          "room": "Garaje",
+          "label": "Lámpara",
+          "quantity": 4,
+          "fragile": true,
+          "disposition": "storage",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "  Name  ;  Qty ; Room   ;Fragile\n  Mirror ; 02 ; Den ; true\n Desk; 1; ;false\n",
+      "format": "auto",
+      "room": "Hall",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Den",
+          "label": "Mirror",
+          "quantity": 2,
+          "fragile": true,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Hall",
+          "label": "Desk",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Plates\r\nBooks\r",
+      "format": "note",
+      "room": "Loft",
+      "type": "box",
+      "rows": [
+        {
+          "line": 1,
+          "room": "Loft",
+          "label": "Plates",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "box"
+        },
+        {
+          "line": 2,
+          "room": "Loft",
+          "label": "Books",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "box"
+        }
+      ]
+    },
+    {
+      "source": "Item,Quantity\n\"Chair, oak\",2\nBooks,3\n2 x Stools,\n55 inch TV,\n",
+      "format": "csv",
+      "room": "Study",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Study",
+          "label": "Chair, oak",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Study",
+          "label": "Books",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Study",
+          "label": "Stools",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Study",
+          "label": "55 inch TV",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Cocina:\r8 x Tazas\rComedor:\r 2 X Sillas \r1,5 m mesa\r",
+      "format": "note",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Cocina",
+          "label": "Tazas",
+          "quantity": 8,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Comedor",
+          "label": "Sillas",
+          "quantity": 2,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Comedor",
+          "label": "1,5 m mesa",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Room,Item\nDen,Chair\nDEN,Stool\nDeN,Mirror\n",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Den",
+          "label": "Chair",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "DEN",
+          "label": "Stool",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "DeN",
+          "label": "Mirror",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Description\tCount\n2XL coat\t1\nTV 42-inch\t1\nBooks\t500\n",
+      "format": "tsv",
+      "room": "Closet",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Closet",
+          "label": "2XL coat",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Closet",
+          "label": "TV 42-inch",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Closet",
+          "label": "Books",
+          "quantity": 500,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Name,Room,Plan\n\"Marble, white\",Salon,move\nClock,Hall,sell\nRadio,Nook,store\nSofa,Hall,discard",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Salon",
+          "label": "Marble, white",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Hall",
+          "label": "Clock",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "sell",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Nook",
+          "label": "Radio",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "storage",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Hall",
+          "label": "Sofa",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "discard",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "  Hello, world  \n3 x Chairs\n2 × 4 board\n2x4 shelf\ncafé table\n",
+      "format": "note",
+      "room": "Hall",
+      "type": "item",
+      "rows": [
+        {
+          "line": 1,
+          "room": "Hall",
+          "label": "Hello, world",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 2,
+          "room": "Hall",
+          "label": "Chairs",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Hall",
+          "label": "2 × 4 board",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Hall",
+          "label": "2x4 shelf",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 5,
+          "room": "Hall",
+          "label": "café table",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "\r\n\r\nRoom,Item\nBakery,Loaf pans\n",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 4,
+          "room": "Bakery",
+          "label": "Loaf pans",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    },
+    {
+      "source": "Garage:\n55 inch TV\n2x4 board\n3 × Baby gate",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "rows": [
+        {
+          "line": 2,
+          "room": "Garage",
+          "label": "55 inch TV",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 3,
+          "room": "Garage",
+          "label": "2x4 board",
+          "quantity": 1,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        },
+        {
+          "line": 4,
+          "room": "Garage",
+          "label": "Baby gate",
+          "quantity": 3,
+          "fragile": false,
+          "disposition": "move",
+          "type": "item"
+        }
+      ]
+    }
+  ],
+  "bad": [
+    {
+      "source": " \n  ",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "empty",
+      "line": 0
+    },
+    {
+      "source": "Chair",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "code": "room",
+      "line": 1
+    },
+    {
+      "source": "Hall:\nOffice:\nDesk",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "emptyRoom",
+      "line": 1
+    },
+    {
+      "source": "[Hall]",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "emptyRoom",
+      "line": 1
+    },
+    {
+      "source": "Room,Cost\nDen,Lamp",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Room,Item,Note\nDen,Lamp,hi",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Item,Name\nLamp,Lamp",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Room,Item,\nDen,Lamp,",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Chair,2\nLamp,3",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Room,Room,Item\nDen,Loft,Lamp",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "header",
+      "line": 1
+    },
+    {
+      "source": "Name\tQty\tRoom\nLamp\t1",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "columns",
+      "line": 2
+    },
+    {
+      "source": "Name,Room\nLamp,Hall,Extra",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "columns",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nHall,\"Lamp\nnext\"",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quotes",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nHall,\"Lamp\"chair",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quotes",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nHall,Lamp\"",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quotes",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nHall, ",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "label",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\n,Desk",
+      "format": "auto",
+      "room": "",
+      "type": "item",
+      "code": "room",
+      "line": 2
+    },
+    {
+      "source": "-3 x Chair",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "-1×Lámpara",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "0 × Mug",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "501 x Plate",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "2.5 x Plate",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "2/3 x Stool",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "3 x",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "1000000000000000000000 x Book",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 1
+    },
+    {
+      "source": "Item,Qty\nWidgets,0",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,501",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,-2",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,2.0",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,３",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,2+1",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nWidgets,5 kg",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\n6 x Chair,6",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "twoCounts",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\n1×Lamp,3",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "twoCounts",
+      "line": 2
+    },
+    {
+      "source": "Item,Type\nPlates,case",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "kind",
+      "line": 2
+    },
+    {
+      "source": "Item,Plan\nChair,unknown",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "plan",
+      "line": 2
+    },
+    {
+      "source": "Item,Fragile\nChair,maybe",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "fragile",
+      "line": 2
+    },
+    {
+      "source": "Item,Type,Plan\nChair,box,sell",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "box",
+      "line": 2
+    },
+    {
+      "source": "2 x Dishes",
+      "format": "auto",
+      "room": "Den",
+      "type": "box",
+      "code": "box",
+      "line": 1
+    },
+    {
+      "source": "Lamp\n=1+2",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n@NOW()",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n+form",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n@abc",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n=HYPERLINK(1)",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n-LINK()",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nhttps://example.org",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nCall: 206-555-0123",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nmail@example.org",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nGate code 3444",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nDoor PIN ３３３３",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nClave de la puerta 2394",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nFixture​",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nPhone\u0003",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\nA‮B",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\na\u0000b",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n700 Demo Avenue",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Lamp\n<script>Hi</script>",
+      "format": "note",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Gate code:\n1234",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Item,Room\nLamp,\"=1+1\"",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Item,Room\nTable,Front Door code 6781",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Item,Quantity,Room\nLamp,2,Den\nBad,0,Den",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "quantity",
+      "line": 3
+    },
+    {
+      "source": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "label",
+      "line": 1
+    },
+    {
+      "source": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:\nLamp",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "room",
+      "line": 1
+    },
+    {
+      "source": "Item\tQty\n=LINK(1)\t1",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Item,Qty\nGate code,413",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nDesk,Keypad code",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Room,Item\nHall,Alarm PIN",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Hall:\nCódigo de la puerta\n1212",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    },
+    {
+      "source": "Item,Room\nLamp,Door code",
+      "format": "auto",
+      "room": "Den",
+      "type": "item",
+      "code": "privateText",
+      "line": 2
+    }
+  ]
+}

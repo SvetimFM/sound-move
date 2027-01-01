@@ -1,0 +1,24 @@
+{
+  "occurredAt": "2026-12-26T00:23:00.000Z",
+  "supersedesId": null,
+  "terms": {
+    "vendor": "Sample help",
+    "kind": "labor",
+    "equipment": null,
+    "fromCity": "Seattle",
+    "toCity": null,
+    "startWindow": {
+      "earliestOn": "2027-01-07",
+      "latestOn": "2027-01-07",
+      "flexibility": "exact"
+    },
+    "endWindow": null,
+    "coverage": null,
+    "hours": 3,
+    "workers": 2,
+    "total": {
+      "amountCents": 35000,
+      "currency": "USD"
+    }
+  }
+}

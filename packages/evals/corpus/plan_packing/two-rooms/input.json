@@ -1,0 +1,106 @@
+{
+  "rooms": [
+    {
+      "roomKind": "bedroom",
+      "roomName": "Room 1",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000001",
+          "label": "Coats",
+          "category": "clothing",
+          "quantity": 6,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 3,
+            "highCuFt": 6,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 8,
+            "highLb": 12,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000002",
+          "label": "Bed frame",
+          "category": "furniture",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 16,
+            "highCuFt": 32,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 66,
+            "highLb": 95,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        }
+      ]
+    },
+    {
+      "roomKind": "living",
+      "roomName": "Room 2",
+      "items": [
+        {
+          "itemId": "11111111-2222-4333-8444-000000000003",
+          "label": "Glass bowl",
+          "category": "decor",
+          "quantity": 1,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.4,
+            "highCuFt": 0.8,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 1,
+            "highLb": 2,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": true,
+          "disassemblyNotes": null
+        },
+        {
+          "itemId": "11111111-2222-4333-8444-000000000004",
+          "label": "Reference books",
+          "category": "books",
+          "quantity": 5,
+          "quantityIsEstimate": false,
+          "dimensionRange": null,
+          "volume": {
+            "lowCuFt": 0.3,
+            "highCuFt": 0.6,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "weight": {
+            "lowLb": 11,
+            "highLb": 16,
+            "confidence": 0.35,
+            "method": "inventory"
+          },
+          "fragile": false,
+          "disassemblyNotes": null
+        }
+      ]
+    }
+  ],
+  "whoPacks": "household",
+  "dateWindow": null
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleLead.schema.json",
+  "title": "SeattleLead",
+  "description": "Business details only. This is a prospective provider and does not carry operating authority or identity verification.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Unique identity within this portable file.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Household-reported time to millisecond precision.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "profile": {
+      "description": "Business profile as reported by the household.",
+      "$ref": "../common/MoverProfile.schema.json"
+    },
+    "offerIds": {
+      "description": "Associated offers in this file.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "maxItems": 100,
+      "uniqueItems": true
+    }
+  },
+  "required": ["id", "occurredAt", "profile", "offerIds"]
+}

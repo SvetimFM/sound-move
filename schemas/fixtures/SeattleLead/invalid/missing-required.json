@@ -1,0 +1,14 @@
+{
+  "occurredAt": "2026-12-26T12:23:35.000Z",
+  "profile": {
+    "name": "Sample Lift",
+    "tradeName": null,
+    "role": "labor",
+    "origin": "referral",
+    "utcId": null,
+    "permit": null,
+    "usdot": null,
+    "mc": null
+  },
+  "offerIds": []
+}

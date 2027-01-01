@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/RoomAdded.schema.json",
+  "title": "RoomAdded",
+  "description": "A room was added to a home, so its captures (and later its inventory) have somewhere to belong. Rooms belong to the household stream, like homes (docs/architecture/domain-model.md Streams).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"room.added\".",
+      "const": "room.added"
+    },
+    "homeId": {
+      "description": "The id of the home this room belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "roomId": {
+      "description": "The id of the room that was added.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "name": {
+      "description": "A display name for the room, chosen by the user (for example \"Primary bedroom\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "kind": {
+      "description": "What kind of room this is, chosen when the room is added.",
+      "$ref": "../common/RoomKind.schema.json"
+    }
+  },
+  "required": ["type", "homeId", "roomId", "name", "kind"]
+}

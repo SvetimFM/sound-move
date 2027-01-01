@@ -1,0 +1,3358 @@
+[
+  {
+    "pages": [
+      "WHOLE HOME MOVERS\nBINDING QUOTE #WH-6610\n\nCarrier: Whole Home Movers, USDOT# 9923015\nCustomer: Carmen Diaz\n\nQuote type: Binding.\n\nPickup window: September 8, 2026 - September 9, 2026\nDelivery window: September 13, 2026 - September 14, 2026\n\nBase transportation charge: $5,400.00\nTOTAL: $5,400.00\n\nValuation: Full Value Protection, included.\n\nInventory (from in-home survey):\n  1 - Sofa, 3-seat\n  1 - Loveseat\n  1 - Coffee table\n  2 - End tables\n  1 - Dining table\n  6 - Dining chairs\n  1 - China cabinet\n  3 - Bed frames (queen)\n  3 - Mattresses (queen)\n  2 - Dressers\n  1 - Refrigerator\n  1 - Washer\n  1 - Dryer\n  1 - Treadmill\n  32 - Boxes, mixed household goods\n  8 - Boxes, books\n  4 - Boxes, kitchen/fragile\n  2 - Lamps\n  1 - Desk\n  1 - Office chair"
+    ],
+    "rows": [
+      {
+        "description": "Sofa, 3-seat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Sofa, 3-seat"
+        }
+      },
+      {
+        "description": "Loveseat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Loveseat"
+        }
+      },
+      {
+        "description": "Coffee table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Coffee table"
+        }
+      },
+      {
+        "description": "End tables",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - End tables"
+        }
+      },
+      {
+        "description": "Dining table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dining table"
+        }
+      },
+      {
+        "description": "Dining chairs",
+        "quantity": 6,
+        "span": {
+          "page": 1,
+          "quote": "6 - Dining chairs"
+        }
+      },
+      {
+        "description": "China cabinet",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - China cabinet"
+        }
+      },
+      {
+        "description": "Bed frames (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Bed frames (queen)"
+        }
+      },
+      {
+        "description": "Mattresses (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Mattresses (queen)"
+        }
+      },
+      {
+        "description": "Dressers",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Dressers"
+        }
+      },
+      {
+        "description": "Refrigerator",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Refrigerator"
+        }
+      },
+      {
+        "description": "Washer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Washer"
+        }
+      },
+      {
+        "description": "Dryer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dryer"
+        }
+      },
+      {
+        "description": "Treadmill",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Treadmill"
+        }
+      },
+      {
+        "description": "Boxes, mixed household goods",
+        "quantity": 32,
+        "span": {
+          "page": 1,
+          "quote": "32 - Boxes, mixed household goods"
+        }
+      },
+      {
+        "description": "Boxes, books",
+        "quantity": 8,
+        "span": {
+          "page": 1,
+          "quote": "8 - Boxes, books"
+        }
+      },
+      {
+        "description": "Boxes, kitchen/fragile",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 - Boxes, kitchen/fragile"
+        }
+      },
+      {
+        "description": "Lamps",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Lamps"
+        }
+      },
+      {
+        "description": "Desk",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Desk"
+        }
+      },
+      {
+        "description": "Office chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Office chair"
+        }
+      }
+    ],
+    "expected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "pages": ["1 - Sofa, 3-seat"],
+    "rows": [
+      {
+        "description": "Sofa, 3-seat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Sofa, 3-seat"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Sofa, 3-seat"],
+    "rows": [
+      {
+        "description": "Sofa, 3-seat",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Sofa, 3-seat"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Sofa, 3-seat"],
+    "rows": [
+      {
+        "description": "Sofa, 3-seat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Sofa, 3-seat"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Loveseat"],
+    "rows": [
+      {
+        "description": "Loveseat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Loveseat"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Loveseat"],
+    "rows": [
+      {
+        "description": "Loveseat",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Loveseat"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Loveseat"],
+    "rows": [
+      {
+        "description": "Loveseat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Loveseat"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Coffee table"],
+    "rows": [
+      {
+        "description": "Coffee table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Coffee table"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Coffee table"],
+    "rows": [
+      {
+        "description": "Coffee table",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Coffee table"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Coffee table"],
+    "rows": [
+      {
+        "description": "Coffee table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Coffee table"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - End tables"],
+    "rows": [
+      {
+        "description": "End tables",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - End tables"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["2 - End tables"],
+    "rows": [
+      {
+        "description": "End tables",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "2 - End tables"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - End tables"],
+    "rows": [
+      {
+        "description": "End tables",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "End tables"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Dining table"],
+    "rows": [
+      {
+        "description": "Dining table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dining table"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Dining table"],
+    "rows": [
+      {
+        "description": "Dining table",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dining table"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Dining table"],
+    "rows": [
+      {
+        "description": "Dining table",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Dining table"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["6 - Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 6,
+        "span": {
+          "page": 1,
+          "quote": "6 - Dining chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["6 - Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 7,
+        "span": {
+          "page": 1,
+          "quote": "6 - Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["6 - Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 6,
+        "span": {
+          "page": 1,
+          "quote": "Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - China cabinet"],
+    "rows": [
+      {
+        "description": "China cabinet",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - China cabinet"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - China cabinet"],
+    "rows": [
+      {
+        "description": "China cabinet",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - China cabinet"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - China cabinet"],
+    "rows": [
+      {
+        "description": "China cabinet",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "China cabinet"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Bed frames (queen)"],
+    "rows": [
+      {
+        "description": "Bed frames (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Bed frames (queen)"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["3 - Bed frames (queen)"],
+    "rows": [
+      {
+        "description": "Bed frames (queen)",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "3 - Bed frames (queen)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Bed frames (queen)"],
+    "rows": [
+      {
+        "description": "Bed frames (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "Bed frames (queen)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Mattresses (queen)"],
+    "rows": [
+      {
+        "description": "Mattresses (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Mattresses (queen)"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["3 - Mattresses (queen)"],
+    "rows": [
+      {
+        "description": "Mattresses (queen)",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "3 - Mattresses (queen)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Mattresses (queen)"],
+    "rows": [
+      {
+        "description": "Mattresses (queen)",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "Mattresses (queen)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Dressers"],
+    "rows": [
+      {
+        "description": "Dressers",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Dressers"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["2 - Dressers"],
+    "rows": [
+      {
+        "description": "Dressers",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "2 - Dressers"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Dressers"],
+    "rows": [
+      {
+        "description": "Dressers",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "Dressers"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Refrigerator"],
+    "rows": [
+      {
+        "description": "Refrigerator",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Refrigerator"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Refrigerator"],
+    "rows": [
+      {
+        "description": "Refrigerator",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Refrigerator"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Refrigerator"],
+    "rows": [
+      {
+        "description": "Refrigerator",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Refrigerator"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Washer"],
+    "rows": [
+      {
+        "description": "Washer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Washer"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Washer"],
+    "rows": [
+      {
+        "description": "Washer",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Washer"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Washer"],
+    "rows": [
+      {
+        "description": "Washer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Washer"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Dryer"],
+    "rows": [
+      {
+        "description": "Dryer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dryer"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Dryer"],
+    "rows": [
+      {
+        "description": "Dryer",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dryer"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Dryer"],
+    "rows": [
+      {
+        "description": "Dryer",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Dryer"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Treadmill"],
+    "rows": [
+      {
+        "description": "Treadmill",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Treadmill"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Treadmill"],
+    "rows": [
+      {
+        "description": "Treadmill",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Treadmill"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Treadmill"],
+    "rows": [
+      {
+        "description": "Treadmill",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Treadmill"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["32 - Boxes, mixed household goods"],
+    "rows": [
+      {
+        "description": "Boxes, mixed household goods",
+        "quantity": 32,
+        "span": {
+          "page": 1,
+          "quote": "32 - Boxes, mixed household goods"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["32 - Boxes, mixed household goods"],
+    "rows": [
+      {
+        "description": "Boxes, mixed household goods",
+        "quantity": 33,
+        "span": {
+          "page": 1,
+          "quote": "32 - Boxes, mixed household goods"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["32 - Boxes, mixed household goods"],
+    "rows": [
+      {
+        "description": "Boxes, mixed household goods",
+        "quantity": 32,
+        "span": {
+          "page": 1,
+          "quote": "Boxes, mixed household goods"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["8 - Boxes, books"],
+    "rows": [
+      {
+        "description": "Boxes, books",
+        "quantity": 8,
+        "span": {
+          "page": 1,
+          "quote": "8 - Boxes, books"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["8 - Boxes, books"],
+    "rows": [
+      {
+        "description": "Boxes, books",
+        "quantity": 9,
+        "span": {
+          "page": 1,
+          "quote": "8 - Boxes, books"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["8 - Boxes, books"],
+    "rows": [
+      {
+        "description": "Boxes, books",
+        "quantity": 8,
+        "span": {
+          "page": 1,
+          "quote": "Boxes, books"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 - Boxes, kitchen/fragile"],
+    "rows": [
+      {
+        "description": "Boxes, kitchen/fragile",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 - Boxes, kitchen/fragile"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 - Boxes, kitchen/fragile"],
+    "rows": [
+      {
+        "description": "Boxes, kitchen/fragile",
+        "quantity": 5,
+        "span": {
+          "page": 1,
+          "quote": "4 - Boxes, kitchen/fragile"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 - Boxes, kitchen/fragile"],
+    "rows": [
+      {
+        "description": "Boxes, kitchen/fragile",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Boxes, kitchen/fragile"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Lamps"],
+    "rows": [
+      {
+        "description": "Lamps",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Lamps"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["2 - Lamps"],
+    "rows": [
+      {
+        "description": "Lamps",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "2 - Lamps"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Lamps"],
+    "rows": [
+      {
+        "description": "Lamps",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "Lamps"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Desk"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Office chair"],
+    "rows": [
+      {
+        "description": "Office chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Office chair"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Office chair"],
+    "rows": [
+      {
+        "description": "Office chair",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "1 - Office chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Office chair"],
+    "rows": [
+      {
+        "description": "Office chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Office chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 x Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Dining chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 × Dining  chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining  chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Dining chairs X 4"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Dining chairs X 4"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["0 × Sectional"],
+    "rows": [
+      {
+        "description": "Sectional",
+        "quantity": 0,
+        "span": {
+          "page": 1,
+          "quote": "0 × Sectional"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Qty: 4 Kitchen chairs"],
+    "rows": [
+      {
+        "description": "kitchen chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Qty: 4 Kitchen chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Cantidad: 4 Sillas"],
+    "rows": [
+      {
+        "description": "Sillas",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Cantidad: 4 Sillas"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Sillas, cant. 4"],
+    "rows": [
+      {
+        "description": "Sillas",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Sillas, cant. 4"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["12 cajas"],
+    "rows": [
+      {
+        "description": "cajas",
+        "quantity": 12,
+        "span": {
+          "page": 1,
+          "quote": "12 cajas"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["18 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Queen box spring"],
+    "rows": [
+      {
+        "description": "Queen box spring",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Queen box spring"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Sofa, 3-seat"],
+    "rows": [
+      {
+        "description": "Sofa, 3-seat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Sofa, 3-seat"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["3 × Lámparas"],
+    "rows": [
+      {
+        "description": "lámparas",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 × Lámparas"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["2 × Sofás"],
+    "rows": [
+      {
+        "description": "Sofás",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 × Sofás"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["6 - Televisions"],
+    "rows": [
+      {
+        "description": "Televisions",
+        "quantity": 6,
+        "span": {
+          "page": 1,
+          "quote": "6 - Televisions"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Chair, qty: 0002"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "Chair, qty: 0002"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["1 - Nightstand"],
+    "rows": [
+      {
+        "description": "Nightstand",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Nightstand"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["12 – Mirrors"],
+    "rows": [
+      {
+        "description": "Mirrors",
+        "quantity": 12,
+        "span": {
+          "page": 1,
+          "quote": "12 – Mirrors"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["10000 × Chairs"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 10000,
+        "span": {
+          "page": 1,
+          "quote": "10000 × Chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["100000 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 100000,
+        "span": {
+          "page": 1,
+          "quote": "100000 boxes"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["18 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 8,
+        "span": {
+          "page": 1,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["6 × Table"],
+    "rows": [
+      {
+        "description": "Table",
+        "quantity": 0,
+        "span": {
+          "page": 1,
+          "quote": "6 × Table"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Item 4 - Chair"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "Item 4 - Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Office chair"],
+    "rows": [
+      {
+        "description": "chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Office chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Loveseat"],
+    "rows": [
+      {
+        "description": "Seat",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Loveseat"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["12 - Boxes (kitchen)"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 12,
+        "span": {
+          "page": 1,
+          "quote": "12 - Boxes (kitchen)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 - Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": null,
+        "span": {
+          "page": 1,
+          "quote": "4 - Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Chair"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Chair"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": null,
+        "span": {
+          "page": 1,
+          "quote": "Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4x6 Rug"],
+    "rows": [
+      {
+        "description": "Rug",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4x6 Rug"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x 6 Rug"],
+    "rows": [
+      {
+        "description": "6 Rug",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x 6 Rug"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["6 chairs"],
+    "rows": [
+      {
+        "description": "chairs",
+        "quantity": 6,
+        "span": {
+          "page": 1,
+          "quote": "6 chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Chairs 8"],
+    "rows": [
+      {
+        "description": "Chairs 8",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Chairs 8"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Desk + chair"],
+    "rows": [
+      {
+        "description": "Desk + chair",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Desk + chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Chairs × 4"],
+    "rows": [
+      {
+        "description": "Chairs × 4",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Chairs × 4"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Dining table with 6 chairs"],
+    "rows": [
+      {
+        "description": "Dining table with 6 chairs",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Dining table with 6 chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["250 - Desk, $80.00"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 250,
+        "span": {
+          "page": 1,
+          "quote": "250 - Desk, $80.00"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Box #18"],
+    "rows": [
+      {
+        "description": "Box",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "Box #18"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["USD 18 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "USD 18 boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["14 - Frame"],
+    "rows": [
+      {
+        "description": "Frame",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "14 - Frame"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["5 × Boxes | 10"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 5,
+        "span": {
+          "page": 1,
+          "quote": "5 × Boxes | 10"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["13 x lamps $55 / unit"],
+    "rows": [
+      {
+        "description": "lamps",
+        "quantity": 13,
+        "span": {
+          "page": 1,
+          "quote": "13 x lamps $55 / unit"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["001- Chair"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "001- Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 - Lamps - 8"],
+    "rows": [
+      {
+        "description": "Lamps - 8",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 - Lamps - 8"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Kitchen chairs / 4"],
+    "rows": [
+      {
+        "description": "Kitchen chairs / 4",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Kitchen chairs / 4"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Chair, QTY 4"],
+    "rows": [
+      {
+        "description": "Chair, QTY 4",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - Chair, QTY 4"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Not included"],
+    "rows": [
+      {
+        "description": "Not included",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Not included"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 - Stairs"],
+    "rows": [
+      {
+        "description": "Stairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 - Stairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Mesa (no incluida)"],
+    "rows": [
+      {
+        "description": "Mesa (no incluida)",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Mesa (no incluida)"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Old count Sofa"],
+    "rows": [
+      {
+        "description": "Old count Sofa",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Old count Sofa"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Stair fee"],
+    "rows": [
+      {
+        "description": "Stair fee",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Stair fee"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - optional Piano"],
+    "rows": [
+      {
+        "description": "optional Piano",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - optional Piano"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["8 - hours"],
+    "rows": [
+      {
+        "description": "hours",
+        "quantity": 8,
+        "span": {
+          "page": 1,
+          "quote": "8 - hours"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 - Door code 12345"],
+    "rows": [
+      {
+        "description": "Door code 12345",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "1 - Door code 12345"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 × Sof‮á"],
+    "rows": [
+      {
+        "description": "Sof‮á",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 × Sof‮á"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - La̶mp"],
+    "rows": [
+      {
+        "description": "La̶mp",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 - La̶mp"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 x Mesa\n4 × Sofa"],
+    "rows": [
+      {
+        "description": "Mesa",
+        "quantity": 2,
+        "span": {
+          "page": 1,
+          "quote": "2 x Mesa\n4 × Sofa"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["18 × Chairs, up to"],
+    "rows": [
+      {
+        "description": "Chairs, up to",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "18 × Chairs, up to"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["100001 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 100001,
+        "span": {
+          "page": 1,
+          "quote": "100001 boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["10001 × Chairs"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 10001,
+        "span": {
+          "page": 1,
+          "quote": "10001 × Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["-1 - Dining Chair"],
+    "rows": [
+      {
+        "description": "Dining Chair",
+        "quantity": 1,
+        "span": {
+          "page": 1,
+          "quote": "-1 - Dining Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1.5 boxes"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 5,
+        "span": {
+          "page": 1,
+          "quote": "1.5 boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["2 - Chair"],
+    "rows": [
+      {
+        "description": "Chair",
+        "quantity": 9007199254740991,
+        "span": {
+          "page": 1,
+          "quote": "2 - Chair"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["18 x Boxes - TOTAL"],
+    "rows": [
+      {
+        "description": "Boxes - TOTAL",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "18 x Boxes - TOTAL"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Not included: 4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Up to 4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Replaced: 4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Cancelled 4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Part of 14 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["104 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Excluded items\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Partial inventory\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Materials:\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Item no.   Description\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Piece number\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["NO INCLUIDOS:\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Artículos excluidos:\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Optional services\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["1 x Dining chair\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 × Dining chairs\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Quote \nNot to move\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs - not included"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs (optional)"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs - $200"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs | $150"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs for $50 per unit"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\nNot included."],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\n4 x Dining chair"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs x 4"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs plus 2 stools"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs (hasta 6)"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs​"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\n6 - Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["6 × Dining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["14 × Dining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["Dining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 × Dining chairs $85"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": [""],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["Excluded items\n4 × Dining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 × Dining chairs - not included"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 × Dining chairs\n4 × Dining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 ×\nDining chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["Excluded items:\nInventory:\n4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["  4 × Dining chairs "],
+    "visible": [true]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false, false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "Dining chair",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 x Dining chair"
+        }
+      }
+    ],
+    "expected": [false, false]
+  },
+  {
+    "pages": ["4 × Dining chairs", "4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs", "4 × Dining chair"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs", "18 boxes"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 2,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [true, true]
+  },
+  {
+    "pages": ["Not included:", "4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 2,
+          "quote": "4 × Dining chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs", "18 boxes"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 2,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 2,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [false, true]
+  },
+  {
+    "pages": ["18 boxes", "4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 2,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [false, false]
+  },
+  {
+    "pages": ["18 boxes\n8 cartons"],
+    "rows": [
+      {
+        "description": "boxes",
+        "quantity": 18,
+        "span": {
+          "page": 1,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": null
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 × Dining chairs\n18 boxes"],
+    "rows": [
+      {
+        "description": "Dining chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 × Dining chairs"
+        }
+      },
+      {
+        "description": "boxes",
+        "quantity": 34,
+        "span": {
+          "page": 1,
+          "quote": "18 boxes"
+        }
+      }
+    ],
+    "expected": [true, false]
+  },
+  {
+    "pages": ["3 - Desk\nNot included"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nEXCLUDED (see page 2)"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nNo se incluye"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nOut of scope"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nLeave behind"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nNo se transporta"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nNot part of this move"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["3 - Desk\nDo not ship"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Item #\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["No. Item\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["TAG ID\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["No se transportan\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Articles to leave behind\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Item ID\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Line no.\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Artículos que no se transportan\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Piece #\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Sequence number\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Inventory:\n3 - Desk", "Not included on page 2"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Inventory:\n3 - Desk", "Excluded items:\n1 x Sect."],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 1,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["Item #", "3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 2,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["Item #", "Inventory:\n3 - Desk"],
+    "rows": [
+      {
+        "description": "Desk",
+        "quantity": 3,
+        "span": {
+          "page": 2,
+          "quote": "3 - Desk"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 x Chairs", "Chairs:\n6"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "Chairs:\n6"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Chairs\nqty: 7"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "Chairs\nqty: 7"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "5\nChair"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "5\nChair"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "4 x\nChairs"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "4 x\nChairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Chairs, Qty:\n6"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "Chairs, Qty:\n6"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Excluded:\nChairs"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs", "Excluded:\nChairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Chairs", "Mirrors:\n4"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 x Chairs", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Chairs",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Chairs"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Chairs"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Cartons\n2"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Boxes", "Cartons\n2"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Qty 12\nBox"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Boxes", "Qty 12\nBox"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Cajas:\n6"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Boxes", "Cajas:\n6"],
+    "visible": [false]
+  },
+  {
+    "pages": ["4 x Boxes", "Mirrors:\n4"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [true]
+  },
+  {
+    "pages": ["4 x Boxes", "Conditions for transport"],
+    "rows": [
+      {
+        "description": "Boxes",
+        "quantity": 4,
+        "span": {
+          "page": 1,
+          "quote": "4 x Boxes"
+        }
+      }
+    ],
+    "expected": [true],
+    "ocr": ["4 x Boxes"],
+    "visible": [false]
+  }
+]

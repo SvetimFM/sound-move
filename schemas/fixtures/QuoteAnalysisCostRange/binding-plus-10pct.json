@@ -1,0 +1,6 @@
+{
+  "low": { "amountCents": 245000, "currency": "USD" },
+  "high": { "amountCents": 269500, "currency": "USD" },
+  "confidence": 0.8,
+  "method": "binding_plus_10pct"
+}

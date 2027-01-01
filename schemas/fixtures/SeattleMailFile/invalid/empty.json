@@ -1,0 +1,35 @@
+{
+  "format": "homer.seattle/10",
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "",
+      "fromState": "",
+      "toCity": "",
+      "toState": "",
+      "pickupOn": null,
+      "deliveryOn": null,
+      "method": "professional"
+    },
+    "stage": "planning",
+    "selected": null,
+    "offers": [],
+    "checks": [],
+    "bookings": [],
+    "done": [],
+    "items": [],
+    "journal": [],
+    "entries": [],
+    "conditions": [],
+    "updates": []
+  },
+  "worksheets": null,
+  "planning": null,
+  "choices": null,
+  "deliveryReports": null,
+  "shifts": [],
+  "walks": [],
+  "separate": [],
+  "mail": []
+}

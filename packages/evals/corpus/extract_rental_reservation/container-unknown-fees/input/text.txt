@@ -1,0 +1,9 @@
+[[page 1]]
+Vendor: PODS
+Service: portable container
+Container size: 16 ft
+Job: Seattle, WA
+Coverage selected: CPO declined
+Monthly amount: $246
+Service contact: 206-555-0178
+Estimated total: $1,540 plus storage

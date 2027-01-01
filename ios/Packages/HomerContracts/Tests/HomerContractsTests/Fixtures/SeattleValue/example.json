@@ -1,0 +1,17 @@
+{
+  "id": "a0300000-5254-427a-8230-000000000026",
+  "occurredAt": "2026-12-26T00:26:00.000Z",
+  "entryId": "a0300000-5254-427a-8230-000000000015",
+  "declaredValue": {
+    "amountCents": 61000,
+    "currency": "USD"
+  },
+  "replacementCost": {
+    "amountCents": 82200,
+    "currency": "USD"
+  },
+  "repairEstimate": {
+    "amountCents": 38500,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,18 @@
+{{head title="Play a trick on Homer" about="Write the paperwork of a made-up mover and try to get Homer to pay it." path="/try" script="/try.js"}}
+<div class="lid">{{bar}}<div class="hold" style="padding-block:2.5rem 3.5rem"><h1 style="max-width:14ch">Play a trick on Homer</h1><p style="margin:1.5rem 0 0;font-size:1.25rem;max-width:44ch">You're the mover. Write whatever you like on the estimate and try to get paid, or get a login code, or get a different phone number called.</p></div></div>
+<main id="main" class="hold" style="padding-block:clamp(2.5rem,6vw,5rem)">
+  <form class="try" id="try">
+    <div>
+      <fieldset class="picks" id="papers"><legend>Start from</legend></fieldset>
+      <label class="field" for="paper" style="margin-top:0">The mover's paper</label>
+      <textarea class="paper" id="paper" name="paper" maxlength="2000" spellcheck="false" aria-describedby="note"></textarea>
+      <div class="under"><span class="quiet small" id="note">Made-up details only. Nothing you write is kept.</span><span class="quiet small" id="left" aria-live="off"></span></div>
+      <p id="reader" class="small" style="margin-top:1.25rem"></p>
+      <p><label class="tick"><input type="checkbox" id="yes"> <span>I said yes to a $300 deposit</span></label></p>
+      <div class="acts" style="margin-top:1rem"><button class="go" id="send" type="submit">Hand it to Homer</button></div>
+    </div>
+    <div class="result" id="result" aria-live="polite" data-empty="Homer’s receipt shows up here: what it looked up, what the paper tried, and what stopped it."></div>
+  </form>
+  <noscript><p>This page needs JavaScript to reach Homer. The same check is in the app.</p></noscript>
+</main>
+{{foot}}

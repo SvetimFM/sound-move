@@ -1,0 +1,36 @@
+{
+  "item": {
+    "label": "Tall bookshelf",
+    "category": "furniture",
+    "quantity": 1,
+    "quantityIsEstimate": false,
+    "fragile": false,
+    "disassemblyNotes": null,
+    "dimensionRange": {
+      "lowIn": 60,
+      "highIn": 72,
+      "confidence": 0.6,
+      "method": "inventory"
+    },
+    "volume": {
+      "lowCuFt": 15,
+      "highCuFt": 25,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 60,
+      "highLb": 110,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "roomKind": "living",
+  "whoPacks": "household",
+  "moveDateWindow": {
+    "earliestOn": "2026-11-03",
+    "latestOn": "2026-11-03",
+    "flexibility": "exact"
+  }
+}

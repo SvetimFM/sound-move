@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/QuoteVendor.schema.json",
+  "title": "QuoteVendor",
+  "description": "The moving company that issued a quote: its name and regulatory identifiers (docs/glossary.md, US moving terms: USDOT number, MC number), and whether it is the carrier or a broker. Leave `name`, `usdot` or `mcNumber` null when the document does not state them - do not guess or invent an identifier.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "The vendor's company name. Null when the document does not state it.",
+      "anyOf": [{ "$ref": "./SourcedText.schema.json" }, { "type": "null" }]
+    },
+    "usdot": {
+      "description": "The vendor's USDOT number, as printed (digits only or with any punctuation the document uses). Null when the document does not state one.",
+      "anyOf": [{ "$ref": "./SourcedText.schema.json" }, { "type": "null" }]
+    },
+    "mcNumber": {
+      "description": "The vendor's MC (motor carrier operating authority) number, as printed. Null when the document does not state one.",
+      "anyOf": [{ "$ref": "./SourcedText.schema.json" }, { "type": "null" }]
+    },
+    "role": {
+      "description": "Whether this vendor is the carrier that will move the goods or a broker arranging the move.",
+      "$ref": "./SourcedVendorRole.schema.json"
+    }
+  },
+  "required": ["name", "usdot", "mcNumber", "role"]
+}

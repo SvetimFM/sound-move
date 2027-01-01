@@ -1,0 +1,22 @@
+{
+  "moveId": "9570c448-fb2d-4eec-948f-77fe35283000",
+  "offerId": null,
+  "report": {
+    "kind": "both_refused",
+    "company": "Example Transit",
+    "basis": "due_now",
+    "demanded": {
+      "amountCents": 725000,
+      "currency": "USD"
+    },
+    "offered": {
+      "amountCents": 533500,
+      "currency": "USD"
+    },
+    "paid": {
+      "amountCents": 20000,
+      "currency": "USD"
+    },
+    "note": "Asked for a written reason."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "a0300000-5254-427a-8230-000000000001",
+  "occurredAt": "2026-12-26T00:01:00.000Z",
+  "kind": "estimate",
+  "baselineId": null,
+  "terms": {
+    "vendor": "Sample broker",
+    "role": "broker",
+    "carrier": "Sample carrier",
+    "identifier": "UTC 42",
+    "quoteType": "binding",
+    "total": {
+      "amountCents": 168000,
+      "currency": "USD"
+    },
+    "deposit": {
+      "amountCents": 0,
+      "currency": "USD"
+    },
+    "pickup": {
+      "earliestOn": "2027-01-08",
+      "latestOn": "2027-01-08",
+      "flexibility": "unknown"
+    },
+    "delivery": {
+      "earliestOn": "2027-01-09",
+      "latestOn": "2027-01-09",
+      "flexibility": "unknown"
+    },
+    "valuation": "full_value",
+    "cancellationOn": "2027-01-03",
+    "terms": "No packing",
+    "written": true,
+    "surveyed": true,
+    "cashOnly": false,
+    "blankFields": false
+  }
+}

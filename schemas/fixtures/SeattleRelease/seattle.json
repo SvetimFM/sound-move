@@ -1,0 +1,23 @@
+{
+  "id": "a1400000-5254-427a-8230-000000000001",
+  "occurredAt": "2027-01-09T14:01:02.003Z",
+  "offerId": "a0300000-5254-427a-8230-000000000002",
+  "report": {
+    "kind": "both_refused",
+    "company": "Example Transit",
+    "basis": "due_now",
+    "demanded": {
+      "amountCents": 725000,
+      "currency": "USD"
+    },
+    "offered": {
+      "amountCents": 533500,
+      "currency": "USD"
+    },
+    "paid": {
+      "amountCents": 20000,
+      "currency": "USD"
+    },
+    "note": "Asked for a written reason."
+  }
+}

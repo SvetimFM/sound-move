@@ -1,0 +1,26 @@
+{
+  "type": "item.packing_set",
+  "itemId": "c7d8e9f0-1a2b-4c3d-8e4f-5a6b7c8d9e0f",
+  "quantity": 1,
+  "quantityIsEstimate": false,
+  "volume": {
+    "lowCuFt": 35,
+    "highCuFt": 45,
+    "confidence": null,
+    "method": "household_review"
+  },
+  "weight": {
+    "lowLb": 120,
+    "highLb": 180,
+    "confidence": null,
+    "method": "household_review"
+  },
+  "dimensionRange": {
+    "lowIn": 78,
+    "highIn": 84,
+    "confidence": null,
+    "method": "household_review"
+  },
+  "fragile": false,
+  "highValue": true
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/BoxCorrected.schema.json",
+  "title": "BoxCorrected",
+  "description": "The user edited one field of a box already committed by `box.added` (docs/briefs/phase-2d-diy-and-container-moves.md part 2d-2). Field-level, like `item.corrected`: one event per changed field, on the box's own stream.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"box.corrected\".",
+      "const": "box.corrected"
+    },
+    "boxId": {
+      "description": "The id of the box being corrected.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "field": {
+      "description": "Which field was corrected. `room_id`'s value is the new room's id, as text.",
+      "type": "string",
+      "enum": ["number", "room_id", "contents_summary", "fragile"]
+    },
+    "value": {
+      "description": "The corrected value, as display text (for example \"14\" for a number, or \"true\" for fragile). Empty only for contents_summary, meaning the user cleared it to no summary.",
+      "type": "string",
+      "maxLength": 500
+    },
+    "previousValue": {
+      "description": "The value this replaces, as display text. Null if, for some reason, the prior value was not known at correction time.",
+      "type": ["string", "null"],
+      "maxLength": 500
+    }
+  },
+  "required": ["type", "boxId", "field", "value", "previousValue"]
+}

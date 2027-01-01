@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleReleaseContact.schema.json",
+  "title": "SeattleReleaseContact",
+  "description": "A reported contact on a portable delivery record.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "reportId": {
+      "description": "The delivery report this contact belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "contact": {
+      "description": "One follow-up in the resident's words.",
+      "$ref": "../common/ReleaseContact.schema.json"
+    }
+  },
+  "required": ["id", "occurredAt", "reportId", "contact"]
+}

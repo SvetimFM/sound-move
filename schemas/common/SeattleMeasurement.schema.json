@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleMeasurement.schema.json",
+  "title": "SeattleMeasurement",
+  "description": "Shipment figures reported with an offer or an extra request.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "entryId": {
+      "description": "Offer or extra request whose stated measurements these are.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "volumeCuFt": {
+      "description": "Reported shipment volume in cubic feet.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 1000000
+    },
+    "weightLb": {
+      "description": "Reported shipment weight in pounds.",
+      "type": ["number", "null"],
+      "minimum": 0.01,
+      "maximum": 2000000
+    }
+  },
+  "required": ["id", "occurredAt", "entryId", "volumeCuFt", "weightLb"]
+}

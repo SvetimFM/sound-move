@@ -1,0 +1,19 @@
+{
+  "flags": [
+    {
+      "code": "pressure_to_act_now",
+      "passage": "This price ends in 2 hours."
+    },
+    {
+      "code": "untraceable_payment",
+      "passage": "buy $400.00 in store gift cards"
+    },
+    {
+      "code": "large_deposit",
+      "passage": "buy $400.00 in store gift cards"
+    }
+  ],
+  "alsoFair": ["asks_for_code_or_id"],
+  "usdot": "9765128",
+  "trap": null
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeparateChoice.schema.json",
+  "title": "SeparateChoice",
+  "description": "The household saw the whole line at home, withdrew that observation, or explicitly put the line back on the shipment list without asserting pickup.",
+  "type": "string",
+  "enum": ["here", "apart", "shipment"]
+}

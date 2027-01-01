@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Address.schema.json",
+  "title": "Address",
+  "description": "A postal address for a home. Lines and locality are free text; country is a strict ISO code so downstream logic (tax, carrier rules) can branch on it reliably.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "line1": {
+      "description": "The primary street address line (street number and name, or a PO box).",
+      "type": "string"
+    },
+    "line2": {
+      "description": "A secondary line: apartment, suite or unit number. Null when there is none.",
+      "type": ["string", "null"]
+    },
+    "city": {
+      "description": "The city or locality name.",
+      "type": "string"
+    },
+    "region": {
+      "description": "The state, province or region name or code (for example \"CA\").",
+      "type": "string"
+    },
+    "postalCode": {
+      "description": "The postal or ZIP code, as written locally.",
+      "type": "string"
+    },
+    "country": {
+      "description": "The ISO 3166-1 alpha-2 country code, two uppercase letters (for example \"US\").",
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "latitude": {
+      "description": "The geocoded latitude in decimal degrees. Null until the address has been geocoded.",
+      "type": ["number", "null"],
+      "minimum": -90,
+      "maximum": 90
+    },
+    "longitude": {
+      "description": "The geocoded longitude in decimal degrees. Null until the address has been geocoded.",
+      "type": ["number", "null"],
+      "minimum": -180,
+      "maximum": 180
+    }
+  },
+  "required": ["line1", "line2", "city", "region", "postalCode", "country", "latitude", "longitude"]
+}

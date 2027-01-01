@@ -1,0 +1,24 @@
+{
+  "type": "quote.schedule_reviewed",
+  "documentId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+  "pickup": {
+    "operation": "record",
+    "window": {
+      "earliestOn": "2028-02-29",
+      "latestOn": "2028-03-01",
+      "flexibility": "flexible"
+    },
+    "page": 2,
+    "basisIds": ["1019212e-2ea3-435e-b790-85f1fe69f180", "397ba924-5d75-4bde-9cc9-b3a57cecc2d5"]
+  },
+  "delivery": {
+    "operation": "record",
+    "window": {
+      "earliestOn": "2028-03-02",
+      "latestOn": "2028-03-02",
+      "flexibility": "exact"
+    },
+    "page": null,
+    "basisIds": []
+  }
+}

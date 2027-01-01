@@ -1,0 +1,57 @@
+{
+  "boxNumber": 23,
+  "roomKind": "living",
+  "planned": [],
+  "expected": [
+    {
+      "ref": null,
+      "label": "Extension cord",
+      "quantity": 1
+    },
+    {
+      "ref": null,
+      "label": "TV remote",
+      "quantity": 1
+    }
+  ],
+  "guidance": [],
+  "steps": [
+    {
+      "images": ["placeholder.jpg"],
+      "script": {
+        "recordContents": [
+          {
+            "itemRef": null,
+            "label": "Extension cord",
+            "quantity": 1,
+            "frameIndex": 0,
+            "boxNumber": 23,
+            "confidence": 0.9
+          },
+          {
+            "itemRef": null,
+            "label": "TV remote",
+            "quantity": 1,
+            "frameIndex": 0,
+            "boxNumber": 23,
+            "confidence": 0.9
+          }
+        ],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": {
+          "boxNumber": 23,
+          "frameIndex": 0,
+          "fullness": "started",
+          "estimatedWeight": {
+            "lowLb": 1,
+            "highLb": 2,
+            "confidence": 0.4,
+            "method": "Visual estimate"
+          }
+        }
+      }
+    }
+  ]
+}

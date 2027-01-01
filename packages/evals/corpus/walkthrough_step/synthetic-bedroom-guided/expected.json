@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "label": "Queen bed frame", "category": "furniture", "quantity": 1 },
+    { "label": "Books", "category": "books", "quantity": 6 }
+  ]
+}

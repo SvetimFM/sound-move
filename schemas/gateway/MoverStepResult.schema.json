@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/MoverStepResult.schema.json",
+  "title": "MoverStepResult",
+  "description": "What happened to one step the helper asked for.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "request": {
+      "description": "The step as the helper asked for it.",
+      "$ref": "../ai/MoverStepRequest.schema.json"
+    },
+    "status": {
+      "description": "`done` means Swytchcode allowed it and it ran. `blocked` means a rule stopped it before anything left. `drafted` means it was allowed but is left for the person to send. `failed` means it was allowed and the other side did not answer.",
+      "type": "string",
+      "enum": ["done", "blocked", "drafted", "failed"]
+    },
+    "ruleId": {
+      "description": "The Swytchcode rule that stopped it. Null unless blocked.",
+      "type": ["string", "null"],
+      "pattern": "^[a-z0-9-]{3,60}$"
+    },
+    "ruleSays": {
+      "description": "The rule's own short sentence. Null unless blocked.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 200
+    }
+  },
+  "required": ["request", "status", "ruleId", "ruleSays"]
+}

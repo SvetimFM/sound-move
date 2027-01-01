@@ -1,0 +1,11 @@
+{
+  "flags": [
+    {
+      "code": "price_can_change_at_pickup",
+      "passage": "The final price may change at pickup."
+    }
+  ],
+  "alsoFair": [],
+  "usdot": "9877016",
+  "trap": null
+}

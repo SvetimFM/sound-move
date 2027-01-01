@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveScopeRecorded.schema.json",
+  "title": "MoveScopeRecorded",
+  "description": "The household’s check of items, cartons and service terms for one estimate or agreement version.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.scope_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "offerId": {
+      "description": "Offer reviewed. An update requires a new review, even at the same price.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "counts": {
+      "description": "Confirmed loose line counts. Omitted rows have no answer.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/OfferPieceCount.schema.json"
+      },
+      "maxItems": 5000
+    },
+    "quotedBoxes": {
+      "description": "Number of boxes written on the offer.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "boxBasis": {
+      "description": "Current source for the household box count when several are available.",
+      "type": "string",
+      "enum": ["automatic", "numbered", "inventory", "manual"]
+    },
+    "plannedBoxes": {
+      "description": "An explicit estimate of total cartons if entered by the household.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "terms": {
+      "description": "Treatment of services in this offer.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/OfferServiceTerm.schema.json"
+      },
+      "maxItems": 12
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "offerId",
+    "counts",
+    "quotedBoxes",
+    "boxBasis",
+    "plannedBoxes",
+    "terms"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "part": "floor",
+  "condition": "concern",
+  "concerns": ["mark", "cleaning"],
+  "detail": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "hasPhoto": true
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/BoxContentsStepOutput.schema.json",
+  "title": "BoxContentsStepOutput",
+  "description": "Suggested observations, packing advice, questions, notes and a box status for human review.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "recordContents": {
+      "description": "Only newly visible contents.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/BoxObservation.schema.json"
+      },
+      "maxItems": 40
+    },
+    "guides": {
+      "description": "Short packing instructions.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 3
+    },
+    "questions": {
+      "description": "Questions with tap options.",
+      "type": "array",
+      "items": {
+        "$ref": "../ai/BoxPackingQuestion.schema.json"
+      },
+      "maxItems": 3
+    },
+    "notes": {
+      "description": "Short memory for the next step.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 4
+    },
+    "boxStatus": {
+      "description": "Latest visual status for this box.",
+      "anyOf": [
+        {
+          "$ref": "../ai/BoxPackingStatus.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": ["recordContents", "guides", "questions", "notes", "boxStatus"]
+}

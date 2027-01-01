@@ -1,0 +1,95 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "U-Box",
+      "span": {
+        "page": 1,
+        "quote": "U-Box reservation confirmation"
+      }
+    },
+    "kind": {
+      "value": "container",
+      "span": {
+        "page": 1,
+        "quote": "Rental type: U-Box container"
+      }
+    },
+    "equipment": {
+      "value": "2 containers",
+      "span": {
+        "page": 1,
+        "quote": "Equipment: 2 containers"
+      }
+    },
+    "fromCity": {
+      "value": "Federal Way",
+      "span": {
+        "page": 1,
+        "quote": "Origin city: Federal Way"
+      }
+    },
+    "toCity": null,
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-05-01",
+        "latestOn": "2027-05-02",
+        "flexibility": "flexible"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Delivery of empty container: 2027-05-01 to 2027-05-02"
+      }
+    },
+    "endWindow": {
+      "value": {
+        "earliestOn": "2027-05-05",
+        "latestOn": "2027-05-05",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Collection date: 2027-05-05"
+      }
+    },
+    "coverage": {
+      "value": "Safehaul",
+      "span": {
+        "page": 1,
+        "quote": "Coverage: Safehaul"
+      }
+    },
+    "hours": null,
+    "workers": null,
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 102000
+      },
+      "span": {
+        "page": 1,
+        "quote": "Booking total: $1,020.00"
+      }
+    }
+  },
+  "reject": {
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-05-01",
+        "latestOn": "2027-05-01",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Delivery of empty container: 2027-05-01 to 2027-05-02"
+      }
+    },
+    "workers": {
+      "value": 2,
+      "span": {
+        "page": 1,
+        "quote": "Equipment: 2 containers"
+      }
+    }
+  },
+  "exclude": ["Sample Person", "JX08930"]
+}

@@ -1,0 +1,485 @@
+{
+  "paths": [
+    {
+      "path": [],
+      "title": "custody",
+      "note": "custodyHint",
+      "options": ["keepCare", "tookSome", "unclear"]
+    },
+    {
+      "path": ["keepCare"],
+      "title": "office",
+      "note": "officeHint",
+      "options": ["waiting", "newWindow", "canceled", "substitute"]
+    },
+    {
+      "path": ["tookSome"],
+      "title": "findItems",
+      "note": "trace",
+      "script": "findAsk",
+      "issues": ["held", "pressure", "sent"],
+      "options": [],
+      "access": false
+    },
+    {
+      "path": ["unclear"],
+      "title": "checkFirst",
+      "note": "traceUnknown",
+      "script": "checkAsk",
+      "issues": ["held", "pressure", "sent"],
+      "options": [],
+      "access": false
+    },
+    {
+      "path": ["keepCare", "waiting"],
+      "title": "checkStatus",
+      "note": "waitNote",
+      "script": "waitAsk",
+      "issues": ["crew", "pressure", "sent"],
+      "options": ["timing"],
+      "access": true
+    },
+    {
+      "path": ["keepCare", "newWindow"],
+      "title": "confirmTime",
+      "note": "laterNote",
+      "script": "laterAsk",
+      "issues": ["crew", "pressure", "sent"],
+      "options": ["timing"],
+      "access": true
+    },
+    {
+      "path": ["keepCare", "canceled"],
+      "title": "getStatus",
+      "note": "cancelNote",
+      "script": "cancelAsk",
+      "issues": ["crew", "pressure", "sent"],
+      "options": ["timing"],
+      "access": true
+    },
+    {
+      "path": ["keepCare", "substitute"],
+      "title": "verifyCrew",
+      "note": "crewNote",
+      "script": "crewAsk",
+      "issues": ["crew", "pressure", "sent"],
+      "options": ["timing"],
+      "access": true
+    },
+    {
+      "path": ["keepCare", "waiting", "timing"],
+      "title": "timing",
+      "note": "minutesHint",
+      "options": [],
+      "sheet": true
+    },
+    {
+      "path": ["keepCare", "newWindow", "timing"],
+      "title": "timing",
+      "note": "minutesHint",
+      "options": [],
+      "sheet": true
+    },
+    {
+      "path": ["keepCare", "canceled", "timing"],
+      "title": "timing",
+      "note": "minutesHint",
+      "options": [],
+      "sheet": true
+    },
+    {
+      "path": ["keepCare", "substitute", "timing"],
+      "title": "timing",
+      "note": "minutesHint",
+      "options": [],
+      "sheet": true
+    }
+  ],
+  "blocked": [
+    ["timing"],
+    ["waiting"],
+    ["keepCare", "timing"],
+    ["keepCare", "keepCare"],
+    ["keepCare", "tookSome"],
+    ["tookSome", "waiting"],
+    ["tookSome", "substitute", "timing"],
+    ["unclear", "timing"],
+    ["unclear", "canceled"],
+    ["keepCare", "waiting", "newWindow"],
+    ["keepCare", "newWindow", "timing", "newWindow"],
+    ["keepCare", "timing", "timing"],
+    ["keepCare", "trace"],
+    ["now"],
+    ["access"],
+    ["keepCare", "unclear", "timing"]
+  ],
+  "cases": [
+    {
+      "left": "90",
+      "wait": "40",
+      "need": "60",
+      "kind": "shortBy",
+      "amount": 10,
+      "advice": "avoidRush",
+      "after": 50
+    },
+    {
+      "left": "90",
+      "wait": "",
+      "need": "60",
+      "kind": "latest",
+      "amount": 30,
+      "advice": "askStart",
+      "after": null
+    },
+    {
+      "left": "90",
+      "wait": "40",
+      "need": "",
+      "kind": "available",
+      "amount": 50,
+      "advice": "askNeed",
+      "after": 50
+    },
+    {
+      "left": "90",
+      "wait": "30",
+      "need": "60",
+      "kind": "exact",
+      "amount": null,
+      "advice": "verifyBoth",
+      "after": 60
+    },
+    {
+      "left": "90",
+      "wait": "29",
+      "need": "60",
+      "kind": "margin",
+      "amount": 1,
+      "advice": "verifyBoth",
+      "after": 61
+    },
+    {
+      "left": "90",
+      "wait": "31",
+      "need": "60",
+      "kind": "shortBy",
+      "amount": 1,
+      "advice": "avoidRush",
+      "after": 59
+    },
+    {
+      "left": "90",
+      "wait": "0",
+      "need": "60",
+      "kind": "margin",
+      "amount": 30,
+      "advice": "verifyBoth",
+      "after": 90
+    },
+    {
+      "left": "90",
+      "wait": "0",
+      "need": "",
+      "kind": "available",
+      "amount": 90,
+      "advice": "askNeed",
+      "after": 90
+    },
+    {
+      "left": "0",
+      "wait": "0",
+      "need": "1",
+      "kind": "expired",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "0000",
+      "wait": "",
+      "need": "",
+      "kind": "expired",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": null
+    },
+    {
+      "left": "0",
+      "wait": "1",
+      "need": "",
+      "kind": "expired",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "1",
+      "wait": "",
+      "need": "1",
+      "kind": "now",
+      "amount": null,
+      "advice": "askStart",
+      "after": null
+    },
+    {
+      "left": "1",
+      "wait": "",
+      "need": "2",
+      "kind": "tooLong",
+      "amount": 1,
+      "advice": "avoidRush",
+      "after": null
+    },
+    {
+      "left": "2",
+      "wait": "",
+      "need": "1",
+      "kind": "latest",
+      "amount": 1,
+      "advice": "askStart",
+      "after": null
+    },
+    {
+      "left": "1",
+      "wait": "0",
+      "need": "",
+      "kind": "available",
+      "amount": 1,
+      "advice": "askNeed",
+      "after": 1
+    },
+    {
+      "left": "1",
+      "wait": "0",
+      "need": "1",
+      "kind": "exact",
+      "amount": null,
+      "advice": "verifyBoth",
+      "after": 1
+    },
+    {
+      "left": "1",
+      "wait": "1",
+      "need": "",
+      "kind": "noRoom",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "1",
+      "wait": "2",
+      "need": "1",
+      "kind": "noRoom",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "90",
+      "wait": "90",
+      "need": "60",
+      "kind": "noRoom",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "1440",
+      "wait": "1440",
+      "need": "1440",
+      "kind": "noRoom",
+      "amount": null,
+      "advice": "avoidRush",
+      "after": 0
+    },
+    {
+      "left": "1440",
+      "wait": "1439",
+      "need": "1440",
+      "kind": "shortBy",
+      "amount": 1439,
+      "advice": "avoidRush",
+      "after": 1
+    },
+    {
+      "left": "1440",
+      "wait": "0000",
+      "need": "0001",
+      "kind": "margin",
+      "amount": 1439,
+      "advice": "verifyBoth",
+      "after": 1440
+    },
+    {
+      "left": "1440",
+      "wait": "",
+      "need": "1440",
+      "kind": "now",
+      "amount": null,
+      "advice": "askStart",
+      "after": null
+    },
+    {
+      "left": "1440",
+      "wait": "0",
+      "need": "1440",
+      "kind": "exact",
+      "amount": null,
+      "advice": "verifyBoth",
+      "after": 1440
+    },
+    {
+      "left": "0030",
+      "wait": "003",
+      "need": "02",
+      "kind": "margin",
+      "amount": 25,
+      "advice": "verifyBoth",
+      "after": 27
+    },
+    {
+      "left": "1",
+      "wait": "",
+      "need": "1440",
+      "kind": "tooLong",
+      "amount": 1439,
+      "advice": "avoidRush",
+      "after": null
+    }
+  ],
+  "invalid": [
+    {
+      "left": "",
+      "wait": "",
+      "need": "",
+      "errors": ["badLeft"]
+    },
+    {
+      "left": "",
+      "wait": "0",
+      "need": "1",
+      "errors": ["badLeft"]
+    },
+    {
+      "left": "0",
+      "wait": "0",
+      "need": "0",
+      "errors": ["badNeed"]
+    },
+    {
+      "left": "1",
+      "wait": "",
+      "need": "",
+      "errors": ["missingPair"]
+    },
+    {
+      "left": "90",
+      "wait": " ",
+      "need": "",
+      "errors": ["badWait"]
+    },
+    {
+      "left": "90",
+      "wait": "",
+      "need": "0",
+      "errors": ["badNeed"]
+    },
+    {
+      "left": "90",
+      "wait": "0",
+      "need": "0000",
+      "errors": ["badNeed"]
+    },
+    {
+      "left": "0",
+      "wait": "1441",
+      "need": "1441",
+      "errors": ["badWait", "badNeed"]
+    },
+    {
+      "left": "1.0",
+      "wait": "+1",
+      "need": "1h",
+      "errors": ["badLeft", "badWait", "badNeed"]
+    },
+    {
+      "left": "09000",
+      "wait": "",
+      "need": "10",
+      "errors": ["badLeft"]
+    },
+    {
+      "left": "",
+      "wait": "-1",
+      "need": "0",
+      "errors": ["badLeft", "badWait", "badNeed"]
+    },
+    {
+      "left": "9999",
+      "wait": "1",
+      "need": "1",
+      "errors": ["badLeft"]
+    },
+    {
+      "left": "90",
+      "wait": "00:00",
+      "need": "01:00",
+      "errors": ["badWait", "badNeed"]
+    }
+  ],
+  "bad": [
+    "00 1",
+    " 1",
+    "1 ",
+    "\n1",
+    "1\n",
+    "1\r\n",
+    "1\r",
+    "1\u00002",
+    "1\u001c",
+    "1\u200c",
+    "1\u200d",
+    "1\u2066",
+    "1\u200b",
+    "\u200b1",
+    "1\ufeff",
+    "1 ",
+    " 1",
+    "1\t",
+    "1\u2028",
+    "9\u20290",
+    "1️⃣",
+    "²",
+    "①",
+    "０",
+    "１",
+    "٢",
+    "३",
+    "-1",
+    "+1",
+    "1.5",
+    "1,000",
+    "1.0",
+    "1 440",
+    "1:30",
+    "4e2",
+    "0x10",
+    "90 min",
+    "30m",
+    "ninety",
+    "1441",
+    "10000",
+    "00001",
+    "00000",
+    "9999999999999999999999999999999999999999",
+    "NaN",
+    "Infinity",
+    "<img>",
+    "$60",
+    "9/0",
+    "1\\n",
+    "-0"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "model",
+  "task": "extract_quote",
+  "taskVersion": "1",
+  "model": "anthropic:claude-sonnet-5",
+  "promptVersion": "2026-09-01",
+  "runId": "edb0f5cf-3c47-4d66-8a4e-f99fd8c81310"
+}

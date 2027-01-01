@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "label": "Sofa",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 45
+    },
+    {
+      "label": "Floor lamp",
+      "category": "decor",
+      "quantity": 1,
+      "volumeCuFt": 4
+    },
+    {
+      "label": "TV stand",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 14
+    },
+    {
+      "label": "TV",
+      "category": "electronics",
+      "quantity": 1,
+      "volumeCuFt": 6
+    },
+    {
+      "label": "Coffee table",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 9
+    }
+  ],
+  "roomTotalVolumeCuFt": 78
+}

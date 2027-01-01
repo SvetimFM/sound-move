@@ -1,0 +1,4 @@
+{
+  "type": "time_estimate",
+  "minutes": { "lowMin": 10, "highMin": 20, "confidence": 0.5, "method": "model_estimate" }
+}

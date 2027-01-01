@@ -1,0 +1,27 @@
+{
+  "item": {
+    "label": "Everyday dishes, set of 12",
+    "category": "kitchenware",
+    "quantity": 12,
+    "quantityIsEstimate": false,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": null,
+    "volume": {
+      "lowCuFt": 3,
+      "highCuFt": 5,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 15,
+      "highLb": 30,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "roomKind": "kitchen",
+  "whoPacks": "household",
+  "moveDateWindow": null
+}

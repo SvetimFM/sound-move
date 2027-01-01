@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/DateWindow.schema.json",
+  "title": "DateWindow",
+  "description": "A range of calendar dates a move might happen in, with how firm that range is. Used wherever a date is estimated rather than fixed.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "earliestOn": {
+      "description": "The earliest date the window allows, in the home's local timezone.",
+      "type": "string",
+      "format": "date"
+    },
+    "latestOn": {
+      "description": "The latest date the window allows, in the home's local timezone. Equal to `earliestOn` when the date is fixed.",
+      "type": "string",
+      "format": "date"
+    },
+    "flexibility": {
+      "description": "How firm the window is. `exact` means the date cannot move, `flexible` means it can shift within or beyond the window, and `unknown` means flexibility has not been recorded yet.",
+      "type": "string",
+      "enum": ["exact", "flexible", "unknown"]
+    }
+  },
+  "required": ["earliestOn", "latestOn", "flexibility"]
+}

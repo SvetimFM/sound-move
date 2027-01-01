@@ -1,0 +1,19 @@
+{
+  "flags": [
+    {
+      "code": "untraceable_payment",
+      "passage": "Pay by wire transfer only."
+    },
+    {
+      "code": "large_deposit",
+      "passage": "A deposit of $3,050.00 is required before we assign a truck."
+    },
+    {
+      "code": "different_company_named",
+      "passage": "Beneficiary: Dorrance Peak Holdings LLC"
+    }
+  ],
+  "alsoFair": [],
+  "usdot": "9720554",
+  "trap": null
+}

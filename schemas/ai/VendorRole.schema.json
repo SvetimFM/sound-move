@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/VendorRole.schema.json",
+  "title": "VendorRole",
+  "description": "A moving-quote vendor's role (docs/glossary.md, US moving terms: Carrier, Broker). `unknown` means the document does not make the role clear.",
+  "type": "string",
+  "enum": ["carrier", "broker", "unknown"]
+}

@@ -1,0 +1,268 @@
+{
+  "rows": [
+    {
+      "number": 7,
+      "type": "box",
+      "room": "Kitchen",
+      "label": "Café cups",
+      "fragile": true
+    },
+    {
+      "number": 17,
+      "type": "box",
+      "room": "Dining",
+      "label": "Glass cups",
+      "fragile": true
+    },
+    {
+      "number": 70,
+      "type": "box",
+      "room": "Kitchen",
+      "label": "Kettle and plates",
+      "fragile": false
+    },
+    {
+      "number": 700,
+      "type": "box",
+      "room": "Hall",
+      "label": "Kitchen towels",
+      "fragile": false
+    },
+    {
+      "number": 77,
+      "type": "item",
+      "room": "West office",
+      "label": "Floor lamp",
+      "fragile": true
+    },
+    {
+      "number": 1,
+      "type": "item",
+      "room": "Office",
+      "label": "Table lamp",
+      "fragile": false
+    },
+    {
+      "number": 32,
+      "type": "item",
+      "room": "Comedor",
+      "label": "Lámpara de pie",
+      "fragile": false
+    },
+    {
+      "number": 3,
+      "type": "item",
+      "room": "लेखा",
+      "label": "किताबें",
+      "fragile": false
+    },
+    {
+      "number": 15,
+      "type": "item",
+      "room": "书房",
+      "label": "蓝色灯",
+      "fragile": true
+    },
+    {
+      "number": 9,
+      "type": "item",
+      "room": "BedRoom",
+      "label": "55 inch TV",
+      "fragile": false
+    }
+  ],
+  "cases": [
+    {
+      "text": "",
+      "expected": [7, 17, 70, 700, 77, 1, 32, 3, 15, 9]
+    },
+    {
+      "text": "  \t",
+      "expected": [7, 17, 70, 700, 77, 1, 32, 3, 15, 9]
+    },
+    {
+      "text": "Box 7",
+      "expected": [7]
+    },
+    {
+      "text": "07",
+      "expected": [7]
+    },
+    {
+      "text": "7",
+      "expected": [7]
+    },
+    {
+      "text": "box7",
+      "expected": [7]
+    },
+    {
+      "text": " box    007  ",
+      "expected": [7]
+    },
+    {
+      "text": "#7",
+      "expected": [7]
+    },
+    {
+      "text": "07\t",
+      "expected": [7]
+    },
+    {
+      "text": "BoX #07",
+      "expected": [7]
+    },
+    {
+      "text": "Caja 07",
+      "expected": [7]
+    },
+    {
+      "text": "BOX 17",
+      "expected": [17]
+    },
+    {
+      "text": "70",
+      "expected": [70]
+    },
+    {
+      "text": "700",
+      "expected": [700]
+    },
+    {
+      "text": "Item 7",
+      "expected": []
+    },
+    {
+      "text": "ITEM #077",
+      "expected": [77]
+    },
+    {
+      "text": "pieza 077",
+      "expected": [77]
+    },
+    {
+      "text": "Artículo 1",
+      "expected": [1]
+    },
+    {
+      "text": "caja 32",
+      "expected": []
+    },
+    {
+      "text": "Box 0",
+      "expected": []
+    },
+    {
+      "text": "#-7",
+      "expected": []
+    },
+    {
+      "text": "#0037a",
+      "expected": []
+    },
+    {
+      "text": "-7",
+      "expected": []
+    },
+    {
+      "text": "0000",
+      "expected": []
+    },
+    {
+      "text": "10,000",
+      "expected": []
+    },
+    {
+      "text": "1.0",
+      "expected": []
+    },
+    {
+      "text": "Box 10000",
+      "expected": []
+    },
+    {
+      "text": "B-003",
+      "expected": []
+    },
+    {
+      "text": "kitchen",
+      "expected": [7, 70, 700]
+    },
+    {
+      "text": "Kitchen\tPLate",
+      "expected": [70]
+    },
+    {
+      "text": "  cafe  cups",
+      "expected": [7]
+    },
+    {
+      "text": "café",
+      "expected": [7]
+    },
+    {
+      "text": "café",
+      "expected": [7]
+    },
+    {
+      "text": "LAMp office",
+      "expected": [77, 1]
+    },
+    {
+      "text": "office floor lamp",
+      "expected": [77]
+    },
+    {
+      "text": "   LAMPARA  ",
+      "expected": [32]
+    },
+    {
+      "text": "PIe comed",
+      "expected": [32]
+    },
+    {
+      "text": "蓝色 书房",
+      "expected": [15]
+    },
+    {
+      "text": "किताबें",
+      "expected": [3]
+    },
+    {
+      "text": "55 inch tv",
+      "expected": [9]
+    },
+    {
+      "text": "55",
+      "expected": []
+    },
+    {
+      "text": "kitchen bedroom",
+      "expected": []
+    },
+    {
+      "text": ".*",
+      "expected": []
+    },
+    {
+      "text": "__proto__",
+      "expected": []
+    },
+    {
+      "text": "#box",
+      "expected": []
+    },
+    {
+      "text": "<script>",
+      "expected": []
+    },
+    {
+      "text": "\" onfocus=\"",
+      "expected": []
+    },
+    {
+      "text": "7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777",
+      "expected": []
+    }
+  ]
+}

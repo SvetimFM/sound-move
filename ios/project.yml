@@ -1,0 +1,192 @@
+name: Homer
+options:
+  bundleIdPrefix: fm.svetim
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: U7ZH28L48F
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    # Gates `#if HOMER_CLOUDKIT_ENTITLED` (AppEnvironment.makeSyncer): only a build with the real
+    # CloudKit container entitlement should ever construct a `CKContainer`, since doing so
+    # without a matching entitlement can trap instead of failing gracefully. A user-defined
+    # setting, rather than putting the condition directly in SWIFT_ACTIVE_COMPILATION_CONDITIONS,
+    # so unsigned builds can override just this one value to empty - `pnpm ios:build`,
+    # .github/workflows/ios.yml, and any ad hoc simulator run all pass
+    # `HOMER_CLOUDKIT_FLAG=` - without needing to know the rest of this setting's contents.
+    HOMER_CLOUDKIT_FLAG: HOMER_CLOUDKIT_ENTITLED
+    SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) $(HOMER_CLOUDKIT_FLAG)"
+    # Shared by every target (including HomerShare) so an app extension's CFBundleVersion
+    # matches its containing app's - otherwise just a build warning, but one worth not having.
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+  configs:
+    # XcodeGen (unlike Xcode's own "New Project" templates) does not add `DEBUG` to the Debug
+    # configuration on its own - it has to be requested explicitly, here. Without this, every
+    # `#if DEBUG` block in the app (DebugLaunchSupport.swift's screenshot-seeding flags) silently
+    # compiles out of every build, Debug included, which is how this phase's screenshot harness
+    # was found to be completely inert even in a plain `pnpm ios:build`.
+    Debug:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) $(HOMER_CLOUDKIT_FLAG) DEBUG"
+      # TestFlight brief / ADR-0008: "Release and TestFlight builds use the production App
+      # Attest environment. Debug builds on a device use development." Substituted into
+      # Homer.entitlements as com.apple.developer.devicecheck.appattest-environment.
+      HOMER_APP_ATTEST_ENVIRONMENT: development
+    Release:
+      HOMER_APP_ATTEST_ENVIRONMENT: production
+
+packages:
+  HomerContracts:
+    path: Packages/HomerContracts
+  HomerDomain:
+    path: Packages/HomerDomain
+  HomerData:
+    path: Packages/HomerData
+  HomerGateway:
+    path: Packages/HomerGateway
+
+targets:
+  Homer:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Homer
+    # Debug only: Secrets.xcconfig is gitignored (never a real token in Release, or in git at
+    # all - docs/briefs/phase-1b-ios-quote-flow.md). CI copies Secrets.example.xcconfig to this
+    # path before generating the project, so this reference always resolves to *some* file; a
+    # fresh local checkout needs the same copy made once, by hand, before the first
+    # `pnpm ios:project`. Deliberately NOT also given a same-named target-level default: a
+    # build setting defined directly on a target always outranks one from a referenced xcconfig
+    # file, so Debug's HOMER_GATEWAY_BASE_URL/HOMER_GATEWAY_DEV_TOKEN must come *only* from this
+    # file, with nothing else in this spec touching those two keys for the Debug config.
+    #
+    # Release: Config/Release.xcconfig is committed (non-secret - just the deployed gateway's
+    # public base URL, TestFlight brief: "committed in a non-secret xcconfig"). It sets only
+    # HOMER_GATEWAY_BASE_URL; HOMER_GATEWAY_DEV_TOKEN for Release comes *only* from this target's
+    # own per-config setting below, which (being set directly on the target) outranks anything
+    # a configFile could set, so a Release build can never carry a dev token even if a future
+    # edit to Release.xcconfig tried to set one.
+    configFiles:
+      Debug: Config/Secrets.xcconfig
+      Release: Config/Release.xcconfig
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: fm.svetim.homer
+        PRODUCT_NAME: Homer
+        # Off, with an explicit hand-written Info.plist instead: Xcode's INFOPLIST_KEY_*
+        # convenience mechanism only recognizes a fixed set of Apple-defined keys and silently
+        # drops anything else (confirmed by building and inspecting the result), which makes it
+        # unusable for custom keys like HomerGatewayBaseURL/HomerGatewayDevToken below.
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Homer/Info.plist
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Homer/Homer.entitlements
+      configs:
+        # A Release Info.plist must never carry a token (checked by .github/workflows/ios.yml) -
+        # set here, at the target's per-config level, which outranks any configFile, including
+        # Config/Release.xcconfig above (which sets HOMER_GATEWAY_BASE_URL only - the real
+        # deployed gateway's base URL is not a secret and is meant to ship in Release).
+        Release:
+          HOMER_GATEWAY_DEV_TOKEN: ""
+    dependencies:
+      - package: HomerContracts
+      - package: HomerDomain
+      - package: HomerData
+      - package: HomerGateway
+      - target: HomerShare
+        embed: true
+
+  # The extension shares the pure message reader and the protected batch writer.
+  # It has no GRDB, CloudKit, key access or gateway dependency.
+  HomerShare:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: HomerShare
+      - path: Packages/HomerData/Sources/HomerData/SharedQueue.swift
+      - path: Packages/HomerData/Sources/HomerData/SharePreparation.swift
+    dependencies:
+      - package: HomerDomain
+    settings:
+      base:
+        APPLICATION_EXTENSION_API_ONLY: YES
+        PRODUCT_BUNDLE_IDENTIFIER: fm.svetim.homer.HomerShare
+        PRODUCT_NAME: HomerShare
+        INFOPLIST_FILE: HomerShare/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: HomerShare/HomerShare.entitlements
+        SKIP_INSTALL: YES
+
+  # Compile the production views and stores in a separate, simulator-only app.
+  # It has no signing entitlements, share extension or gateway configuration.
+  HomerRehearsal:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Homer
+    settings:
+      base:
+        SUPPORTED_PLATFORMS: iphonesimulator
+        PRODUCT_BUNDLE_IDENTIFIER: fm.svetim.homer.rehearsal
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Homer/Info.plist
+        HOMER_CLOUDKIT_FLAG: ""
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "HOMER_REHEARSAL"
+        DEVELOPMENT_TEAM: ""
+        SKIP_INSTALL: YES
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "HOMER_REHEARSAL DEBUG"
+    dependencies:
+      - package: HomerContracts
+      - package: HomerDomain
+      - package: HomerData
+      - package: HomerGateway
+
+  HomerUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: HomerUITests
+    settings:
+      base:
+        SUPPORTED_PLATFORMS: iphonesimulator
+        PRODUCT_BUNDLE_IDENTIFIER: fm.svetim.homer.rehearsal.uitests
+        TEST_TARGET_NAME: HomerRehearsal
+        GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - target: HomerRehearsal
+
+schemes:
+  Homer:
+    build:
+      targets:
+        Homer: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  HomerRehearsal:
+    build:
+      targets:
+        HomerRehearsal: [run, test]
+        HomerUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - name: HomerUITests
+          parallelizable: false

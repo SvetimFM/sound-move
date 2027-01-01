@@ -1,0 +1,832 @@
+{
+  "readings": [
+    {
+      "title": "Prior estimate",
+      "text": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "fields": {
+        "vendor": "Example Transfer LLC",
+        "role": "carrier",
+        "identifier": "HG000729",
+        "total": "485000",
+        "quoteType": "binding",
+        "deposit": "25025",
+        "pickup": "2027-06-17/2027-06-17",
+        "delivery": "2027-06-22/2027-06-25",
+        "valuation": "full_value",
+        "cancellationOn": "2027-06-14"
+      },
+      "unresolved": [],
+      "topics": []
+    },
+    {
+      "title": "Agreement with wider windows",
+      "text": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.",
+      "fields": {
+        "vendor": "Example Transfer LLC",
+        "role": "carrier",
+        "identifier": "HG000729",
+        "total": "522000",
+        "quoteType": "binding",
+        "deposit": "25025",
+        "pickup": "2027-06-17/2027-06-19",
+        "delivery": "2027-06-22/2027-07-02",
+        "valuation": "released_value",
+        "cancellationOn": "2027-06-10"
+      },
+      "unresolved": [],
+      "topics": ["refund", "extras"]
+    },
+    {
+      "title": "Controlled labels",
+      "text": "Company Name: Fictional Goods\nCompany role: Broker\nTransporting carrier: Example Truck LLC\nUSDOT #: 001289\nDeposit required: USD 100.10\nTotal estimated charges: 2,815.01 USD\nQuote Type: binding not-to-exceed\nPick-up window: 02/25/2028 through 02/29/2028\nDelivery Dates: 2028-03-01\nProtection: Released Value Protection\nPayment method: Cash only\nCancellation deadline: Feb. 11, 2028\nCancellation terms: Ask by noon",
+      "fields": {
+        "vendor": "Fictional Goods",
+        "role": "broker",
+        "carrier": "Example Truck LLC",
+        "identifier": "USDOT 001289",
+        "deposit": "10010",
+        "total": "281501",
+        "quoteType": "binding_not_to_exceed",
+        "pickup": "2028-02-25/2028-02-29",
+        "delivery": "2028-03-01/2028-03-01",
+        "valuation": "released_value",
+        "cashOnly": "true",
+        "cancellationOn": "2028-02-11",
+        "terms": "Ask by noon"
+      },
+      "unresolved": [],
+      "topics": ["refund"]
+    },
+    {
+      "title": "Unknown phrasing points only",
+      "text": "We may assign a broker.\nThe carrier may subcontract.\nNo cash is required.\nDelivery may be delayed.\nDeposit is refundable.\nNo stair surcharge.\nCheck liability for damaged items and the arbitration process.",
+      "fields": {},
+      "unresolved": [],
+      "topics": ["parties", "payment", "dates", "refund", "extras", "protection", "resolution"]
+    },
+    {
+      "title": "CRLF white space",
+      "text": "\r\n Company: Example Inc.\r\n\r\n Estimated total cost: $490.05\r\n Pick up date: 12/31/2028\r\n",
+      "fields": {
+        "vendor": "Example Inc.",
+        "total": "49005",
+        "pickup": "2028-12-31/2028-12-31"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Do not interpret unlabeled prose",
+      "text": "A total of $5,220 is possible.\nPickup on June 17 and we can deliver by July 2.",
+      "fields": {},
+      "unresolved": [],
+      "topics": ["dates"]
+    },
+    {
+      "title": "Do not infer cancellation",
+      "text": "Deposit: $120\nYour deposit becomes non-refundable on June 8, 2027.",
+      "fields": {
+        "deposit": "12000"
+      },
+      "unresolved": [],
+      "topics": ["refund"]
+    },
+    {
+      "title": "Duplicate conflict",
+      "text": "Total: $4,850\nContract total: $5,220\nDeposit: $500",
+      "fields": {
+        "deposit": "50000"
+      },
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Role conflict",
+      "text": "Role: broker\nRole: motor carrier\nCarrier name: Example Truck",
+      "fields": {
+        "carrier": "Example Truck"
+      },
+      "unresolved": ["role"],
+      "topics": null
+    },
+    {
+      "title": "Currency conflict",
+      "text": "Total: $4,850\nTotal: 4,850.00 USD",
+      "fields": {
+        "total": "485000"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Truncation cannot choose",
+      "text": "Total: $500\nTotal: $500\nTotal: $500\nTotal: $500\nTotal: $500\nTotal: $500\n",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Multiple identifiers",
+      "text": "USDOT: 001122\nMC: 899",
+      "fields": {},
+      "unresolved": ["identifier"],
+      "topics": null
+    },
+    {
+      "title": "Percentage deposit",
+      "text": "Deposit amount: 10%\nBalance due on pickup: $200",
+      "fields": {},
+      "unresolved": ["deposit"],
+      "topics": null
+    },
+    {
+      "title": "Explicit zero",
+      "text": "Deposit: USD 0\nTotal estimate: $0.00",
+      "fields": {
+        "total": "0",
+        "deposit": "0"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "No contact info",
+      "text": "Company: contact@fiction.invalid\nCarrier: <style>\nCancellation policy: 42 Example Street",
+      "fields": {},
+      "unresolved": ["vendor", "carrier", "terms"],
+      "topics": null
+    },
+    {
+      "title": "No credentials",
+      "text": "Cancellation policy: Gate code 7182\nCompany: Rides test‮\nMC: 1#4",
+      "fields": {},
+      "unresolved": ["vendor", "identifier", "terms"],
+      "topics": null
+    },
+    {
+      "title": "Home info outside fields",
+      "text": "123 Example Street\nGate code 7182\nTotal: $114.25",
+      "fields": {
+        "total": "11425"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Multiple blank terms",
+      "text": "Company: TBD\nTotal: \nDeposit:\nPickup: Not set\nDelivery window: pending",
+      "fields": {},
+      "unresolved": ["vendor", "total", "deposit", "pickup", "delivery"],
+      "topics": null
+    },
+    {
+      "title": "Out-of-order and pasted markup",
+      "text": "[[page 8]]\nUnknown: text\nGrand Total: $1,200.99\nEstimate Type: hourly\nMC Number: 60399",
+      "fields": {
+        "identifier": "MC 60399",
+        "total": "120099",
+        "quoteType": "hourly"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Currency grouped",
+      "text": "Total: $9,999,999.99",
+      "fields": {
+        "total": "999999999"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Open amount 20",
+      "text": "Total: 20%",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 21",
+      "text": "Total: 100",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 22",
+      "text": "Total: $3,20.99",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 23",
+      "text": "Total: -$1.23",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 24",
+      "text": "Total: $15/hr",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 25",
+      "text": "Total: 50.2 CAD",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 26",
+      "text": "Total: $3,000 plus fees",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 27",
+      "text": "Total: $2–$4",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 28",
+      "text": "Total: $1,500 or $1,600",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 29",
+      "text": "Total: $1.999",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 30",
+      "text": "Total: $1,200.00*",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 31",
+      "text": "Total: $10,000,000.00",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 32",
+      "text": "Total: $1\nTotal: To follow",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 33",
+      "text": "Total: 1e3 USD",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 34",
+      "text": "Total: €200",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 35",
+      "text": "Total: $１１０",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "Open amount 36",
+      "text": "Total: $2‮",
+      "fields": {},
+      "unresolved": ["total"],
+      "topics": null
+    },
+    {
+      "title": "US windows 37",
+      "text": "Delivery: 2028-02-29",
+      "fields": {
+        "delivery": "2028-02-29/2028-02-29"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 38",
+      "text": "Delivery: 1/2/2029",
+      "fields": {
+        "delivery": "2029-01-02/2029-01-02"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 39",
+      "text": "Delivery: 1/2/2029 – 1/6/2029",
+      "fields": {
+        "delivery": "2029-01-02/2029-01-06"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 40",
+      "text": "Delivery: July 3, 2027",
+      "fields": {
+        "delivery": "2027-07-03/2027-07-03"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 41",
+      "text": "Delivery: July 3 to 5, 2027",
+      "fields": {
+        "delivery": "2027-07-03/2027-07-05"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 42",
+      "text": "Delivery: July 3 through July 5, 2027",
+      "fields": {
+        "delivery": "2027-07-03/2027-07-05"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 43",
+      "text": "Delivery: Jul. 30–Aug. 3, 2028",
+      "fields": {
+        "delivery": "2028-07-30/2028-08-03"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 44",
+      "text": "Delivery: Dec 29, 2027 to Jan 1, 2028",
+      "fields": {
+        "delivery": "2027-12-29/2028-01-01"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 45",
+      "text": "Delivery: February 28—29, 2028",
+      "fields": {
+        "delivery": "2028-02-28/2028-02-29"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "US windows 46",
+      "text": "Delivery: 2027-08-01 through 2027-08-02",
+      "fields": {
+        "delivery": "2027-08-01/2027-08-02"
+      },
+      "unresolved": [],
+      "topics": null
+    },
+    {
+      "title": "Open date 47",
+      "text": "Delivery: 2027-02-29",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 48",
+      "text": "Delivery: June 31, 2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 49",
+      "text": "Delivery: September 5",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 50",
+      "text": "Delivery: June 5–2, 2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 51",
+      "text": "Delivery: Dec 31 – Jan 2, 2028",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 52",
+      "text": "Delivery: May 7, 27",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 53",
+      "text": "Delivery: Mar. 8",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 54",
+      "text": "Delivery: Feb 29, 2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 55",
+      "text": "Delivery: 2027-02-28 to 2027-02-29",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 56",
+      "text": "Delivery: 1/1/27",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 57",
+      "text": "Delivery: 2027-1-1",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 58",
+      "text": "Delivery: 06/31/2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 59",
+      "text": "Delivery: around June 2, 2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 60",
+      "text": "Delivery: 06/01/2027–06/05/2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 61",
+      "text": "Delivery: June 1-6",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 62",
+      "text": "Delivery: 06/07/2027 or 06/08/2027",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 63",
+      "text": "Delivery: 2027-01-02 to 2027-01-01",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 64",
+      "text": "Delivery: 12 business days",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 65",
+      "text": "Delivery: 2027-09-06 8:30",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 66",
+      "text": "Delivery: Next Friday",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 67",
+      "text": "Delivery: 2027-02-30",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 68",
+      "text": "Delivery: June 14 until June 24",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 69",
+      "text": "Delivery: 12/31/1899",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 70",
+      "text": "Delivery: 03/31/2200",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "Open date 71",
+      "text": "Delivery: Feb. 28, 2100 to Feb. 29, 2100",
+      "fields": {},
+      "unresolved": ["delivery"],
+      "topics": null
+    },
+    {
+      "title": "No cancellation range",
+      "text": "Cancel by: May 17–22, 2027",
+      "fields": {},
+      "unresolved": ["cancellationOn"],
+      "topics": null
+    },
+    {
+      "title": "Do not infer the estimate type",
+      "text": "Estimate type: Subject to crew approval\nValuation: Chosen at pickup",
+      "fields": {},
+      "unresolved": ["quoteType", "valuation"],
+      "topics": null
+    },
+    {
+      "title": "Dates near office",
+      "text": "Company: Example Line\nAddress: 321 Maple Avenue\nPayment terms: Get written confirmation\nArrival: possible extra fee.",
+      "fields": {
+        "vendor": "Example Line"
+      },
+      "unresolved": ["cashOnly"],
+      "topics": ["payment", "extras"]
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Product journey",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.",
+      "today": "2027-05-29",
+      "priorities": ["payment", "dates", "refund"],
+      "cents": 37000,
+      "pickup": 2,
+      "delivery": 7,
+      "status": "upcoming"
+    },
+    {
+      "title": "Cancel by today",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.",
+      "today": "2027-06-10",
+      "priorities": ["payment", "refund", "dates"],
+      "cents": 37000,
+      "pickup": 2,
+      "delivery": 7,
+      "status": "today"
+    },
+    {
+      "title": "Cancellation date passed",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.",
+      "today": "2027-06-11",
+      "priorities": ["payment", "refund", "dates"],
+      "cents": 37000,
+      "pickup": 2,
+      "delivery": 7,
+      "status": "past"
+    },
+    {
+      "title": "Exact cents",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850.01\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["payment"],
+      "cents": 1,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Zero deposit",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $0.00\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["refund"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Less by one cent",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,849.99\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["payment"],
+      "cents": -1,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Year hidden in shortened labels",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2028\nDelivery: June 22–25, 2028\nValuation: Full value\nCancel by: June 14, 2028",
+      "today": "2027-05-29",
+      "priorities": ["dates", "refund"],
+      "cents": 0,
+      "pickup": 366,
+      "delivery": 366,
+      "status": "upcoming"
+    },
+    {
+      "title": "Moved start only",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 21–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["dates"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Earlier delivery",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–24, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["dates"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": -1,
+      "status": "upcoming"
+    },
+    {
+      "title": "Office changed",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Other Example LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["parties"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Different exact label",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer Inc. LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["parties"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "New carrier",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027\nCarrier: Other Example",
+      "today": "2027-05-29",
+      "priorities": ["parties"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Serious offer changes first",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Other Example LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.\nPayment method: Cash only",
+      "today": "2027-05-29",
+      "priorities": ["parties", "payment", "dates"],
+      "cents": 37000,
+      "pickup": 2,
+      "delivery": 7,
+      "status": "upcoming"
+    },
+    {
+      "title": "Terms missing",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nDeposit: $600",
+      "today": "2027-05-29",
+      "priorities": ["parties", "payment", "dates"],
+      "cents": null,
+      "pickup": null,
+      "delivery": null,
+      "status": "unstated"
+    },
+    {
+      "title": "Conflicting prices",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027\nTotal: $5,220",
+      "today": "2027-05-29",
+      "priorities": ["payment"],
+      "cents": null,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Unchanged typed fields plus charges",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027\nNo extra charge is included for a shuttle.\nArbitration is optional.",
+      "today": "2027-05-29",
+      "priorities": ["extras", "resolution"],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "All fields identical",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": [],
+      "cents": 0,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    },
+    {
+      "title": "Oral statement only",
+      "previous": null,
+      "next": "Price not known.",
+      "today": "2027-01-01",
+      "priorities": ["payment", "parties", "dates"],
+      "cents": null,
+      "pickup": null,
+      "delivery": null,
+      "status": "unstated"
+    },
+    {
+      "title": "No prior copy",
+      "previous": null,
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17–19, 2027\nDelivery: June 22 – July 2, 2027\nValuation: Released value\nCancel by: June 10, 2027\nDeposit becomes nonrefundable at noon.\nThere is no shuttle fee.\nOnly if additional packing is needed. Check the original.",
+      "today": "2027-05-29",
+      "priorities": ["protection", "refund", "extras"],
+      "cents": null,
+      "pickup": null,
+      "delivery": null,
+      "status": "upcoming"
+    },
+    {
+      "title": "Only a charge was added",
+      "previous": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $4,850\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "next": "Company: Example Transfer LLC\nRole: carrier\nWA permit: HG000729\nTotal: $5,220\nEstimate type: Binding\nDeposit: $250.25\nPickup: June 17, 2027\nDelivery: June 22–25, 2027\nValuation: Full value\nCancel by: June 14, 2027",
+      "today": "2027-05-29",
+      "priorities": ["payment"],
+      "cents": 37000,
+      "pickup": 0,
+      "delivery": 0,
+      "status": "upcoming"
+    }
+  ]
+}

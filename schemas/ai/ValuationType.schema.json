@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/ValuationType.schema.json",
+  "title": "ValuationType",
+  "description": "The liability protection a moving quote offers for loss or damage (docs/glossary.md, US moving terms: Released Value Protection, Full Value Protection). `other` covers a named valuation scheme that is neither of those (for example third-party insurance). `unknown` means the document does not state this.",
+  "type": "string",
+  "enum": ["released_value", "full_value", "other", "unknown"]
+}

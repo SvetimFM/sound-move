@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/QuoteInventoryItem.schema.json",
+  "title": "QuoteInventoryItem",
+  "description": "One item (or counted group of identical items) listed on a moving quote's inventory (docs/glossary.md: Item; US moving terms: Inventory (mover's)).",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "description": {
+      "description": "The item or item group as written or lightly cleaned up from the document (for example \"Sofa\" or \"Boxes - books\").",
+      "type": "string"
+    },
+    "quantity": {
+      "description": "How many of this item the document lists. Null when the document does not give a count (for example a single named item with no stated quantity).",
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "span": {
+      "description": "Where this item was found in the source document. Null when no specific supporting quote is available.",
+      "anyOf": [{ "$ref": "./Span.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": ["description", "quantity", "span"]
+}

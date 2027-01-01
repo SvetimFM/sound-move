@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughAction.schema.json",
+  "title": "WalkthroughAction",
+  "description": "The discriminated union of everything a walkthrough_step response can do this step, keyed on `type`: propose an item, guide the user to look somewhere, ask a question, leave a note for itself, or report room coverage. New action types may be added later; an older app ignores a type it does not recognize.",
+  "oneOf": [
+    { "$ref": "./WalkthroughProposeItemAction.schema.json" },
+    { "$ref": "./WalkthroughGuideAction.schema.json" },
+    { "$ref": "./WalkthroughAskUserAction.schema.json" },
+    { "$ref": "./WalkthroughNoteAction.schema.json" },
+    { "$ref": "./WalkthroughRoomStatusAction.schema.json" }
+  ],
+  "discriminator": { "propertyName": "type" }
+}

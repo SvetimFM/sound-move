@@ -1,0 +1,32 @@
+{
+  "item": {
+    "label": "Bowls",
+    "category": "kitchenware",
+    "quantity": 6,
+    "quantityIsEstimate": true,
+    "fragile": true,
+    "disassemblyNotes": null,
+    "dimensionRange": {
+      "lowIn": 6,
+      "highIn": 9,
+      "confidence": 0.6,
+      "method": "inventory"
+    },
+    "volume": {
+      "lowCuFt": 0.6,
+      "highCuFt": 1.8,
+      "confidence": 0.6,
+      "method": "inventory"
+    },
+    "weight": {
+      "lowLb": 5,
+      "highLb": 7,
+      "confidence": 0.5,
+      "method": "inventory"
+    },
+    "photo": null
+  },
+  "whoPacks": "household",
+  "roomKind": "kitchen",
+  "moveDateWindow": null
+}

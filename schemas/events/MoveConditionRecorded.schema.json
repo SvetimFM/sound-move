@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveConditionRecorded.schema.json",
+  "title": "MoveConditionRecorded",
+  "description": "A user observation of an inventory line or box, optionally backed by an independent capture.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.condition_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "subjectId": {
+      "description": "Item or box id.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "subject": {
+      "description": "Kind of subject.",
+      "type": "string",
+      "enum": ["item", "box"]
+    },
+    "status": {
+      "description": "State observed by the user.",
+      "type": "string",
+      "enum": [
+        "loaded",
+        "withheld",
+        "received",
+        "damaged",
+        "missing",
+        "unchecked",
+        "before_loading",
+        "counted_pickup",
+        "counted_delivery"
+      ]
+    },
+    "captureId": {
+      "description": "Evidence capture, if recorded.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "detail": {
+      "description": "What was observed.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 400
+    },
+    "offerId": {
+      "description": "Active terms when the report was saved. Null for moves with no selected offer.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "tally": {
+      "description": "For a counted inventory group only. Each update gives a complete count at that stage.",
+      "anyOf": [
+        {
+          "$ref": "../common/PieceTally.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "type",
+    "moveId",
+    "subjectId",
+    "subject",
+    "status",
+    "captureId",
+    "detail",
+    "offerId",
+    "tally"
+  ]
+}

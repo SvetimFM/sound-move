@@ -1,0 +1,55 @@
+{
+  "boxNumber": 12,
+  "roomKind": "kitchen",
+  "planned": [
+    {
+      "ref": 1,
+      "label": "Dinner plates",
+      "quantity": 4,
+      "fragile": true,
+      "weight": {
+        "lowLb": 4,
+        "highLb": 8,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    },
+    {
+      "ref": 2,
+      "label": "Mugs",
+      "quantity": 3,
+      "fragile": true,
+      "weight": {
+        "lowLb": 2,
+        "highLb": 4,
+        "confidence": 0.6,
+        "method": "Inventory"
+      }
+    }
+  ],
+  "expected": [
+    {
+      "ref": 1,
+      "label": "Dinner plates",
+      "quantity": 4
+    },
+    {
+      "ref": 2,
+      "label": "Mugs",
+      "quantity": 3
+    }
+  ],
+  "guidance": ["fragile"],
+  "steps": [
+    {
+      "images": ["view-0.jpg"],
+      "script": {
+        "recordContents": [],
+        "guides": [],
+        "questions": [],
+        "notes": [],
+        "boxStatus": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "matched": [
+    { "label": "Dresser", "category": "furniture", "householdQuantity": 1, "quotedQuantity": 1 }
+  ],
+  "missing": [
+    { "label": "Sofa", "category": "furniture", "householdQuantity": 1, "quotedQuantity": 0 }
+  ],
+  "extra": [{ "description": "Upright piano", "quantity": 1 }],
+  "quotedBoxCount": 18,
+  "estimatedBoxCount": 34
+}

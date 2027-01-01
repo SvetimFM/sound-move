@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleWorksheets.schema.json",
+  "title": "SeattleWorksheets",
+  "description": "Additional reviewed facts in portable guide version 2. No payment credentials, photos or provider permissions.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "calls": {
+      "description": "Recorded results of independent company inquiries. No phone numbers.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleCall.schema.json"
+      },
+      "maxItems": 240
+    },
+    "measurements": {
+      "description": "Shipment figures reported with an offer or an extra request.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleMeasurement.schema.json"
+      },
+      "maxItems": 1040
+    },
+    "sizes": {
+      "description": "Household ranges for a single loose inventory line, in cubic feet, pounds and inches.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleSize.schema.json"
+      },
+      "maxItems": 1000
+    },
+    "needs": {
+      "description": "Current household access and service needs for this route.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleNeeds.schema.json"
+      },
+      "maxItems": 1
+    },
+    "scopes": {
+      "description": "Reviewed inventory and charge treatment, one worksheet per offer.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleScope.schema.json"
+      },
+      "maxItems": 40
+    },
+    "reservations": {
+      "description": "Equipment, storage or labor bookings and revisions.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleReservation.schema.json"
+      },
+      "maxItems": 150
+    },
+    "earlierDates": {
+      "description": "Earlier dates that the household replaced. Latest values live on the profile.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattlePriorDate.schema.json"
+      },
+      "maxItems": 300
+    },
+    "losses": {
+      "description": "Loss values and repair estimates, separate from a requested remedy.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattleValue.schema.json"
+      },
+      "maxItems": 1500
+    },
+    "placements": {
+      "description": "New room and optional care date for a received loose piece.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/SeattlePlacement.schema.json"
+      },
+      "maxItems": 1000
+    }
+  },
+  "required": [
+    "calls",
+    "measurements",
+    "sizes",
+    "needs",
+    "scopes",
+    "reservations",
+    "earlierDates",
+    "losses",
+    "placements"
+  ]
+}

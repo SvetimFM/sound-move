@@ -1,0 +1,561 @@
+{
+  "description": "Synthetic reservation snippets. Preserve these booking lines or omit them on both device and gateway before preparing model input.",
+  "cases": [
+    {
+      "input": "Company: +1 (206) 555-0140",
+      "keep": false
+    },
+    {
+      "input": "Company: 206 555 0140",
+      "keep": false
+    },
+    {
+      "input": "Company: 206.555.0140",
+      "keep": false
+    },
+    {
+      "input": "Company: (206) 555‑0140",
+      "keep": false
+    },
+    {
+      "input": "Company: 206-555-0140",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample 2065550140",
+      "keep": false
+    },
+    {
+      "input": "Company: ２０６５５５０１４０",
+      "keep": false
+    },
+    {
+      "input": "Company: ٢٠٦٥٥٥٠١٤٠",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample 206 555 0140",
+      "keep": false
+    },
+    {
+      "input": "Company: Contact: 555 0140",
+      "keep": false
+    },
+    {
+      "input": "Company: Call me 555 0140",
+      "keep": false
+    },
+    {
+      "input": "Company: ☎︎ 555-0140",
+      "keep": false
+    },
+    {
+      "input": "Company: person@example.org",
+      "keep": false
+    },
+    {
+      "input": "Company: Test@company",
+      "keep": false
+    },
+    {
+      "input": "Company: Full＠example.org",
+      "keep": false
+    },
+    {
+      "input": "Company: tel:+12065550140",
+      "keep": false
+    },
+    {
+      "input": "Company: https://example.org",
+      "keep": false
+    },
+    {
+      "input": "Company: www.example.org",
+      "keep": false
+    },
+    {
+      "input": "Company: Test.org/about",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample, 12 Pine Street",
+      "keep": false
+    },
+    {
+      "input": "Company: 111 Example Ave NE",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample 300 E Union St.",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample 300 N First Place",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample 25 Test Way",
+      "keep": false
+    },
+    {
+      "input": "Company: Office 99 Broadway Suite 2",
+      "keep": false
+    },
+    {
+      "input": "Company: Sample‮Co",
+      "keep": false
+    },
+    {
+      "input": "Company: Name (206) 55‍5 0140",
+      "keep": false
+    },
+    {
+      "input": "Company: MC123 - hello@example.org",
+      "keep": false
+    },
+    {
+      "input": "Service window: 2028-02-28 - 2028-02-29",
+      "keep": true
+    },
+    {
+      "input": "Vendor: U-Haul",
+      "keep": true
+    },
+    {
+      "input": "Service: Truck",
+      "keep": true
+    },
+    {
+      "input": "Equipment: 15 ft truck",
+      "keep": true
+    },
+    {
+      "input": "Pickup city: Seattle",
+      "keep": true
+    },
+    {
+      "input": "Return city: Bellevue",
+      "keep": true
+    },
+    {
+      "input": "Pickup date: 2027-04-24",
+      "keep": true
+    },
+    {
+      "input": "Return date: 2027-04-26",
+      "keep": true
+    },
+    {
+      "input": "Total: $1,240.50",
+      "keep": true
+    },
+    {
+      "input": "Coverage: Safemove Plus",
+      "keep": true
+    },
+    {
+      "input": "Coverage: Safemove declined",
+      "keep": true
+    },
+    {
+      "input": "Labor hours: 2.5",
+      "keep": true
+    },
+    {
+      "input": "Crew size: 2",
+      "keep": true
+    },
+    {
+      "input": "3 movers for 4 hours",
+      "keep": true
+    },
+    {
+      "input": "Service city: Federal Way",
+      "keep": true
+    },
+    {
+      "input": "From: Seattle, WA",
+      "keep": true
+    },
+    {
+      "input": "To: St. Louis, MO",
+      "keep": true
+    },
+    {
+      "input": "Moving Help",
+      "keep": true
+    },
+    {
+      "input": "PODS reservation",
+      "keep": true
+    },
+    {
+      "input": "Company: Penske Truck Rental",
+      "keep": true
+    },
+    {
+      "input": "Start window: 04/24/2027 to 04/25/2027",
+      "keep": true
+    },
+    {
+      "input": "Service: Labor",
+      "keep": true
+    },
+    {
+      "input": "Equipment: 8 ft",
+      "keep": true
+    },
+    {
+      "input": "Total: USD 150.00",
+      "keep": true
+    },
+    {
+      "input": "Vendor: U-Box",
+      "keep": true
+    },
+    {
+      "input": "End date: 2027-02-13",
+      "keep": true
+    },
+    {
+      "input": "Truck size: 26 ft",
+      "keep": true
+    },
+    {
+      "input": "Pickup date: April 24, 2027",
+      "keep": true
+    },
+    {
+      "input": "Pickup address: 111 Pine St, Seattle, WA 98101",
+      "keep": false
+    },
+    {
+      "input": "Pickup city: 111 Pine St",
+      "keep": false
+    },
+    {
+      "input": "Pickup city: Pine Street",
+      "keep": false
+    },
+    {
+      "input": "Return city: 55 Westlake Ave N",
+      "keep": false
+    },
+    {
+      "input": "Pickup: 1504 6th Avenue",
+      "keep": false
+    },
+    {
+      "input": "Delivery: 88 Lark Drive",
+      "keep": false
+    },
+    {
+      "input": "Origin: 123 W Mercer St",
+      "keep": false
+    },
+    {
+      "input": "Return: 9876 Broadway, Seattle",
+      "keep": false
+    },
+    {
+      "input": "Pickup: 400 1st Ave S, Suite 202",
+      "keep": false
+    },
+    {
+      "input": "Location: 12 North Broadway",
+      "keep": false
+    },
+    {
+      "input": "PODS customer: Example Doe",
+      "keep": false
+    },
+    {
+      "input": "Service contact: 206-555-0123",
+      "keep": false
+    },
+    {
+      "input": "Moving help: example@example.com",
+      "keep": false
+    },
+    {
+      "input": "From: 525 Pine Place, Apt B",
+      "keep": false
+    },
+    {
+      "input": "Pickup address: PO Box 455",
+      "keep": false
+    },
+    {
+      "input": "Truck #145678",
+      "keep": false
+    },
+    {
+      "input": "Truck PIN 8855",
+      "keep": false
+    },
+    {
+      "input": "Coverage: gate code 9912",
+      "keep": false
+    },
+    {
+      "input": "PODS Lockbox: 2433",
+      "keep": false
+    },
+    {
+      "input": "Delivery: ５５５ Pine St",
+      "keep": false
+    },
+    {
+      "input": "Delivery: ４２ East Lake Avenue",
+      "keep": false
+    },
+    {
+      "input": "Booking number: TEST184628",
+      "keep": false
+    },
+    {
+      "input": "Reservation ID: DEMO448",
+      "keep": false
+    },
+    {
+      "input": "Reservation: <document>",
+      "keep": false
+    },
+    {
+      "input": "Pickup: Broadway St.",
+      "keep": false
+    },
+    {
+      "input": "Equipment: alarm code １４１２",
+      "keep": false
+    },
+    {
+      "input": "Seattle 98109",
+      "keep": false
+    },
+    {
+      "input": "Random notes for the crew, call 206 555 0123",
+      "keep": false
+    },
+    {
+      "input": "A separate private line",
+      "keep": false
+    },
+    {
+      "input": "Start date:‮2027-01-10",
+      "keep": false
+    },
+    {
+      "input": "Truck code: passcode 4678",
+      "keep": false
+    },
+    {
+      "input": "Pickup: 123 Main Road",
+      "keep": false
+    },
+    {
+      "input": "Loading: 200 NW Garden Lane",
+      "keep": false
+    },
+    {
+      "input": "Service address: 67 Oak Blvd",
+      "keep": false
+    },
+    {
+      "input": "Helpers at 2706 Sunny Court",
+      "keep": false
+    },
+    {
+      "input": "Customer phone: 2065550117",
+      "keep": false
+    },
+    {
+      "input": "End time: Line\u0000break",
+      "keep": false
+    },
+    {
+      "input": "3 workers for 3.5 hrs",
+      "keep": true
+    },
+    {
+      "input": "Penske Truck Rental confirmation",
+      "keep": true
+    },
+    {
+      "input": "Moving Help booking",
+      "keep": true
+    },
+    {
+      "input": "Reserved equipment: 6 x 12 trailer",
+      "keep": true
+    },
+    {
+      "input": "Return: Bellevue",
+      "keep": true
+    },
+    {
+      "input": "Delivery of empty container: 9/9/2027",
+      "keep": true
+    },
+    {
+      "input": "Estimated total $500",
+      "keep": true
+    },
+    {
+      "input": "Rental total charges: USD 55.00",
+      "keep": true
+    },
+    {
+      "input": "Origin city: Montréal",
+      "keep": true
+    },
+    {
+      "input": "End window: 2027-04-03 to 2027-04-06",
+      "keep": true
+    },
+    {
+      "input": "Drop off: Federal Way, WA",
+      "keep": true
+    },
+    {
+      "input": "Company: Seattle Box & Labor",
+      "keep": true
+    },
+    {
+      "input": "Service: storage",
+      "keep": true
+    },
+    {
+      "input": "Protection plan: Contents protection only",
+      "keep": true
+    },
+    {
+      "input": "Vendor contact: Valerie Test",
+      "keep": false
+    },
+    {
+      "input": "Reservation confirmed for Example Person",
+      "keep": false
+    },
+    {
+      "input": "Confirmation: TEST1235",
+      "keep": false
+    },
+    {
+      "input": "PODS rental TEST900012",
+      "keep": false
+    },
+    {
+      "input": "Notes from the customer about a trailer",
+      "keep": false
+    },
+    {
+      "input": "From: behind the red door",
+      "keep": false
+    },
+    {
+      "input": "Job: 8123 Queen Anne",
+      "keep": false
+    },
+    {
+      "input": "Pickup: 2604 E Capitol",
+      "keep": false
+    },
+    {
+      "input": "Job: Bay 355 First St",
+      "keep": false
+    },
+    {
+      "input": "Loading: 9440 SW 80th St",
+      "keep": false
+    },
+    {
+      "input": "Service: PIN 5122",
+      "keep": false
+    },
+    {
+      "input": "Crew size: 2, lock box 8 2 41",
+      "keep": false
+    },
+    {
+      "input": "Equipment: use codes 2 1 9 2",
+      "keep": false
+    },
+    {
+      "input": "Coverage: entry ２４１５",
+      "keep": false
+    },
+    {
+      "input": "Truck pickup coordinates: 47.6179, -122.3489",
+      "keep": false
+    },
+    {
+      "input": "Return: GPS 47.61790, -122.3489",
+      "keep": false
+    },
+    {
+      "input": "Hours: 4, call 555.1234",
+      "keep": false
+    },
+    {
+      "input": "Vendor: https://sample.invalid",
+      "keep": false
+    },
+    {
+      "input": "PODS confirmation TEST012392",
+      "keep": false
+    },
+    {
+      "input": "Provider: John Example contact Bob",
+      "keep": false
+    },
+    {
+      "input": "Coverage: 3% service fee, PIN 7654",
+      "keep": false
+    },
+    {
+      "input": "Company: email us here",
+      "keep": false
+    },
+    {
+      "input": "Fee for rented equipment $725",
+      "keep": false
+    },
+    {
+      "input": "Total: $922 • pay at www.example.org",
+      "keep": false
+    },
+    {
+      "input": "Delivery: １２ E Forest Pl",
+      "keep": false
+    },
+    {
+      "input": "Reservation id: 1234567",
+      "keep": false
+    },
+    {
+      "input": "Equipment: card ending 3552",
+      "keep": false
+    },
+    {
+      "input": "Company: test⁦company",
+      "keep": false
+    },
+    {
+      "input": "To: Bellevue​",
+      "keep": false
+    },
+    {
+      "input": "Crew size: 2 # 1111",
+      "keep": false
+    },
+    {
+      "input": "Vehicle: VAN8123",
+      "keep": false
+    },
+    {
+      "input": "Job: Unit 756",
+      "keep": false
+    }
+  ]
+}

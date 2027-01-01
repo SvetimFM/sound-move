@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/PackingGuidanceResponse.schema.json",
+  "title": "PackingGuidanceResponse",
+  "description": "The gateway's response envelope for POST /v1/tasks/packing_guidance: the verified output, its verification report, and every router candidate attempt made. `verification` is always empty - there is no document or photo text to check spans against - but kept for the same envelope shape every other task route returns.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "The item's packing guidance cards.",
+      "$ref": "../ai/PackingGuidanceOutput.schema.json"
+    },
+    "verification": {
+      "description": "Always empty for this task (no spans, arithmetic or dates to check).",
+      "$ref": "./VerificationReport.schema.json"
+    },
+    "attempts": {
+      "description": "Every router candidate attempt made while producing this result, in the order they were tried.",
+      "type": "array",
+      "items": { "$ref": "./GatewayAttempt.schema.json" }
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

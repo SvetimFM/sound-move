@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/CrewBill.schema.json",
+  "title": "CrewBill",
+  "description": "Partial written terms and base time charge as reported by the resident. No connection to the payment ledger.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "recording": {
+      "description": "How the written terms record time.",
+      "type": "string",
+      "enum": ["unknown", "minute", "nearest", "up"]
+    },
+    "increment": {
+      "description": "Only for explicit round-up. Other methods use no input here.",
+      "type": ["integer", "null"],
+      "minimum": 2,
+      "maximum": 1440
+    },
+    "minimum": {
+      "description": "Minimum in minutes. Enter zero explicitly for none.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 10080
+    },
+    "outside": {
+      "description": "Additional travel minutes beyond the log, zero if none, null if unclear.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 1440
+    },
+    "drive": {
+      "description": "Whether the observed drive is included in this time rate.",
+      "type": "string",
+      "enum": ["unknown", "include", "exclude"]
+    },
+    "wait": {
+      "description": "Whether waiting is included in this time rate.",
+      "type": "string",
+      "enum": ["unknown", "include", "exclude"]
+    },
+    "basis": {
+      "description": "The rate covers the whole crew, one worker or is unclear.",
+      "type": "string",
+      "enum": ["unknown", "crew", "worker"]
+    },
+    "rate": {
+      "description": "One written hourly price, when known.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "workers": {
+      "description": "Constant number of people at the stated per-person rate.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 100
+    },
+    "varies": {
+      "type": "boolean",
+      "description": "Crew size changed during per-person work."
+    },
+    "chargedMinutes": {
+      "description": "Duration on the base time line of the bill.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 10080
+    },
+    "chargedAmount": {
+      "description": "Base time charge only, excluding separate fees, tips and credits.",
+      "anyOf": [
+        {
+          "$ref": "../common/Money.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "recording",
+    "increment",
+    "minimum",
+    "outside",
+    "drive",
+    "wait",
+    "basis",
+    "rate",
+    "workers",
+    "varies",
+    "chargedMinutes",
+    "chargedAmount"
+  ]
+}

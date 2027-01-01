@@ -1,0 +1,20 @@
+{
+  "role": "broker",
+  "carrier": null,
+  "identifier": null,
+  "quoteType": "nonbinding",
+  "total": {
+    "amountCents": 480000,
+    "currency": "USD"
+  },
+  "deposit": null,
+  "pickup": null,
+  "delivery": null,
+  "valuation": "unknown",
+  "cancellationOn": null,
+  "terms": null,
+  "written": true,
+  "surveyed": false,
+  "cashOnly": false,
+  "blankFields": false
+}

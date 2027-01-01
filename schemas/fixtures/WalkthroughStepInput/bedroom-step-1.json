@@ -1,0 +1,28 @@
+{
+  "roomKind": "bedroom",
+  "roomLabel": "Primary bedroom",
+  "stepIndex": 1,
+  "frames": [
+    {
+      "index": 0,
+      "mediaType": "image_jpeg",
+      "data": "ZmFrZS1qcGVnLWJ5dGVzLWZvci1maXh0dXJlLW9ubHk=",
+      "respondingToGuidanceId": "guide_1"
+    }
+  ],
+  "knownItems": [
+    {
+      "ref": "itm_bed_1",
+      "label": "Queen bed frame",
+      "category": "furniture",
+      "quantity": 1,
+      "status": "confirmed"
+    }
+  ],
+  "guidanceHistory": [
+    { "id": "guide_1", "kind": "zoom_in", "target": "the bookshelf", "outcome": "done" }
+  ],
+  "answers": [],
+  "notes": ["Closet door was closed on step 0."],
+  "roomPlanSummary": null
+}

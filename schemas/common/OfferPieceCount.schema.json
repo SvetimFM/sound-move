@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/OfferPieceCount.schema.json",
+  "title": "OfferPieceCount",
+  "description": "Count the household found for a particular inventory line on the offer. Zero is an explicit omission. Labels remain in inventory.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "itemId": {
+      "description": "Live inventory identity checked by the household.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "quantity": {
+      "description": "Units recorded on this version of the offer.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10000
+    }
+  },
+  "required": ["itemId", "quantity"]
+}

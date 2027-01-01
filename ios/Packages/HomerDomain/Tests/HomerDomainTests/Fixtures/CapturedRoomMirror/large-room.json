@@ -1,0 +1,17 @@
+{
+  "floor": { "widthM": 12.192, "lengthM": 18.288 },
+  "surfaces": [
+    { "kind": "wall", "widthM": 12.192, "heightM": 3.048 },
+    { "kind": "wall", "widthM": 18.288, "heightM": 3.6576 },
+    { "kind": "wall", "widthM": 12.192, "heightM": 2.7432 },
+    { "kind": "opening", "widthM": 2.4384, "heightM": 2.1336 }
+  ],
+  "objects": [
+    { "category": "storage", "widthM": 1.8288, "lengthM": 0.6096, "heightM": 2.1336, "confidence": "high" },
+    { "category": "table", "widthM": 2.4384, "lengthM": 0.9144, "heightM": 0.7620, "confidence": "high" },
+    { "category": "chair", "widthM": 0.5588, "lengthM": 0.5588, "heightM": 0.9144, "confidence": "medium" },
+    { "category": "chair", "widthM": 0.5588, "lengthM": 0.5588, "heightM": 0.9144, "confidence": "medium" },
+    { "category": "television", "widthM": 1.2192, "lengthM": 0.0762, "heightM": 0.7112, "confidence": "high" },
+    { "category": "sofa", "widthM": 2.1946, "lengthM": 0.9449, "heightM": 0.8534, "confidence": "low" }
+  ]
+}

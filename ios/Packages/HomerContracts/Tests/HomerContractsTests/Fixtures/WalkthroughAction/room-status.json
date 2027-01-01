@@ -1,0 +1,6 @@
+{
+  "type": "room_status",
+  "coverage": "partial",
+  "remainingAreas": ["closet"],
+  "summary": "Partial - still to check: closet"
+}

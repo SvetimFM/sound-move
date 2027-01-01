@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/HomeSizeSet.schema.json",
+  "title": "HomeSizeSet",
+  "description": "The user told Homer roughly how big a home is, from a small skippable card ('How big is the new place?' / 'How big is your current place?') with bands to tap rather than typing (docs/briefs/phase-2b-make-everything-fit.md). Applies to any home - origin or destination. Homes belong to the household stream, like `home.added` (docs/architecture/domain-model.md Streams), so this carries no stream id of its own beyond `homeId`. `floorArea` is always a range: the UI derives it from whichever band the user tapped (HomerDomain's HomeSizeBand table), so the ledger always stores one honest shape rather than a separate 'band' fact that would just restate the same thing less precisely.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"home.size_set\".",
+      "const": "home.size_set"
+    },
+    "homeId": {
+      "description": "The id of the home this size applies to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "bedrooms": {
+      "description": "The number of bedrooms, 0 for a studio. The top band (\"4+\") is recorded as 4.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "floorArea": {
+      "description": "The home's approximate total floor area.",
+      "$ref": "../common/AreaRange.schema.json"
+    },
+    "hasGarage": {
+      "description": "Whether the home has a garage available for storage.",
+      "type": "boolean"
+    },
+    "hasBasement": {
+      "description": "Whether the home has a basement (or attic) available for storage.",
+      "type": "boolean"
+    },
+    "hasStorageUnit": {
+      "description": "Whether the household already has a separate storage unit for this home.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "type",
+    "homeId",
+    "bedrooms",
+    "floorArea",
+    "hasGarage",
+    "hasBasement",
+    "hasStorageUnit"
+  ]
+}

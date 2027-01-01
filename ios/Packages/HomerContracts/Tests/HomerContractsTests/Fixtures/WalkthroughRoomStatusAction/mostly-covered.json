@@ -1,0 +1,6 @@
+{
+  "type": "room_status",
+  "coverage": "mostly_covered",
+  "remainingAreas": ["closet", "under the bed"],
+  "summary": "Mostly covered - still to check: closet, under the bed"
+}

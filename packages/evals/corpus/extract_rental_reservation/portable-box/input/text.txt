@@ -1,0 +1,11 @@
+[[page 1]]
+U-Box reservation confirmation
+Rental type: U-Box container
+Equipment: 2 containers
+Origin city: Federal Way
+Delivery of empty container: 2027-05-01 to 2027-05-02
+Collection date: 2027-05-05
+Coverage: Safehaul
+Customer: Sample Person
+Reference number: JX08930
+Booking total: $1,020.00

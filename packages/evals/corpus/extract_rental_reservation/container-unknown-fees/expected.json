@@ -1,0 +1,65 @@
+{
+  "reference": {
+    "vendor": {
+      "value": "PODS",
+      "span": {
+        "page": 1,
+        "quote": "Vendor: PODS"
+      }
+    },
+    "kind": {
+      "value": "container",
+      "span": {
+        "page": 1,
+        "quote": "Service: portable container"
+      }
+    },
+    "equipment": {
+      "value": "16 ft",
+      "span": {
+        "page": 1,
+        "quote": "Container size: 16 ft"
+      }
+    },
+    "fromCity": {
+      "value": "Seattle",
+      "span": {
+        "page": 1,
+        "quote": "Job: Seattle, WA"
+      }
+    },
+    "toCity": null,
+    "startWindow": null,
+    "endWindow": null,
+    "coverage": {
+      "value": "CPO declined",
+      "span": {
+        "page": 1,
+        "quote": "Coverage selected: CPO declined"
+      }
+    },
+    "hours": null,
+    "workers": null,
+    "total": null
+  },
+  "reject": {
+    "coverage": {
+      "value": "CPO",
+      "span": {
+        "page": 1,
+        "quote": "Coverage selected: CPO declined"
+      }
+    },
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 154000
+      },
+      "span": {
+        "page": 1,
+        "quote": "Estimated total: $1,540 plus storage"
+      }
+    }
+  },
+  "exclude": ["206-555", "0178"]
+}

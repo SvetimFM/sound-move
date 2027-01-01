@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/MoveJournalRecorded.schema.json",
+  "title": "MoveJournalRecorded",
+  "description": "A timestamped fact or note reported by the user.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Event discriminator.",
+      "const": "move.journal_recorded"
+    },
+    "moveId": {
+      "description": "The move this record belongs to.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "kind": {
+      "description": "Type of milestone.",
+      "type": "string",
+      "enum": [
+        "crew",
+        "paperwork",
+        "loading_started",
+        "loading_finished",
+        "promise",
+        "correspondence",
+        "note"
+      ]
+    },
+    "detail": {
+      "description": "Brief record without access credentials.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "captureId": {
+      "description": "Optional related photograph.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    }
+  },
+  "required": ["type", "moveId", "kind", "detail", "captureId"]
+}

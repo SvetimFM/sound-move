@@ -1,0 +1,2099 @@
+{
+  "questions": [
+    "Fuel up to",
+    "Labor five dollars",
+    "Servicio de diez dólares",
+    "Packing refunded",
+    "Estimated packing",
+    "Fuel at most",
+    "Transport starting at",
+    "Parking capped at",
+    "Storage as much as",
+    "Handling subject to",
+    "Labor provisional",
+    "Storage ceiling",
+    "Moving around",
+    "Fuel roughly",
+    "Fuel no more than",
+    "Boxes as low as",
+    "Fuel may be",
+    "Fuel range",
+    "Refunded boxes",
+    "Packing credited",
+    "Credit applied to labor",
+    "Packing included",
+    "Free delivery",
+    "Fuel waived",
+    "Combustible hasta",
+    "Servicio a partir de",
+    "Entrega gratis",
+    "Transporte incluido",
+    "Transporte reembolsado",
+    "Flete estimado",
+    "Mano de obra por confirmar",
+    "Entrega como máximo",
+    "Carga opcional",
+    "Flete aproximadamente",
+    "Flete ya acreditado",
+    "Almacenamiento sujeto a cambios"
+  ],
+  "cases": [
+    {
+      "text": "Labor $750\nBoxes $45\nDiscount ($25)\nTotal $830\nDeposit $200",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 75000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 4500,
+          "label": "Boxes",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "credit",
+          "cents": -2500,
+          "label": "Discount",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 83000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 5,
+          "role": "deposit",
+          "cents": 20000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 83000,
+        "deposit": 20000,
+        "charges": 79500,
+        "credits": 2500,
+        "sum": 77000,
+        "difference": 6000,
+        "count": 3,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Fictional quote\n\nLabor $199.99\r\nFuel $5.05\r\n\r\nTotal $205.05",
+      "ignored": 1,
+      "lines": [
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 19999,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "charge",
+          "cents": 505,
+          "label": "Fuel",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 6,
+          "role": "total",
+          "cents": 20505,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 20505,
+        "deposit": null,
+        "charges": 20504,
+        "credits": 0,
+        "sum": 20504,
+        "difference": 1,
+        "count": 2,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Transporte: $500\nCajas $35\nDescuento: -$10\nTotal: $524.99\nDepósito $132",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 50000,
+          "label": "Transporte",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 3500,
+          "label": "Cajas",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "credit",
+          "cents": -1000,
+          "label": "Descuento",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 52499,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 5,
+          "role": "deposit",
+          "cents": 13200,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 52499,
+        "deposit": 13200,
+        "charges": 53500,
+        "credits": 1000,
+        "sum": 52500,
+        "difference": -1,
+        "count": 3,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Moving $50\nCredit $75\nTotal $125",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 5000,
+          "label": "Moving",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "sign",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 12500,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Packing $200\nPacking $20\nTotal $220",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 20000,
+          "label": "Packing",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 2000,
+          "label": "Packing",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 22000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 22000,
+        "deposit": null,
+        "charges": 22000,
+        "credits": 0,
+        "sum": 22000,
+        "difference": 0,
+        "count": 2,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Deposit $25\nEstimated total $250\nDeposit $25",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "deposit",
+          "cents": 2500,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "total",
+          "cents": 25000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "deposit",
+          "cents": 2500,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Labor $200\nTotal $200\nTotal $250",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 20000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "total",
+          "cents": 20000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 25000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Total: $0\nDeposit: $20",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "total",
+          "cents": 0,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "deposit",
+          "cents": 2000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 0,
+        "deposit": 2000,
+        "charges": 0,
+        "credits": 0,
+        "sum": null,
+        "difference": null,
+        "count": 0,
+        "left": 0,
+        "depositAbove": true,
+        "example": false
+      }
+    },
+    {
+      "text": "Total: $1,000.00",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "total",
+          "cents": 100000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 100000,
+        "deposit": null,
+        "charges": 0,
+        "credits": 0,
+        "sum": null,
+        "difference": null,
+        "count": 0,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Deposit: $50",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "deposit",
+          "cents": 5000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": null,
+        "deposit": 5000,
+        "charges": 0,
+        "credits": 0,
+        "sum": null,
+        "difference": null,
+        "count": 0,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Fuel $50\nCredit -$75",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 5000,
+          "label": "Fuel",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "credit",
+          "cents": -7500,
+          "label": "Credit",
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": null,
+        "deposit": null,
+        "charges": 5000,
+        "credits": 7500,
+        "sum": -2500,
+        "difference": null,
+        "count": 2,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Labor $100\nPayment $80\nBalance $20\nHourly $65\nSubtotal $130\nTotal $150",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 10000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        },
+        {
+          "number": 5,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        },
+        {
+          "number": 6,
+          "role": "total",
+          "cents": 15000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 15000,
+        "deposit": null,
+        "charges": 10000,
+        "credits": 0,
+        "sum": 10000,
+        "difference": 5000,
+        "count": 1,
+        "left": 4,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Packing $80 - $120\nShuttle $50 if needed\nLabor $90 per hour",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Credit ($10)\nAdjustment $80",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "credit",
+          "cents": -1000,
+          "label": "Credit",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unknown",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Gate code 2381\nLabor $40\nTotal $50",
+      "issue": "private",
+      "ignored": 0,
+      "lines": []
+    },
+    {
+      "text": "Phone (206) 555-0112\nCall 206-555-0141 about $100\nLabor $100",
+      "ignored": 1,
+      "lines": [
+        {
+          "number": 2,
+          "role": "open",
+          "note": "hidden",
+          "shown": false
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 10000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Total CAD $140\nProtection $4",
+      "issue": "currency",
+      "ignored": 0,
+      "lines": []
+    },
+    {
+      "text": "TOTAL\n$1,200\nDeposit: $300",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "split",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "deposit",
+          "cents": 30000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "My estimate is somewhere.",
+      "issue": "none",
+      "ignored": 1,
+      "lines": []
+    },
+    {
+      "text": "",
+      "issue": "empty",
+      "ignored": 0,
+      "lines": []
+    },
+    {
+      "text": "Labor $50.15\nTip $0.99\nGas $4\nTotal $55.14",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 5015,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unknown",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "open",
+          "note": "unknown",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 5514,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Revised total $975\nTotal $900",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "version",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "total",
+          "cents": 90000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Sales tax $0.01\nBoxes $2.37\nDiscount ($2.38)\nTotal $0.00",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 1,
+          "label": "Sales tax",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 237,
+          "label": "Boxes",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "credit",
+          "cents": -238,
+          "label": "Discount",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 0,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 0,
+        "deposit": null,
+        "charges": 238,
+        "credits": 238,
+        "sum": 0,
+        "difference": 0,
+        "count": 3,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Deposit follows:\nunknown\nTransportation $4,500\nPrice $4,500",
+      "ignored": 1,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "split",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 450000,
+          "label": "Transportation",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Transporte USD 1,000\nSeguro $10\nCosto total: $1,010\nAnticipo: $100",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 100000,
+          "label": "Transporte",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unknown",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 101000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "deposit",
+          "cents": 10000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "$10 for each box\ncaja $15\nlabor $20",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 1500,
+          "label": "caja",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 2000,
+          "label": "labor",
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": null,
+        "deposit": null,
+        "charges": 3500,
+        "credits": 0,
+        "sum": 3500,
+        "difference": null,
+        "count": 2,
+        "left": 1,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Cargo: $500\nDescuento $20\nImporte total $480",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 50000,
+          "label": "Cargo",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "sign",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 48000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Storage $10 per month\nShuttle $90",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 9000,
+          "label": "Shuttle",
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": null,
+        "deposit": null,
+        "charges": 9000,
+        "credits": 0,
+        "sum": 9000,
+        "difference": null,
+        "count": 1,
+        "left": 1,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "total $370\npayment $25\nDeposit due 2/2/2027",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "total",
+          "cents": 37000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "$120 for packing\nCredit −$0\nTotal $120",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 12000,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Labor $12.345\nTotal $120.50.00",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Boxes $1,00\nDelivery $20,00",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Total $9,999,999.99\nLabor $9,999,999.99\nBoxes $9,999,999.99",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "total",
+          "cents": 999999999,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 999999999,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 999999999,
+          "label": "Boxes",
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 999999999,
+        "deposit": null,
+        "charges": 1999999998,
+        "credits": 0,
+        "sum": 1999999998,
+        "difference": -999999999,
+        "count": 2,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Transporte $300\ncombustible $50\nDescuento −$10\nTotal $340",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 30000,
+          "label": "Transporte",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 5000,
+          "label": "combustible",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "credit",
+          "cents": -1000,
+          "label": "Descuento",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 34000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 34000,
+        "deposit": null,
+        "charges": 35000,
+        "credits": 1000,
+        "sum": 34000,
+        "difference": 0,
+        "count": 3,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Labor $5\nSubtotal $5\nDeposit $10 due today\nTotal $5",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 500,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "total",
+          "cents": 500,
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Labor $10\nLabor. $10\nTotal $20",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 1000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 1000,
+          "label": "Labor.",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "total",
+          "cents": 2000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 2000,
+        "deposit": null,
+        "charges": 2000,
+        "credits": 0,
+        "sum": 2000,
+        "difference": 0,
+        "count": 2,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Moving service: $5,000.00\nPacking credit: −$300.00\nFuel: $150.00\nParking: $95.00\nTotal: $4,850.00\nDeposit: $200.00",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 500000,
+          "label": "Moving service",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "credit",
+          "cents": -30000,
+          "label": "Packing credit",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 15000,
+          "label": "Fuel",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 4,
+          "role": "charge",
+          "cents": 9500,
+          "label": "Parking",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 5,
+          "role": "total",
+          "cents": 485000,
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 6,
+          "role": "deposit",
+          "cents": 20000,
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": 485000,
+        "deposit": 20000,
+        "charges": 524500,
+        "credits": 30000,
+        "sum": 494500,
+        "difference": -9500,
+        "count": 4,
+        "left": 0,
+        "depositAbove": false,
+        "example": false
+      }
+    },
+    {
+      "text": "Cargos $40\nDescuento +$5\nSaldo $35",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "charge",
+          "cents": 4000,
+          "label": "Cargos",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "sign",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "omit",
+          "note": "separate",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Deposit and total $335",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "mixed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Packing $125–$150\nTotal $300 or $350",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Labór $5\nBoXeS $1.01\ncredit -$0.01",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unknown",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 101,
+          "label": "BoXeS",
+          "note": "proposed",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "credit",
+          "cents": -1,
+          "label": "credit",
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Total: deposit waived\nLabor $20",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "mixed",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "charge",
+          "cents": 2000,
+          "label": "Labor",
+          "note": "proposed",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Total $10.00 plus materials",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "🧰 Labor $145",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "unclear",
+          "shown": true
+        }
+      ]
+    },
+    {
+      "text": "Email user@example.invalid $200",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "hidden",
+          "shown": false
+        }
+      ]
+    },
+    {
+      "text": "2222 Demo Road, Unit 1 $740",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "open",
+          "note": "hidden",
+          "shown": false
+        }
+      ]
+    },
+    {
+      "text": "Labor $500/crew\nBoxes $65 each\nTax $9",
+      "ignored": 0,
+      "lines": [
+        {
+          "number": 1,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        },
+        {
+          "number": 2,
+          "role": "omit",
+          "note": "rate",
+          "shown": true
+        },
+        {
+          "number": 3,
+          "role": "charge",
+          "cents": 900,
+          "label": "Tax",
+          "note": "proposed",
+          "shown": true
+        }
+      ],
+      "comparison": {
+        "total": null,
+        "deposit": null,
+        "charges": 900,
+        "credits": 0,
+        "sum": 900,
+        "difference": null,
+        "count": 1,
+        "left": 2,
+        "depositAbove": false,
+        "example": false
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "text": "Labor $65 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Labor $65 per hour\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Packing: USD 95.50 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Packing: USD 95.50 per hour\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Crew $50 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Crew $50 per hour\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Mano de obra $80 por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Mano de obra $80 por hora\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Loading $80 per hour.\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Loading $80 per hour.\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Trabajo: US $60.50 por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Trabajo: US $60.50 por hora\nPacking: $130",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Cost per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "$65 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor sixty USD per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor $80 to $100 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor $40 + $30 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor up to $60 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor $1.234 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Labor $40 every time or per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor hora",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor cada libra",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor persona",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor viaje",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor milla",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor cada trabajador",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor caja",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\n(por hora)",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\n(per hour)",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor día",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nhasta $800",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\npor cada pieza",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nsi se necesita",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nsolo si se solicita",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\noptional",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nif needed",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nnot included",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nno incluido",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nalready paid",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nup to $200",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nas low as $25",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nincluido sin cargo",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nmay apply",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Total: $130\nｐｏｒ ｈｏｒａ",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "tarifa por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Por milla\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "(por hora)\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "up to\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Hasta\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "No incluido\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Already paid\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "if needed\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Ｔａｒｉｆａ ｐｏｒ ｈｏｒａ\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\npor persona",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nreembolsado",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nexcluded",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\npor libra",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nsujeto a cambios",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nalready paid",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nonly if needed",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nopcional",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nper truck",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\npor pieza",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nno incluido",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nif requested",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\npor hora",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\n(por viaje)",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Deposit: $130\nwaived",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\npor persona",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nreembolsado",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nexcluded",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\npor libra",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nsujeto a cambios",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nalready paid",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nonly if needed",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nopcional",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nper truck",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\npor pieza",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nno incluido",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nif requested",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\npor hora",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\n(por viaje)",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Packing: $130\nwaived",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false
+    },
+    {
+      "text": "Deposit: $80\nTotal: $130\nDelivery: $500",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Packing $120\nTotal: $130\nDelivery date: January 6",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Company: Per Hour\nTotal: $130\nGeneral terms",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Company: Editorial\nPacking: $130\nDeposit: $100",
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true
+    },
+    {
+      "text": "Labor $65 per hour\nDeposit: $130\nTotal: $500",
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Tarifa: $180 por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Rate: $50 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Service: per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Service: por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Estimate type: Per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Empresa: Por Hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true
+    },
+    {
+      "text": "Rate: USD per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Tarifa: 180 por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Rate: $15.500 per hour\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    },
+    {
+      "text": "Tarifa: $150 y $75 por hora\nTotal: $130",
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false
+    }
+  ]
+}

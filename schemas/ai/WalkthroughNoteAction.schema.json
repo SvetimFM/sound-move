@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughNoteAction.schema.json",
+  "title": "WalkthroughNoteAction",
+  "description": "A short note the model wants back verbatim next step, as its own memory (for example \"user said the blue armchair is not coming\"). Never shown to the user directly - use `ask_user` or `guide` for anything that needs to reach them.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"note\".",
+      "const": "note"
+    },
+    "text": {
+      "description": "The note's text.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 280
+    }
+  },
+  "required": ["type", "text"]
+}

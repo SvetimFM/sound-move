@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/RentalArea.schema.json",
+  "title": "RentalArea",
+  "description": "One personally reported area in a room. Only a concern can have category labels.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "part": {
+      "description": "Part of the room checked or identified as inaccessible or absent.",
+      "type": "string",
+      "enum": [
+        "walls",
+        "floor",
+        "ceiling",
+        "doors",
+        "windows",
+        "counters",
+        "water",
+        "appliances",
+        "fixtures",
+        "furniture",
+        "other"
+      ]
+    },
+    "condition": {
+      "description": "What the resident could observe. Omission leaves an area unchecked.",
+      "type": "string",
+      "enum": ["clear", "concern", "blocked", "absent"]
+    },
+    "concerns": {
+      "description": "Specific concerns in this area. A person can report more than one.",
+      "type": "array",
+      "items": {
+        "$ref": "../common/RentalConcern.schema.json"
+      },
+      "minItems": 0,
+      "maxItems": 8,
+      "uniqueItems": true
+    },
+    "detail": {
+      "description": "Optional description of the concern or obstruction. Leave out access details and contacts.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 140
+    },
+    "hasPhoto": {
+      "description": "The resident reports keeping a separate photo. No media is attached.",
+      "type": "boolean"
+    }
+  },
+  "required": ["part", "condition", "concerns", "detail", "hasPhoto"]
+}

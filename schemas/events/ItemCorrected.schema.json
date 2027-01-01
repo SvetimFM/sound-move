@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/ItemCorrected.schema.json",
+  "title": "ItemCorrected",
+  "description": "The user edited one field of an item already committed by `item.added` (docs/briefs/phase-1c-inventory-review.md: \"edit (label, category, quantity)\"). Field-level, like `quote.fact_corrected`: one event per changed field, on the item's own stream.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"item.corrected\".",
+      "const": "item.corrected"
+    },
+    "itemId": {
+      "description": "The id of the item being corrected.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "field": {
+      "description": "Which field was corrected. Fix round 1 item 1 adds disassemblyNotes: the review screen's edit sheet lets the user edit or clear an already-confirmed item's notes, same as any other field.",
+      "type": "string",
+      "enum": ["label", "category", "quantity", "disassembly_notes"]
+    },
+    "value": {
+      "description": "The corrected value, as display text (for example \"3\" for a quantity, or \"furniture\" for a category). Empty only for disassemblyNotes, meaning the user cleared it to no notes - every other field's value is always non-empty.",
+      "type": "string",
+      "maxLength": 200
+    },
+    "previousValue": {
+      "description": "The value this replaces, as display text. Null if, for some reason, the prior value was not known at correction time.",
+      "type": ["string", "null"],
+      "maxLength": 200
+    }
+  },
+  "required": ["type", "itemId", "field", "value", "previousValue"]
+}

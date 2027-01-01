@@ -1,0 +1,7267 @@
+{
+  "walls": [
+    {
+      "local": "2027-01-08 09:05",
+      "zone": "seattle",
+      "minute": 29990465,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-01 00:00",
+      "zone": "seattle",
+      "minute": 30417540,
+      "offset": -420
+    },
+    {
+      "local": "2027-12-31 23:59",
+      "zone": "seattle",
+      "minute": 30505439,
+      "offset": -480
+    },
+    {
+      "local": "2027-02-29 00:01",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-02-29 00:01",
+      "zone": "seattle",
+      "minute": 30590401,
+      "offset": -480
+    },
+    {
+      "local": "2028-04-31 01:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-08-01 24:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-00-08 07:07",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-13-08 07:07",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-01-00 05:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-02-28 02:60",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-2-10 04:01",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-01-08 7:07",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-01-08 07:07:32",
+      "zone": "seattle"
+    },
+    {
+      "local": "09:05",
+      "zone": "seattle"
+    },
+    {
+      "local": "2000-01-01 00:00",
+      "zone": "seattle",
+      "minute": 15778560,
+      "offset": -480
+    },
+    {
+      "local": "2099-12-31 23:59",
+      "zone": "seattle"
+    },
+    {
+      "local": "1999-01-01 00:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2100-01-01 00:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-03-14 00:55",
+      "zone": "seattle",
+      "minute": 30083575,
+      "offset": -480
+    },
+    {
+      "local": "2027-03-14 00:55",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 00:55",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 01:00",
+      "zone": "seattle",
+      "minute": 30083580,
+      "offset": -480
+    },
+    {
+      "local": "2027-03-14 01:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 01:00",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 01:15",
+      "zone": "seattle",
+      "minute": 30083595,
+      "offset": -480
+    },
+    {
+      "local": "2027-03-14 01:15",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 01:15",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 01:59",
+      "zone": "seattle",
+      "minute": 30083639,
+      "offset": -480
+    },
+    {
+      "local": "2027-03-14 01:59",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 01:59",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 02:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-03-14 02:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 02:00",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 02:35",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-03-14 02:35",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 02:35",
+      "zone": "later"
+    },
+    {
+      "local": "2027-03-14 03:00",
+      "zone": "seattle",
+      "minute": 30083640,
+      "offset": -420
+    },
+    {
+      "local": "2027-03-14 03:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-03-14 03:00",
+      "zone": "later"
+    },
+    {
+      "local": "2027-11-07 00:55",
+      "zone": "seattle",
+      "minute": 30426235,
+      "offset": -420
+    },
+    {
+      "local": "2027-11-07 00:55",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-11-07 00:55",
+      "zone": "later"
+    },
+    {
+      "local": "2027-11-07 01:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-11-07 01:00",
+      "zone": "earlier",
+      "minute": 30426240,
+      "offset": -420
+    },
+    {
+      "local": "2027-11-07 01:00",
+      "zone": "later",
+      "minute": 30426300,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 01:15",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-11-07 01:15",
+      "zone": "earlier",
+      "minute": 30426255,
+      "offset": -420
+    },
+    {
+      "local": "2027-11-07 01:15",
+      "zone": "later",
+      "minute": 30426315,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 01:59",
+      "zone": "seattle"
+    },
+    {
+      "local": "2027-11-07 01:59",
+      "zone": "earlier",
+      "minute": 30426299,
+      "offset": -420
+    },
+    {
+      "local": "2027-11-07 01:59",
+      "zone": "later",
+      "minute": 30426359,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 02:00",
+      "zone": "seattle",
+      "minute": 30426360,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 02:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-11-07 02:00",
+      "zone": "later"
+    },
+    {
+      "local": "2027-11-07 02:35",
+      "zone": "seattle",
+      "minute": 30426395,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 02:35",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-11-07 02:35",
+      "zone": "later"
+    },
+    {
+      "local": "2027-11-07 03:00",
+      "zone": "seattle",
+      "minute": 30426420,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 03:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2027-11-07 03:00",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 00:55",
+      "zone": "seattle",
+      "minute": 30607735,
+      "offset": -480
+    },
+    {
+      "local": "2028-03-12 00:55",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 00:55",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 01:00",
+      "zone": "seattle",
+      "minute": 30607740,
+      "offset": -480
+    },
+    {
+      "local": "2028-03-12 01:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 01:00",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 01:15",
+      "zone": "seattle",
+      "minute": 30607755,
+      "offset": -480
+    },
+    {
+      "local": "2028-03-12 01:15",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 01:15",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 01:59",
+      "zone": "seattle",
+      "minute": 30607799,
+      "offset": -480
+    },
+    {
+      "local": "2028-03-12 01:59",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 01:59",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 02:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-03-12 02:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 02:00",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 02:35",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-03-12 02:35",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 02:35",
+      "zone": "later"
+    },
+    {
+      "local": "2028-03-12 03:00",
+      "zone": "seattle",
+      "minute": 30607800,
+      "offset": -420
+    },
+    {
+      "local": "2028-03-12 03:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-03-12 03:00",
+      "zone": "later"
+    },
+    {
+      "local": "2028-11-05 00:55",
+      "zone": "seattle",
+      "minute": 30950395,
+      "offset": -420
+    },
+    {
+      "local": "2028-11-05 00:55",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-11-05 00:55",
+      "zone": "later"
+    },
+    {
+      "local": "2028-11-05 01:00",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-11-05 01:00",
+      "zone": "earlier",
+      "minute": 30950400,
+      "offset": -420
+    },
+    {
+      "local": "2028-11-05 01:00",
+      "zone": "later",
+      "minute": 30950460,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 01:15",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-11-05 01:15",
+      "zone": "earlier",
+      "minute": 30950415,
+      "offset": -420
+    },
+    {
+      "local": "2028-11-05 01:15",
+      "zone": "later",
+      "minute": 30950475,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 01:59",
+      "zone": "seattle"
+    },
+    {
+      "local": "2028-11-05 01:59",
+      "zone": "earlier",
+      "minute": 30950459,
+      "offset": -420
+    },
+    {
+      "local": "2028-11-05 01:59",
+      "zone": "later",
+      "minute": 30950519,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 02:00",
+      "zone": "seattle",
+      "minute": 30950520,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 02:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-11-05 02:00",
+      "zone": "later"
+    },
+    {
+      "local": "2028-11-05 02:35",
+      "zone": "seattle",
+      "minute": 30950555,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 02:35",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-11-05 02:35",
+      "zone": "later"
+    },
+    {
+      "local": "2028-11-05 03:00",
+      "zone": "seattle",
+      "minute": 30950580,
+      "offset": -480
+    },
+    {
+      "local": "2028-11-05 03:00",
+      "zone": "earlier"
+    },
+    {
+      "local": "2028-11-05 03:00",
+      "zone": "later"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-12:00",
+      "minute": 30426570,
+      "offset": -720
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+14:00",
+      "minute": 30425010,
+      "offset": 840
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+05:45",
+      "minute": 30425505,
+      "offset": 345
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+00:00",
+      "minute": 30425850,
+      "offset": 0
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-08:00",
+      "minute": 30426330,
+      "offset": -480
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-07:00",
+      "minute": 30426270,
+      "offset": -420
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-09:30",
+      "minute": 30426420,
+      "offset": -570
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+12:45",
+      "minute": 30425085,
+      "offset": 765
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-00:00"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "-13:00"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+14:15"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+01:60"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "0545"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "+01:23"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": "5"
+    },
+    {
+      "local": "2027-11-07 01:30",
+      "zone": ""
+    }
+  ],
+  "durations": [
+    {
+      "text": "",
+      "minutes": null
+    },
+    {
+      "text": "  ",
+      "minutes": null
+    },
+    {
+      "text": "0",
+      "minutes": 0
+    },
+    {
+      "text": "0 h",
+      "minutes": 0
+    },
+    {
+      "text": "1",
+      "minutes": 1
+    },
+    {
+      "text": " 210 ",
+      "minutes": 210
+    },
+    {
+      "text": "210 min",
+      "minutes": 210
+    },
+    {
+      "text": "210min",
+      "minutes": 210
+    },
+    {
+      "text": "03:30",
+      "minutes": 210
+    },
+    {
+      "text": "3:30",
+      "minutes": 210
+    },
+    {
+      "text": "3.5 h",
+      "minutes": 210
+    },
+    {
+      "text": "3.500000h",
+      "minutes": 210
+    },
+    {
+      "text": "3.50 H",
+      "minutes": 210
+    },
+    {
+      "text": "3.05h",
+      "minutes": 183
+    },
+    {
+      "text": "0.25h",
+      "minutes": 15
+    },
+    {
+      "text": "1.1 h",
+      "minutes": 66
+    },
+    {
+      "text": "1:59",
+      "minutes": 119
+    },
+    {
+      "text": "24:00",
+      "minutes": 1440
+    },
+    {
+      "text": "168h",
+      "minutes": 10080
+    },
+    {
+      "text": "10080",
+      "minutes": 10080
+    },
+    {
+      "text": "0:00",
+      "minutes": 0
+    },
+    {
+      "text": "00:09",
+      "minutes": 9
+    },
+    {
+      "text": "3.5"
+    },
+    {
+      "text": "3.333 h"
+    },
+    {
+      "text": "210m"
+    },
+    {
+      "text": ".5 h"
+    },
+    {
+      "text": "1:"
+    },
+    {
+      "text": ":30"
+    },
+    {
+      "text": "3:5"
+    },
+    {
+      "text": "3:60"
+    },
+    {
+      "text": "3:05 h"
+    },
+    {
+      "text": "00:0"
+    },
+    {
+      "text": "1.59h"
+    },
+    {
+      "text": "-1"
+    },
+    {
+      "text": "-0:30"
+    },
+    {
+      "text": "5.5min"
+    },
+    {
+      "text": "+5"
+    },
+    {
+      "text": "21O"
+    },
+    {
+      "text": "２１０"
+    },
+    {
+      "text": "5 5"
+    },
+    {
+      "text": "2h 5m"
+    },
+    {
+      "text": "3:30:00"
+    },
+    {
+      "text": "0.0000001h"
+    },
+    {
+      "text": "3,5h"
+    },
+    {
+      "text": "210 minutes"
+    },
+    {
+      "text": "1e2"
+    },
+    {
+      "text": "9999999999"
+    },
+    {
+      "text": "10081"
+    },
+    {
+      "text": "168:01"
+    }
+  ],
+  "bills": [
+    {
+      "name": "ELEVATOR",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [54000, 58500],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [4500, 9000]
+      }
+    },
+    {
+      "name": "PAID LESS",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 118,
+        "chargedAmount": {
+          "amountCents": 41881,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [54000, 58500],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [62, 77]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [12119, 16619]
+      }
+    },
+    {
+      "name": "INSIDE",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 183,
+        "chargedAmount": {
+          "amountCents": 54001,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [54000, 58500],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "OPEN",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": false,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "LEFT TO RETURN KEYS",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 61
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "WHOLE JOB UNCLEAR",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "unknown",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": null,
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "NO WORKER COUNT",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": null,
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "SHIFT CHANGE",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": true,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": null,
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "PRICE MISSING",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": null,
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": null,
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "HOW RECORDED",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "unknown",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "MINIMUM MISSING",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": null,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "TRAVEL MISSING",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": null,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "HOURS ONLY",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": null,
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": null
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": null,
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "ZERO BILL",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 0,
+        "chargedAmount": {
+          "amountCents": 0,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [54000, 58500],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [180, 195]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [54000, 58500]
+      }
+    },
+    {
+      "name": "FREE RATE",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 0,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [0, 0],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [15, 30]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [63000, 63000]
+      }
+    },
+    {
+      "name": "MONEY ONLY",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": null,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [178, 190],
+      "minutes": [180, 195],
+      "cents": [54000, 58500],
+      "timeDiff": null,
+      "priceDiff": {
+        "direction": "above",
+        "delta": [4500, 9000]
+      }
+    },
+    {
+      "name": "ZERO ROUND",
+      "times": {
+        "work": 7,
+        "drive": 0,
+        "pause": 15,
+        "wait": 10,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": null,
+      "minutes": null,
+      "cents": null,
+      "timeDiff": null,
+      "priceDiff": null
+    },
+    {
+      "name": "QUARTER WITH MINIMUM",
+      "times": {
+        "work": 7,
+        "drive": 0,
+        "pause": 15,
+        "wait": 0,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 4,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18000,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [7, 7],
+      "minutes": [4, 4],
+      "cents": [1200, 1200],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [206, 206]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [61800, 61800]
+      }
+    },
+    {
+      "name": "OVER LIMIT",
+      "times": {
+        "work": 1440,
+        "drive": 0,
+        "pause": 0,
+        "wait": 0,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 999999999,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [1440, 1440],
+      "minutes": [1440, 1440],
+      "cents": null,
+      "timeDiff": {
+        "direction": "below",
+        "delta": [1230, 1230]
+      },
+      "priceDiff": null
+    },
+    {
+      "name": "EXTRA TRAVEL",
+      "times": {
+        "work": 153,
+        "drive": 25,
+        "pause": 15,
+        "wait": 12,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 10080,
+        "outside": 1440,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 115,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 63000,
+          "currency": "USD"
+        }
+      },
+      "total": [1618, 1630],
+      "minutes": [10080, 10080],
+      "cents": [19320, 19320],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [9870, 9870]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [43680, 43680]
+      }
+    },
+    {
+      "name": "ONE CENT",
+      "times": {
+        "work": 67,
+        "drive": 0,
+        "pause": 0,
+        "wait": 0,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 3,
+          "currency": "USD"
+        }
+      },
+      "total": [67, 67],
+      "minutes": [60, 60],
+      "cents": [3, 3],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [150, 150]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "ONE CENT OVER",
+      "times": {
+        "work": 68,
+        "drive": 0,
+        "pause": 0,
+        "wait": 0,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 0,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 210,
+        "chargedAmount": {
+          "amountCents": 5,
+          "currency": "USD"
+        }
+      },
+      "total": [68, 68],
+      "minutes": [75, 75],
+      "cents": [3, 4],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [135, 135]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [1, 2]
+      }
+    },
+    {
+      "name": "MIX 000",
+      "times": {
+        "work": 214,
+        "drive": 32,
+        "pause": 27,
+        "wait": 51,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 28,
+        "outside": 33,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 17410,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 421,
+        "chargedAmount": {
+          "amountCents": 326753,
+          "currency": "USD"
+        }
+      },
+      "total": [247, 330],
+      "minutes": [240, 330],
+      "cents": [69640, 95755],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [91, 181]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [230998, 257113]
+      }
+    },
+    {
+      "name": "MIX 001",
+      "times": {
+        "work": 477,
+        "drive": 90,
+        "pause": 9,
+        "wait": 131,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 77,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 727,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 397,
+        "chargedAmount": {
+          "amountCents": 87663,
+          "currency": "USD"
+        }
+      },
+      "total": [554, 775],
+      "minutes": [555, 780],
+      "cents": [6724, 9451],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [158, 383]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [78212, 80939]
+      }
+    },
+    {
+      "name": "MIX 002",
+      "times": {
+        "work": 598,
+        "drive": 35,
+        "pause": 17,
+        "wait": 115,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 29,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 6785,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 441,
+        "chargedAmount": {
+          "amountCents": 184024,
+          "currency": "USD"
+        }
+      },
+      "total": [627, 777],
+      "minutes": [630, 780],
+      "cents": [142485, 176410],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [189, 339]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [7614, 41539]
+      }
+    },
+    {
+      "name": "MIX 003",
+      "times": {
+        "work": 257,
+        "drive": 78,
+        "pause": 44,
+        "wait": 76,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 90,
+        "outside": 43,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27020,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 84,
+        "chargedAmount": {
+          "amountCents": 278948,
+          "currency": "USD"
+        }
+      },
+      "total": [300, 454],
+      "minutes": [300, 450],
+      "cents": [405300, 607950],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [216, 366]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [126352, 329002]
+      }
+    },
+    {
+      "name": "MIX 004",
+      "times": {
+        "work": 366,
+        "drive": 113,
+        "pause": 10,
+        "wait": 47,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 6,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 18786,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 419,
+        "chargedAmount": {
+          "amountCents": 249801,
+          "currency": "USD"
+        }
+      },
+      "total": [372, 532],
+      "minutes": [375, 525],
+      "cents": [11741250, 16437750],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [11491449, 16187949]
+      }
+    },
+    {
+      "name": "MIX 005",
+      "times": {
+        "work": 83,
+        "drive": 2,
+        "pause": 45,
+        "wait": 65,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 8,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 13764,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 450,
+        "chargedAmount": {
+          "amountCents": 361576,
+          "currency": "USD"
+        }
+      },
+      "total": [91, 158],
+      "minutes": [91, 158],
+      "cents": [20875, 36246],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [292, 359]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [325330, 340701]
+      }
+    },
+    {
+      "name": "MIX 006",
+      "times": {
+        "work": 578,
+        "drive": 78,
+        "pause": 29,
+        "wait": 80,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 90,
+        "outside": 18,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 16088,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 795,
+        "chargedAmount": {
+          "amountCents": 302272,
+          "currency": "USD"
+        }
+      },
+      "total": [596, 754],
+      "minutes": [596, 754],
+      "cents": [159807, 202173],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [41, 199]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [100099, 142465]
+      }
+    },
+    {
+      "name": "MIX 007",
+      "times": {
+        "work": 280,
+        "drive": 111,
+        "pause": 13,
+        "wait": 96,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 15,
+        "outside": 83,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25902,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 580,
+        "chargedAmount": {
+          "amountCents": 368539,
+          "currency": "USD"
+        }
+      },
+      "total": [363, 570],
+      "minutes": [363, 570],
+      "cents": [313414, 492138],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [10, 217]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "MIX 008",
+      "times": {
+        "work": 252,
+        "drive": 113,
+        "pause": 6,
+        "wait": 54,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 37,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 2039,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 395,
+        "chargedAmount": {
+          "amountCents": 374503,
+          "currency": "USD"
+        }
+      },
+      "total": [289, 456],
+      "minutes": [289, 456],
+      "cents": [29463, 46490],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [328013, 345040]
+      }
+    },
+    {
+      "name": "MIX 009",
+      "times": {
+        "work": 372,
+        "drive": 116,
+        "pause": 10,
+        "wait": 146,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 0,
+        "outside": 89,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 20740,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 785,
+        "chargedAmount": {
+          "amountCents": 448588,
+          "currency": "USD"
+        }
+      },
+      "total": [461, 723],
+      "minutes": [461, 723],
+      "cents": [15935233, 24991700],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [62, 324]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [15486645, 24543112]
+      }
+    },
+    {
+      "name": "MIX 010",
+      "times": {
+        "work": 477,
+        "drive": 18,
+        "pause": 26,
+        "wait": 45,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 12,
+        "outside": 65,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 25107,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 359,
+        "chargedAmount": {
+          "amountCents": 326108,
+          "currency": "USD"
+        }
+      },
+      "total": [542, 605],
+      "minutes": [543, 606],
+      "cents": [227218, 253581],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [184, 247]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [72527, 98890]
+      }
+    },
+    {
+      "name": "MIX 011",
+      "times": {
+        "work": 75,
+        "drive": 120,
+        "pause": 23,
+        "wait": 22,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 180,
+        "outside": 54,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27091,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 193,
+        "chargedAmount": {
+          "amountCents": 333149,
+          "currency": "USD"
+        }
+      },
+      "total": [129, 271],
+      "minutes": [180, 300],
+      "cents": [81273, 135455],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [197694, 251876]
+      }
+    },
+    {
+      "name": "MIX 012",
+      "times": {
+        "work": 108,
+        "drive": 16,
+        "pause": 25,
+        "wait": 77,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 30,
+        "outside": 55,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27177,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 242,
+        "chargedAmount": {
+          "amountCents": 418842,
+          "currency": "USD"
+        }
+      },
+      "total": [163, 256],
+      "minutes": [165, 270],
+      "cents": [149473, 244593],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [174249, 269369]
+      }
+    },
+    {
+      "name": "MIX 013",
+      "times": {
+        "work": 421,
+        "drive": 126,
+        "pause": 41,
+        "wait": 86,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 15,
+        "outside": 52,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 3985,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 137,
+        "chargedAmount": {
+          "amountCents": 13864,
+          "currency": "USD"
+        }
+      },
+      "total": [473, 685],
+      "minutes": [480, 690],
+      "cents": [95640, 137483],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [343, 553]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [81776, 123619]
+      }
+    },
+    {
+      "name": "MIX 014",
+      "times": {
+        "work": 342,
+        "drive": 41,
+        "pause": 32,
+        "wait": 105,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 20,
+        "outside": 35,
+        "drive": "unknown",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1833,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 716,
+        "chargedAmount": {
+          "amountCents": 126621,
+          "currency": "USD"
+        }
+      },
+      "total": [377, 523],
+      "minutes": [380, 540],
+      "cents": [1160900, 1649700],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [176, 336]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [1034279, 1523079]
+      }
+    },
+    {
+      "name": "MIX 015",
+      "times": {
+        "work": 329,
+        "drive": 33,
+        "pause": 1,
+        "wait": 127,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 17,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 3807,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 355,
+        "chargedAmount": {
+          "amountCents": 337230,
+          "currency": "USD"
+        }
+      },
+      "total": [473, 506],
+      "minutes": [480, 510],
+      "cents": [30456, 32360],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [125, 155]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [304870, 306774]
+      }
+    },
+    {
+      "name": "MIX 016",
+      "times": {
+        "work": 659,
+        "drive": 117,
+        "pause": 34,
+        "wait": 129,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 76,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17409,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 48,
+        "chargedAmount": {
+          "amountCents": 136284,
+          "currency": "USD"
+        }
+      },
+      "total": [864, 981],
+      "minutes": [870, 975],
+      "cents": [252430, 282897],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [822, 927]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [116146, 146613]
+      }
+    },
+    {
+      "name": "MIX 017",
+      "times": {
+        "work": 144,
+        "drive": 36,
+        "pause": 22,
+        "wait": 149,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 31,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12434,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 743,
+        "chargedAmount": {
+          "amountCents": 103801,
+          "currency": "USD"
+        }
+      },
+      "total": [324, 360],
+      "minutes": [330, 360],
+      "cents": [136774, 149208],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [383, 413]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [32973, 45407]
+      }
+    },
+    {
+      "name": "MIX 018",
+      "times": {
+        "work": 673,
+        "drive": 77,
+        "pause": 16,
+        "wait": 61,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 90,
+        "outside": 25,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 4715,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 243,
+        "chargedAmount": {
+          "amountCents": 194722,
+          "currency": "USD"
+        }
+      },
+      "total": [759, 836],
+      "minutes": [765, 840],
+      "cents": [180348, 198030],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [522, 597]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "MIX 019",
+      "times": {
+        "work": 592,
+        "drive": 83,
+        "pause": 24,
+        "wait": 11,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 21,
+        "outside": 44,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24401,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 344,
+        "chargedAmount": {
+          "amountCents": 254194,
+          "currency": "USD"
+        }
+      },
+      "total": [647, 730],
+      "minutes": [645, 735],
+      "cents": [26231075, 29891225],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [301, 391]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [25976881, 29637031]
+      }
+    },
+    {
+      "name": "MIX 020",
+      "times": {
+        "work": 532,
+        "drive": 25,
+        "pause": 6,
+        "wait": 156,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 180,
+        "outside": 98,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 11917,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 336,
+        "chargedAmount": {
+          "amountCents": 131025,
+          "currency": "USD"
+        }
+      },
+      "total": [786, 811],
+      "minutes": [786, 811],
+      "cents": [156112, 161079],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [450, 475]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [25087, 30054]
+      }
+    },
+    {
+      "name": "MIX 021",
+      "times": {
+        "work": 255,
+        "drive": 35,
+        "pause": 7,
+        "wait": 86,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 60,
+        "outside": 36,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 16182,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 570,
+        "chargedAmount": {
+          "amountCents": 458596,
+          "currency": "USD"
+        }
+      },
+      "total": [377, 412],
+      "minutes": [377, 412],
+      "cents": [101676, 111117],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [158, 193]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [347479, 356920]
+      }
+    },
+    {
+      "name": "MIX 022",
+      "times": {
+        "work": 589,
+        "drive": 29,
+        "pause": 45,
+        "wait": 150,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 120,
+        "outside": 42,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 6681,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 306,
+        "chargedAmount": {
+          "amountCents": 115493,
+          "currency": "USD"
+        }
+      },
+      "total": [781, 810],
+      "minutes": [781, 810],
+      "cents": [173928, 180387],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [475, 504]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [58435, 64894]
+      }
+    },
+    {
+      "name": "MIX 023",
+      "times": {
+        "work": 513,
+        "drive": 84,
+        "pause": 37,
+        "wait": 74,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 120,
+        "outside": 45,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 275,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 159,
+        "chargedAmount": {
+          "amountCents": 378132,
+          "currency": "USD"
+        }
+      },
+      "total": [632, 716],
+      "minutes": [632, 716],
+      "cents": [8690, 9845],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [473, 557]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [368287, 369442]
+      }
+    },
+    {
+      "name": "MIX 024",
+      "times": {
+        "work": 371,
+        "drive": 25,
+        "pause": 39,
+        "wait": 113,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 9,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 21012,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 364,
+        "chargedAmount": {
+          "amountCents": 43451,
+          "currency": "USD"
+        }
+      },
+      "total": [493, 518],
+      "minutes": [493, 518],
+      "cents": [17264860, 18140360],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [129, 154]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [17221409, 18096909]
+      }
+    },
+    {
+      "name": "MIX 025",
+      "times": {
+        "work": 446,
+        "drive": 121,
+        "pause": 19,
+        "wait": 95,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 30,
+        "minimum": 90,
+        "outside": 47,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 19536,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 65,
+        "chargedAmount": {
+          "amountCents": 324007,
+          "currency": "USD"
+        }
+      },
+      "total": [588, 709],
+      "minutes": [600, 720],
+      "cents": [195360, 234432],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [535, 655]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [89575, 128647]
+      }
+    },
+    {
+      "name": "MIX 026",
+      "times": {
+        "work": 542,
+        "drive": 48,
+        "pause": 41,
+        "wait": 28,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 40,
+        "outside": 49,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 2,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 24,
+        "chargedAmount": {
+          "amountCents": 18424,
+          "currency": "USD"
+        }
+      },
+      "total": [619, 667],
+      "minutes": [620, 680],
+      "cents": [20, 23],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [596, 656]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [18401, 18404]
+      }
+    },
+    {
+      "name": "MIX 027",
+      "times": {
+        "work": 244,
+        "drive": 32,
+        "pause": 23,
+        "wait": 10,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 60,
+        "outside": 73,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12019,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 832,
+        "chargedAmount": {
+          "amountCents": 361461,
+          "currency": "USD"
+        }
+      },
+      "total": [327, 359],
+      "minutes": [360, 360],
+      "cents": [144228, 144228],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [472, 472]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [217233, 217233]
+      }
+    },
+    {
+      "name": "MIX 028",
+      "times": {
+        "work": 86,
+        "drive": 37,
+        "pause": 4,
+        "wait": 68,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 80,
+        "outside": 53,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 4044,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 131,
+        "chargedAmount": {
+          "amountCents": 99648,
+          "currency": "USD"
+        }
+      },
+      "total": [207, 244],
+      "minutes": [220, 260],
+      "cents": [44484, 52572],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [89, 129]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [47076, 55164]
+      }
+    },
+    {
+      "name": "MIX 029",
+      "times": {
+        "work": 577,
+        "drive": 43,
+        "pause": 22,
+        "wait": 21,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 30,
+        "outside": 54,
+        "drive": "unknown",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10318,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 55,
+        "chargedAmount": {
+          "amountCents": 95171,
+          "currency": "USD"
+        }
+      },
+      "total": [652, 695],
+      "minutes": [660, 705],
+      "cents": [11349800, 12123650],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [605, 650]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [11254629, 12028479]
+      }
+    },
+    {
+      "name": "MIX 030",
+      "times": {
+        "work": 466,
+        "drive": 89,
+        "pause": 10,
+        "wait": 10,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 21,
+        "outside": 24,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 1731,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 344,
+        "chargedAmount": {
+          "amountCents": 246521,
+          "currency": "USD"
+        }
+      },
+      "total": [490, 579],
+      "minutes": [495, 585],
+      "cents": [14280, 16878],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [151, 241]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [229643, 232241]
+      }
+    },
+    {
+      "name": "MIX 031",
+      "times": {
+        "work": 669,
+        "drive": 81,
+        "pause": 15,
+        "wait": 83,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 120,
+        "outside": 63,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 15357,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 777,
+        "chargedAmount": {
+          "amountCents": 258729,
+          "currency": "USD"
+        }
+      },
+      "total": [732, 813],
+      "minutes": [735, 810],
+      "cents": [188123, 207320],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [51409, 70606]
+      }
+    },
+    {
+      "name": "MIX 032",
+      "times": {
+        "work": 450,
+        "drive": 18,
+        "pause": 27,
+        "wait": 19,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 96,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 22888,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 170,
+        "chargedAmount": {
+          "amountCents": 108175,
+          "currency": "USD"
+        }
+      },
+      "total": [546, 564],
+      "minutes": [540, 570],
+      "cents": [411984, 434872],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [370, 400]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [303809, 326697]
+      }
+    },
+    {
+      "name": "MIX 033",
+      "times": {
+        "work": 246,
+        "drive": 1,
+        "pause": 4,
+        "wait": 5,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 48,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1815,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 867,
+        "chargedAmount": {
+          "amountCents": 400298,
+          "currency": "USD"
+        }
+      },
+      "total": [294, 295],
+      "minutes": [300, 300],
+      "cents": [27225, 27225],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [567, 567]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [373073, 373073]
+      }
+    },
+    {
+      "name": "MIX 034",
+      "times": {
+        "work": 39,
+        "drive": 112,
+        "pause": 43,
+        "wait": 37,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 4,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12227,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 348,
+        "chargedAmount": {
+          "amountCents": 75935,
+          "currency": "USD"
+        }
+      },
+      "total": [43, 155],
+      "minutes": [45, 150],
+      "cents": [917025, 3056750],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [198, 303]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [841090, 2980815]
+      }
+    },
+    {
+      "name": "MIX 035",
+      "times": {
+        "work": 418,
+        "drive": 31,
+        "pause": 37,
+        "wait": 126,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 60,
+        "outside": 57,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 26483,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 200,
+        "chargedAmount": {
+          "amountCents": 358504,
+          "currency": "USD"
+        }
+      },
+      "total": [475, 506],
+      "minutes": [475, 506],
+      "cents": [209657, 223340],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [275, 306]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [135164, 148847]
+      }
+    },
+    {
+      "name": "MIX 036",
+      "times": {
+        "work": 354,
+        "drive": 114,
+        "pause": 22,
+        "wait": 25,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 15,
+        "outside": 14,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25873,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 695,
+        "chargedAmount": {
+          "amountCents": 391953,
+          "currency": "USD"
+        }
+      },
+      "total": [368, 482],
+      "minutes": [368, 482],
+      "cents": [158687, 207847],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [213, 327]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [184106, 233266]
+      }
+    },
+    {
+      "name": "MIX 037",
+      "times": {
+        "work": 644,
+        "drive": 130,
+        "pause": 30,
+        "wait": 60,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 56,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 8365,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 368,
+        "chargedAmount": {
+          "amountCents": 476281,
+          "currency": "USD"
+        }
+      },
+      "total": [700, 830],
+      "minutes": [700, 830],
+      "cents": [195183, 231432],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [332, 462]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [244849, 281098]
+      }
+    },
+    {
+      "name": "MIX 038",
+      "times": {
+        "work": 601,
+        "drive": 3,
+        "pause": 32,
+        "wait": 93,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 0,
+        "outside": 23,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19447,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 258,
+        "chargedAmount": {
+          "amountCents": 244040,
+          "currency": "USD"
+        }
+      },
+      "total": [624, 627],
+      "minutes": [624, 627],
+      "cents": [606746, 609664],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [366, 369]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [362706, 365624]
+      }
+    },
+    {
+      "name": "MIX 039",
+      "times": {
+        "work": 216,
+        "drive": 99,
+        "pause": 28,
+        "wait": 145,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 14,
+        "outside": 66,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19365,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 773,
+        "chargedAmount": {
+          "amountCents": 84232,
+          "currency": "USD"
+        }
+      },
+      "total": [282, 381],
+      "minutes": [282, 381],
+      "cents": [9101550, 12296775],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [392, 491]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [9017318, 12212543]
+      }
+    },
+    {
+      "name": "MIX 040",
+      "times": {
+        "work": 529,
+        "drive": 129,
+        "pause": 23,
+        "wait": 70,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 240,
+        "minimum": 0,
+        "outside": 10,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 18438,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 350,
+        "chargedAmount": {
+          "amountCents": 140441,
+          "currency": "USD"
+        }
+      },
+      "total": [539, 668],
+      "minutes": [720, 720],
+      "cents": [221256, 221256],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [370, 370]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [80815, 80815]
+      }
+    },
+    {
+      "name": "MIX 041",
+      "times": {
+        "work": 350,
+        "drive": 92,
+        "pause": 11,
+        "wait": 99,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 6,
+        "outside": 43,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25688,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 781,
+        "chargedAmount": {
+          "amountCents": 94135,
+          "currency": "USD"
+        }
+      },
+      "total": [393, 485],
+      "minutes": [393, 486],
+      "cents": [168256, 208073],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [295, 388]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [74121, 113938]
+      }
+    },
+    {
+      "name": "MIX 042",
+      "times": {
+        "work": 66,
+        "drive": 114,
+        "pause": 23,
+        "wait": 73,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 0,
+        "outside": 18,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 11163,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 735,
+        "chargedAmount": {
+          "amountCents": 286362,
+          "currency": "USD"
+        }
+      },
+      "total": [84, 198],
+      "minutes": [120, 240],
+      "cents": [44652, 89304],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [495, 615]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [197058, 241710]
+      }
+    },
+    {
+      "name": "MIX 043",
+      "times": {
+        "work": 264,
+        "drive": 110,
+        "pause": 25,
+        "wait": 135,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 240,
+        "outside": 45,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10065,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 721,
+        "chargedAmount": {
+          "amountCents": 202030,
+          "currency": "USD"
+        }
+      },
+      "total": [309, 419],
+      "minutes": [360, 420],
+      "cents": [181170, 211365],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [301, 361]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "MIX 044",
+      "times": {
+        "work": 138,
+        "drive": 115,
+        "pause": 36,
+        "wait": 153,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 80,
+        "outside": 79,
+        "drive": "unknown",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17523,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 78,
+        "chargedAmount": {
+          "amountCents": 145960,
+          "currency": "USD"
+        }
+      },
+      "total": [217, 332],
+      "minutes": [220, 340],
+      "cents": [6425100, 9929700],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [142, 262]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [6279140, 9783740]
+      }
+    },
+    {
+      "name": "MIX 045",
+      "times": {
+        "work": 384,
+        "drive": 52,
+        "pause": 6,
+        "wait": 26,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 91,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 13400,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 387,
+        "chargedAmount": {
+          "amountCents": 464979,
+          "currency": "USD"
+        }
+      },
+      "total": [527, 553],
+      "minutes": [525, 555],
+      "cents": [117250, 123950],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [138, 168]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [341029, 347729]
+      }
+    },
+    {
+      "name": "MIX 046",
+      "times": {
+        "work": 480,
+        "drive": 123,
+        "pause": 35,
+        "wait": 57,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 82,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1238,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 181,
+        "chargedAmount": {
+          "amountCents": 2053,
+          "currency": "USD"
+        }
+      },
+      "total": [685, 742],
+      "minutes": [690, 735],
+      "cents": [14237, 15166],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [509, 554]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [12184, 13113]
+      }
+    },
+    {
+      "name": "MIX 047",
+      "times": {
+        "work": 483,
+        "drive": 102,
+        "pause": 32,
+        "wait": 153,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 120,
+        "outside": 59,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 2349,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 625,
+        "chargedAmount": {
+          "amountCents": 103014,
+          "currency": "USD"
+        }
+      },
+      "total": [644, 797],
+      "minutes": [645, 795],
+      "cents": [50503, 62249],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [20, 170]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [40765, 52511]
+      }
+    },
+    {
+      "name": "MIX 048",
+      "times": {
+        "work": 601,
+        "drive": 104,
+        "pause": 42,
+        "wait": 108,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 45,
+        "outside": 93,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25820,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 495,
+        "chargedAmount": {
+          "amountCents": 452534,
+          "currency": "USD"
+        }
+      },
+      "total": [798, 906],
+      "minutes": [795, 900],
+      "cents": [1026345, 1161900],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [300, 405]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [573811, 709366]
+      }
+    },
+    {
+      "name": "MIX 049",
+      "times": {
+        "work": 237,
+        "drive": 43,
+        "pause": 32,
+        "wait": 109,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 75,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10211,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 180,
+        "chargedAmount": {
+          "amountCents": 30179,
+          "currency": "USD"
+        }
+      },
+      "total": [355, 464],
+      "minutes": [360, 465],
+      "cents": [6126600, 7913525],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [180, 285]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [6096421, 7883346]
+      }
+    },
+    {
+      "name": "MIX 050",
+      "times": {
+        "work": 84,
+        "drive": 34,
+        "pause": 30,
+        "wait": 136,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 240,
+        "outside": 96,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 20834,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 285,
+        "chargedAmount": {
+          "amountCents": 26361,
+          "currency": "USD"
+        }
+      },
+      "total": [214, 350],
+      "minutes": [240, 350],
+      "cents": [83336, 121532],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [56975, 95171]
+      }
+    },
+    {
+      "name": "MIX 051",
+      "times": {
+        "work": 185,
+        "drive": 64,
+        "pause": 11,
+        "wait": 127,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 67,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 21125,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 94,
+        "chargedAmount": {
+          "amountCents": 262872,
+          "currency": "USD"
+        }
+      },
+      "total": [316, 443],
+      "minutes": [316, 443],
+      "cents": [111258, 155973],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [222, 349]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [106899, 151614]
+      }
+    },
+    {
+      "name": "MIX 052",
+      "times": {
+        "work": 618,
+        "drive": 56,
+        "pause": 5,
+        "wait": 108,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 14,
+        "outside": 21,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12258,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 474,
+        "chargedAmount": {
+          "amountCents": 167180,
+          "currency": "USD"
+        }
+      },
+      "total": [695, 803],
+      "minutes": [695, 803],
+      "cents": [283977, 328106],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [221, 329]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [116797, 160926]
+      }
+    },
+    {
+      "name": "MIX 053",
+      "times": {
+        "work": 478,
+        "drive": 44,
+        "pause": 32,
+        "wait": 144,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 14,
+        "outside": 74,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24200,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 333,
+        "chargedAmount": {
+          "amountCents": 469531,
+          "currency": "USD"
+        }
+      },
+      "total": [596, 740],
+      "minutes": [596, 740],
+      "cents": [721160, 895400],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [263, 407]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [251629, 425869]
+      }
+    },
+    {
+      "name": "MIX 054",
+      "times": {
+        "work": 233,
+        "drive": 10,
+        "pause": 25,
+        "wait": 62,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 28,
+        "outside": 84,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12716,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 81,
+        "chargedAmount": {
+          "amountCents": 42317,
+          "currency": "USD"
+        }
+      },
+      "total": [327, 389],
+      "minutes": [327, 389],
+      "cents": [6930220, 8244207],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [246, 308]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [6887903, 8201890]
+      }
+    },
+    {
+      "name": "MIX 055",
+      "times": {
+        "work": 257,
+        "drive": 48,
+        "pause": 11,
+        "wait": 110,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 6,
+        "minimum": 24,
+        "outside": 59,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 380,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 147,
+        "chargedAmount": {
+          "amountCents": 475757,
+          "currency": "USD"
+        }
+      },
+      "total": [364, 474],
+      "minutes": [366, 474],
+      "cents": [2318, 3002],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [219, 327]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [472755, 473439]
+      }
+    },
+    {
+      "name": "MIX 056",
+      "times": {
+        "work": 188,
+        "drive": 47,
+        "pause": 30,
+        "wait": 99,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 3,
+        "outside": 33,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24268,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 773,
+        "chargedAmount": {
+          "amountCents": 68286,
+          "currency": "USD"
+        }
+      },
+      "total": [268, 367],
+      "minutes": [270, 369],
+      "cents": [109206, 149249],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [404, 503]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [40920, 80963]
+      }
+    },
+    {
+      "name": "MIX 057",
+      "times": {
+        "work": 115,
+        "drive": 60,
+        "pause": 31,
+        "wait": 85,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 0,
+        "outside": 46,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 5538,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 173,
+        "chargedAmount": {
+          "amountCents": 379305,
+          "currency": "USD"
+        }
+      },
+      "total": [221, 306],
+      "minutes": [240, 360],
+      "cents": [44304, 66456],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [67, 187]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [312849, 335001]
+      }
+    },
+    {
+      "name": "MIX 058",
+      "times": {
+        "work": 478,
+        "drive": 89,
+        "pause": 33,
+        "wait": 144,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 120,
+        "outside": 27,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 21570,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 846,
+        "chargedAmount": {
+          "amountCents": 249747,
+          "currency": "USD"
+        }
+      },
+      "total": [594, 738],
+      "minutes": [600, 780],
+      "cents": [647100, 841230],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [66, 246]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [397353, 591483]
+      }
+    },
+    {
+      "name": "MIX 059",
+      "times": {
+        "work": 668,
+        "drive": 95,
+        "pause": 37,
+        "wait": 83,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 90,
+        "minimum": 180,
+        "outside": 68,
+        "drive": "include",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 9153,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 628,
+        "chargedAmount": {
+          "amountCents": 46774,
+          "currency": "USD"
+        }
+      },
+      "total": [831, 914],
+      "minutes": [900, 990],
+      "cents": [13729500, 15102450],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [272, 362]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [13682726, 15055676]
+      }
+    },
+    {
+      "name": "MIX 060",
+      "times": {
+        "work": 251,
+        "drive": 16,
+        "pause": 5,
+        "wait": 75,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 240,
+        "outside": 17,
+        "drive": "include",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 26669,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 364,
+        "chargedAmount": {
+          "amountCents": 283809,
+          "currency": "USD"
+        }
+      },
+      "total": [359, 359],
+      "minutes": [360, 360],
+      "cents": [160014, 160014],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [4, 4]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [123795, 123795]
+      }
+    },
+    {
+      "name": "MIX 061",
+      "times": {
+        "work": 168,
+        "drive": 126,
+        "pause": 34,
+        "wait": 153,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 28,
+        "outside": 40,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 13455,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 5,
+        "chargedAmount": {
+          "amountCents": 361028,
+          "currency": "USD"
+        }
+      },
+      "total": [487, 487],
+      "minutes": [480, 480],
+      "cents": [107640, 107640],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [475, 475]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [253388, 253388]
+      }
+    },
+    {
+      "name": "MIX 062",
+      "times": {
+        "work": 165,
+        "drive": 70,
+        "pause": 27,
+        "wait": 29,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 14,
+        "outside": 20,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27927,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 289,
+        "chargedAmount": {
+          "amountCents": 154884,
+          "currency": "USD"
+        }
+      },
+      "total": [284, 284],
+      "minutes": [285, 285],
+      "cents": [265306, 265307],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [4, 4]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [110422, 110423]
+      }
+    },
+    {
+      "name": "MIX 063",
+      "times": {
+        "work": 344,
+        "drive": 69,
+        "pause": 35,
+        "wait": 132,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 45,
+        "outside": 54,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10059,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 605,
+        "chargedAmount": {
+          "amountCents": 6808,
+          "currency": "USD"
+        }
+      },
+      "total": [599, 599],
+      "minutes": [600, 600],
+      "cents": [301770, 301770],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [5, 5]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [294962, 294962]
+      }
+    },
+    {
+      "name": "MIX 064",
+      "times": {
+        "work": 611,
+        "drive": 63,
+        "pause": 8,
+        "wait": 124,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 120,
+        "outside": 8,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 21850,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 462,
+        "chargedAmount": {
+          "amountCents": 195227,
+          "currency": "USD"
+        }
+      },
+      "total": [806, 806],
+      "minutes": [810, 810],
+      "cents": [29497500, 29497500],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [348, 348]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [29302273, 29302273]
+      }
+    },
+    {
+      "name": "MIX 065",
+      "times": {
+        "work": 638,
+        "drive": 105,
+        "pause": 25,
+        "wait": 104,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 21,
+        "outside": 30,
+        "drive": "include",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 15577,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 754,
+        "chargedAmount": {
+          "amountCents": 439433,
+          "currency": "USD"
+        }
+      },
+      "total": [877, 877],
+      "minutes": [877, 877],
+      "cents": [227683, 227684],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [123, 123]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [211749, 211750]
+      }
+    },
+    {
+      "name": "MIX 066",
+      "times": {
+        "work": 569,
+        "drive": 3,
+        "pause": 2,
+        "wait": 6,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 240,
+        "outside": 71,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 7430,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 586,
+        "chargedAmount": {
+          "amountCents": 368220,
+          "currency": "USD"
+        }
+      },
+      "total": [649, 649],
+      "minutes": [649, 649],
+      "cents": [80367, 80368],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [63, 63]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [287852, 287853]
+      }
+    },
+    {
+      "name": "MIX 067",
+      "times": {
+        "work": 444,
+        "drive": 74,
+        "pause": 21,
+        "wait": 99,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 0,
+        "outside": 50,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 23529,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 592,
+        "chargedAmount": {
+          "amountCents": 169414,
+          "currency": "USD"
+        }
+      },
+      "total": [667, 667],
+      "minutes": [667, 667],
+      "cents": [523128, 523129],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [75, 75]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [353714, 353715]
+      }
+    },
+    {
+      "name": "MIX 068",
+      "times": {
+        "work": 543,
+        "drive": 90,
+        "pause": 23,
+        "wait": 134,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 46,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24906,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 504,
+        "chargedAmount": {
+          "amountCents": 443055,
+          "currency": "USD"
+        }
+      },
+      "total": [813, 813],
+      "minutes": [813, 813],
+      "cents": [1012428, 1012429],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [309, 309]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [569373, 569374]
+      }
+    },
+    {
+      "name": "MIX 069",
+      "times": {
+        "work": 323,
+        "drive": 126,
+        "pause": 15,
+        "wait": 72,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 180,
+        "outside": 88,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 12200,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 547,
+        "chargedAmount": {
+          "amountCents": 168480,
+          "currency": "USD"
+        }
+      },
+      "total": [609, 609],
+      "minutes": [609, 609],
+      "cents": [12383000, 12383000],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [62, 62]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [12214520, 12214520]
+      }
+    },
+    {
+      "name": "MIX 070",
+      "times": {
+        "work": 523,
+        "drive": 8,
+        "pause": 13,
+        "wait": 27,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 80,
+        "outside": 22,
+        "drive": "include",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 6954,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 659,
+        "chargedAmount": {
+          "amountCents": 298919,
+          "currency": "USD"
+        }
+      },
+      "total": [580, 580],
+      "minutes": [580, 580],
+      "cents": [67222, 67222],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [79, 79]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [231697, 231697]
+      }
+    },
+    {
+      "name": "MIX 071",
+      "times": {
+        "work": 247,
+        "drive": 102,
+        "pause": 33,
+        "wait": 2,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 12,
+        "outside": 32,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10177,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 304,
+        "chargedAmount": {
+          "amountCents": 332786,
+          "currency": "USD"
+        }
+      },
+      "total": [383, 383],
+      "minutes": [384, 384],
+      "cents": [65132, 65133],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [80, 80]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [267653, 267654]
+      }
+    },
+    {
+      "name": "MIX 072",
+      "times": {
+        "work": 612,
+        "drive": 31,
+        "pause": 11,
+        "wait": 46,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 2,
+        "minimum": 2,
+        "outside": 38,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 135,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 232,
+        "chargedAmount": {
+          "amountCents": 301116,
+          "currency": "USD"
+        }
+      },
+      "total": [727, 727],
+      "minutes": [728, 728],
+      "cents": [3276, 3276],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [496, 496]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [297840, 297840]
+      }
+    },
+    {
+      "name": "MIX 073",
+      "times": {
+        "work": 357,
+        "drive": 18,
+        "pause": 29,
+        "wait": 32,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 240,
+        "minimum": 0,
+        "outside": 87,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10978,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 738,
+        "chargedAmount": {
+          "amountCents": 28543,
+          "currency": "USD"
+        }
+      },
+      "total": [494, 494],
+      "minutes": [720, 720],
+      "cents": [395208, 395208],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [18, 18]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [366665, 366665]
+      }
+    },
+    {
+      "name": "MIX 074",
+      "times": {
+        "work": 246,
+        "drive": 47,
+        "pause": 4,
+        "wait": 145,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 2,
+        "minimum": 0,
+        "outside": 2,
+        "drive": "include",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1976,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 159,
+        "chargedAmount": {
+          "amountCents": 80647,
+          "currency": "USD"
+        }
+      },
+      "total": [440, 440],
+      "minutes": [440, 440],
+      "cents": [1449066, 1449067],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [281, 281]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [1368419, 1368420]
+      }
+    },
+    {
+      "name": "MIX 075",
+      "times": {
+        "work": 78,
+        "drive": 87,
+        "pause": 12,
+        "wait": 35,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 15,
+        "outside": 66,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 9452,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 810,
+        "chargedAmount": {
+          "amountCents": 453036,
+          "currency": "USD"
+        }
+      },
+      "total": [231, 231],
+      "minutes": [225, 225],
+      "cents": [35445, 35445],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [585, 585]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [417591, 417591]
+      }
+    },
+    {
+      "name": "MIX 076",
+      "times": {
+        "work": 320,
+        "drive": 43,
+        "pause": 7,
+        "wait": 13,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 28,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 694,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 850,
+        "chargedAmount": {
+          "amountCents": 150745,
+          "currency": "USD"
+        }
+      },
+      "total": [391, 391],
+      "minutes": [390, 390],
+      "cents": [4511, 4511],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [460, 460]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [146234, 146234]
+      }
+    },
+    {
+      "name": "MIX 077",
+      "times": {
+        "work": 594,
+        "drive": 3,
+        "pause": 32,
+        "wait": 160,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 26,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 22265,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 806,
+        "chargedAmount": {
+          "amountCents": 350411,
+          "currency": "USD"
+        }
+      },
+      "total": [623, 623],
+      "minutes": [630, 630],
+      "cents": [467565, 467565],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [176, 176]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [117154, 117154]
+      }
+    },
+    {
+      "name": "MIX 078",
+      "times": {
+        "work": 297,
+        "drive": 63,
+        "pause": 33,
+        "wait": 60,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 81,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 23830,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 83,
+        "chargedAmount": {
+          "amountCents": 280338,
+          "currency": "USD"
+        }
+      },
+      "total": [441, 441],
+      "minutes": [435, 435],
+      "cents": [518302, 518303],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [352, 352]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [237964, 237965]
+      }
+    },
+    {
+      "name": "MIX 079",
+      "times": {
+        "work": 505,
+        "drive": 110,
+        "pause": 33,
+        "wait": 126,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 240,
+        "outside": 72,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27174,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 762,
+        "chargedAmount": {
+          "amountCents": 476106,
+          "currency": "USD"
+        }
+      },
+      "total": [687, 687],
+      "minutes": [690, 690],
+      "cents": [31250100, 31250100],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [72, 72]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [30773994, 30773994]
+      }
+    },
+    {
+      "name": "MIX 080",
+      "times": {
+        "work": 329,
+        "drive": 99,
+        "pause": 35,
+        "wait": 35,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 60,
+        "outside": 79,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 2837,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 789,
+        "chargedAmount": {
+          "amountCents": 274,
+          "currency": "USD"
+        }
+      },
+      "total": [507, 507],
+      "minutes": [507, 507],
+      "cents": [23972, 23973],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [282, 282]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [23698, 23699]
+      }
+    },
+    {
+      "name": "MIX 081",
+      "times": {
+        "work": 309,
+        "drive": 6,
+        "pause": 6,
+        "wait": 105,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 0,
+        "outside": 41,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17390,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 655,
+        "chargedAmount": {
+          "amountCents": 441871,
+          "currency": "USD"
+        }
+      },
+      "total": [356, 356],
+      "minutes": [356, 356],
+      "cents": [103180, 103181],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [299, 299]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [338690, 338691]
+      }
+    },
+    {
+      "name": "MIX 082",
+      "times": {
+        "work": 636,
+        "drive": 115,
+        "pause": 18,
+        "wait": 72,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 60,
+        "outside": 64,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 16386,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 791,
+        "chargedAmount": {
+          "amountCents": 178887,
+          "currency": "USD"
+        }
+      },
+      "total": [815, 815],
+      "minutes": [815, 815],
+      "cents": [445153, 445153],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [24, 24]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [266266, 266266]
+      }
+    },
+    {
+      "name": "MIX 083",
+      "times": {
+        "work": 73,
+        "drive": 9,
+        "pause": 19,
+        "wait": 89,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 45,
+        "outside": 97,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 253,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 636,
+        "chargedAmount": {
+          "amountCents": 72954,
+          "currency": "USD"
+        }
+      },
+      "total": [179, 179],
+      "minutes": [179, 179],
+      "cents": [2264, 2265],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [457, 457]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [70689, 70690]
+      }
+    },
+    {
+      "name": "MIX 084",
+      "times": {
+        "work": 679,
+        "drive": 128,
+        "pause": 18,
+        "wait": 132,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 14,
+        "outside": 43,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25037,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 839,
+        "chargedAmount": {
+          "amountCents": 270462,
+          "currency": "USD"
+        }
+      },
+      "total": [850, 850],
+      "minutes": [850, 850],
+      "cents": [35469083, 35469084],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [11, 11]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [35198621, 35198622]
+      }
+    },
+    {
+      "name": "MIX 085",
+      "times": {
+        "work": 537,
+        "drive": 126,
+        "pause": 6,
+        "wait": 146,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 90,
+        "minimum": 270,
+        "outside": 17,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 20555,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 465,
+        "chargedAmount": {
+          "amountCents": 374264,
+          "currency": "USD"
+        }
+      },
+      "total": [680, 680],
+      "minutes": [720, 720],
+      "cents": [246660, 246660],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [255, 255]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [127604, 127604]
+      }
+    },
+    {
+      "name": "MIX 086",
+      "times": {
+        "work": 434,
+        "drive": 25,
+        "pause": 25,
+        "wait": 51,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 6,
+        "minimum": 12,
+        "outside": 77,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 26194,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 372,
+        "chargedAmount": {
+          "amountCents": 16396,
+          "currency": "USD"
+        }
+      },
+      "total": [536, 536],
+      "minutes": [540, 540],
+      "cents": [235746, 235746],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [168, 168]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [219350, 219350]
+      }
+    },
+    {
+      "name": "MIX 087",
+      "times": {
+        "work": 342,
+        "drive": 107,
+        "pause": 8,
+        "wait": 10,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 6,
+        "outside": 88,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10486,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 353,
+        "chargedAmount": {
+          "amountCents": 190972,
+          "currency": "USD"
+        }
+      },
+      "total": [537, 537],
+      "minutes": [537, 537],
+      "cents": [187699, 187700],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [184, 184]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [3272, 3273]
+      }
+    },
+    {
+      "name": "MIX 088",
+      "times": {
+        "work": 93,
+        "drive": 101,
+        "pause": 36,
+        "wait": 144,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 0,
+        "outside": 6,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24873,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 463,
+        "chargedAmount": {
+          "amountCents": 72741,
+          "currency": "USD"
+        }
+      },
+      "total": [200, 200],
+      "minutes": [210, 210],
+      "cents": [261166, 261167],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [253, 253]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [188425, 188426]
+      }
+    },
+    {
+      "name": "MIX 089",
+      "times": {
+        "work": 184,
+        "drive": 32,
+        "pause": 1,
+        "wait": 66,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 90,
+        "minimum": 360,
+        "outside": 61,
+        "drive": "include",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 341,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 181,
+        "chargedAmount": {
+          "amountCents": 297525,
+          "currency": "USD"
+        }
+      },
+      "total": [277, 277],
+      "minutes": [360, 360],
+      "cents": [204600, 204600],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [179, 179]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [92925, 92925]
+      }
+    },
+    {
+      "name": "MIX 090",
+      "times": {
+        "work": 526,
+        "drive": 70,
+        "pause": 14,
+        "wait": 115,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 21,
+        "outside": 70,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 5858,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 600,
+        "chargedAmount": {
+          "amountCents": 188460,
+          "currency": "USD"
+        }
+      },
+      "total": [596, 711],
+      "minutes": [600, 705],
+      "cents": [58580, 68832],
+      "timeDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [119628, 129880]
+      }
+    },
+    {
+      "name": "MIX 091",
+      "times": {
+        "work": 73,
+        "drive": 36,
+        "pause": 3,
+        "wait": 142,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 180,
+        "outside": 98,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17744,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 80,
+        "chargedAmount": {
+          "amountCents": 128053,
+          "currency": "USD"
+        }
+      },
+      "total": [171, 313],
+      "minutes": [180, 315],
+      "cents": [53232, 93156],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [100, 235]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [34897, 74821]
+      }
+    },
+    {
+      "name": "MIX 092",
+      "times": {
+        "work": 511,
+        "drive": 112,
+        "pause": 37,
+        "wait": 72,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 240,
+        "outside": 57,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 20793,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 738,
+        "chargedAmount": {
+          "amountCents": 104158,
+          "currency": "USD"
+        }
+      },
+      "total": [568, 640],
+      "minutes": [570, 645],
+      "cents": [395067, 447050],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [93, 168]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [290909, 342892]
+      }
+    },
+    {
+      "name": "MIX 093",
+      "times": {
+        "work": 32,
+        "drive": 67,
+        "pause": 22,
+        "wait": 37,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 90,
+        "outside": 43,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 26702,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 799,
+        "chargedAmount": {
+          "amountCents": 435413,
+          "currency": "USD"
+        }
+      },
+      "total": [75, 112],
+      "minutes": [90, 105],
+      "cents": [120159, 140186],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [694, 709]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [295227, 315254]
+      }
+    },
+    {
+      "name": "MIX 094",
+      "times": {
+        "work": 171,
+        "drive": 4,
+        "pause": 34,
+        "wait": 19,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 0,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17906,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 509,
+        "chargedAmount": {
+          "amountCents": 53503,
+          "currency": "USD"
+        }
+      },
+      "total": [171, 190],
+      "minutes": [165, 195],
+      "cents": [4924150, 5819450],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [314, 344]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [4870647, 5765947]
+      }
+    },
+    {
+      "name": "MIX 095",
+      "times": {
+        "work": 669,
+        "drive": 26,
+        "pause": 20,
+        "wait": 124,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 7,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 26205,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 26,
+        "chargedAmount": {
+          "amountCents": 267915,
+          "currency": "USD"
+        }
+      },
+      "total": [676, 800],
+      "minutes": [676, 800],
+      "cents": [295243, 349400],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [650, 774]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [27328, 81485]
+      }
+    },
+    {
+      "name": "MIX 096",
+      "times": {
+        "work": 99,
+        "drive": 6,
+        "pause": 3,
+        "wait": 101,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 180,
+        "outside": 85,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 20369,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 333,
+        "chargedAmount": {
+          "amountCents": 33339,
+          "currency": "USD"
+        }
+      },
+      "total": [184, 285],
+      "minutes": [184, 285],
+      "cents": [62464, 96753],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [48, 149]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [29125, 63414]
+      }
+    },
+    {
+      "name": "MIX 097",
+      "times": {
+        "work": 510,
+        "drive": 76,
+        "pause": 45,
+        "wait": 90,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 95,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 13333,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 731,
+        "chargedAmount": {
+          "amountCents": 274388,
+          "currency": "USD"
+        }
+      },
+      "total": [605, 695],
+      "minutes": [605, 695],
+      "cents": [268882, 308882],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [36, 126]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "MIX 098",
+      "times": {
+        "work": 435,
+        "drive": 115,
+        "pause": 30,
+        "wait": 101,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 15,
+        "outside": 93,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27057,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 300,
+        "chargedAmount": {
+          "amountCents": 17295,
+          "currency": "USD"
+        }
+      },
+      "total": [528, 629],
+      "minutes": [528, 629],
+      "cents": [714304, 850943],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [228, 329]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [697009, 833648]
+      }
+    },
+    {
+      "name": "MIX 099",
+      "times": {
+        "work": 666,
+        "drive": 55,
+        "pause": 15,
+        "wait": 77,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 45,
+        "outside": 10,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 18708,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 278,
+        "chargedAmount": {
+          "amountCents": 426659,
+          "currency": "USD"
+        }
+      },
+      "total": [676, 753],
+      "minutes": [676, 753],
+      "cents": [21077680, 23478540],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [398, 475]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [20651021, 23051881]
+      }
+    },
+    {
+      "name": "MIX 100",
+      "times": {
+        "work": 262,
+        "drive": 37,
+        "pause": 24,
+        "wait": 145,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 45,
+        "outside": 32,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 12177,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 747,
+        "chargedAmount": {
+          "amountCents": 75191,
+          "currency": "USD"
+        }
+      },
+      "total": [294, 439],
+      "minutes": [300, 450],
+      "cents": [60885, 91328],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [297, 447]
+      },
+      "priceDiff": {
+        "direction": "within",
+        "delta": [0, 0]
+      }
+    },
+    {
+      "name": "MIX 101",
+      "times": {
+        "work": 578,
+        "drive": 74,
+        "pause": 44,
+        "wait": 51,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 90,
+        "minimum": 360,
+        "outside": 86,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19767,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 558,
+        "chargedAmount": {
+          "amountCents": 124907,
+          "currency": "USD"
+        }
+      },
+      "total": [664, 715],
+      "minutes": [720, 720],
+      "cents": [237204, 237204],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [162, 162]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [112297, 112297]
+      }
+    },
+    {
+      "name": "MIX 102",
+      "times": {
+        "work": 378,
+        "drive": 36,
+        "pause": 22,
+        "wait": 58,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 0,
+        "outside": 46,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 14947,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 402,
+        "chargedAmount": {
+          "amountCents": 188641,
+          "currency": "USD"
+        }
+      },
+      "total": [424, 482],
+      "minutes": [440, 500],
+      "cents": [219222, 249117],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [38, 98]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [30581, 60476]
+      }
+    },
+    {
+      "name": "MIX 103",
+      "times": {
+        "work": 437,
+        "drive": 39,
+        "pause": 41,
+        "wait": 16,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 12,
+        "outside": 17,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27196,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 670,
+        "chargedAmount": {
+          "amountCents": 330786,
+          "currency": "USD"
+        }
+      },
+      "total": [454, 470],
+      "minutes": [456, 471],
+      "cents": [620068, 640466],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [199, 214]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [289282, 309680]
+      }
+    },
+    {
+      "name": "MIX 104",
+      "times": {
+        "work": 614,
+        "drive": 55,
+        "pause": 3,
+        "wait": 147,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 40,
+        "outside": 2,
+        "drive": "exclude",
+        "wait": "unknown",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 25337,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 849,
+        "chargedAmount": {
+          "amountCents": 421494,
+          "currency": "USD"
+        }
+      },
+      "total": [616, 763],
+      "minutes": [620, 780],
+      "cents": [26181566, 32938100],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [69, 229]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [25760072, 32516606]
+      }
+    },
+    {
+      "name": "MIX 105",
+      "times": {
+        "work": 131,
+        "drive": 102,
+        "pause": 3,
+        "wait": 72,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 50,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 16150,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 226,
+        "chargedAmount": {
+          "amountCents": 369470,
+          "currency": "USD"
+        }
+      },
+      "total": [253, 253],
+      "minutes": [255, 255],
+      "cents": [68637, 68638],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [29, 29]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [300832, 300833]
+      }
+    },
+    {
+      "name": "MIX 106",
+      "times": {
+        "work": 378,
+        "drive": 59,
+        "pause": 44,
+        "wait": 130,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 90,
+        "outside": 75,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17923,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 230,
+        "chargedAmount": {
+          "amountCents": 227555,
+          "currency": "USD"
+        }
+      },
+      "total": [583, 583],
+      "minutes": [585, 585],
+      "cents": [174749, 174750],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [355, 355]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [52805, 52806]
+      }
+    },
+    {
+      "name": "MIX 107",
+      "times": {
+        "work": 293,
+        "drive": 104,
+        "pause": 39,
+        "wait": 27,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 180,
+        "outside": 40,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 10337,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 740,
+        "chargedAmount": {
+          "amountCents": 197244,
+          "currency": "USD"
+        }
+      },
+      "total": [360, 360],
+      "minutes": [360, 360],
+      "cents": [124044, 124044],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [380, 380]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [73200, 73200]
+      }
+    },
+    {
+      "name": "MIX 108",
+      "times": {
+        "work": 49,
+        "drive": 91,
+        "pause": 11,
+        "wait": 133,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 30,
+        "outside": 86,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 16247,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 116,
+        "chargedAmount": {
+          "amountCents": 161542,
+          "currency": "USD"
+        }
+      },
+      "total": [268, 268],
+      "minutes": [270, 270],
+      "cents": [219334, 219335],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [154, 154]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [57792, 57793]
+      }
+    },
+    {
+      "name": "MIX 109",
+      "times": {
+        "work": 295,
+        "drive": 42,
+        "pause": 36,
+        "wait": 58,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 65,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 4803,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 669,
+        "chargedAmount": {
+          "amountCents": 464808,
+          "currency": "USD"
+        }
+      },
+      "total": [418, 418],
+      "minutes": [420, 420],
+      "cents": [3362100, 3362100],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [249, 249]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [2897292, 2897292]
+      }
+    },
+    {
+      "name": "MIX 110",
+      "times": {
+        "work": 25,
+        "drive": 1,
+        "pause": 16,
+        "wait": 49,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 90,
+        "outside": 38,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 1100,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 727,
+        "chargedAmount": {
+          "amountCents": 249427,
+          "currency": "USD"
+        }
+      },
+      "total": [112, 112],
+      "minutes": [112, 112],
+      "cents": [2053, 2054],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [615, 615]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [247373, 247374]
+      }
+    },
+    {
+      "name": "MIX 111",
+      "times": {
+        "work": 145,
+        "drive": 65,
+        "pause": 3,
+        "wait": 5,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 180,
+        "outside": 12,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 15234,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 477,
+        "chargedAmount": {
+          "amountCents": 61443,
+          "currency": "USD"
+        }
+      },
+      "total": [162, 162],
+      "minutes": [180, 180],
+      "cents": [45702, 45702],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [297, 297]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [15741, 15741]
+      }
+    },
+    {
+      "name": "MIX 112",
+      "times": {
+        "work": 275,
+        "drive": 45,
+        "pause": 26,
+        "wait": 1,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 71,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 329,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 514,
+        "chargedAmount": {
+          "amountCents": 366351,
+          "currency": "USD"
+        }
+      },
+      "total": [347, 347],
+      "minutes": [347, 347],
+      "cents": [3805, 3806],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [167, 167]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [362545, 362546]
+      }
+    },
+    {
+      "name": "MIX 113",
+      "times": {
+        "work": 624,
+        "drive": 112,
+        "pause": 16,
+        "wait": 96,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 15,
+        "outside": 30,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19476,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 651,
+        "chargedAmount": {
+          "amountCents": 352814,
+          "currency": "USD"
+        }
+      },
+      "total": [750, 750],
+      "minutes": [750, 750],
+      "cents": [730350, 730350],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [99, 99]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [377536, 377536]
+      }
+    },
+    {
+      "name": "MIX 114",
+      "times": {
+        "work": 101,
+        "drive": 6,
+        "pause": 22,
+        "wait": 134,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 7,
+        "outside": 47,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 13527,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 600,
+        "chargedAmount": {
+          "amountCents": 224247,
+          "currency": "USD"
+        }
+      },
+      "total": [282, 282],
+      "minutes": [282, 282],
+      "cents": [6357690, 6357690],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [318, 318]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [6133443, 6133443]
+      }
+    },
+    {
+      "name": "MIX 115",
+      "times": {
+        "work": 81,
+        "drive": 126,
+        "pause": 24,
+        "wait": 157,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 0,
+        "outside": 19,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 26290,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 777,
+        "chargedAmount": {
+          "amountCents": 243031,
+          "currency": "USD"
+        }
+      },
+      "total": [257, 257],
+      "minutes": [258, 258],
+      "cents": [113047, 113047],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [519, 519]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [129984, 129984]
+      }
+    },
+    {
+      "name": "MIX 116",
+      "times": {
+        "work": 466,
+        "drive": 88,
+        "pause": 1,
+        "wait": 113,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 9,
+        "outside": 49,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19777,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 329,
+        "chargedAmount": {
+          "amountCents": 443692,
+          "currency": "USD"
+        }
+      },
+      "total": [628, 628],
+      "minutes": [630, 630],
+      "cents": [207658, 207659],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [301, 301]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [236033, 236034]
+      }
+    },
+    {
+      "name": "MIX 117",
+      "times": {
+        "work": 72,
+        "drive": 51,
+        "pause": 23,
+        "wait": 85,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 120,
+        "outside": 33,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 15279,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 293,
+        "chargedAmount": {
+          "amountCents": 346752,
+          "currency": "USD"
+        }
+      },
+      "total": [190, 190],
+      "minutes": [240, 240],
+      "cents": [122232, 122232],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [53, 53]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [224520, 224520]
+      }
+    },
+    {
+      "name": "MIX 118",
+      "times": {
+        "work": 262,
+        "drive": 68,
+        "pause": 40,
+        "wait": 83,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 3,
+        "minimum": 12,
+        "outside": 84,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 26912,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 767,
+        "chargedAmount": {
+          "amountCents": 38529,
+          "currency": "USD"
+        }
+      },
+      "total": [429, 429],
+      "minutes": [429, 429],
+      "cents": [577262, 577263],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [338, 338]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [538733, 538734]
+      }
+    },
+    {
+      "name": "MIX 119",
+      "times": {
+        "work": 653,
+        "drive": 97,
+        "pause": 6,
+        "wait": 20,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 15,
+        "minimum": 15,
+        "outside": 82,
+        "drive": "exclude",
+        "wait": "include",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 17069,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 227,
+        "chargedAmount": {
+          "amountCents": 445423,
+          "currency": "USD"
+        }
+      },
+      "total": [755, 755],
+      "minutes": [765, 765],
+      "cents": [21762975, 21762975],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [538, 538]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [21317552, 21317552]
+      }
+    },
+    {
+      "name": "MIX 120",
+      "times": {
+        "work": 647,
+        "drive": 127,
+        "pause": 28,
+        "wait": 46,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 120,
+        "outside": 87,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 20157,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 511,
+        "chargedAmount": {
+          "amountCents": 316692,
+          "currency": "USD"
+        }
+      },
+      "total": [734, 734],
+      "minutes": [735, 735],
+      "cents": [246923, 246924],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [224, 224]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [69768, 69769]
+      }
+    },
+    {
+      "name": "MIX 121",
+      "times": {
+        "work": 331,
+        "drive": 5,
+        "pause": 16,
+        "wait": 44,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 60,
+        "outside": 71,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 15423,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 127,
+        "chargedAmount": {
+          "amountCents": 362291,
+          "currency": "USD"
+        }
+      },
+      "total": [402, 402],
+      "minutes": [405, 405],
+      "cents": [104105, 104106],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [278, 278]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [258185, 258186]
+      }
+    },
+    {
+      "name": "MIX 122",
+      "times": {
+        "work": 114,
+        "drive": 24,
+        "pause": 34,
+        "wait": 90,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 0,
+        "outside": 94,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1848,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 325,
+        "chargedAmount": {
+          "amountCents": 339283,
+          "currency": "USD"
+        }
+      },
+      "total": [208, 208],
+      "minutes": [210, 210],
+      "cents": [12936, 12936],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [115, 115]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [326347, 326347]
+      }
+    },
+    {
+      "name": "MIX 123",
+      "times": {
+        "work": 388,
+        "drive": 127,
+        "pause": 7,
+        "wait": 11,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 240,
+        "outside": 45,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1709,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 851,
+        "chargedAmount": {
+          "amountCents": 471865,
+          "currency": "USD"
+        }
+      },
+      "total": [433, 433],
+      "minutes": [435, 435],
+      "cents": [37170, 37171],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [416, 416]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [434694, 434695]
+      }
+    },
+    {
+      "name": "MIX 124",
+      "times": {
+        "work": 261,
+        "drive": 17,
+        "pause": 24,
+        "wait": 62,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "nearest",
+        "increment": null,
+        "minimum": 240,
+        "outside": 53,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 19583,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 198,
+        "chargedAmount": {
+          "amountCents": 399990,
+          "currency": "USD"
+        }
+      },
+      "total": [314, 314],
+      "minutes": [315, 315],
+      "cents": [10281075, 10281075],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [117, 117]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [9881085, 9881085]
+      }
+    },
+    {
+      "name": "MIX 125",
+      "times": {
+        "work": 481,
+        "drive": 44,
+        "pause": 35,
+        "wait": 20,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 0,
+        "outside": 75,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 25588,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 144,
+        "chargedAmount": {
+          "amountCents": 199495,
+          "currency": "USD"
+        }
+      },
+      "total": [556, 556],
+      "minutes": [556, 556],
+      "cents": [237115, 237116],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [412, 412]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [37620, 37621]
+      }
+    },
+    {
+      "name": "MIX 126",
+      "times": {
+        "work": 317,
+        "drive": 84,
+        "pause": 28,
+        "wait": 160,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 84,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 23744,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 278,
+        "chargedAmount": {
+          "amountCents": 183703,
+          "currency": "USD"
+        }
+      },
+      "total": [401, 401],
+      "minutes": [401, 401],
+      "cents": [158689, 158690],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [123, 123]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [25013, 25014]
+      }
+    },
+    {
+      "name": "MIX 127",
+      "times": {
+        "work": 224,
+        "drive": 30,
+        "pause": 33,
+        "wait": 52,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 120,
+        "outside": 24,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 6602,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 574,
+        "chargedAmount": {
+          "amountCents": 94043,
+          "currency": "USD"
+        }
+      },
+      "total": [248, 248],
+      "minutes": [248, 248],
+      "cents": [54576, 54577],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [326, 326]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [39466, 39467]
+      }
+    },
+    {
+      "name": "MIX 128",
+      "times": {
+        "work": 579,
+        "drive": 44,
+        "pause": 29,
+        "wait": 63,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 30,
+        "outside": 63,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 7216,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 529,
+        "chargedAmount": {
+          "amountCents": 271299,
+          "currency": "USD"
+        }
+      },
+      "total": [642, 642],
+      "minutes": [642, 642],
+      "cents": [231633, 231634],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [113, 113]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [39665, 39666]
+      }
+    },
+    {
+      "name": "MIX 129",
+      "times": {
+        "work": 632,
+        "drive": 72,
+        "pause": 19,
+        "wait": 46,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "minute",
+        "increment": null,
+        "minimum": 60,
+        "outside": 85,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 24294,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 781,
+        "chargedAmount": {
+          "amountCents": 233560,
+          "currency": "USD"
+        }
+      },
+      "total": [717, 717],
+      "minutes": [717, 717],
+      "cents": [29031330, 29031330],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [64, 64]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [28797770, 28797770]
+      }
+    },
+    {
+      "name": "MIX 130",
+      "times": {
+        "work": 397,
+        "drive": 86,
+        "pause": 10,
+        "wait": 14,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 240,
+        "minimum": 240,
+        "outside": 17,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "crew",
+        "rate": {
+          "amountCents": 25924,
+          "currency": "USD"
+        },
+        "workers": null,
+        "varies": false,
+        "chargedMinutes": 26,
+        "chargedAmount": {
+          "amountCents": 422803,
+          "currency": "USD"
+        }
+      },
+      "total": [414, 414],
+      "minutes": [480, 480],
+      "cents": [207392, 207392],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [454, 454]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [215411, 215411]
+      }
+    },
+    {
+      "name": "MIX 131",
+      "times": {
+        "work": 445,
+        "drive": 32,
+        "pause": 42,
+        "wait": 3,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 90,
+        "minimum": 360,
+        "outside": 93,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 1542,
+          "currency": "USD"
+        },
+        "workers": 1,
+        "varies": false,
+        "chargedMinutes": 161,
+        "chargedAmount": {
+          "amountCents": 225366,
+          "currency": "USD"
+        }
+      },
+      "total": [538, 538],
+      "minutes": [540, 540],
+      "cents": [13878, 13878],
+      "timeDiff": {
+        "direction": "below",
+        "delta": [379, 379]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [211488, 211488]
+      }
+    },
+    {
+      "name": "MIX 132",
+      "times": {
+        "work": 212,
+        "drive": 75,
+        "pause": 35,
+        "wait": 129,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 60,
+        "minimum": 0,
+        "outside": 30,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 11779,
+          "currency": "USD"
+        },
+        "workers": 2,
+        "varies": false,
+        "chargedMinutes": 877,
+        "chargedAmount": {
+          "amountCents": 321776,
+          "currency": "USD"
+        }
+      },
+      "total": [242, 242],
+      "minutes": [300, 300],
+      "cents": [117790, 117790],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [577, 577]
+      },
+      "priceDiff": {
+        "direction": "above",
+        "delta": [203986, 203986]
+      }
+    },
+    {
+      "name": "MIX 133",
+      "times": {
+        "work": 321,
+        "drive": 49,
+        "pause": 26,
+        "wait": 94,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 20,
+        "minimum": 60,
+        "outside": 94,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 21232,
+          "currency": "USD"
+        },
+        "workers": 3,
+        "varies": false,
+        "chargedMinutes": 595,
+        "chargedAmount": {
+          "amountCents": 99222,
+          "currency": "USD"
+        }
+      },
+      "total": [415, 415],
+      "minutes": [420, 420],
+      "cents": [445872, 445872],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [175, 175]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [346650, 346650]
+      }
+    },
+    {
+      "name": "MIX 134",
+      "times": {
+        "work": 12,
+        "drive": 41,
+        "pause": 2,
+        "wait": 133,
+        "unseen": 0
+      },
+      "complete": true,
+      "bill": {
+        "recording": "up",
+        "increment": 6,
+        "minimum": 18,
+        "outside": 87,
+        "drive": "exclude",
+        "wait": "exclude",
+        "basis": "worker",
+        "rate": {
+          "amountCents": 27190,
+          "currency": "USD"
+        },
+        "workers": 100,
+        "varies": false,
+        "chargedMinutes": 495,
+        "chargedAmount": {
+          "amountCents": 5173,
+          "currency": "USD"
+        }
+      },
+      "total": [99, 99],
+      "minutes": [102, 102],
+      "cents": [4622300, 4622300],
+      "timeDiff": {
+        "direction": "above",
+        "delta": [393, 393]
+      },
+      "priceDiff": {
+        "direction": "below",
+        "delta": [4617127, 4617127]
+      }
+    }
+  ]
+}

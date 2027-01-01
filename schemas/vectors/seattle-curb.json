@@ -1,0 +1,747 @@
+{
+  "paths": [
+    {
+      "city": "inside",
+      "equipment": "truck",
+      "space": "unsure",
+      "path": "needSpace",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "truck",
+      "space": "unpaid",
+      "path": "ordinary",
+      "clock": "easels"
+    },
+    {
+      "city": "inside",
+      "equipment": "truck",
+      "space": "paid",
+      "path": "meter",
+      "clock": "zone"
+    },
+    {
+      "city": "inside",
+      "equipment": "truck",
+      "space": "restricted",
+      "path": "restricted",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "truck",
+      "space": "offStreet",
+      "path": "driveway",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "container",
+      "space": "unsure",
+      "path": "needBoxSpace",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "container",
+      "space": "unpaid",
+      "path": "unpaidBox",
+      "clock": "box"
+    },
+    {
+      "city": "inside",
+      "equipment": "container",
+      "space": "paid",
+      "path": "paidBox",
+      "clock": "box"
+    },
+    {
+      "city": "inside",
+      "equipment": "container",
+      "space": "restricted",
+      "path": "restrictedBox",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "container",
+      "space": "offStreet",
+      "path": "driveway",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "car",
+      "space": "unsure",
+      "path": "passenger",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "car",
+      "space": "unpaid",
+      "path": "passenger",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "car",
+      "space": "paid",
+      "path": "passenger",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "car",
+      "space": "restricted",
+      "path": "restricted",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "car",
+      "space": "offStreet",
+      "path": "driveway",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "trailer",
+      "space": "unsure",
+      "path": "trailer",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "trailer",
+      "space": "unpaid",
+      "path": "trailer",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "trailer",
+      "space": "paid",
+      "path": "trailer",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "trailer",
+      "space": "restricted",
+      "path": "restricted",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "trailer",
+      "space": "offStreet",
+      "path": "driveway",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "unsure",
+      "space": "unsure",
+      "path": "ask",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "unsure",
+      "space": "unpaid",
+      "path": "ask",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "unsure",
+      "space": "paid",
+      "path": "ask",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "unsure",
+      "space": "restricted",
+      "path": "restricted",
+      "clock": null
+    },
+    {
+      "city": "inside",
+      "equipment": "unsure",
+      "space": "offStreet",
+      "path": "driveway",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "truck",
+      "space": "unsure",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "truck",
+      "space": "unpaid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "truck",
+      "space": "paid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "truck",
+      "space": "restricted",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "truck",
+      "space": "offStreet",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "container",
+      "space": "unsure",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "container",
+      "space": "unpaid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "container",
+      "space": "paid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "container",
+      "space": "restricted",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "container",
+      "space": "offStreet",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "car",
+      "space": "unsure",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "car",
+      "space": "unpaid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "car",
+      "space": "paid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "car",
+      "space": "restricted",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "car",
+      "space": "offStreet",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "trailer",
+      "space": "unsure",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "trailer",
+      "space": "unpaid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "trailer",
+      "space": "paid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "trailer",
+      "space": "restricted",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "trailer",
+      "space": "offStreet",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "unsure",
+      "space": "unsure",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "unsure",
+      "space": "unpaid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "unsure",
+      "space": "paid",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "unsure",
+      "space": "restricted",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "outside",
+      "equipment": "unsure",
+      "space": "offStreet",
+      "path": "outside",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "truck",
+      "space": "unsure",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "truck",
+      "space": "unpaid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "truck",
+      "space": "paid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "truck",
+      "space": "restricted",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "truck",
+      "space": "offStreet",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "container",
+      "space": "unsure",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "container",
+      "space": "unpaid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "container",
+      "space": "paid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "container",
+      "space": "restricted",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "container",
+      "space": "offStreet",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "car",
+      "space": "unsure",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "car",
+      "space": "unpaid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "car",
+      "space": "paid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "car",
+      "space": "restricted",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "car",
+      "space": "offStreet",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "trailer",
+      "space": "unsure",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "trailer",
+      "space": "unpaid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "trailer",
+      "space": "paid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "trailer",
+      "space": "restricted",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "trailer",
+      "space": "offStreet",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "unsure",
+      "space": "unsure",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "unsure",
+      "space": "unpaid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "unsure",
+      "space": "paid",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "unsure",
+      "space": "restricted",
+      "path": "unsureCity",
+      "clock": null
+    },
+    {
+      "city": "unsure",
+      "equipment": "unsure",
+      "space": "offStreet",
+      "path": "unsureCity",
+      "clock": null
+    }
+  ],
+  "minutes": [
+    {
+      "day": "2027-01-01",
+      "time": "00:00",
+      "instant": 1798790400,
+      "post": "2026-12-29 00:00",
+      "application": "2026-12-31 00:00",
+      "reminder": "2026-12-29"
+    },
+    {
+      "day": "2027-01-01",
+      "time": "18:45",
+      "instant": 1798857900,
+      "post": "2026-12-29 18:45",
+      "application": "2026-12-31 18:45",
+      "reminder": "2026-12-29"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "00:00",
+      "instant": 1805011200,
+      "post": "2027-03-11 00:00",
+      "application": "2027-03-13 00:00",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "01:59",
+      "instant": 1805018340,
+      "post": "2027-03-11 01:59",
+      "application": "2027-03-13 01:59",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "02:00",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "02:30",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "02:59",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "03:00",
+      "instant": 1805018400,
+      "post": "2027-03-11 02:00",
+      "application": "2027-03-13 02:00",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-14",
+      "time": "08:00",
+      "instant": 1805036400,
+      "post": "2027-03-11 07:00",
+      "application": "2027-03-13 07:00",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-15",
+      "time": "00:00",
+      "instant": 1805094000,
+      "post": "2027-03-11 23:00",
+      "application": "2027-03-13 23:00",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-15",
+      "time": "08:00",
+      "instant": 1805122800,
+      "post": "2027-03-12 07:00",
+      "application": "2027-03-14 08:00",
+      "reminder": "2027-03-11"
+    },
+    {
+      "day": "2027-03-17",
+      "time": "00:00",
+      "instant": 1805266800,
+      "post": "2027-03-13 23:00",
+      "application": "2027-03-16 00:00",
+      "reminder": "2027-03-13"
+    },
+    {
+      "day": "2027-03-17",
+      "time": "07:30",
+      "instant": 1805293800,
+      "post": "2027-03-14 07:30",
+      "application": "2027-03-16 07:30",
+      "reminder": "2027-03-13"
+    },
+    {
+      "day": "2027-03-18",
+      "time": "00:00",
+      "instant": 1805353200,
+      "post": "2027-03-15 00:00",
+      "application": "2027-03-17 00:00",
+      "reminder": "2027-03-15"
+    },
+    {
+      "day": "2027-06-17",
+      "time": "08:00",
+      "instant": 1813244400,
+      "post": "2027-06-14 08:00",
+      "application": "2027-06-16 08:00",
+      "reminder": "2027-06-14"
+    },
+    {
+      "day": "2027-06-17",
+      "time": "17:00",
+      "instant": 1813276800,
+      "post": "2027-06-14 17:00",
+      "application": "2027-06-16 17:00",
+      "reminder": "2027-06-14"
+    },
+    {
+      "day": "2027-06-17",
+      "time": "23:59",
+      "instant": 1813301940,
+      "post": "2027-06-14 23:59",
+      "application": "2027-06-16 23:59",
+      "reminder": "2027-06-14"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "00:59",
+      "instant": 1825574340,
+      "post": "2027-11-04 00:59",
+      "application": "2027-11-06 00:59",
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "01:00",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "01:30",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "01:59",
+      "instant": null,
+      "post": null,
+      "application": null,
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "02:00",
+      "instant": 1825581600,
+      "post": "2027-11-04 03:00",
+      "application": "2027-11-06 03:00",
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-07",
+      "time": "08:00",
+      "instant": 1825603200,
+      "post": "2027-11-04 09:00",
+      "application": "2027-11-06 09:00",
+      "reminder": "2027-11-04"
+    },
+    {
+      "day": "2027-11-08",
+      "time": "00:00",
+      "instant": 1825660800,
+      "post": "2027-11-05 01:00",
+      "application": "2027-11-07 01:00",
+      "reminder": "2027-11-05"
+    },
+    {
+      "day": "2027-11-08",
+      "time": "08:00",
+      "instant": 1825689600,
+      "post": "2027-11-05 09:00",
+      "application": "2027-11-07 08:00",
+      "reminder": "2027-11-05"
+    },
+    {
+      "day": "2028-02-29",
+      "time": "04:00",
+      "instant": 1835438400,
+      "post": "2028-02-26 04:00",
+      "application": "2028-02-28 04:00",
+      "reminder": "2028-02-26"
+    },
+    {
+      "day": "2028-02-29",
+      "time": "12:00",
+      "instant": 1835467200,
+      "post": "2028-02-26 12:00",
+      "application": "2028-02-28 12:00",
+      "reminder": "2028-02-26"
+    }
+  ]
+}

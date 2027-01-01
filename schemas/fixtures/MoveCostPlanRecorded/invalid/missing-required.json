@@ -1,0 +1,43 @@
+{
+  "type": "move.cost_plan_recorded",
+  "seriesId": null,
+  "previousIds": [],
+  "sheet": {
+    "title": "Weekend rental",
+    "method": "rental",
+    "offerId": null,
+    "reservationIds": [],
+    "lines": [
+      {
+        "category": "labor",
+        "part": "pickup",
+        "basis": "worker_time",
+        "rateLow": {
+          "amountCents": 5500,
+          "currency": "USD"
+        },
+        "rateHigh": {
+          "amountCents": 5500,
+          "currency": "USD"
+        },
+        "count": 2,
+        "low": 61,
+        "high": 126,
+        "travelLow": 0,
+        "travelHigh": 15,
+        "minimum": 120,
+        "increment": 15,
+        "allowance": null,
+        "mpgLow": null,
+        "mpgHigh": null
+      }
+    ],
+    "checked": ["labor"],
+    "aligned": false
+  },
+  "reviewed": {
+    "trip": "1111111111111111111111111111111111111111111111111111111111111111",
+    "load": "2222222222222222222222222222222222222222222222222222222222222222",
+    "sources": "3333333333333333333333333333333333333333333333333333333333333333"
+  }
+}

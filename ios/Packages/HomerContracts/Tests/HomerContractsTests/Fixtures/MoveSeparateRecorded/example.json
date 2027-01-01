@@ -1,0 +1,10 @@
+{
+  "type": "move.separate_recorded",
+  "moveId": "61c9a9c2-4b33-4af2-8e85-000000000044",
+  "subject": "item",
+  "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+  "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000011",
+  "expected": 1,
+  "choice": "apart",
+  "previousIds": ["61c9a9c2-4b33-4af2-8e85-000000000020"]
+}

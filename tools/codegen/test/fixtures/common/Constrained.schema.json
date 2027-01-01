@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/Constrained.schema.json",
+  "title": "Constrained",
+  "description": "Test fixture: a struct exercising every validation keyword the Swift emitter supports (schemas/README.md \"Allowed validation keywords\"), plus a nested ref, so CodegenCoverageTests can check validate() against each one.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "code": {
+      "description": "A string bounded in length and matching a pattern.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 5,
+      "pattern": "^[A-Z]+$"
+    },
+    "score": {
+      "description": "An integer bounded inclusively.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "ratio": {
+      "description": "A number bounded exclusively.",
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1
+    },
+    "tags": {
+      "description": "A non-empty, size-bounded array of unique strings.",
+      "type": "array",
+      "items": { "description": "One tag.", "type": "string" },
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true
+    },
+    "primaryLabel": {
+      "description": "A nested ref, to exercise recursion and pointer prefixing.",
+      "$ref": "./Label.schema.json"
+    }
+  },
+  "required": ["code", "score", "ratio", "tags", "primaryLabel"]
+}

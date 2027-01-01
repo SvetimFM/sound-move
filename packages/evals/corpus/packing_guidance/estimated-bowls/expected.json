@@ -1,0 +1,7 @@
+{
+  "requiredWarningKeywords": [],
+  "hazardExpected": false,
+  "disassemblyExpected": false,
+  "techniqueExpected": true,
+  "groupEstimateExpected": true
+}

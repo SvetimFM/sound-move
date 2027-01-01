@@ -1,0 +1,14 @@
+[[page 1]]
+Vendor: U-Haul
+Service: trailer
+Trailer size: 6 x 12
+Pickup city: Renton
+Pickup date: 2027-11-02
+Total: $175
+Phone: 425-555-0100
+
+[[page 2]]
+Pickup date: 2027-11-09
+Total: $285
+Pickup: 8406 Pine St
+Protection: optional

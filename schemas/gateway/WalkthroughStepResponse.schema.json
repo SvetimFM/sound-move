@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/WalkthroughStepResponse.schema.json",
+  "title": "WalkthroughStepResponse",
+  "description": "The gateway's response envelope for POST /v1/tasks/walkthrough_step: the step's actions (hard-checked and redacted), the verification report, and every router candidate attempt made.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "output": {
+      "description": "The step's actions, after hard structural checks have removed any that failed and class E redaction has run over every free-text field.",
+      "$ref": "../ai/WalkthroughStepOutput.schema.json"
+    },
+    "verification": {
+      "description": "The checks run on the model's raw output: which actions were rejected and why, and which soft flags are attached to the actions that were kept.",
+      "$ref": "./WalkthroughVerificationReport.schema.json"
+    },
+    "attempts": {
+      "description": "Every router candidate attempt made while producing this result, in the order they were tried.",
+      "type": "array",
+      "items": { "$ref": "./GatewayAttempt.schema.json" }
+    }
+  },
+  "required": ["output", "verification", "attempts"]
+}

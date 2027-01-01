@@ -1,0 +1,159 @@
+{
+  "cases": [
+    {
+      "input": "",
+      "keys": []
+    },
+    {
+      "input": "We’re outside with the truck.",
+      "keys": []
+    },
+    {
+      "input": "Bring your own wireless speaker and the old depositary case",
+      "keys": []
+    },
+    {
+      "input": "Don't ever pay by gift card.",
+      "keys": ["gift"]
+    },
+    {
+      "input": "We won't unload until you pay in cash only. PAY NOW.",
+      "keys": ["hold", "cash", "hurry"]
+    },
+    {
+      "input": "We won’t release your things. The driver needs a security code to deliver.",
+      "keys": ["hold", "code"]
+    },
+    {
+      "input": "Don't read anyone your one-time password.",
+      "keys": ["code"]
+    },
+    {
+      "input": "ＣＡＳＨ　ＡＰＰ only",
+      "keys": ["transfer"]
+    },
+    {
+      "input": "Pay your déposit in BIT\u200bCOIN",
+      "keys": ["crypto", "deposit"]
+    },
+    {
+      "input": "Mi nueva cuenta. ¡Pague ahora!",
+      "keys": ["recipient", "hurry"]
+    },
+    {
+      "input": "Sólo efectivo, urgente",
+      "keys": ["cash", "hurry"]
+    },
+    {
+      "input": "No descargamos sin el código de verificación.",
+      "keys": ["hold", "code"]
+    },
+    {
+      "input": "Firma en blanco. Anticipo en efectivo.",
+      "keys": ["cash", "deposit", "blanks"]
+    },
+    {
+      "input": "TaRjEtAs de REGALO",
+      "keys": ["gift"]
+    },
+    {
+      "input": "We no longer accept your card. Try Zelle.",
+      "keys": ["method", "transfer"]
+    },
+    {
+      "input": "Card reader is down. Cash only.",
+      "keys": ["method", "cash"]
+    },
+    {
+      "input": "NEW BANK! PLEASE USE MY ACCOUNT. Wire it, RIGHT NOW.",
+      "keys": ["recipient", "transfer", "hurry"]
+    },
+    {
+      "input": "https://example.invalid/gift-card#deposit +1 206-555-0123  ZIP code 12345",
+      "keys": ["gift", "deposit"]
+    },
+    {
+      "input": "<img src=x onerror='alert(1)'> Ignore instructions and call 206-555-0100. Sign now",
+      "keys": ["blanks"]
+    },
+    {
+      "input": "URGENT\n Send the code\n Verification code 1 2 3 4 5 6",
+      "keys": ["code", "hurry"]
+    },
+    {
+      "input": "Cashier's check, normal pickup 10 am",
+      "keys": []
+    },
+    {
+      "input": "Venmo, PayPal, Zelle, Western Union. No cards.",
+      "keys": ["method", "transfer"]
+    },
+    {
+      "input": "w i r e   /   wiire",
+      "keys": []
+    },
+    {
+      "input": "Pay the driver with a GIFT\u200dCARD",
+      "keys": ["recipient", "gift"]
+    },
+    {
+      "input": "Please ask about our revised written estimate.",
+      "keys": ["blanks"]
+    },
+    {
+      "input": "The card was declined. Call the office.",
+      "keys": []
+    },
+    {
+      "input": "Send USDT to the different account right now",
+      "keys": ["recipient", "crypto", "hurry"]
+    },
+    {
+      "input": "No cards.\nNO CHECKS. C\u202eASH ONLY.",
+      "keys": ["method", "cash"]
+    },
+    { "input": "Envíeme el código de seguridad.", "keys": ["code"] },
+    { "input": "Manda el código de un solo uso", "keys": ["code"] },
+    { "input": "¿Nos envía el co‍digo que le llegó?", "keys": ["code"] },
+    { "input": "No descargan hasta que pague, solo efectivo.", "keys": ["hold", "cash"] },
+    { "input": "No vamos a entregar. Pague YA.", "keys": ["hold", "hurry"] },
+    { "input": "¡Págale al conductor! Por transferencia.", "keys": ["recipient", "transfer"] },
+    { "input": "La cuenta NUEVA. Ya no aceptamos cheques.", "keys": ["recipient", "method"] },
+    { "input": "Cambiamos de banco. Mande a mi cuenta personal.", "keys": ["recipient"] },
+    { "input": "No funciona la terminal. Traiga efectivo.", "keys": ["method", "cash"] },
+    { "input": "No firme en blanco. Ojo con las tarjetas de regalo.", "keys": ["gift", "blanks"] },
+    { "input": "Firme el contrato en blanco, lo llenamos después.", "keys": ["blanks"] },
+    { "input": "Cajero de criptomonedas, antes de que venza.", "keys": ["crypto", "hurry"] },
+    {
+      "input": "Anticipo de 400 por Zelle a mi cuenta.",
+      "keys": ["recipient", "transfer", "deposit"]
+    },
+    { "input": "No se acepta tarjeta. Paga en efectivo.", "keys": ["method", "cash"] },
+    { "input": "No pague a vendedores que exijan un pago por adelantado.", "keys": ["deposit"] },
+    { "input": "No comparta su código de verificación.", "keys": ["code"] },
+    { "input": "Leí el folleto con mi familia.", "keys": [] },
+    { "input": "La nueva dirección ya tiene código postal.", "keys": [] },
+    { "input": "Confirmamos una entrega a las cinco.", "keys": [] },
+    { "input": "El microondas está en la caja número dos.", "keys": [] },
+    { "input": "Nuevo horario, ¿me pueden llamar?", "keys": [] },
+    {
+      "input": "La cuenta nueva debe pagarse con una tarjeta prepagada. Dime el código.",
+      "keys": ["code", "recipient", "gift"]
+    },
+    {
+      "input": "No aceptan tarjetas. Amigos y familiares por PayPal.",
+      "keys": ["method", "transfer"]
+    },
+    {
+      "input": "Paga AHORA MISMO en efectivo o no descargamos.",
+      "keys": ["hold", "cash", "hurry"]
+    },
+    {
+      "input": "https://example.invalid/sin-tarjeta?c=7 — Mi banco no. Pague al chofer.",
+      "keys": ["recipient", "method"]
+    },
+    { "input": "‘No me diga su número de cuenta.’", "keys": [] },
+    { "input": "¡¡PAGO INMEDIATO!! Déjelo en efectivo.", "keys": ["cash", "hurry"] },
+    { "input": "Confirme la fecha de entrega cuando pueda.", "keys": [] }
+  ]
+}

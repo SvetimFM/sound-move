@@ -1,0 +1,26 @@
+{
+  "output": {
+    "actions": [
+      {
+        "type": "room_status",
+        "coverage": "partial",
+        "remainingAreas": ["closet"],
+        "summary": "Partial - still to check: closet"
+      }
+    ]
+  },
+  "verification": { "rejectedActions": [], "flags": [] },
+  "attempts": [
+    {
+      "task": "walkthrough_step",
+      "taskVersion": "1",
+      "adapter": "anthropic",
+      "model": "claude-haiku-4-5",
+      "inputTokens": 500,
+      "outputTokens": 100,
+      "costMicroUsd": 200,
+      "latencyMs": 900,
+      "outcome": "valid"
+    }
+  ]
+}

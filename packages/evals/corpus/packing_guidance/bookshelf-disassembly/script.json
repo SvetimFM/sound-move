@@ -1,0 +1,22 @@
+{
+  "actions": [
+    {
+      "type": "ask_user",
+      "id": "q1",
+      "question": "Does the maker allow the shelves to come out?",
+      "options": ["Yes", "No", "Unsure"]
+    },
+    {
+      "type": "technique",
+      "steps": [
+        "Remove detachable shelves only if the maker recommends it.",
+        "Keep loose hardware in a labeled bag.",
+        "Wrap each loose shelf separately."
+      ]
+    },
+    {
+      "type": "warning",
+      "text": "Check the height and the route before moving the frame."
+    }
+  ]
+}

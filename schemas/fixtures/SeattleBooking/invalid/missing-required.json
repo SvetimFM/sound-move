@@ -1,0 +1,8 @@
+{
+  "occurredAt": "2026-12-26T00:05:00.000Z",
+  "kind": "elevator_origin",
+  "label": "Elevator",
+  "startOn": "2027-01-06",
+  "endOn": "2027-01-06",
+  "supersedesId": null
+}

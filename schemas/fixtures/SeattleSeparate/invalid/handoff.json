@@ -1,0 +1,8 @@
+{
+  "id": "61c9a9c2-4b33-4af2-8e85-000000000020",
+  "occurredAt": "2027-01-11T21:10:20.000Z",
+  "subjectId": "61c9a9c2-4b33-4af2-8e85-000000000001",
+  "pickupId": "61c9a9c2-4b33-4af2-8e85-000000000011",
+  "expected": 1,
+  "choice": "received"
+}

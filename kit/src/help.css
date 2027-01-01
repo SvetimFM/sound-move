@@ -1,0 +1,213 @@
+/* Each language has a single launch in the mast. They stay adjacent
+   to the open/save controls even when the mast needs a second line. */
+.help-entry {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+  position: relative;
+}
+.help-entry .plain {
+  min-width: 44px;
+  min-height: 44px;
+}
+.help-entry .plain + .plain::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  height: 1em;
+  border-inline-start: 1px solid var(--edge);
+}
+.help-entry .plain + .plain {
+  position: relative;
+}
+.help-entry button > span::first-letter {
+  text-transform: uppercase;
+}
+#find-help::backdrop {
+  background: var(--paper);
+  opacity: 1;
+}
+#find-help {
+  width: min(39rem, 100vw - 1.5rem);
+  max-height: 94dvh;
+}
+#find-help .find-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 0.15rem 0.85rem;
+  padding-block: 0.8rem;
+}
+#find-heading {
+  overflow-wrap: anywhere;
+}
+#find-help .find-body {
+  padding-top: 1.15rem;
+}
+.find-body label {
+  display: block;
+  font-size: 1rem;
+  font-weight: 650;
+  margin-bottom: 0.45rem;
+}
+.find-input {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  position: relative;
+}
+.find-input .icon {
+  position: absolute;
+  inset-inline-start: 0.85rem;
+  color: var(--secondary);
+  pointer-events: none;
+}
+#find-words {
+  min-width: 0;
+  padding-inline-start: 2.7rem;
+}
+.find-input .link {
+  flex: none;
+  min-width: 44px;
+}
+#find-hint {
+  font-size: 0.91rem;
+  line-height: 1.45;
+  margin-top: 0.65rem;
+}
+#find-status {
+  margin-top: 1.3rem;
+  line-height: 1.45;
+  font-weight: 650;
+}
+#find-list {
+  margin-top: 0.28rem;
+}
+#find-list section + section,
+.find-now {
+  margin-top: 1.55rem;
+}
+#find-list h3 {
+  font-size: 1.15rem;
+  color: var(--secondary);
+  font-weight: 550;
+  margin-block: 0.32rem 0.5rem;
+}
+#find-list .find-option {
+  width: 100%;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+  padding: 0.96rem 0.4rem;
+  border-radius: 0;
+  text-align: start;
+  font-weight: 500;
+  color: var(--ink);
+  scroll-margin: 0.75rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.find-option > span {
+  min-width: 0;
+}
+.find-option strong,
+.find-option small,
+.find-option span {
+  display: block;
+}
+.find-option strong {
+  font-size: 1.06rem;
+  font-weight: 675;
+  color: var(--pine);
+  margin-bottom: 0.12rem;
+}
+.find-option small {
+  color: var(--secondary);
+  line-height: 1.4;
+  font-weight: 550;
+  margin-top: 0.32rem;
+  font-size: 0.86rem;
+}
+.find-option .icon {
+  flex: none;
+  color: var(--pine);
+}
+#find-list [data-guide="urgent"] strong,
+#find-list [data-guide="urgent"] .icon {
+  color: var(--umber);
+}
+.find-about {
+  margin-top: 1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.55rem;
+}
+.find-about .link {
+  flex-wrap: wrap;
+  gap: 0.3rem 0.62rem;
+}
+@media (hover: hover) {
+  #find-list .find-option:hover {
+    background: var(--wash);
+  }
+}
+@media (max-width: 37rem) {
+  .help-entry .help-long {
+    display: none;
+  }
+  .mast .tools .help-entry button.plain {
+    padding-inline: 0.58rem;
+  }
+  #find-help .find-top {
+    gap: 0.18rem 0.62rem;
+    padding: 0.53rem 1rem;
+  }
+  #find-help .find-top h2 {
+    font-size: 1.48rem;
+  }
+  #find-help .find-body {
+    padding: 1rem;
+  }
+}
+@media (max-width: 25rem) {
+  .mast .tools .help-entry button.plain {
+    padding-inline: 0.38rem;
+  }
+  #find-help .find-top h2 {
+    font-size: 1.31rem;
+  }
+  #find-help .find-top {
+    padding: 0.42rem 0.7rem 0.42rem 1rem;
+    gap: 0.18rem 0.42rem;
+  }
+  #find-list .find-option {
+    padding-inline: 0;
+    gap: 0.5rem;
+  }
+}
+@media screen and (max-height: 29rem), screen and (max-width: 19rem) {
+  #find-help[open] {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  #find-help .find-body {
+    overflow: visible;
+  }
+}
+@media (max-width: 19rem) {
+  #find-help .find-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  #find-heading {
+    grid-column: 1 / -1;
+  }
+  .find-input {
+    flex-wrap: wrap;
+  }
+  .find-input .icon {
+    display: none;
+  }
+  #find-words {
+    padding-inline-start: 0.6rem;
+  }
+}

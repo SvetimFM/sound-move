@@ -1,0 +1,10 @@
+[[page 1]]
+Text message thread
+
+Mover (10:02 AM): Hey! Just confirming the truck will be there tomorrow around 9am. Does that
+still work?
+
+You (10:05 AM): Yes that works, thank you!
+
+Mover (10:06 AM): Perfect, see you then. Please have the elevator reserved if your building
+needs one.

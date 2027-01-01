@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/SeattleCharge.schema.json",
+  "title": "SeattleCharge",
+  "description": "An actual payment, refund, expense or request for money.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "Reference valid only inside this file. Never use as an event, stream, or household ID.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "Time reported in the file, without server verification.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "kind": {
+      "description": "Effect on the ledger.",
+      "type": "string",
+      "enum": ["extra_requested", "payment", "refund", "expense"]
+    },
+    "amount": {
+      "description": "Amount in cents.",
+      "$ref": "../common/Money.schema.json"
+    },
+    "reason": {
+      "description": "What the request or transfer was for.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "offerId": {
+      "description": "Applicable agreement or estimate at the time.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    }
+  },
+  "required": ["id", "occurredAt", "kind", "amount", "reason", "offerId"]
+}

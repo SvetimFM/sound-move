@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/common/VendorRegistration.schema.json",
+  "title": "VendorRegistration",
+  "description": "A mover's federal registration, looked up from FMCSA by USDOT or MC number (POST /v1/lookups/fmcsa; docs/glossary.md, US moving terms: FMCSA, USDOT number, MC number, Carrier, Broker). Lets Homer tell a carrier apart from a broker and flag an unauthorized or out-of-service mover, for the on-device risk rules that consume it. Public registration data, not user data - no model ever sees this.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "source": {
+      "description": "Where this registration data came from: \"fmcsa_qcmobile\" is FMCSA's QCMobile API, and \"fmcsa_open_data\" is FMCSA's public tables on data.transportation.gov, which need no key.",
+      "type": "string",
+      "enum": ["fmcsa_qcmobile", "fmcsa_open_data"]
+    },
+    "usdot": {
+      "description": "The carrier's USDOT number, as returned by FMCSA, digits only.",
+      "type": "string",
+      "pattern": "^[0-9]{1,8}$"
+    },
+    "legalName": {
+      "description": "The carrier's legal registered name.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "dbaName": {
+      "description": "The carrier's alternative operating (\"doing business as\") name. Null when FMCSA has none on file.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "mcNumbers": {
+      "description": "The carrier or broker's MC (motor carrier operating authority) numbers. Empty when FMCSA has none on file (for example an intrastate-only carrier with a USDOT number but no interstate operating authority).",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[0-9]{1,8}$" },
+      "maxItems": 50
+    },
+    "allowedToOperate": {
+      "description": "Whether FMCSA currently allows this carrier to operate at all, independent of which specific authority kinds it holds.",
+      "type": "boolean"
+    },
+    "operatingStatus": {
+      "description": "A human-facing summary of `allowedToOperate` and the out-of-service flag together: \"out_of_service\" takes priority over \"not_authorized\" when both would otherwise apply, since an out-of-service order is the more specific and more urgent fact.",
+      "type": "string",
+      "enum": ["active", "not_authorized", "out_of_service"]
+    },
+    "authorities": {
+      "description": "This carrier or broker's status for each of the three FMCSA authority kinds, always exactly one entry per kind.",
+      "type": "array",
+      "items": { "$ref": "./VendorRegistrationAuthority.schema.json" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "householdGoods": {
+      "description": "Whether household goods appear in the FMCSA cargo list. Null when cargo information is unavailable. Confirm authorization for household goods separately.",
+      "type": ["boolean", "null"]
+    },
+    "outOfServiceOn": {
+      "description": "The date FMCSA issued an out-of-service order, when one is currently in effect. Null when the carrier is not out of service.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "safetyRating": {
+      "description": "FMCSA's safety rating for this carrier, as returned verbatim (for example \"Satisfactory\", \"Conditional\" or \"Unsatisfactory\"). Null when FMCSA has not rated this carrier.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "checkedAt": {
+      "description": "When this lookup was performed.",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "source",
+    "usdot",
+    "legalName",
+    "dbaName",
+    "mcNumbers",
+    "allowedToOperate",
+    "operatingStatus",
+    "authorities",
+    "householdGoods",
+    "outOfServiceOn",
+    "safetyRating",
+    "checkedAt"
+  ]
+}

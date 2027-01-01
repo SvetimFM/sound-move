@@ -1,0 +1,4 @@
+{
+  "type": "note",
+  "text": "This note is deliberately written to be far longer than the two hundred and eighty character limit the GuidanceNoteAction schema allows for its text field, so that Ajv validation correctly rejects this fixture as an invalid instance of the schema when the test suite runs it through the generated validator for this exact type."
+}

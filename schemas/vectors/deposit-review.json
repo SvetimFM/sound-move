@@ -1,0 +1,1210 @@
+{
+  "money": [
+    {
+      "text": "1800",
+      "amount": 180000
+    },
+    {
+      "text": "$1,800",
+      "amount": 180000
+    },
+    {
+      "text": "$1,800.27",
+      "amount": 180027
+    },
+    {
+      "text": "1800.3",
+      "amount": 180030
+    },
+    {
+      "text": "1800,30",
+      "amount": 180030
+    },
+    {
+      "text": " $1800,3 ",
+      "amount": 180030
+    },
+    {
+      "text": "0",
+      "amount": 0
+    },
+    {
+      "text": "0,00",
+      "amount": 0
+    },
+    {
+      "text": "$0.01",
+      "amount": 1
+    },
+    {
+      "text": "9,999,999.99",
+      "amount": 999999999
+    },
+    {
+      "text": "9999999,99",
+      "amount": 999999999
+    },
+    {
+      "text": "1,000,000",
+      "amount": 100000000
+    },
+    {
+      "text": "1,234",
+      "amount": 123400
+    },
+    {
+      "text": "001",
+      "amount": 100
+    },
+    {
+      "text": "0.90",
+      "amount": 90
+    },
+    {
+      "text": "0.09",
+      "amount": 9
+    },
+    {
+      "text": " 12.00 ",
+      "amount": 1200
+    },
+    {
+      "text": "34,56",
+      "amount": 3456
+    },
+    {
+      "text": "",
+      "amount": null
+    },
+    {
+      "text": "\t",
+      "amount": null
+    },
+    {
+      "text": " ",
+      "amount": null
+    },
+    {
+      "text": "12\n",
+      "amount": null
+    },
+    {
+      "text": "12\r",
+      "amount": null
+    },
+    {
+      "text": "1\n0",
+      "amount": null
+    },
+    {
+      "text": "$ 1.20",
+      "amount": null
+    },
+    {
+      "text": "USD 1,000",
+      "amount": null
+    },
+    {
+      "text": "1e6",
+      "amount": null
+    },
+    {
+      "text": "1.234",
+      "amount": null
+    },
+    {
+      "text": "+1",
+      "amount": null
+    },
+    {
+      "text": "-4.80",
+      "amount": null
+    },
+    {
+      "text": "−10",
+      "amount": null
+    },
+    {
+      "text": "$0.000",
+      "amount": null
+    },
+    {
+      "text": "1,234.567",
+      "amount": null
+    },
+    {
+      "text": "1.124,95",
+      "amount": null
+    },
+    {
+      "text": "1,.25",
+      "amount": null
+    },
+    {
+      "text": "1,234,50",
+      "amount": null
+    },
+    {
+      "text": "1,01.99",
+      "amount": null
+    },
+    {
+      "text": "1,2,34",
+      "amount": null
+    },
+    {
+      "text": "2000,999",
+      "amount": null
+    },
+    {
+      "text": "9999999.999",
+      "amount": null
+    },
+    {
+      "text": "10,000,000",
+      "amount": null
+    },
+    {
+      "text": "$10,000,000.01",
+      "amount": null
+    },
+    {
+      "text": "10.50-",
+      "amount": null
+    },
+    {
+      "text": "25%",
+      "amount": null
+    },
+    {
+      "text": "¥12",
+      "amount": null
+    },
+    {
+      "text": "(2)",
+      "amount": null
+    },
+    {
+      "text": "$",
+      "amount": null
+    },
+    {
+      "text": "99999999999999",
+      "amount": null
+    },
+    {
+      "text": "12\u200b00",
+      "amount": null
+    },
+    {
+      "text": "０",
+      "amount": null
+    },
+    {
+      "text": "2.3.4",
+      "amount": null
+    },
+    {
+      "text": "3 000",
+      "amount": null
+    },
+    {
+      "text": "1.2\u2028",
+      "amount": null
+    },
+    {
+      "text": "12\u0000",
+      "amount": null
+    },
+    {
+      "text": "€5.50",
+      "amount": null
+    },
+    {
+      "text": "200 CAD",
+      "amount": null
+    },
+    {
+      "text": "3,0000",
+      "amount": null
+    },
+    {
+      "text": ".5",
+      "amount": null
+    },
+    {
+      "text": "1.",
+      "amount": null
+    },
+    {
+      "text": ",",
+      "amount": null
+    },
+    {
+      "text": "1/2",
+      "amount": null
+    },
+    {
+      "text": "$$9",
+      "amount": null
+    },
+    {
+      "text": "9 + 8",
+      "amount": null
+    }
+  ],
+  "valid": [
+    {
+      "title": "mixed Seattle statement",
+      "input": {
+        "place": "seattle",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "$1,800.00",
+        "written": "1375",
+        "returned": "received",
+        "amount": "1,275",
+        "lines": [["carpet", "160"], ["damage", "120"], ["utility", "95"]],
+        "complete": true,
+        "checklist": "checkNo"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 180000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 37500
+        },
+        {
+          "key": "remains",
+          "cents": 142500
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 137500
+        },
+        {
+          "key": "refundReceived",
+          "cents": 127500
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedLess",
+          "cents": 5000
+        },
+        {
+          "key": "compareReceived",
+          "detail": "gotLess",
+          "cents": 10000
+        }
+      ],
+      "yes": [
+        "askMath",
+        "askReturn",
+        "askCarpet",
+        "askDamage",
+        "askUtility",
+        "askCopy",
+        "waCarpet",
+        "waDamage",
+        "waCopy",
+        "waOther",
+        "waTime",
+        "waMail",
+        "seattleHelp",
+        "localHelp",
+        "waHelp",
+        "returnLaw",
+        "checklistLaw"
+      ],
+      "no": ["askStaff", "askRent"],
+      "repeat": []
+    },
+    {
+      "title": "correct arithmetic disputed carpet",
+      "input": {
+        "place": "county",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "1020,55",
+        "written": "920.50",
+        "returned": "received",
+        "amount": "$920.50",
+        "lines": [["carpet", "100,05"]],
+        "checklist": "checkYes",
+        "complete": true
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 102055
+        },
+        {
+          "key": "amountTotal",
+          "cents": 10005
+        },
+        {
+          "key": "remains",
+          "cents": 92050
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 92050
+        },
+        {
+          "key": "refundReceived",
+          "cents": 92050
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedEqual",
+          "cents": 0
+        },
+        {
+          "key": "compareReceived",
+          "detail": "gotEqual",
+          "cents": 0
+        }
+      ],
+      "yes": ["askCarpet", "waCarpet", "waDamage", "checklistLaw", "localHelp", "waHelp", "limits"],
+      "no": ["seattleHelp", "askReturn", "askMath", "askCopy", "waOther", "askRent"],
+      "repeat": []
+    },
+    {
+      "title": "no printed refund and an extra utility charge",
+      "input": {
+        "place": "stateOnly",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "1230",
+        "returned": "received",
+        "amount": "1000",
+        "lines": [["utility", "405"]],
+        "complete": true
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 123000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 40500
+        },
+        {
+          "key": "remains",
+          "cents": 82500
+        },
+        {
+          "key": "refundReceived",
+          "cents": 100000
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareDirect",
+          "detail": "directMore",
+          "cents": 17500
+        }
+      ],
+      "yes": ["noPaperTotal", "waOther", "askUtility", "askReturn", "askPaper", "waHelp"],
+      "no": [
+        "seattleHelp",
+        "localHelp",
+        "askDamage",
+        "askCopy",
+        "waDamage",
+        "waCarpet",
+        "waStaff",
+        "checklistLaw"
+      ],
+      "repeat": []
+    },
+    {
+      "title": "deposit exhausted",
+      "input": {
+        "place": "seattle",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "700",
+        "returned": "nothing",
+        "written": "0",
+        "lines": [["rent", "700"]],
+        "complete": true
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 70000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 70000
+        },
+        {
+          "key": "remains",
+          "cents": 0
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 0
+        },
+        {
+          "key": "refundReceived",
+          "cents": 0
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedEqual",
+          "cents": 0
+        },
+        {
+          "key": "compareReceived",
+          "detail": "gotEqual",
+          "cents": 0
+        }
+      ],
+      "yes": ["askRent", "waOther", "askMail"],
+      "no": [
+        "askCopy",
+        "waDamage",
+        "askDamage",
+        "askStaff",
+        "askReturn",
+        "askMath",
+        "noCalculation",
+        "over"
+      ],
+      "repeat": []
+    },
+    {
+      "title": "statement no deductions, nothing arrived",
+      "input": {
+        "kind": "refundable",
+        "statement": "clearPaper",
+        "paid": "600",
+        "returned": "nothing"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 60000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 0
+        },
+        {
+          "key": "remains",
+          "cents": 60000
+        },
+        {
+          "key": "refundReceived",
+          "cents": 0
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareDirect",
+          "detail": "directLess",
+          "cents": 60000
+        }
+      ],
+      "yes": ["askMail", "askReturn", "askPaper", "noPaperTotal", "unknownLaw"],
+      "no": ["waScope", "waTime", "returnLaw", "seattleHelp", "waHelp"],
+      "repeat": []
+    },
+    {
+      "title": "more refunded than on paper",
+      "input": {
+        "kind": "refundable",
+        "statement": "clearPaper",
+        "paid": "600",
+        "returned": "received",
+        "amount": "620",
+        "written": "602"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 60000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 0
+        },
+        {
+          "key": "remains",
+          "cents": 60000
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 60200
+        },
+        {
+          "key": "refundReceived",
+          "cents": 62000
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedMore",
+          "cents": 200
+        },
+        {
+          "key": "compareReceived",
+          "detail": "gotMore",
+          "cents": 1800
+        }
+      ],
+      "yes": ["askMath", "askReturn", "limits", "unknownLaw"],
+      "no": ["waTime", "waMail", "waHelp"],
+      "repeat": []
+    },
+    {
+      "title": "statement and payment differ without original receipt",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "place": "stateOnly",
+        "returned": "received",
+        "written": "425",
+        "amount": "420",
+        "lines": [["staff", "125"]],
+        "checklist": "checkNever",
+        "complete": true
+      },
+      "amounts": [
+        {
+          "key": "amountTotal",
+          "cents": 12500
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 42500
+        },
+        {
+          "key": "refundReceived",
+          "cents": 42000
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareReceived",
+          "detail": "gotLess",
+          "cents": 500
+        }
+      ],
+      "yes": [
+        "askStaff",
+        "askDamage",
+        "waStaff",
+        "waSigned",
+        "askCopy",
+        "askPaid",
+        "missingDeposit",
+        "askReturn",
+        "waDamage"
+      ],
+      "no": ["askMath", "askRent", "waCopy"],
+      "repeat": []
+    },
+    {
+      "title": "billing exceeds deposit",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "place": "seattle",
+        "paid": "200",
+        "returned": "received",
+        "amount": "15",
+        "lines": [["rent", "150"], ["another", "85"]],
+        "complete": true
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 20000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 23500
+        },
+        {
+          "key": "refundReceived",
+          "cents": 1500
+        }
+      ],
+      "differences": [],
+      "yes": ["over", "askRent", "askAnother", "askSeparate", "waOther"],
+      "no": ["waDamage", "askReturn", "askMath"],
+      "repeat": []
+    },
+    {
+      "title": "missing statement and check",
+      "input": {
+        "kind": "refundable",
+        "statement": "missing",
+        "place": "county",
+        "paid": "775",
+        "written": "975",
+        "returned": "nothing",
+        "amount": "600",
+        "checklist": "checkUnknown",
+        "lines": [["damage", "35"]]
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 77500
+        },
+        {
+          "key": "refundReceived",
+          "cents": 0
+        }
+      ],
+      "differences": [],
+      "yes": [
+        "noCalculation",
+        "askPaper",
+        "askMail",
+        "askCopy",
+        "waCopy",
+        "waTime",
+        "waMail",
+        "localHelp"
+      ],
+      "no": ["askMath", "askDamage", "waDamage", "waOther", "askReturn"],
+      "repeat": []
+    },
+    {
+      "title": "absent answers do not mean zero",
+      "input": {
+        "kind": "refundable",
+        "place": "stateOnly"
+      },
+      "amounts": [],
+      "differences": [],
+      "yes": [
+        "askPaper",
+        "askPaid",
+        "askStatus",
+        "waitReturn",
+        "missingDeposit",
+        "noCalculation",
+        "waTime"
+      ],
+      "no": ["noPaperTotal", "seattleHelp", "localHelp"],
+      "repeat": []
+    },
+    {
+      "title": "fee arrangement with hidden invalid inputs",
+      "input": {
+        "kind": "alternative",
+        "place": "seattle",
+        "paid": "-2500",
+        "written": "10",
+        "statement": "breakdown",
+        "returned": "received",
+        "amount": "12.57",
+        "lines": [["staff", "$80"]]
+      },
+      "amounts": [],
+      "differences": [],
+      "yes": ["alternativeNote", "askFee", "feeLaw", "seattleHelp", "waScope", "waHelp", "waFee"],
+      "no": [
+        "waTime",
+        "waMail",
+        "returnLaw",
+        "waDamage",
+        "askStaff",
+        "askCopy",
+        "askMath",
+        "askReturn"
+      ],
+      "repeat": []
+    },
+    {
+      "title": "unable to tell payment type",
+      "input": {
+        "place": "county"
+      },
+      "amounts": [],
+      "differences": [],
+      "yes": ["unsureNote", "askKind", "waTerms", "writtenLaw", "feeLaw", "localHelp"],
+      "no": ["waTime", "askFee", "seattleHelp"],
+      "repeat": []
+    },
+    {
+      "title": "other payment",
+      "input": {
+        "place": "stateOnly",
+        "kind": "different"
+      },
+      "amounts": [],
+      "differences": [],
+      "yes": ["differentNote", "askKind", "waTerms", "writtenLaw", "waHelp"],
+      "no": ["waTime", "feeLaw", "askFee", "localHelp"],
+      "repeat": []
+    },
+    {
+      "title": "uncertain outside Washington",
+      "input": {},
+      "amounts": [],
+      "differences": [],
+      "yes": ["unknownLaw", "unsureNote", "askKind", "keep", "safe"],
+      "no": ["waTime", "waTerms", "feeLaw", "writtenLaw", "seattleHelp", "waHelp", "localHelp"],
+      "repeat": []
+    },
+    {
+      "title": "credit on mixed statement",
+      "input": {
+        "kind": "refundable",
+        "place": "seattle",
+        "statement": "mixed",
+        "written": "80",
+        "paid": "900",
+        "returned": "unknownReturn",
+        "amount": "1000",
+        "lines": [["rent", "110"]]
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 90000
+        }
+      ],
+      "differences": [],
+      "yes": ["askSeparate", "separate", "askPaper", "waitReturn", "waScope"],
+      "no": ["askRent", "waOther", "askMath", "noPaperTotal"],
+      "repeat": []
+    },
+    {
+      "title": "two equal rent rows one equal unrelated row",
+      "input": {
+        "place": "seattle",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "1000",
+        "lines": [["rent", "123.45"], ["utility", "123.45"], ["rent", "$123,45"]],
+        "complete": true,
+        "returned": "received",
+        "amount": "629.65"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 100000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 37035
+        },
+        {
+          "key": "remains",
+          "cents": 62965
+        },
+        {
+          "key": "refundReceived",
+          "cents": 62965
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareDirect",
+          "detail": "directEqual",
+          "cents": 0
+        }
+      ],
+      "yes": ["askRepeat", "askRent", "askUtility", "waOther"],
+      "no": ["askMath", "askReturn", "waDamage", "askCopy"],
+      "repeat": [1, 3]
+    },
+    {
+      "title": "cent off at both ends",
+      "input": {
+        "place": "seattle",
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "$999.99",
+        "lines": [["damage", "9.99"], ["staff", "20.01"]],
+        "complete": true,
+        "written": "970",
+        "returned": "received",
+        "amount": "969.99",
+        "checklist": "checkYes"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 99999
+        },
+        {
+          "key": "amountTotal",
+          "cents": 3000
+        },
+        {
+          "key": "remains",
+          "cents": 96999
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 97000
+        },
+        {
+          "key": "refundReceived",
+          "cents": 96999
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedMore",
+          "cents": 1
+        },
+        {
+          "key": "compareReceived",
+          "detail": "gotLess",
+          "cents": 1
+        }
+      ],
+      "yes": ["askMath", "askReturn", "askStaff", "askDamage", "waDamage", "waStaff"],
+      "no": ["askCopy", "waCopy", "waOther"],
+      "repeat": []
+    },
+    {
+      "title": "a correct listed refund but unknown arrival",
+      "input": {
+        "place": "county",
+        "kind": "refundable",
+        "statement": "clearPaper",
+        "paid": "$500",
+        "written": "500",
+        "amount": "1",
+        "returned": "unknownReturn",
+        "lines": [["rent", "5"]]
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 50000
+        },
+        {
+          "key": "amountTotal",
+          "cents": 0
+        },
+        {
+          "key": "remains",
+          "cents": 50000
+        },
+        {
+          "key": "refundPrinted",
+          "cents": 50000
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareWritten",
+          "detail": "statedEqual",
+          "cents": 0
+        }
+      ],
+      "yes": ["askStatus", "waitReturn", "waTime"],
+      "no": ["askMath", "askReturn", "askRent", "askCopy"],
+      "repeat": []
+    },
+    {
+      "title": "a small deposit and an unrated location",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "0.02",
+        "lines": [["rent", "0.01"]],
+        "complete": true,
+        "returned": "received",
+        "amount": "0.01"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 2
+        },
+        {
+          "key": "amountTotal",
+          "cents": 1
+        },
+        {
+          "key": "remains",
+          "cents": 1
+        },
+        {
+          "key": "refundReceived",
+          "cents": 1
+        }
+      ],
+      "differences": [
+        {
+          "key": "compareDirect",
+          "detail": "directEqual",
+          "cents": 0
+        }
+      ],
+      "yes": ["askRent", "unknownLaw"],
+      "no": ["waTime", "waOther", "askMath", "askReturn"],
+      "repeat": []
+    },
+    {
+      "title": "maximum deductions sum exactly",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": "9,999,999.99",
+        "lines": [
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"],
+          ["another", "9,999,999.99"]
+        ],
+        "complete": true,
+        "returned": "nothing"
+      },
+      "amounts": [
+        {
+          "key": "paid",
+          "cents": 999999999
+        },
+        {
+          "key": "amountTotal",
+          "cents": 19999999980
+        },
+        {
+          "key": "refundReceived",
+          "cents": 0
+        }
+      ],
+      "differences": [],
+      "yes": ["askRepeat", "askAnother", "over", "askSeparate"],
+      "no": ["askMath", "askReturn"],
+      "repeat": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    }
+  ],
+  "invalid": [
+    {
+      "title": "zero deposit",
+      "input": {
+        "kind": "refundable",
+        "paid": "0"
+      },
+      "errors": ["paid"]
+    },
+    {
+      "title": "negative deposit",
+      "input": {
+        "kind": "refundable",
+        "paid": "-40.50"
+      },
+      "errors": ["paid"]
+    },
+    {
+      "title": "negative refund",
+      "input": {
+        "kind": "refundable",
+        "statement": "clearPaper",
+        "written": "-500"
+      },
+      "errors": ["written"]
+    },
+    {
+      "title": "invalid payment",
+      "input": {
+        "kind": "refundable",
+        "returned": "received",
+        "amount": "1,13,95"
+      },
+      "errors": ["amount"]
+    },
+    {
+      "title": "received without amount",
+      "input": {
+        "kind": "refundable",
+        "returned": "received"
+      },
+      "errors": ["amount"]
+    },
+    {
+      "title": "received none requires separate choice",
+      "input": {
+        "kind": "refundable",
+        "returned": "received",
+        "amount": "0.00"
+      },
+      "errors": ["amount"]
+    },
+    {
+      "title": "incomplete rows",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["utility", "1.99"], ["carpet", ""]],
+        "complete": true
+      },
+      "errors": ["value-1"]
+    },
+    {
+      "title": "unspecified deduction",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["rowChoose", "4"]],
+        "complete": true
+      },
+      "errors": ["kind-0"]
+    },
+    {
+      "title": "zero not a deduction",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["carpet", "0.00"]],
+        "complete": true
+      },
+      "errors": ["value-0"]
+    },
+    {
+      "title": "no lines",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [],
+        "complete": true
+      },
+      "errors": ["lines"]
+    },
+    {
+      "title": "too many rows",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"],
+          ["rent", "1"]
+        ],
+        "complete": true
+      },
+      "errors": ["lines"]
+    },
+    {
+      "title": "not confirmed",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["damage", "1000"]]
+      },
+      "errors": ["complete"]
+    },
+    {
+      "title": "no usable answers",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "paid": " ",
+        "lines": [["rowChoose", ""]]
+      },
+      "errors": ["kind-0", "value-0", "complete"]
+    },
+    {
+      "title": "unrelated reason",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["stateOnly", "45"]],
+        "complete": true
+      },
+      "errors": ["kind-0"]
+    },
+    {
+      "title": "pasted line break",
+      "input": {
+        "kind": "refundable",
+        "statement": "breakdown",
+        "lines": [["rent", "100\n"], ["utility", " 2"]],
+        "complete": true
+      },
+      "errors": ["value-0"]
+    },
+    {
+      "title": "number too large",
+      "input": {
+        "kind": "refundable",
+        "paid": "$10,000,000"
+      },
+      "errors": ["paid"]
+    },
+    {
+      "title": "unknown location from unrelated choice",
+      "input": {
+        "kind": "refundable",
+        "place": "refundable"
+      },
+      "errors": ["kind"]
+    },
+    {
+      "title": "several issues have independent prompts",
+      "input": {
+        "kind": "refundable",
+        "paid": "NaN",
+        "statement": "breakdown",
+        "written": "1e2",
+        "returned": "received",
+        "amount": "-2",
+        "lines": [["damage", "$40"], ["carpet", "$40"], ["staff", "-4"]],
+        "complete": false
+      },
+      "errors": ["paid", "written", "amount", "value-2", "complete"]
+    }
+  ]
+}

@@ -1,0 +1,4118 @@
+{
+  "entries": [
+    {
+      "text": "0",
+      "cents": 0
+    },
+    {
+      "text": "$0",
+      "cents": 0
+    },
+    {
+      "text": "0.05",
+      "cents": 5
+    },
+    {
+      "text": "$0.1",
+      "cents": 10
+    },
+    {
+      "text": "10",
+      "cents": 1000
+    },
+    {
+      "text": "9999999.99",
+      "cents": 999999999
+    },
+    {
+      "text": "USD 9,999,999.99",
+      "cents": 999999999
+    },
+    {
+      "text": "-$9,999,999.99",
+      "cents": -999999999
+    },
+    {
+      "text": "− $200",
+      "cents": -20000
+    },
+    {
+      "text": "$- 200",
+      "cents": -20000
+    },
+    {
+      "text": "USD - 125.01",
+      "cents": -12501
+    },
+    {
+      "text": "$+200",
+      "cents": 20000
+    },
+    {
+      "text": " +$1,000 ",
+      "cents": 100000
+    },
+    {
+      "text": " $ 4,850.99 ",
+      "cents": 485099
+    },
+    {
+      "text": "US$300",
+      "cents": 30000
+    },
+    {
+      "text": "us $ 1",
+      "cents": 100
+    },
+    {
+      "text": "500 USD",
+      "cents": 50000
+    },
+    {
+      "text": "$500 USD",
+      "cents": 50000
+    },
+    {
+      "text": "USD $120.5",
+      "cents": 12050
+    },
+    {
+      "text": " ( $ 1,200.8 ) ",
+      "cents": -120080
+    },
+    {
+      "text": "(20)",
+      "cents": -2000
+    },
+    {
+      "text": "(USD 500)",
+      "cents": -50000
+    },
+    {
+      "text": "+$0.01",
+      "cents": 1
+    },
+    {
+      "text": "-0.29",
+      "cents": -29
+    },
+    {
+      "text": "$0.58",
+      "cents": 58
+    },
+    {
+      "text": "29.45",
+      "cents": 2945
+    },
+    {
+      "text": "− $250",
+      "cents": -25000
+    },
+    {
+      "text": "\t$1,200.45\t",
+      "cents": 120045
+    },
+    {
+      "text": "$-102.50",
+      "cents": -10250
+    },
+    {
+      "text": "1.01",
+      "cents": 101
+    },
+    {
+      "text": ""
+    },
+    {
+      "text": " "
+    },
+    {
+      "text": "-0"
+    },
+    {
+      "text": "(-20)"
+    },
+    {
+      "text": "+ $-200"
+    },
+    {
+      "text": "-$−200"
+    },
+    {
+      "text": "- -$1"
+    },
+    {
+      "text": "- + $1"
+    },
+    {
+      "text": "--1"
+    },
+    {
+      "text": "(150.00"
+    },
+    {
+      "text": "150.00)"
+    },
+    {
+      "text": "(-$20)"
+    },
+    {
+      "text": "((200))"
+    },
+    {
+      "text": "$200-"
+    },
+    {
+      "text": "$20+"
+    },
+    {
+      "text": "$20 / hour"
+    },
+    {
+      "text": "$20 per mile"
+    },
+    {
+      "text": "£250"
+    },
+    {
+      "text": "CAD $100"
+    },
+    {
+      "text": "$100 CAD"
+    },
+    {
+      "text": "USD 500 USD"
+    },
+    {
+      "text": "A$100"
+    },
+    {
+      "text": "CAD 100.00"
+    },
+    {
+      "text": "C$10"
+    },
+    {
+      "text": "USD: $55"
+    },
+    {
+      "text": "$1.235"
+    },
+    {
+      "text": "1.003"
+    },
+    {
+      "text": "$9,999,999.990"
+    },
+    {
+      "text": "10,000,000.00"
+    },
+    {
+      "text": "999999999999999999999999999999999999999999999999999"
+    },
+    {
+      "text": "00000000"
+    },
+    {
+      "text": "1,00,000"
+    },
+    {
+      "text": "1,2.00"
+    },
+    {
+      "text": "9,,000"
+    },
+    {
+      "text": "1234,567"
+    },
+    {
+      "text": "1.2.3"
+    },
+    {
+      "text": "$100 $200"
+    },
+    {
+      "text": "12 or 22"
+    },
+    {
+      "text": "20/01/2027"
+    },
+    {
+      "text": "200 lbs"
+    },
+    {
+      "text": "$200 lbs"
+    },
+    {
+      "text": "12%"
+    },
+    {
+      "text": "-$1e3"
+    },
+    {
+      "text": "one hundred"
+    },
+    {
+      "text": "100USDOT"
+    },
+    {
+      "text": "0x10"
+    },
+    {
+      "text": "-$"
+    },
+    {
+      "text": "negative $1"
+    },
+    {
+      "text": "1-200"
+    },
+    {
+      "text": "1 200"
+    },
+    {
+      "text": "1 200"
+    },
+    {
+      "text": "1, 200"
+    },
+    {
+      "text": "​$1"
+    },
+    {
+      "text": "$1­5"
+    },
+    {
+      "text": "5\n00"
+    },
+    {
+      "text": "1.0\n"
+    },
+    {
+      "text": "﻿$200"
+    },
+    {
+      "text": "‏$20"
+    },
+    {
+      "text": "١٠٠"
+    },
+    {
+      "text": "１００.００"
+    },
+    {
+      "text": "@100"
+    },
+    {
+      "text": "$1 / 2"
+    }
+  ],
+  "measures": [
+    {
+      "text": "100",
+      "pounds": 100,
+      "feet": 100
+    },
+    {
+      "text": "1,200.01",
+      "pounds": 1200.01,
+      "feet": 1200.01
+    },
+    {
+      "text": "3.45",
+      "pounds": 3.45,
+      "feet": 3.45
+    },
+    {
+      "text": "0.001",
+      "pounds": 0.001,
+      "feet": 0.001
+    },
+    {
+      "text": "9999999.999",
+      "pounds": 9999999.999,
+      "feet": 9999999.999
+    },
+    {
+      "text": "8,200 lb",
+      "pounds": 8200
+    },
+    {
+      "text": "8200lbs",
+      "pounds": 8200
+    },
+    {
+      "text": "1 pound",
+      "pounds": 1
+    },
+    {
+      "text": "5.2 Pounds",
+      "pounds": 5.2
+    },
+    {
+      "text": "4 LBS.",
+      "pounds": 4
+    },
+    {
+      "text": "1,500.375 lb.",
+      "pounds": 1500.375
+    },
+    {
+      "text": "1000 cu ft",
+      "pounds": null,
+      "feet": 1000
+    },
+    {
+      "text": "550 cu. ft.",
+      "pounds": null,
+      "feet": 550
+    },
+    {
+      "text": "1,022 CUFT",
+      "pounds": null,
+      "feet": 1022
+    },
+    {
+      "text": "30 cubic feet",
+      "pounds": null,
+      "feet": 30
+    },
+    {
+      "text": "1 cubic foot",
+      "pounds": null,
+      "feet": 1
+    },
+    {
+      "text": "84 ft³",
+      "pounds": null,
+      "feet": 84
+    },
+    {
+      "text": "22 ft^3",
+      "pounds": null,
+      "feet": 22
+    },
+    {
+      "text": "650ft3",
+      "pounds": null,
+      "feet": 650
+    },
+    {
+      "text": "0"
+    },
+    {
+      "text": "0 lb"
+    },
+    {
+      "text": "-350 cu ft"
+    },
+    {
+      "text": "−350"
+    },
+    {
+      "text": "1.0001"
+    },
+    {
+      "text": "1,000.9999"
+    },
+    {
+      "text": "10,000,000"
+    },
+    {
+      "text": "10000000 cu ft"
+    },
+    {
+      "text": "4.5678 lbs"
+    },
+    {
+      "text": "123456."
+    },
+    {
+      "text": "kg 400"
+    },
+    {
+      "text": "4.7 oz"
+    },
+    {
+      "text": "4.3 m3"
+    },
+    {
+      "text": "300 $"
+    },
+    {
+      "text": "2 kg"
+    },
+    {
+      "text": "450 sq ft"
+    },
+    {
+      "text": "4.2 ft"
+    },
+    {
+      "text": "$300"
+    },
+    {
+      "text": "300 USD"
+    },
+    {
+      "text": "2,00"
+    },
+    {
+      "text": "1 230"
+    },
+    {
+      "text": "400-500 lb"
+    },
+    {
+      "text": "2 x 600"
+    },
+    {
+      "text": "450 per lb"
+    },
+    {
+      "text": "350–450"
+    },
+    {
+      "text": "one"
+    },
+    {
+      "text": "2e3"
+    },
+    {
+      "text": "25%%"
+    },
+    {
+      "text": "10.5.1"
+    },
+    {
+      "text": "2000 and 3000"
+    },
+    {
+      "text": "infinity"
+    },
+    {
+      "text": "NaN"
+    },
+    {
+      "text": "5‌1 lb"
+    },
+    {
+      "text": "99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"
+    }
+  ],
+  "mentions": [
+    {
+      "text": "Credit −$20.00",
+      "cents": -2000,
+      "expected": true
+    },
+    {
+      "text": "Credit - $20.00",
+      "cents": -2000,
+      "expected": true
+    },
+    {
+      "text": "Discount ($20.00)",
+      "cents": -2000,
+      "expected": true
+    },
+    {
+      "text": "($230)",
+      "cents": -23000,
+      "expected": true
+    },
+    {
+      "text": "Refund $ - 200.00",
+      "cents": -20000,
+      "expected": true
+    },
+    {
+      "text": "Deposit 500 USD.",
+      "cents": 50000,
+      "expected": true
+    },
+    {
+      "text": "Total USD 4,850.99",
+      "cents": 485099,
+      "expected": true
+    },
+    {
+      "text": "Total 4,850",
+      "cents": 485000,
+      "expected": true
+    },
+    {
+      "text": "Estimated total: $420.01.",
+      "cents": 42001,
+      "expected": true
+    },
+    {
+      "text": "USDOT# 2027 total: $55",
+      "cents": 5500,
+      "expected": true
+    },
+    {
+      "text": "Rate: $6.00 per cubic foot x 650 cu ft = $3,900.00",
+      "cents": 390000,
+      "expected": true
+    },
+    {
+      "text": "Base: $300.00 + Fuel: $100.00 = Total: $400.00",
+      "cents": 40000,
+      "expected": true
+    },
+    {
+      "text": "$0",
+      "cents": 0,
+      "expected": true
+    },
+    {
+      "text": "$0.01",
+      "cents": 1,
+      "expected": true
+    },
+    {
+      "text": "$0.29",
+      "cents": 29,
+      "expected": true
+    },
+    {
+      "text": "Credit −$20.00",
+      "cents": 2000,
+      "expected": false
+    },
+    {
+      "text": "Credit - $20.00",
+      "cents": 2000,
+      "expected": false
+    },
+    {
+      "text": "Discount ($20.00)",
+      "cents": 2000,
+      "expected": false
+    },
+    {
+      "text": "($230)",
+      "cents": 23000,
+      "expected": false
+    },
+    {
+      "text": "Refund $ - 200.00",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "-  $200",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "−  $200",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "---$200",
+      "cents": -20000,
+      "expected": false
+    },
+    {
+      "text": "(-$200)",
+      "cents": -20000,
+      "expected": false
+    },
+    {
+      "text": "$--200",
+      "cents": -20000,
+      "expected": false
+    },
+    {
+      "text": "Price ($200.00",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "Deposit $1,23.50",
+      "cents": 100,
+      "expected": false
+    },
+    {
+      "text": "Deposit $1,23.50",
+      "cents": 2350,
+      "expected": false
+    },
+    {
+      "text": "Total $4280.000",
+      "cents": 428000,
+      "expected": false
+    },
+    {
+      "text": "Total $1.239",
+      "cents": 123,
+      "expected": false
+    },
+    {
+      "text": "Total 1,2222.00",
+      "cents": 222200,
+      "expected": false
+    },
+    {
+      "text": "Total $2.45.99",
+      "cents": 245,
+      "expected": false
+    },
+    {
+      "text": "Weight: 4,850 lb",
+      "cents": 485000,
+      "expected": false
+    },
+    {
+      "text": "4,850lbs",
+      "cents": 485000,
+      "expected": false
+    },
+    {
+      "text": "Volume 4,850 cu ft",
+      "cents": 485000,
+      "expected": false
+    },
+    {
+      "text": "Volume: 4,850",
+      "cents": 485000,
+      "expected": false
+    },
+    {
+      "text": "Cost EUR 270.00",
+      "cents": 27000,
+      "expected": false
+    },
+    {
+      "text": "CAD $200",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$120.00 CAD",
+      "cents": 12000,
+      "expected": false
+    },
+    {
+      "text": "A$120.00",
+      "cents": 12000,
+      "expected": false
+    },
+    {
+      "text": "31.5%",
+      "cents": 3150,
+      "expected": false
+    },
+    {
+      "text": "12.25.2027",
+      "cents": 1225,
+      "expected": false
+    },
+    {
+      "text": "USDOT# 2,027",
+      "cents": 202700,
+      "expected": false
+    },
+    {
+      "text": "Rate $4.99/lb",
+      "cents": 499,
+      "expected": false
+    },
+    {
+      "text": "$17 /mile",
+      "cents": 1700,
+      "expected": false
+    },
+    {
+      "text": "$25 per person",
+      "cents": 2500,
+      "expected": false
+    },
+    {
+      "text": "15.00 per hour",
+      "cents": 1500,
+      "expected": false
+    },
+    {
+      "text": "GUARANTEED PRICE: $20–$25",
+      "cents": 2000,
+      "expected": false
+    },
+    {
+      "text": "$20 to $50",
+      "cents": 2000,
+      "expected": false
+    },
+    {
+      "text": "$1.00e10",
+      "cents": 100,
+      "expected": false
+    },
+    {
+      "text": "$10,000,000",
+      "cents": 1000000000,
+      "expected": false
+    },
+    {
+      "text": "$9999999999999999999",
+      "cents": 999999900,
+      "expected": false
+    },
+    {
+      "text": "$4,850.01 lb",
+      "cents": 485001,
+      "expected": false
+    },
+    {
+      "text": "$1.01/hour",
+      "cents": 101,
+      "expected": false
+    },
+    {
+      "text": "$- 22.10",
+      "cents": 2210,
+      "expected": false
+    },
+    {
+      "text": "5000.00%",
+      "cents": 500000,
+      "expected": false
+    },
+    {
+      "text": "00/7.25/2027",
+      "cents": 725,
+      "expected": false
+    },
+    {
+      "text": "~$200",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$200.00 NIS",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "Total (minus) $200",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$200 (credit)",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "CR $200.00",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "Paid $200 via refund",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$200 a day",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$200 for each flight",
+      "cents": 20000,
+      "expected": false
+    },
+    {
+      "text": "$200.00 plus O/T",
+      "cents": 20000,
+      "expected": false
+    }
+  ],
+  "citations": [
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total: USD 4,850",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total $4850 USD",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "TOTAL     :  $4,850.00(binding)",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Grand total: $4,850",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Estimated total (non-binding): $4,850",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Estimated total based on this weight: $4,850.00",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Not-to-exceed total: $4,850.00 (based on an estimated 6,800 lbs)",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Moving estimate: $4,850.00",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total:\t\t$4,850.00.",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Quoted price: US$4,850.00",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total $0",
+      "value": 0,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total: $0.01",
+      "value": 1,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "TOTAL: $9,999,999.99",
+      "value": 999999999,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Base: $3,800 + Fuel: $220 = TOTAL: $4,020.00",
+      "value": 402000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Labor: $1,000.01 + Refund: ($20.05) = Total: $979.96",
+      "value": 97996,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "We can do your move for $1,200.00 total, truck and 3 guys included.",
+      "value": 120000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Total: 4,850.00",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Estimated total: $4,850.00 (includes Full Value Protection)",
+      "value": 485000,
+      "expected": true
+    },
+    {
+      "field": "total",
+      "row": "Subtotal: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Deposit: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total deposit: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Balance due: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total due after credit: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Grand total after deposit: $4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total minus deposit: $4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Freight: $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "estimated weight: 4,850 lbs",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Estimated volume: 4,850 cu ft",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Mileage: 4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "MC# 4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Reference no. 4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total 4850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "2027.01.13",
+      "value": 202701,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total CAD $4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850.00 CAD",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: 4,850 CAD",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: €4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850 EUR",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total C$4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: AUD 4850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "($4,850.00)",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: -$4,850",
+      "value": -485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: − $4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $-4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.000",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.005",
+      "value": 485001,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.9999",
+      "value": 485099,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $48,50",
+      "value": 4800,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850 / hour",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Estimated total $4,850/hr",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850 per pound",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: 4,850%",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850 each",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850–5,900",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850 - $5,000",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850 or $5,000",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Estimated total (subject to change): approximately $4,850 - $5,000",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850 (subject to final fees)",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850 if paid in cash",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850 + tax",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Price: $4,850, balance $2,500",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total $4,850 ($200 deposit)",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00?",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: —$4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00−",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Base $4,000 + Fuel $850 = Total $4,850.01",
+      "value": 485001,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Subtotal $4,850 = Total $4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Rate $48.50 x 100 lbs = $4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Base $4,000 + Fuel $850 = Total $4,850",
+      "value": 85000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "$4,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total shown below",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $0 after deposit",
+      "value": 0,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $10,000,000",
+      "value": 1000000000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $9999999999999999999999999999999999",
+      "value": 999999999,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4­,850.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "﻿Total $4850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total:​$4,850",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,８50.00",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00 / class",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00\nper lb",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: 4,850 USDOT",
+      "value": 485000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Deposit: $4,850.00\nTotal: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Total: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Grand total: $4,850"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Moving records", "Total: $4,850.00"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00\nBase labor $3,000.00\nDiscount - $50.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": ["Total: −$4,850.00"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": ["Total: $4,850.00 CAD"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": ["Total: $4,850.00\nper hour"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": ["Total: $4,850.00\nTotal: $5,950.00"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": ["Total:    $4,850.00"],
+      "visible": true
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "ocr": [],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["SubTotal: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.000"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00 CAD"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["-Total: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["−\nTotal: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Void\nTotal: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\nor $5,850"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\nper hour"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\n/ mile"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\n%"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "per pound"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["All dollar figures in CAD", "Total: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "CAD"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\nTotal: $4,851.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "New total: $1,200.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Estimated total: $1,200–$5,200"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Original total: $4,700.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\nDeposit paid: GBP 50"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00 additional fee"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Totals", "Total: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00\nGrand total: $4,880.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Balance\nTotal: $4,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "currency": "JPY"
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "currency": "CAD"
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "currency": "EUR"
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "currency": "usd"
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200.00 due at booking.",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit required to book: USD 200",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit due at signing: $200.00",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "A deposit of $200.00 to reserve.",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200.00, due at signing.",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Down payment: $200.00",
+      "value": 20000,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $0",
+      "value": 0,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $0.00",
+      "value": 0,
+      "expected": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Deposit required: $300"]
+    },
+    {
+      "field": "deposit",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Balance: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit paid: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit refundable: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit waiver: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Cancellation fee: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "No deposit of $200 is required",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit waived: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit 200%",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit ($200)",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: - $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200 per person",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200 or 20%",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "deposit",
+      "row": "Minimum deposit: $200",
+      "value": 20000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Base transportation charge .......... $2,000.00",
+      "value": 200000,
+      "expected": true,
+      "label": "Base transportation charge"
+    },
+    {
+      "field": "line",
+      "row": "Fuel surcharge: $450.00",
+      "value": 45000,
+      "expected": true,
+      "label": "Fuel surcharge"
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $20",
+      "value": 2000,
+      "expected": true,
+      "label": "FUEL"
+    },
+    {
+      "field": "line",
+      "row": "Storage (2 days): $20.01",
+      "value": 2001,
+      "expected": true,
+      "label": "Storage (2 days)"
+    },
+    {
+      "field": "line",
+      "row": "Credit - $200",
+      "value": -20000,
+      "expected": true,
+      "label": "Credit"
+    },
+    {
+      "field": "line",
+      "row": "Credit: − $200.75",
+      "value": -20075,
+      "expected": true,
+      "label": "Credit"
+    },
+    {
+      "field": "line",
+      "row": "Refund: $ - 200.00",
+      "value": -20000,
+      "expected": true,
+      "label": "Refund"
+    },
+    {
+      "field": "line",
+      "row": "Discount ($20.99)",
+      "value": -2099,
+      "expected": true,
+      "label": "Discount"
+    },
+    {
+      "field": "line",
+      "row": "Rebate: -USD 2.05",
+      "value": -205,
+      "expected": true,
+      "label": "Rebate"
+    },
+    {
+      "field": "line",
+      "row": "Packing: crates: $125.12",
+      "value": 12512,
+      "expected": true,
+      "label": "Packing: crates"
+    },
+    {
+      "field": "line",
+      "row": "Packing $0.00",
+      "value": 0,
+      "expected": true,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Crates: + $4.10",
+      "value": 410,
+      "expected": true,
+      "label": "Crates"
+    },
+    {
+      "field": "line",
+      "row": "Storage-in-transit (SIT), up to 30 days: $450.00",
+      "value": 45000,
+      "expected": true,
+      "label": "Storage-in-transit (SIT), up to 30 days"
+    },
+    {
+      "field": "line",
+      "row": "Stair carry (origin, 2 flights): $100.00",
+      "value": 10000,
+      "expected": true,
+      "label": "Stair carry (origin, 2 flights)"
+    },
+    {
+      "field": "line",
+      "row": "Long carry (over 75 feet from truck to door): $90.00",
+      "value": 9000,
+      "expected": true,
+      "label": "Long carry (over 75 feet from truck to door)"
+    },
+    {
+      "field": "line",
+      "row": "Total $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Total"
+    },
+    {
+      "field": "line",
+      "row": "Deposit $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Deposit"
+    },
+    {
+      "field": "line",
+      "row": "Balance $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Balance"
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Fuel ($200)",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel"
+    },
+    {
+      "field": "line",
+      "row": "Rate: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Rate"
+    },
+    {
+      "field": "line",
+      "row": "Packing: $200 per hour",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Packing: $200 optional",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Optional packing $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Optional packing"
+    },
+    {
+      "field": "line",
+      "row": "Credit $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Credit"
+    },
+    {
+      "field": "line",
+      "row": "Credit: - $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Credit"
+    },
+    {
+      "field": "line",
+      "row": "Packing - $200",
+      "value": -20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Deposit"
+    },
+    {
+      "field": "line",
+      "row": "Credit: − $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Credit"
+    },
+    {
+      "field": "line",
+      "row": "Refund: USD 200",
+      "value": 20000,
+      "expected": false,
+      "label": "Refund"
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $200, $500",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel"
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200 or $500",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel"
+    },
+    {
+      "field": "line",
+      "row": "Subtotal $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Subtotal"
+    },
+    {
+      "field": "line",
+      "row": "Packing: 200 lb",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200 CAD",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel"
+    },
+    {
+      "field": "line",
+      "row": "Packing: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing:"
+    },
+    {
+      "field": "line",
+      "row": "Packing $200 or $250",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Packing 200.009",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing"
+    },
+    {
+      "field": "line",
+      "row": "Fee: CAD 200.00",
+      "value": 20000,
+      "expected": false,
+      "label": "Fee"
+    },
+    {
+      "field": "line",
+      "row": "USDOT 2,000",
+      "value": 200000,
+      "expected": false,
+      "label": "USDOT"
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel",
+      "pages": ["Fuel $200\nFuel $200"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel",
+      "pages": ["Extra Fuel $200"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": true,
+      "label": "Fuel",
+      "ocr": ["Fuel $200 per hour"],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": true,
+      "label": "Fuel",
+      "pages": ["Fuel $200\nPacking $200"]
+    },
+    {
+      "field": "line",
+      "row": "Credit: ($200)",
+      "value": -20000,
+      "expected": true,
+      "label": "Credit",
+      "ocr": ["Credit: ($200)"],
+      "visible": true
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2,500 lb",
+      "value": 2500,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "2,500 lb estimated",
+      "value": 2500,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight (lb): 2500",
+      "value": 2500,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "2500.5 lbs.",
+      "value": 2500.5,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "Net weight: 1,500.055 pounds",
+      "value": 1500.055,
+      "expected": true
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true
+    },
+    {
+      "field": "volume",
+      "row": "Volume: 125.5 cu. ft.",
+      "value": 125.5,
+      "expected": true
+    },
+    {
+      "field": "volume",
+      "row": "250 cubic feet",
+      "value": 250,
+      "expected": true
+    },
+    {
+      "field": "volume",
+      "row": "Volume (cu ft): 125.375",
+      "value": 125.375,
+      "expected": true
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 650 ft³",
+      "value": 650,
+      "expected": true
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2,500",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Volume: 2,500 cu ft",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: $2500",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2500 kg",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2500 miles",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2500 dollars",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2500 lbs or 3000 lbs",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2500 lb - 3500 lb",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2500.0003 lb",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: -2500 lb",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2500 lb /hour",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 25,00 lb",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "Weight: 2500 lb each",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2,500",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2500 lb per mover",
+      "value": 2500,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Weight: 125 lbs",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "125 ft",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Volume: 125",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Weight: 125 cubic feet",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "125.0 miles",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Volume: $125.00",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Volume: 125 cu ft $99 per unit",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "volume",
+      "row": "Volume: 125 cu ft per hour",
+      "value": 125,
+      "expected": false
+    },
+    {
+      "field": "weight",
+      "row": "2,500 lb",
+      "value": 2500,
+      "expected": false,
+      "pages": ["Rate at 2,500 lb"]
+    },
+    {
+      "field": "weight",
+      "row": "2,500 lb",
+      "value": 2500,
+      "expected": true,
+      "ocr": ["2,500 lb each"],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "2,500 lb",
+      "value": 2500,
+      "expected": false,
+      "pages": ["2,500 lb\nWeight: 3,000 lb"]
+    },
+    {
+      "field": "volume",
+      "row": "125 cu ft",
+      "value": 125,
+      "expected": true,
+      "pages": ["125 cu ft\n125 lb"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nOption B: $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nGrand total $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nest. total: $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nEstimate: $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nNew estimated total $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nReplacement total: $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nReplaced by Grand total $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nPackage total $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nNO LONGER VALID"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nnot final"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nis cancelled"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nhas changed"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nnot applicable"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nup to $300"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nUSD per lb"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nper mile"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nis waived"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Total: $200\nexcept for tax"]
+    },
+    {
+      "field": "line",
+      "row": "No fuel: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "No fuel"
+    },
+    {
+      "field": "line",
+      "row": "Payment: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Payment"
+    },
+    {
+      "field": "line",
+      "row": "Remaining payment: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Remaining payment"
+    },
+    {
+      "field": "line",
+      "row": "Packing except materials: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Packing except materials"
+    },
+    {
+      "field": "line",
+      "row": "Pack 3 ×: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Pack 3 ×"
+    },
+    {
+      "field": "line",
+      "row": "Hours: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Hours"
+    },
+    {
+      "field": "line",
+      "row": "Truck US DOT #: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Truck US DOT #"
+    },
+    {
+      "field": "line",
+      "row": "Net: $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Net"
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel",
+      "pages": ["Fuel $200", "Fuel $200"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel",
+      "pages": ["Fuel $200", "FUEL $200"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel $200",
+      "value": 20000,
+      "expected": false,
+      "label": "Fuel",
+      "pages": ["Fuel $200\nOther fields", "Fuel    $200"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Grand total:\n$5,850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Revised total\n5,850"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Total due:\nUSD 300.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Previous total:"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "total: pending"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Total price\nDeposit\n$1,200\n$500"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "New total\n$\n5850.00"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "$6,500\nGrand total"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": false,
+      "pages": ["Total: $4,850.00", "Revised total:\nAmount to move the household\n$6,500"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Total weight: 4,850 lb"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Total items 25"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Totals are approximate"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "Deposit policy"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00", ""],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00", " "],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00", "Grand total:\n$5,850.00"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00", "Total weight: 4,850 lb", "hidden"],
+      "visible": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $4,850.00",
+      "value": 485000,
+      "expected": true,
+      "pages": ["Total: $4,850.00", "General conditions"],
+      "ocr": ["Total: $4,850.00", "Total weight: 4,850 lb"],
+      "visible": true
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Deposit\n550"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Down payment\n$300"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Required deposit:"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Deposit: waived"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": false,
+      "pages": ["Deposit: $200", "Deposit\n$0.00"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "Estimated cost: $200"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "Total: $200"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "Deposit terms on request"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200"],
+      "visible": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200", ""],
+      "visible": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200", " "],
+      "visible": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200", "Deposit\n550"],
+      "visible": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200", "Estimated cost: $200", "hidden"],
+      "visible": false
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $200",
+      "value": 20000,
+      "expected": true,
+      "pages": ["Deposit: $200", "General conditions"],
+      "ocr": ["Deposit: $200", "Estimated cost: $200"],
+      "visible": true
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": false,
+      "pages": ["Estimated weight: 8,200 lbs", "Weight:\n7200"]
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": false,
+      "pages": ["Estimated weight: 8,200 lbs", "Estimated weight\n9,100"]
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": false,
+      "pages": ["Estimated weight: 8,200 lbs", "Shipment weight:\n11,850 pounds"]
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "Invoice amount $8,200"]
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "Volume: 125 cu ft"]
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs"],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs", ""],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs", " "],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs", "Weight:\n7200"],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs", "Invoice amount $8,200", "hidden"],
+      "visible": false
+    },
+    {
+      "field": "weight",
+      "row": "Estimated weight: 8,200 lbs",
+      "value": 8200,
+      "expected": true,
+      "pages": ["Estimated weight: 8,200 lbs", "General conditions"],
+      "ocr": ["Estimated weight: 8,200 lbs", "Invoice amount $8,200"],
+      "visible": true
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": false,
+      "pages": ["Estimated volume: 1,200 cu ft", "Volume:\n1350"]
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": false,
+      "pages": ["Estimated volume: 1,200 cu ft", "Estimated volume\n1,100"]
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": false,
+      "pages": ["Estimated volume: 1,200 cu ft", "Shipment volume:\n1,250 cubic feet"]
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "Weight: 1200 lb"]
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "Total $1,200"]
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft"],
+      "visible": false
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft", ""],
+      "visible": false
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft", " "],
+      "visible": false
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft", "Volume:\n1350"],
+      "visible": false
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft", "Weight: 1200 lb", "hidden"],
+      "visible": false
+    },
+    {
+      "field": "volume",
+      "row": "Estimated volume: 1,200 cu ft",
+      "value": 1200,
+      "expected": true,
+      "pages": ["Estimated volume: 1,200 cu ft", "General conditions"],
+      "ocr": ["Estimated volume: 1,200 cu ft", "Weight: 1200 lb"],
+      "visible": true
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "Fuel\n$150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "FUEL $150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "Fuel $160.00"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "Fuel: USD 150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "Fuel ... $150.00"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": false,
+      "pages": ["Fuel: $150.00", "Fuel:\nUSD 160.00"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "Packing $150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "Fuel deposit $150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "Renter fuel $150"]
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00"],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00", ""],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00", " "],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00", "Fuel\n$150"],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00", "Packing $150", "hidden"],
+      "visible": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel: $150.00",
+      "value": 15000,
+      "label": "Fuel",
+      "expected": true,
+      "pages": ["Fuel: $150.00", "General conditions"],
+      "ocr": ["Fuel: $150.00", "Packing $150"],
+      "visible": true
+    },
+    {
+      "field": "line",
+      "row": "Fuel up to: $150.00",
+      "label": "Fuel up to",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Labor five dollars: $150.00",
+      "label": "Labor five dollars",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Servicio de diez dólares: $150.00",
+      "label": "Servicio de diez dólares",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Packing refunded: $150.00",
+      "label": "Packing refunded",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Estimated packing: $150.00",
+      "label": "Estimated packing",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel at most: $150.00",
+      "label": "Fuel at most",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Transport starting at: $150.00",
+      "label": "Transport starting at",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Parking capped at: $150.00",
+      "label": "Parking capped at",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Storage as much as: $150.00",
+      "label": "Storage as much as",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Handling subject to: $150.00",
+      "label": "Handling subject to",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Labor provisional: $150.00",
+      "label": "Labor provisional",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Storage ceiling: $150.00",
+      "label": "Storage ceiling",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Moving around: $150.00",
+      "label": "Moving around",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel roughly: $150.00",
+      "label": "Fuel roughly",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel no more than: $150.00",
+      "label": "Fuel no more than",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Boxes as low as: $150.00",
+      "label": "Boxes as low as",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel may be: $150.00",
+      "label": "Fuel may be",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel range: $150.00",
+      "label": "Fuel range",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Refunded boxes: $150.00",
+      "label": "Refunded boxes",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Packing credited: $150.00",
+      "label": "Packing credited",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Credit applied to labor: $150.00",
+      "label": "Credit applied to labor",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Packing included: $150.00",
+      "label": "Packing included",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Free delivery: $150.00",
+      "label": "Free delivery",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Fuel waived: $150.00",
+      "label": "Fuel waived",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Combustible hasta: $150.00",
+      "label": "Combustible hasta",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Servicio a partir de: $150.00",
+      "label": "Servicio a partir de",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Entrega gratis: $150.00",
+      "label": "Entrega gratis",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Transporte incluido: $150.00",
+      "label": "Transporte incluido",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Transporte reembolsado: $150.00",
+      "label": "Transporte reembolsado",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Flete estimado: $150.00",
+      "label": "Flete estimado",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Mano de obra por confirmar: $150.00",
+      "label": "Mano de obra por confirmar",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Entrega como máximo: $150.00",
+      "label": "Entrega como máximo",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Carga opcional: $150.00",
+      "label": "Carga opcional",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Flete aproximadamente: $150.00",
+      "label": "Flete aproximadamente",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Flete ya acreditado: $150.00",
+      "label": "Flete ya acreditado",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "line",
+      "row": "Almacenamiento sujeto a cambios: $150.00",
+      "label": "Almacenamiento sujeto a cambios",
+      "value": 15000,
+      "expected": false
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Labor $65 per hour\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Labor $65 per hour\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Packing: USD 95.50 per hour\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Packing: USD 95.50 per hour\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Crew $50 per hour\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Crew $50 per hour\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Mano de obra $80 por hora\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Mano de obra $80 por hora\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Loading $80 per hour.\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Loading $80 per hour.\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Trabajo: US $60.50 por hora\nTotal: $130"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Trabajo: US $60.50 por hora\nPacking: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Cost per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["$65 per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor sixty USD per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor $80 to $100 per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor $40 + $30 per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor up to $60 per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor $1.234 per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Labor $40 every time or per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor hora"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor cada libra"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor persona"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor viaje"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor milla"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor cada trabajador"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor caja"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\n(por hora)"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\n(per hour)"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor día"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nhasta $800"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\npor cada pieza"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nsi se necesita"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nsolo si se solicita"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\noptional"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nif needed"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nnot included"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nno incluido"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nalready paid"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nup to $200"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nas low as $25"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nincluido sin cargo"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nmay apply"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130\nｐｏｒ ｈｏｒａ"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["por hora\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["tarifa por hora\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Por milla\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["(por hora)\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["per hour\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["up to\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Hasta\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["No incluido\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Already paid\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["if needed\nTotal: $130"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Ｔａｒｉｆａ ｐｏｒ ｈｏｒａ\nTotal: $130"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\npor persona"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nreembolsado"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nexcluded"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\npor libra"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nsujeto a cambios"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nalready paid"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nonly if needed"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nopcional"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nper truck"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\npor pieza"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nno incluido"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nif requested"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\npor hora"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\n(por viaje)"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130\nwaived"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\npor persona"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nreembolsado"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nexcluded"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\npor libra"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nsujeto a cambios"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nalready paid"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nonly if needed"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nopcional"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nper truck"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\npor pieza"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nno incluido"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nif requested"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\npor hora"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\n(por viaje)"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": false,
+      "pages": ["Packing: $130\nwaived"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Deposit: $80\nTotal: $130\nDelivery: $500"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Packing $120\nTotal: $130\nDelivery date: January 6"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Company: Per Hour\nTotal: $130\nGeneral terms"]
+    },
+    {
+      "field": "line",
+      "row": "Packing: $130",
+      "value": 13000,
+      "label": "Packing",
+      "expected": true,
+      "pages": ["Company: Editorial\nPacking: $130\nDeposit: $100"]
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Labor $65 per hour\nDeposit: $130\nTotal: $500"]
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130", "por persona"],
+      "page": 1
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["tarifa por hora", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Total: $130", "Revisión del precio\nTotal: $130\npor caja"],
+      "page": 1
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130", "por persona"],
+      "page": 1
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["tarifa por hora", "Deposit: $130"],
+      "page": 2
+    },
+    {
+      "field": "deposit",
+      "row": "Deposit: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Deposit: $130", "Revisión del precio\nDeposit: $130\npor caja"],
+      "page": 1
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Tarifa: $180 por hora", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Rate: $50 per hour", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Service: per hour", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Service: por hora", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Estimate type: Per hour", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": true,
+      "pages": ["Empresa: Por Hora", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Rate: USD per hour", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Tarifa: 180 por hora", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Rate: $15.500 per hour", "Total: $130"],
+      "page": 2
+    },
+    {
+      "field": "total",
+      "row": "Total: $130",
+      "value": 13000,
+      "expected": false,
+      "pages": ["Tarifa: $150 y $75 por hora", "Total: $130"],
+      "page": 2
+    }
+  ]
+}

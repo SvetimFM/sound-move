@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/Signal.schema.json",
+  "title": "Signal",
+  "description": "Test fixture: a discriminated union under events/, so its discriminator values must be dotted lower_snake_case.",
+  "oneOf": [{ "$ref": "./Ping.schema.json" }, { "$ref": "./Pong.schema.json" }],
+  "discriminator": { "propertyName": "type" }
+}

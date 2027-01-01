@@ -1,0 +1,186 @@
+/* One-handed ticket questions. Keep the entire choice legible even
+   when a native select would cut off the critical timing condition. */
+#sheet:has(.wt) {
+  width: min(40rem, 100vw - 1.4rem);
+}
+#sheet .wt-top {
+  flex-wrap: wrap;
+  gap: 0.15rem 0.5rem;
+}
+#sheet .wt-top h2 {
+  flex: 1 1 12rem;
+}
+#sheet .wt-top .co-button {
+  padding: 0.45rem 0.6rem;
+}
+#sheet .wt .wt-decision {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--forest);
+  margin-block: 0 1rem;
+}
+#sheet :where(.wt .wt-decision:first-child) + h3 {
+  margin-block-start: 0;
+}
+.wt .check {
+  align-items: flex-start;
+}
+.wt fieldset:has([type="radio"]) {
+  display: grid;
+  gap: 0.15rem;
+}
+.wt fieldset:has([type="radio"]) .check {
+  padding: 0.6rem 0.65rem;
+  border-radius: 0.55rem;
+  min-height: 48px;
+}
+.wt fieldset:has([type="radio"]) .check:has(input:checked) {
+  background: var(--wash);
+  color: var(--forest);
+}
+.wt .check input {
+  margin-top: 0.12rem;
+}
+.wt .check span {
+  min-width: 0;
+}
+#sheet .wt-say {
+  background: var(--warm);
+  padding: 1.1rem 1.2rem;
+  border-radius: var(--radius);
+  margin-block: 1rem;
+}
+#sheet .wt-say h3 {
+  margin-block-start: 0;
+  color: var(--umber);
+}
+#sheet .wt-say p:last-of-type {
+  margin-block-end: 0;
+}
+.wt-time {
+  margin-block: 1.15rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--umber);
+}
+.wt details .references {
+  gap: 0.2rem;
+}
+.wt .wt-amount,
+.wt .field,
+.wt .pair {
+  min-width: 0;
+}
+.wt .wt-amount input {
+  font-variant-numeric: tabular-nums;
+}
+.wt .wt-amount button {
+  white-space: normal;
+  text-align: start;
+}
+.wt label [aria-invalid="true"] {
+  border-color: var(--alert);
+}
+.wt #wt-error {
+  scroll-margin-block: 2rem;
+}
+.wt dl {
+  display: block;
+  margin: 0;
+}
+.wt .wt-line {
+  display: flex;
+  gap: 0.1rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  padding-block: 0.6rem;
+}
+.wt .wt-line :is(dt, dd) {
+  margin: 0;
+  line-height: 1.35;
+  min-width: 0;
+  color: var(--ink);
+}
+.wt .wt-line dd {
+  margin-inline-start: auto;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+.wt .wt-net {
+  border-top: 2px solid var(--ink);
+}
+.wt .wt-net :is(dt, dd) {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--forest);
+}
+#wt-preview {
+  font: 500 1rem / 1.55 var(--sans);
+  padding: 1rem;
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: var(--paper);
+  user-select: text;
+  -webkit-user-select: text;
+}
+#wt-preview,
+.wt-paper p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#wt-status:not(:empty) {
+  font-weight: 650;
+  color: var(--pine);
+}
+@media (max-width: 35rem) {
+  #sheet .sheet-top.wt-top {
+    padding: 0.6rem 1rem 0.1rem;
+  }
+  #sheet .wt-top h2 {
+    flex: 1 1 100%;
+  }
+  #sheet .wt-top .co-button:last-child {
+    margin-inline-start: auto;
+  }
+  #sheet .wt,
+  .wt-actions {
+    padding-inline: 1rem;
+  }
+  #sheet .wt-actions {
+    justify-content: space-between;
+    gap: 0.3rem;
+    padding-block: 0.65rem max(0.65rem, env(safe-area-inset-bottom));
+  }
+  .wt-actions .co-button {
+    padding: 0.55rem 0.45rem;
+    flex: 1 1 6rem;
+  }
+  #sheet .wt-say {
+    padding: 0.85rem;
+  }
+  #sheet .wt .wt-exports > * {
+    width: 100%;
+    justify-content: center;
+  }
+  #wt-preview {
+    padding: 0.7rem;
+  }
+}
+@media (max-height: 29rem) {
+  #sheet .wt {
+    overflow: visible;
+  }
+}
+@media print {
+  #print .wt-paper {
+    color: #111;
+    font:
+      12pt / 1.4 Georgia,
+      serif;
+  }
+  #print .wt-paper p {
+    break-inside: avoid;
+  }
+}

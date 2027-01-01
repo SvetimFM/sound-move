@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingInventoryItem.schema.json",
+  "title": "PackingInventoryItem",
+  "description": "One already-committed household item, sent to plan_packing as part of its room's inventory. Mirrors the household's own item facts (ItemAdded) - this task never invents an item, only plans which box its id goes in.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "itemId": {
+      "description": "A fresh ID for this inventory line, valid only for this request. Echo the same ID in itemRefs for a proposed box.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "label": {
+      "description": "A short, human-readable name for the item (for example \"Blue sofa\" or \"Moving boxes, medium\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "category": {
+      "description": "The item's broad category.",
+      "$ref": "../common/ItemCategory.schema.json"
+    },
+    "quantity": {
+      "description": "How many of this item this entry represents.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "quantityIsEstimate": {
+      "description": "True when the count is approximate. Volume and weight cover the whole group, even for an estimated count.",
+      "type": "boolean"
+    },
+    "dimensionRange": {
+      "description": "Longest single dimension in inches, when available. This may be estimated and cannot establish fit.",
+      "anyOf": [
+        {
+          "$ref": "../common/DimensionRange.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "volume": {
+      "description": "The item's estimated volume, for the whole quantity.",
+      "$ref": "../common/VolumeRange.schema.json"
+    },
+    "weight": {
+      "description": "The item's estimated weight, for the whole quantity.",
+      "$ref": "../common/WeightRange.schema.json"
+    },
+    "fragile": {
+      "description": "True when the item should be packed carefully (glass, electronics, ceramics, framed art).",
+      "type": "boolean"
+    },
+    "disassemblyNotes": {
+      "description": "Reserved for older clients. Current requests send null and packing services omit these notes from prompts.",
+      "type": ["string", "null"],
+      "maxLength": 500
+    }
+  },
+  "required": [
+    "itemId",
+    "label",
+    "category",
+    "quantity",
+    "quantityIsEstimate",
+    "dimensionRange",
+    "volume",
+    "weight",
+    "fragile",
+    "disassemblyNotes"
+  ]
+}

@@ -1,0 +1,1 @@
+A household estimates about six bowls. The inventory ranges cover the whole group. A sample can ask for a count and estimate supplies. A human must still check the packing technique and real quantities.

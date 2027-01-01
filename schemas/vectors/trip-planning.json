@@ -1,0 +1,959 @@
+[
+  {
+    "name": "Two loads and an afternoon window",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "2",
+      "available": "180"
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": true,
+      "mileage": [62, 81],
+      "driving": [84, 132],
+      "elapsed": [149, 242],
+      "status": "tight"
+    }
+  },
+  {
+    "name": "Two loads, returning to the first house",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "2",
+      "returnAfter": true
+    },
+    "result": {
+      "returns": 2,
+      "sameReturn": true,
+      "mileage": [80, 104],
+      "driving": [112, 176],
+      "elapsed": [177, 286],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Three loads and two returns",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "3"
+    },
+    "result": {
+      "returns": 2,
+      "sameReturn": true,
+      "mileage": [98, 127],
+      "driving": [140, 220],
+      "elapsed": [225, 365],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Three loads and an empty trip home",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "3",
+      "returnAfter": true,
+      "available": "409"
+    },
+    "result": {
+      "returns": 3,
+      "sameReturn": true,
+      "mileage": [116, 150],
+      "driving": [168, 264],
+      "elapsed": [253, 409],
+      "status": "within"
+    }
+  },
+  {
+    "name": "One outbound and a separate way back",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "returnAfter": true,
+      "differentReturn": true,
+      "backMiles": ["19", "25"],
+      "backMinutes": ["33", "42"]
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": false,
+      "mileage": [45, 60],
+      "driving": [61, 86],
+      "elapsed": [106, 161],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Two returns take longer",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "3",
+      "differentReturn": true,
+      "backMiles": ["24", "29"],
+      "backMinutes": ["52", "80"],
+      "available": "270"
+    },
+    "result": {
+      "returns": 2,
+      "sameReturn": false,
+      "mileage": [110, 139],
+      "driving": [188, 292],
+      "elapsed": [273, 437],
+      "status": "over"
+    }
+  },
+  {
+    "name": "Ignore unused return fields",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "differentReturn": true,
+      "backMinutes": ["bad", ""]
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [26, 35],
+      "driving": [28, 44],
+      "elapsed": [73, 119],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Unknown loading",
+    "input": {
+      "miles": ["13", ""],
+      "minutes": ["27", ""],
+      "extraMinutes": ["10", ""],
+      "extraMiles": ["0", ""],
+      "available": "180"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [13, 13],
+      "driving": [27, 27],
+      "elapsed": [37, 37],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Unknown extra time",
+    "input": {
+      "miles": ["13", ""],
+      "minutes": ["27", ""],
+      "handling": ["0", ""],
+      "available": "180"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [13, 13],
+      "driving": [27, 27],
+      "elapsed": [27, 27],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Missing time, never zero",
+    "input": {
+      "miles": ["0", ""],
+      "handling": ["0", ""],
+      "extraMinutes": ["0", ""],
+      "extraMiles": ["0", ""],
+      "available": "30"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [0, 0],
+      "driving": null,
+      "elapsed": null,
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Known time is already too long",
+    "input": {
+      "miles": ["17", ""],
+      "minutes": ["42", ""],
+      "available": "41"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [17, 17],
+      "driving": [42, 42],
+      "elapsed": [42, 42],
+      "status": "over"
+    }
+  },
+  {
+    "name": "Known time equals the window, other times missing",
+    "input": {
+      "miles": ["9", ""],
+      "minutes": ["42", ""],
+      "available": "42"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [9, 9],
+      "driving": [42, 42],
+      "elapsed": [42, 42],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Deliberate zero, exact fit",
+    "input": {
+      "miles": ["0", ""],
+      "minutes": ["20", ""],
+      "handling": ["0", ""],
+      "extraMinutes": ["0", ""],
+      "extraMiles": ["0", ""],
+      "available": "20"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [0, 0],
+      "driving": [20, 20],
+      "elapsed": [20, 20],
+      "status": "within"
+    }
+  },
+  {
+    "name": "One minute over",
+    "input": {
+      "miles": ["14", ""],
+      "minutes": ["30", "31"],
+      "handling": ["30", ""],
+      "extraMinutes": ["0", ""],
+      "extraMiles": ["0", ""],
+      "available": "60"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [14, 14],
+      "driving": [30, 31],
+      "elapsed": [60, 61],
+      "status": "tight"
+    }
+  },
+  {
+    "name": "Time alone works",
+    "input": {
+      "minutes": ["40", ""],
+      "handling": ["12", ""],
+      "extraMinutes": ["4", ""],
+      "loads": "2",
+      "available": "148"
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": true,
+      "mileage": null,
+      "driving": [120, 120],
+      "elapsed": [148, 148],
+      "status": "within"
+    }
+  },
+  {
+    "name": "Separate time, no miles",
+    "input": {
+      "minutes": ["40", ""],
+      "handling": ["12", ""],
+      "extraMinutes": ["4", ""],
+      "loads": "2",
+      "differentReturn": true,
+      "backMinutes": ["70", "90"]
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": false,
+      "mileage": null,
+      "driving": [150, 170],
+      "elapsed": [178, 198],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Mileage alone works",
+    "input": {
+      "miles": ["22", ""],
+      "loads": "2",
+      "differentReturn": true,
+      "backMiles": ["30", ""]
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": false,
+      "mileage": [74, 74],
+      "driving": null,
+      "elapsed": null,
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Longest supported input",
+    "input": {
+      "miles": ["10000", ""],
+      "minutes": ["43200", ""],
+      "handling": ["43200", ""],
+      "extraMinutes": ["43200", ""],
+      "extraMiles": ["0", ""],
+      "loads": "5",
+      "returnAfter": true
+    },
+    "result": {
+      "returns": 5,
+      "sameReturn": true,
+      "mileage": [100000, 100000],
+      "driving": [432000, 432000],
+      "elapsed": [691200, 691200],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Largest count",
+    "input": {
+      "miles": ["1", ""],
+      "minutes": ["1", ""],
+      "handling": ["1", ""],
+      "extraMinutes": ["1", ""],
+      "loads": "20",
+      "returnAfter": true
+    },
+    "result": {
+      "returns": 20,
+      "sameReturn": true,
+      "mileage": [40, 40],
+      "driving": [40, 40],
+      "elapsed": [61, 61],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Trim whole values",
+    "input": {
+      "miles": [" 05 ", "6"],
+      "minutes": ["03", "04"],
+      "handling": ["5", ""],
+      "extraMinutes": ["0", ""],
+      "loads": " 1 "
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [5, 6],
+      "driving": [3, 4],
+      "elapsed": [8, 9],
+      "status": "noLimit"
+    }
+  },
+  {
+    "name": "Reject loads 1",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": ""
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 2",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "0"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 3",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "21"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 4",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "1.5"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 5",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "-1"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 6",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "2e1"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject loads 7",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "１２"
+    },
+    "error": "loads"
+  },
+  {
+    "name": "Reject distance 1",
+    "input": {
+      "miles": ["10001", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 2",
+    "input": {
+      "miles": ["-3", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 3",
+    "input": {
+      "miles": ["12.2", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 4",
+    "input": {
+      "miles": ["1,000", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 5",
+    "input": {
+      "miles": ["5000000000000", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 6",
+    "input": {
+      "miles": ["0x0", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject distance 7",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["0", "10001"]
+    },
+    "error": "distance"
+  },
+  {
+    "name": "Reject time 1",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["43201", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 2",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["-1", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 3",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["0", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 4",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["1.22", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 5",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["+1", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 6",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["-5", ""],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject time 7",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["200", "55555"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "time"
+  },
+  {
+    "name": "Reject backwards 1",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["6", "2"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "backwards"
+  },
+  {
+    "name": "Reject backwards 2",
+    "input": {
+      "miles": ["", "5"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "backwards"
+  },
+  {
+    "name": "Reject backwards 3",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["", "5"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "backwards"
+  },
+  {
+    "name": "Reject backwards 4",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["120", "30"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "backwards"
+  },
+  {
+    "name": "Reject returnMissing 1",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "differentReturn": true,
+      "returnAfter": true
+    },
+    "error": "returnMissing"
+  },
+  {
+    "name": "Reject returnMissing 2",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "differentReturn": true,
+      "loads": "2",
+      "backMinutes": ["5", ""]
+    },
+    "error": "returnMissing"
+  },
+  {
+    "name": "Reject available 1",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "available": "-1"
+    },
+    "error": "available"
+  },
+  {
+    "name": "Reject available 2",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "available": "0"
+    },
+    "error": "available"
+  },
+  {
+    "name": "Reject available 3",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "available": "43201"
+    },
+    "error": "available"
+  },
+  {
+    "name": "Reject available 4",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "available": "145.0"
+    },
+    "error": "available"
+  },
+  {
+    "name": "Reject available 5",
+    "input": {
+      "miles": ["18", "23"],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "available": "abc"
+    },
+    "error": "available"
+  },
+  {
+    "name": "Reject tooFar 1",
+    "input": {
+      "miles": ["10000", ""],
+      "minutes": ["42", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"],
+      "loads": "6"
+    },
+    "error": "tooFar"
+  },
+  {
+    "name": "Reject noOutward 1",
+    "input": {
+      "miles": ["", ""],
+      "minutes": ["", ""],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["8", "12"]
+    },
+    "error": "noOutward"
+  },
+  {
+    "name": "Reject noOutward 2",
+    "input": {
+      "miles": ["", ""],
+      "minutes": ["28", "44"],
+      "handling": ["20", "35"],
+      "extraMinutes": ["25", "40"],
+      "extraMiles": ["40", ""]
+    },
+    "error": "noOutward"
+  },
+  {
+    "name": "Handling and extra time already rule it out",
+    "input": {
+      "miles": ["11", ""],
+      "loads": "2",
+      "handling": ["45", "55"],
+      "extraMinutes": ["30", ""],
+      "available": "90"
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": true,
+      "mileage": [33, 33],
+      "driving": null,
+      "elapsed": [120, 140],
+      "status": "over"
+    }
+  },
+  {
+    "name": "With missing driving even the short end reaching the limit cannot confirm a fit",
+    "input": {
+      "miles": ["11", ""],
+      "loads": "2",
+      "handling": ["45", "55"],
+      "extraMinutes": ["30", ""],
+      "available": "120"
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": true,
+      "mileage": [33, 33],
+      "driving": null,
+      "elapsed": [120, 140],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Extra travel alone exceeds the rental window",
+    "input": {
+      "miles": ["15", ""],
+      "extraMinutes": ["25", "40"],
+      "available": "24"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [15, 15],
+      "driving": null,
+      "elapsed": [25, 40],
+      "status": "over"
+    }
+  },
+  {
+    "name": "Known time can start at zero without assuming a drive",
+    "input": {
+      "miles": ["5", "8"],
+      "handling": ["0", "12"],
+      "available": "25"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": [5, 8],
+      "driving": null,
+      "elapsed": [0, 12],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "A high limit cannot fill in missing time",
+    "input": {
+      "miles": ["20", ""],
+      "loads": "3",
+      "handling": ["5", "15"],
+      "available": "500"
+    },
+    "result": {
+      "returns": 2,
+      "sameReturn": true,
+      "mileage": [100, 100],
+      "driving": null,
+      "elapsed": [15, 45],
+      "status": "incomplete"
+    }
+  },
+  {
+    "name": "Separate return at deadline",
+    "input": {
+      "miles": ["11", "16"],
+      "minutes": ["15", "20"],
+      "handling": ["20", "35"],
+      "loads": "2",
+      "differentReturn": true,
+      "backMiles": ["9", ""],
+      "backMinutes": ["12", "17"],
+      "extraMinutes": ["30", ""],
+      "extraMiles": ["7", "9"],
+      "available": "157"
+    },
+    "result": {
+      "returns": 1,
+      "sameReturn": false,
+      "mileage": [38, 50],
+      "driving": [42, 57],
+      "elapsed": [112, 157],
+      "status": "within"
+    }
+  },
+  {
+    "name": "Extra pickup exceeds the shortest stop by one minute",
+    "input": {
+      "minutes": ["60", "90"],
+      "handling": ["20", "20"],
+      "extraMinutes": ["30", "30"],
+      "available": "109"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": null,
+      "driving": [60, 90],
+      "elapsed": [110, 140],
+      "status": "over"
+    }
+  },
+  {
+    "name": "Full trip zero buffer",
+    "input": {
+      "minutes": ["40", ""],
+      "handling": ["15", ""],
+      "extraMinutes": ["15", ""],
+      "available": "70"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": null,
+      "driving": [40, 40],
+      "elapsed": [70, 70],
+      "status": "within"
+    }
+  },
+  {
+    "name": "Range from exact to 20 minutes over",
+    "input": {
+      "minutes": ["40", "60"],
+      "handling": ["15", ""],
+      "extraMinutes": ["15", ""],
+      "available": "70"
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": null,
+      "driving": [40, 60],
+      "elapsed": [70, 90],
+      "status": "tight"
+    }
+  },
+  {
+    "name": "A completed worksheet with no deadline",
+    "input": {
+      "minutes": ["40", "60"],
+      "handling": ["15", ""],
+      "extraMinutes": ["15", ""]
+    },
+    "result": {
+      "returns": 0,
+      "sameReturn": false,
+      "mileage": null,
+      "driving": [40, 60],
+      "elapsed": [70, 90],
+      "status": "noLimit"
+    }
+  }
+]

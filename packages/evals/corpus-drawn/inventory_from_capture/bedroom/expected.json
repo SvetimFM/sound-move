@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "label": "Bed",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 60
+    },
+    {
+      "label": "Nightstand",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 5
+    },
+    {
+      "label": "Dresser",
+      "category": "furniture",
+      "quantity": 1,
+      "volumeCuFt": 28
+    }
+  ],
+  "roomTotalVolumeCuFt": 93
+}

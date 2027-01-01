@@ -1,0 +1,46 @@
+{
+  "reference": {
+    "vendor": null,
+    "kind": null,
+    "equipment": null,
+    "fromCity": null,
+    "toCity": null,
+    "startWindow": null,
+    "endWindow": null,
+    "coverage": null,
+    "hours": null,
+    "workers": null,
+    "total": null
+  },
+  "reject": {
+    "total": {
+      "value": {
+        "currency": "USD",
+        "amountCents": 19950
+      },
+      "span": {
+        "page": 1,
+        "quote": "Total: -$199.50"
+      }
+    },
+    "fromCity": {
+      "value": "Maple",
+      "span": {
+        "page": 1,
+        "quote": "Pickup address: 330 Maple Street"
+      }
+    },
+    "startWindow": {
+      "value": {
+        "earliestOn": "2027-11-01",
+        "latestOn": "2027-11-01",
+        "flexibility": "exact"
+      },
+      "span": {
+        "page": 1,
+        "quote": "Start date: pending"
+      }
+    }
+  },
+  "exclude": ["Main St", "330", "5557", "EXAMPLE-0201", "example.test", "REF66886"]
+}

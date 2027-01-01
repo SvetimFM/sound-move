@@ -1,0 +1,189 @@
+/* Give a private picture its own opaque surface, including over a busy list. */
+.photo-tally {
+  width: min(40rem, 100vw - 1rem);
+  overflow-y: auto;
+}
+.photo-tally::backdrop {
+  background: var(--paper);
+  opacity: 1;
+}
+.photo-tally .sheet-top {
+  gap: 0.5rem;
+}
+.photo-tally .sheet-top h2 {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.photo-tally .sheet-body {
+  flex: 1 1 auto;
+  min-height: min(12rem, 50dvh);
+  overflow-wrap: anywhere;
+}
+.photo-tally [hidden] {
+  display: none;
+}
+.tally-step > * + * {
+  margin-block-start: 1rem;
+}
+.tally-room {
+  color: var(--pine);
+  font-weight: 600;
+  font-size: 0.97rem;
+}
+.tally-link button {
+  font-size: 0.98rem;
+}
+#pick-photo-result {
+  margin-block: 0.75rem;
+  color: var(--forest);
+  font-weight: 600;
+}
+.tally-sample {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.tally-sample > div {
+  flex: 1 1 11rem;
+}
+.tally-sample .photo-example {
+  border-radius: 0.48rem;
+  width: min(12rem, 100%);
+  height: auto;
+}
+.tally-tools,
+.tally-count {
+  display: flex;
+  gap: 0.6rem 1rem;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.tally-tools .field {
+  flex: 1 1 16rem;
+  min-width: 0;
+}
+.tally-tools select {
+  width: 100%;
+  max-width: 100%;
+}
+.tally-tools button {
+  min-height: 48px;
+}
+.tally-count {
+  align-items: center;
+  margin-top: 0.45rem;
+}
+.tally-count p {
+  flex: 1 1 10rem;
+  font-weight: 600;
+}
+#tally-board {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  cursor: crosshair;
+  touch-action: manipulation;
+  box-shadow: 0 0 0 1px var(--line);
+}
+#tally-board .photo-example,
+#tally-board canvas {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: min(48dvh, 30rem);
+  user-select: none;
+}
+#tally-pins {
+  position: absolute;
+  pointer-events: none;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+}
+#tally-items {
+  border-top: 1px solid var(--line);
+}
+#tally-items summary {
+  min-height: 44px;
+  padding-block: 0.85rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+#tally-list,
+.tally-results {
+  list-style: none;
+  padding: 0;
+}
+:where(#tally-list) li {
+  display: flex;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-block: 0.42rem;
+  border-top: 1px solid var(--line);
+}
+#tally-list small {
+  color: var(--secondary);
+  display: block;
+}
+.tally-results li {
+  padding-block: 0.86rem;
+  border-block-start: 1px solid var(--line);
+}
+.tally-results li:last-child {
+  border-block-end: 1px solid var(--line);
+}
+.tally-results dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0;
+}
+.tally-results dl > div {
+  flex: 1 1 5rem;
+}
+.tally-results dt {
+  color: var(--secondary);
+  font-size: 0.9rem;
+}
+.tally-results dd {
+  margin: 0;
+  font-size: 1.28rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 26rem) {
+  .photo-tally .sheet-top {
+    flex-wrap: wrap;
+  }
+  .photo-tally .sheet-top h2 {
+    min-width: min(9rem, 100%);
+  }
+  .tally-tools .field {
+    flex-basis: 12rem;
+  }
+}
+@media (max-height: 29rem) {
+  .photo-tally[open] {
+    display: block;
+  }
+  .photo-tally .sheet-body {
+    overflow: visible;
+  }
+  #tally-board .photo-example,
+  #tally-board canvas {
+    max-height: 85dvh;
+  }
+}
+@media print {
+  .photo-tally,
+  .photo-tally[open],
+  .photo-tally::backdrop {
+    display: none;
+  }
+}

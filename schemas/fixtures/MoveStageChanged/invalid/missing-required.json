@@ -1,0 +1,6 @@
+{
+  "type": "move.stage_changed",
+  "stage": "pickup",
+  "itemIds": ["9570c448-fb2d-4eec-948f-77fe35283000"],
+  "boxIds": []
+}

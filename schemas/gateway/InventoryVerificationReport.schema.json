@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/gateway/InventoryVerificationReport.schema.json",
+  "title": "InventoryVerificationReport",
+  "description": "The deterministic checks run on an inventory_from_capture output after schema validation: structural checks (range ordering, bounding boxes, image indexes and quantities), plausibility checks against per-category priors, and likely-duplicate flags across images. This task has no document spans, arithmetic or dates to check (its input is photos, not text), so it uses its own report shape rather than the shared VerificationReport.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "structuralChecks": {
+      "description": "Range ordering, bounding box and image index, and quantity checks - one or more per item.",
+      "type": "array",
+      "items": { "$ref": "./InventoryCheck.schema.json" }
+    },
+    "plausibilityChecks": {
+      "description": "Per-item checks against the category priors table (typical volume and weight ranges).",
+      "type": "array",
+      "items": { "$ref": "./InventoryCheck.schema.json" }
+    },
+    "duplicateFlags": {
+      "description": "Pairs of items, seen in different images, that look like the same physical object counted twice.",
+      "type": "array",
+      "items": { "$ref": "./InventoryCheck.schema.json" }
+    }
+  },
+  "required": ["structuralChecks", "plausibilityChecks", "duplicateFlags"]
+}

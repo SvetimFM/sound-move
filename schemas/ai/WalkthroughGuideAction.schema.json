@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/WalkthroughGuideAction.schema.json",
+  "title": "WalkthroughGuideAction",
+  "description": "A prompt telling the user where and why to look next (for example \"Zoom in on the bookshelf: I can see books but can't count them\"). Check `guidanceHistory` first - never repeat the same `kind` and `target` once an earlier record shows it as \"done\" or \"skipped\".",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "type": {
+      "description": "Discriminator; always \"guide\".",
+      "const": "guide"
+    },
+    "id": {
+      "description": "This prompt's id, assigned by the model. The app echoes it back in guidanceHistory and in any frame's `respondingToGuidanceId`.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "kind": {
+      "description": "What kind of look or adjustment this prompt is asking for.",
+      "$ref": "./WalkthroughGuidanceKind.schema.json"
+    },
+    "target": {
+      "description": "What to look at, in plain words (for example \"the bookshelf\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "reason": {
+      "description": "Why, in plain words the user will see (for example \"I can see books but can't count them\").",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "frameIndex": {
+      "description": "The `index` of the frame (from this step's `frames`) this prompt is pointing at, when there is one. Null when the prompt is not tied to a specific frame.",
+      "type": ["integer", "null"],
+      "minimum": 0,
+      "maximum": 3
+    },
+    "boundingBox": {
+      "description": "Where in that frame the prompt is pointing. Null when no specific box applies.",
+      "anyOf": [{ "$ref": "../common/BoundingBox.schema.json" }, { "type": "null" }]
+    },
+    "priority": {
+      "description": "How urgent this prompt is relative to any others this step - \"high\" for something likely to matter a lot (a large closet, a probable high-value item), \"low\" for a minor nicety.",
+      "type": "string",
+      "enum": ["high", "normal", "low"]
+    }
+  },
+  "required": ["type", "id", "kind", "target", "reason", "frameIndex", "boundingBox", "priority"]
+}

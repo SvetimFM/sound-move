@@ -1,0 +1,58 @@
+{
+  "output": {
+    "items": [
+      {
+        "label": "Blue sofa",
+        "category": "furniture",
+        "quantity": 1,
+        "quantityIsEstimate": false,
+        "volume": { "lowCuFt": 30, "highCuFt": 45, "confidence": 0.6, "method": "category_prior" },
+        "weight": { "lowLb": 100, "highLb": 180, "confidence": 0.6, "method": "category_prior" },
+        "dimensionRange": {
+          "lowIn": 78,
+          "highIn": 84,
+          "confidence": 0.5,
+          "method": "category_prior"
+        },
+        "seenInImageIndex": 0,
+        "boundingBox": { "x": 0.1, "y": 0.4, "width": 0.6, "height": 0.4 },
+        "fragile": false,
+        "disassemblyNotes": null,
+        "confidence": 0.8
+      }
+    ],
+    "roomNotes": null
+  },
+  "verification": {
+    "structuralChecks": [
+      {
+        "description": "item 0 ('Blue sofa'): weight range",
+        "passed": true,
+        "reason": null,
+        "itemIndices": [0]
+      }
+    ],
+    "plausibilityChecks": [
+      {
+        "description": "item 0 ('Blue sofa', furniture): weight",
+        "passed": true,
+        "reason": null,
+        "itemIndices": [0]
+      }
+    ],
+    "duplicateFlags": []
+  },
+  "attempts": [
+    {
+      "task": "inventory_from_capture",
+      "taskVersion": "1",
+      "adapter": "anthropic",
+      "model": "claude-sonnet-5",
+      "inputTokens": 2200,
+      "outputTokens": 900,
+      "costMicroUsd": 13400,
+      "latencyMs": 3100,
+      "outcome": "valid"
+    }
+  ]
+}

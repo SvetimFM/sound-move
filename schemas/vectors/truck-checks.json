@@ -1,0 +1,225 @@
+[
+  {
+    "label": "unanswered",
+    "pairs": ["missing", "missing", "missing"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "all three look alike",
+    "vehicle": "marked",
+    "route": "interstate",
+    "fields": [
+      "Fictional Jané Van Co",
+      "fictional  Jané van co",
+      "US DOT #123456",
+      "USDOT 123456",
+      "VX-001",
+      "vx-001"
+    ],
+    "pairs": ["looksSame", "looksSame", "looksSame"],
+    "independent": true,
+    "office": "confirmed",
+    "next": "checkDocs"
+  },
+  {
+    "label": "same text but office denial",
+    "vehicle": "marked",
+    "route": "washington",
+    "fields": ["Fir Movers", "Fir Movers", "HG #04100", "hg-04100", "31A", "31A"],
+    "pairs": ["looksSame", "looksSame", "looksSame"],
+    "independent": true,
+    "office": "denied",
+    "next": "denial"
+  },
+  {
+    "label": "all fields differ",
+    "route": "washington",
+    "vehicle": "differentTruck",
+    "fields": ["Fictional Fir", "Fictional Fir LLC", "HG01234", "THG01234", "A-091", "A-91"],
+    "pairs": ["different", "different", "different"],
+    "next": "resolve"
+  },
+  {
+    "label": "carrier versus broker numbers",
+    "route": "interstate",
+    "fields": ["Fir", "Fir", "MC 5128", "USDOT 5128", "MC-5128", "A-1"],
+    "pairs": ["looksSame", "unreadable", "unreadable"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "Washington permit versus USDOT",
+    "route": "washington",
+    "fields": ["Fir", "Fir", "HG1234", "USDOT 1234", "abc-12", "abc12"],
+    "pairs": ["looksSame", "mixed", "different"],
+    "issues": ["needPermit"],
+    "next": "resolve"
+  },
+  {
+    "label": "state permit on interstate shipment",
+    "route": "interstate",
+    "fields": ["Fir", "Fir", "THG-5234", "THG-5234", "A-01", "A-01"],
+    "pairs": ["looksSame", "looksSame", "looksSame"],
+    "issues": ["stateOnly"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "no route inference",
+    "fields": ["Fir", "Fir", "US DOT 123", "USDOT 123", "", ""],
+    "pairs": ["looksSame", "looksSame", "missing"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "permit in other state",
+    "route": "otherState",
+    "fields": ["Fir", "Fir", "HG1234", "HG1234", "", ""],
+    "pairs": ["looksSame", "looksSame", "missing"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "changed payee and pressure",
+    "vehicle": "rented",
+    "changes": ["newPayee", "pressure", "importantBlank", "noCopy", "newPrice"],
+    "next": "payment"
+  },
+  {
+    "label": "signing with key information missing",
+    "vehicle": "marked",
+    "changes": ["importantBlank"],
+    "next": "documents"
+  },
+  {
+    "label": "a request for a copy was refused",
+    "vehicle": "unclear",
+    "changes": ["noCopy"],
+    "next": "documents"
+  },
+  {
+    "label": "new service",
+    "vehicle": "marked",
+    "changes": ["newPrice"],
+    "next": "money"
+  },
+  {
+    "label": "new price after loading",
+    "vehicle": "marked",
+    "changes": ["newPrice", "alreadyLoaded"],
+    "script": "busyScript",
+    "next": "loaded"
+  },
+  {
+    "label": "household truck with helpers",
+    "vehicle": "ownRental",
+    "fields": ["Test A", "Test B", "HG111", "USDOT 12", "X-13", "AB-5"],
+    "pairs": [],
+    "script": "hireScript",
+    "next": "helpers"
+  },
+  {
+    "label": "own rental and payment pressure",
+    "vehicle": "ownRental",
+    "changes": ["pressure"],
+    "pairs": [],
+    "script": "hireScript",
+    "next": "payment"
+  },
+  {
+    "label": "temporary signs",
+    "vehicle": "rented",
+    "next": "inspect"
+  },
+  {
+    "label": "no markings",
+    "vehicle": "unclear",
+    "next": "inspect"
+  },
+  {
+    "label": "incomplete office response",
+    "office": "partial",
+    "next": "noAnswer"
+  },
+  {
+    "label": "office closed",
+    "office": "unreachable",
+    "independent": true,
+    "next": "noAnswer"
+  },
+  {
+    "label": "incoming claim to represent an office",
+    "office": "confirmed",
+    "next": "notIndependent"
+  },
+  {
+    "label": "denial with payment request",
+    "office": "denied",
+    "changes": ["pressure", "alreadyLoaded"],
+    "next": "denial",
+    "script": "busyScript"
+  },
+  {
+    "label": "one side only",
+    "fields": ["Practice Pine", "", "", "USDOT 111", "", "AB-3"],
+    "pairs": ["missing", "missing", "missing"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "lookalike Cyrillic letters",
+    "fields": ["PINE", "PΙNЕ", "USDOT 243", "USDOT ２４３", "X7", "Χ7"],
+    "pairs": ["unreadable", "unreadable", "unreadable"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "text with nonprinting characters",
+    "fields": ["Pi​ne", "Pine", "US‮DOT 42", "USDOT 42", "X\t8", "X8"],
+    "pairs": ["unreadable", "unreadable", "unreadable"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "no silent zero trimming",
+    "fields": ["A & B", "A and B", "USDOT 00712", "USDOT 712", "0057", "57"],
+    "pairs": ["different", "different", "different"],
+    "next": "resolve"
+  },
+  {
+    "label": "unlabeled number is not a registration",
+    "fields": ["Provider A", "Provider A", "1234567", "1234567", "3123456", "3123456"],
+    "pairs": ["looksSame", "unreadable", "unreadable"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "registration as unit",
+    "fields": ["", "", "USDOT 4732", "USDOT 4732", "4732", "4732"],
+    "pairs": ["missing", "looksSame", "unreadable"],
+    "next": "checkCompany"
+  },
+  {
+    "label": "website and missing letters",
+    "fields": ["fir.example.com", "Fir", "HG000", "HG000", "VIN-834", "X1"],
+    "pairs": ["unreadable", "unreadable", "unreadable"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "street and phone-like text",
+    "fields": ["Name 74100", "Name", "2065550111", "2065550111", "(206)555-0111", "555-0111"],
+    "pairs": ["unreadable", "unreadable", "unreadable"],
+    "next": "checkCompany",
+    "noNote": true
+  },
+  {
+    "label": "different names with unchanged number",
+    "fields": ["A, B", "A B", "USDOT 8846", "US DOT # 8846", "BL-34", "BL-34"],
+    "pairs": ["different", "looksSame", "looksSame"],
+    "next": "resolve"
+  },
+  {
+    "label": "one office change and no signal",
+    "changeAfter": "denied",
+    "office": "confirmed",
+    "independent": true,
+    "next": "earlierDenial"
+  }
+]

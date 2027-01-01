@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Sofa",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Floor lamp",
+      "category": "decor",
+      "quantity": 1
+    },
+    {
+      "label": "Potted plant",
+      "category": "decor",
+      "quantity": 1
+    },
+    {
+      "label": "Bookshelf",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Armchair",
+      "category": "furniture",
+      "quantity": 1
+    },
+    {
+      "label": "Books",
+      "category": "books",
+      "quantity": 36
+    }
+  ]
+}

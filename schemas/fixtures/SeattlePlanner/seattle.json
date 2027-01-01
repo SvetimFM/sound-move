@@ -1,0 +1,563 @@
+{
+  "format": "homer.seattle/3",
+  "move": {
+    "format": "homer.seattle/1",
+    "demo": false,
+    "profile": {
+      "fromCity": "Seattle",
+      "fromState": "WA",
+      "toCity": "Bellevue",
+      "toState": "WA",
+      "pickupOn": "2027-01-08",
+      "deliveryOn": "2027-01-09",
+      "method": "professional"
+    },
+    "stage": "delivery",
+    "selected": "a0300000-5254-427a-8230-000000000002",
+    "offers": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000001",
+        "occurredAt": "2026-12-26T00:01:00.000Z",
+        "kind": "estimate",
+        "baselineId": null,
+        "terms": {
+          "vendor": "Sample broker",
+          "role": "broker",
+          "carrier": "Sample carrier",
+          "identifier": "UTC 42",
+          "quoteType": "binding",
+          "total": {
+            "amountCents": 168000,
+            "currency": "USD"
+          },
+          "deposit": {
+            "amountCents": 0,
+            "currency": "USD"
+          },
+          "pickup": {
+            "earliestOn": "2027-01-08",
+            "latestOn": "2027-01-08",
+            "flexibility": "unknown"
+          },
+          "delivery": {
+            "earliestOn": "2027-01-09",
+            "latestOn": "2027-01-09",
+            "flexibility": "unknown"
+          },
+          "valuation": "full_value",
+          "cancellationOn": "2027-01-03",
+          "terms": "No packing",
+          "written": true,
+          "surveyed": true,
+          "cashOnly": false,
+          "blankFields": false
+        }
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000002",
+        "occurredAt": "2026-12-26T00:02:00.000Z",
+        "kind": "agreed",
+        "baselineId": "a0300000-5254-427a-8230-000000000001",
+        "terms": {
+          "vendor": "Sample broker",
+          "role": "broker",
+          "carrier": "Sample carrier",
+          "identifier": "UTC 42",
+          "quoteType": "binding",
+          "total": {
+            "amountCents": 170015,
+            "currency": "USD"
+          },
+          "deposit": {
+            "amountCents": 0,
+            "currency": "USD"
+          },
+          "pickup": {
+            "earliestOn": "2027-01-08",
+            "latestOn": "2027-01-08",
+            "flexibility": "unknown"
+          },
+          "delivery": {
+            "earliestOn": "2027-01-09",
+            "latestOn": "2027-01-09",
+            "flexibility": "unknown"
+          },
+          "valuation": "full_value",
+          "cancellationOn": "2027-01-03",
+          "terms": "No packing",
+          "written": true,
+          "surveyed": true,
+          "cashOnly": false,
+          "blankFields": false
+        }
+      }
+    ],
+    "checks": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000003",
+        "occurredAt": "2026-12-26T00:03:00.000Z",
+        "offerId": "a0300000-5254-427a-8230-000000000002",
+        "source": "wa_utc",
+        "subject": "company",
+        "result": "matched",
+        "registeredName": "Sample broker",
+        "registration": "UTC 42"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000004",
+        "occurredAt": "2026-12-26T00:04:00.000Z",
+        "offerId": "a0300000-5254-427a-8230-000000000002",
+        "source": "wa_utc",
+        "subject": "carrier",
+        "result": "discrepancy",
+        "registeredName": "Other company",
+        "registration": "UTC 93"
+      }
+    ],
+    "bookings": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000005",
+        "occurredAt": "2026-12-26T00:05:00.000Z",
+        "kind": "elevator_origin",
+        "label": "Elevator",
+        "startOn": "2027-01-06",
+        "endOn": "2027-01-06",
+        "supersedesId": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000006",
+        "occurredAt": "2026-12-26T00:06:00.000Z",
+        "kind": "elevator_origin",
+        "label": "Elevator confirmed",
+        "startOn": "2027-01-07",
+        "endOn": "2027-01-07",
+        "supersedesId": "a0300000-5254-427a-8230-000000000005"
+      }
+    ],
+    "done": [
+      "access",
+      "agreement-a0300000-5254-427a-8230-000000000002",
+      "booking-a0300000-5254-427a-8230-000000000006"
+    ],
+    "items": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000007",
+        "occurredAt": "2026-12-26T00:07:00.000Z",
+        "number": 1,
+        "label": "Mugs",
+        "room": "Kitchen",
+        "type": "box",
+        "fragile": true,
+        "packed": true,
+        "disposition": "move"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000008",
+        "occurredAt": "2026-12-26T00:08:00.000Z",
+        "number": 2,
+        "label": "Oak table",
+        "room": "Dining room",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000009",
+        "occurredAt": "2026-12-26T00:09:00.000Z",
+        "number": 3,
+        "label": "Stool",
+        "room": "Kitchen",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "donate"
+      },
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000032",
+        "occurredAt": "2026-12-26T12:23:32.000Z",
+        "number": 4,
+        "label": "Matching chairs",
+        "room": "Dining room",
+        "type": "item",
+        "fragile": false,
+        "packed": false,
+        "disposition": "move"
+      }
+    ],
+    "journal": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000010",
+        "occurredAt": "2026-12-26T00:10:00.000Z",
+        "kind": "crew",
+        "detail": "Example truck"
+      }
+    ],
+    "entries": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000011",
+        "occurredAt": "2026-12-26T00:11:00.000Z",
+        "kind": "payment",
+        "amount": {
+          "amountCents": 30000,
+          "currency": "USD"
+        },
+        "reason": "Deposit",
+        "offerId": "a0300000-5254-427a-8230-000000000001"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000012",
+        "occurredAt": "2026-12-26T00:12:00.000Z",
+        "kind": "extra_requested",
+        "amount": {
+          "amountCents": 240000,
+          "currency": "USD"
+        },
+        "reason": "Extra service",
+        "offerId": "a0300000-5254-427a-8230-000000000002"
+      }
+    ],
+    "conditions": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000013",
+        "occurredAt": "2026-12-26T00:13:00.000Z",
+        "subjectId": "a0300000-5254-427a-8230-000000000007",
+        "status": "loaded",
+        "detail": "Label 01",
+        "offerId": "a0300000-5254-427a-8230-000000000001"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000014",
+        "occurredAt": "2026-12-26T00:14:00.000Z",
+        "subjectId": "a0300000-5254-427a-8230-000000000007",
+        "status": "missing",
+        "detail": "Absent",
+        "offerId": "a0300000-5254-427a-8230-000000000002"
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000015",
+        "occurredAt": "2026-12-26T00:15:00.000Z",
+        "subjectId": "a0300000-5254-427a-8230-000000000008",
+        "status": "damaged",
+        "detail": "Chip",
+        "offerId": "a0300000-5254-427a-8230-000000000002"
+      },
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000033",
+        "occurredAt": "2026-12-26T12:23:33.000Z",
+        "subjectId": "79e0c1b9-8c85-4e22-ace8-000000000032",
+        "status": "missing",
+        "detail": "Two absent and one damaged.",
+        "offerId": "a0300000-5254-427a-8230-000000000002"
+      }
+    ],
+    "updates": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000016",
+        "occurredAt": "2026-12-26T00:16:00.000Z",
+        "entryId": "a0300000-5254-427a-8230-000000000014",
+        "state": "open",
+        "remedy": "Locate the carton",
+        "amount": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000017",
+        "occurredAt": "2026-12-26T00:17:00.000Z",
+        "entryId": "a0300000-5254-427a-8230-000000000015",
+        "state": "submitted",
+        "remedy": "Repair",
+        "amount": {
+          "amountCents": 32100,
+          "currency": "USD"
+        }
+      }
+    ]
+  },
+  "worksheets": {
+    "calls": [
+      {
+        "checkId": "a0300000-5254-427a-8230-000000000003",
+        "inquiry": {
+          "authority": "broker_active",
+          "phone": "same",
+          "callback": "confirmed"
+        }
+      },
+      {
+        "checkId": "a0300000-5254-427a-8230-000000000004",
+        "inquiry": {
+          "authority": "restricted",
+          "phone": "different",
+          "callback": "denied"
+        }
+      }
+    ],
+    "measurements": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000018",
+        "occurredAt": "2026-12-26T00:18:00.000Z",
+        "entryId": "a0300000-5254-427a-8230-000000000002",
+        "volumeCuFt": 1240,
+        "weightLb": null
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000019",
+        "occurredAt": "2026-12-26T00:19:00.000Z",
+        "entryId": "a0300000-5254-427a-8230-000000000012",
+        "volumeCuFt": 1700,
+        "weightLb": null
+      }
+    ],
+    "sizes": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000020",
+        "occurredAt": "2026-12-26T00:20:00.000Z",
+        "itemId": "a0300000-5254-427a-8230-000000000008",
+        "lowCuFt": 12,
+        "highCuFt": 18,
+        "lowLb": 90,
+        "highLb": 125,
+        "longestIn": 72
+      }
+    ],
+    "needs": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000021",
+        "occurredAt": "2026-12-26T00:21:00.000Z",
+        "origin": {
+          "stairs": 2,
+          "elevator": false,
+          "carryFeet": 45,
+          "truck": "suitable"
+        },
+        "destination": {
+          "stairs": null,
+          "elevator": true,
+          "carryFeet": null,
+          "truck": "unknown"
+        },
+        "services": ["assembly", "protection"]
+      }
+    ],
+    "scopes": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000022",
+        "occurredAt": "2026-12-26T00:22:00.000Z",
+        "offerId": "a0300000-5254-427a-8230-000000000002",
+        "counts": [
+          {
+            "itemId": "a0300000-5254-427a-8230-000000000008",
+            "quantity": 0
+          }
+        ],
+        "quotedBoxes": 18,
+        "boxBasis": "manual",
+        "plannedBoxes": 34,
+        "terms": [
+          {
+            "service": "assembly",
+            "treatment": "included",
+            "low": null,
+            "high": null
+          },
+          {
+            "service": "stairs",
+            "treatment": "extra",
+            "low": {
+              "amountCents": 8000,
+              "currency": "USD"
+            },
+            "high": {
+              "amountCents": 15000,
+              "currency": "USD"
+            }
+          }
+        ]
+      }
+    ],
+    "reservations": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000023",
+        "occurredAt": "2026-12-26T00:23:00.000Z",
+        "supersedesId": null,
+        "terms": {
+          "vendor": "Sample help",
+          "kind": "labor",
+          "equipment": null,
+          "fromCity": "Seattle",
+          "toCity": null,
+          "startWindow": {
+            "earliestOn": "2027-01-07",
+            "latestOn": "2027-01-07",
+            "flexibility": "exact"
+          },
+          "endWindow": null,
+          "coverage": null,
+          "hours": 3,
+          "workers": 2,
+          "total": {
+            "amountCents": 35000,
+            "currency": "USD"
+          }
+        }
+      },
+      {
+        "id": "a0300000-5254-427a-8230-000000000024",
+        "occurredAt": "2026-12-26T00:24:00.000Z",
+        "supersedesId": "a0300000-5254-427a-8230-000000000023",
+        "terms": {
+          "vendor": "Sample help",
+          "kind": "labor",
+          "equipment": null,
+          "fromCity": "Seattle",
+          "toCity": null,
+          "startWindow": {
+            "earliestOn": "2027-01-08",
+            "latestOn": "2027-01-08",
+            "flexibility": "exact"
+          },
+          "endWindow": null,
+          "coverage": null,
+          "hours": 4,
+          "workers": 2,
+          "total": {
+            "amountCents": 40000,
+            "currency": "USD"
+          }
+        }
+      }
+    ],
+    "earlierDates": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000025",
+        "occurredAt": "2026-12-26T00:25:00.000Z",
+        "kind": "pickup",
+        "previousOn": "2027-01-07"
+      }
+    ],
+    "losses": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000026",
+        "occurredAt": "2026-12-26T00:26:00.000Z",
+        "entryId": "a0300000-5254-427a-8230-000000000015",
+        "declaredValue": {
+          "amountCents": 61000,
+          "currency": "USD"
+        },
+        "replacementCost": {
+          "amountCents": 82200,
+          "currency": "USD"
+        },
+        "repairEstimate": {
+          "amountCents": 38500,
+          "currency": "USD"
+        }
+      }
+    ],
+    "placements": [
+      {
+        "id": "a0300000-5254-427a-8230-000000000027",
+        "occurredAt": "2026-12-26T00:27:00.000Z",
+        "itemId": "a0300000-5254-427a-8230-000000000008",
+        "room": "Dining nook",
+        "careOn": "2027-03-28"
+      }
+    ]
+  },
+  "planning": {
+    "costs": [
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000031",
+        "occurredAt": "2026-12-26T12:23:31.000Z",
+        "sheet": {
+          "title": "Professional with added help",
+          "method": "professional",
+          "offerId": "a0300000-5254-427a-8230-000000000002",
+          "reservationIds": [],
+          "lines": [
+            {
+              "category": "labor",
+              "part": "pickup",
+              "basis": "worker_time",
+              "rateLow": {
+                "amountCents": 5500,
+                "currency": "USD"
+              },
+              "rateHigh": {
+                "amountCents": 5500,
+                "currency": "USD"
+              },
+              "count": 2,
+              "low": 61,
+              "high": 126,
+              "travelLow": 0,
+              "travelHigh": 15,
+              "minimum": 120,
+              "increment": 15,
+              "allowance": null,
+              "mpgLow": null,
+              "mpgHigh": null
+            }
+          ],
+          "checked": ["labor"],
+          "aligned": false
+        },
+        "changed": []
+      }
+    ],
+    "groups": [
+      {
+        "itemId": "79e0c1b9-8c85-4e22-ace8-000000000032",
+        "quantity": 6
+      }
+    ],
+    "counts": [
+      {
+        "conditionId": "79e0c1b9-8c85-4e22-ace8-000000000033",
+        "point": "delivery",
+        "tally": {
+          "expected": 6,
+          "present": 3,
+          "damaged": 1,
+          "missing": 2
+        }
+      }
+    ],
+    "stickers": [
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000034",
+        "occurredAt": "2026-12-26T12:23:34.000Z",
+        "subjectId": "79e0c1b9-8c85-4e22-ace8-000000000032",
+        "codes": ["B003", "B004", "B005"]
+      }
+    ],
+    "leads": [
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000035",
+        "occurredAt": "2026-12-26T12:23:35.000Z",
+        "profile": {
+          "name": "Sample Lift",
+          "tradeName": null,
+          "role": "labor",
+          "origin": "referral",
+          "utcId": null,
+          "permit": null,
+          "usdot": null,
+          "mc": null
+        },
+        "offerIds": []
+      }
+    ],
+    "contacts": [
+      {
+        "id": "79e0c1b9-8c85-4e22-ace8-000000000036",
+        "occurredAt": "2026-12-26T12:23:36.000Z",
+        "leadId": "79e0c1b9-8c85-4e22-ace8-000000000035",
+        "kind": "survey",
+        "route": "washington",
+        "surveyOn": "2027-01-03",
+        "followUpOn": "2027-01-04"
+      }
+    ]
+  }
+}

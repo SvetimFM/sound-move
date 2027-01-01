@@ -1,0 +1,40 @@
+{
+  "home": "leaving",
+  "region": "seattle",
+  "deposit": "yes",
+  "checklist": "lost",
+  "keys": "waiting",
+  "room": "bedroom",
+  "number": 2,
+  "observedOn": "2026-12-26",
+  "areas": [
+    {
+      "part": "floor",
+      "condition": "concern",
+      "concerns": ["mark", "cleaning"],
+      "detail": "Gray line along the rug by the window",
+      "hasPhoto": true
+    },
+    {
+      "part": "walls",
+      "condition": "clear",
+      "concerns": [],
+      "detail": null,
+      "hasPhoto": false
+    },
+    {
+      "part": "counters",
+      "condition": "absent",
+      "concerns": [],
+      "detail": null,
+      "hasPhoto": false
+    },
+    {
+      "part": "windows",
+      "condition": "blocked",
+      "concerns": [],
+      "detail": "Behind the shelf",
+      "hasPhoto": false
+    }
+  ]
+}

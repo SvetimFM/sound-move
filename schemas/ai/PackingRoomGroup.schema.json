@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/ai/PackingRoomGroup.schema.json",
+  "title": "PackingRoomGroup",
+  "description": "One room's moving inventory, as sent to plan_packing. A PlanBoxAction's `roomIndex` refers to this group's 0-based position in PlanPackingInput.rooms, the same way InventoryCandidateItem.seenInImageIndex refers to a position in InventoryFromCaptureInput.images.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "roomKind": {
+      "description": "What kind of room this is.",
+      "$ref": "../common/RoomKind.schema.json"
+    },
+    "roomName": {
+      "description": "The room's own name in the household (for example \"Guest bedroom\"), so a box's packing notes can refer to it naturally.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "items": {
+      "description": "This room's moving inventory - items with disposition `move` or `undecided` only (docs/glossary.md Manifest). May be empty for a room with nothing left to pack.",
+      "type": "array",
+      "items": { "$ref": "./PackingInventoryItem.schema.json" },
+      "maxItems": 500
+    }
+  },
+  "required": ["roomKind", "roomName", "items"]
+}

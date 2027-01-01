@@ -1,0 +1,16 @@
+{
+  "occurredAt": "2026-12-26T00:21:00.000Z",
+  "origin": {
+    "stairs": 2,
+    "elevator": false,
+    "carryFeet": 45,
+    "truck": "suitable"
+  },
+  "destination": {
+    "stairs": null,
+    "elevator": true,
+    "carryFeet": null,
+    "truck": "unknown"
+  },
+  "services": ["assembly", "protection"]
+}

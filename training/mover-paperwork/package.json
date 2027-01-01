@@ -1,0 +1,14 @@
+{
+  "name": "@homer/training-mover-paperwork",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@homer/ai": "workspace:*",
+    "@homer/contracts": "workspace:*"
+  }
+}

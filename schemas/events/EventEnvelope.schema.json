@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://homer.invalid/schemas/events/EventEnvelope.schema.json",
+  "title": "EventEnvelope",
+  "description": "The record every event is stored as in the ledger: identity, which stream and version it belongs to, its position, payload, provenance and timing. See docs/architecture/domain-model.md for the full field-by-field rationale.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "description": "The event's id, derived deterministically from the causing command's id and this event's index within it, so retrying a command cannot double-append.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "householdId": {
+      "description": "The household this event belongs to. The tenant boundary: every row-level security policy keys on it.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "streamType": {
+      "description": "Which kind of aggregate this event's stream is.",
+      "$ref": "../common/StreamType.schema.json"
+    },
+    "streamId": {
+      "description": "The id of the specific stream instance (for example a moveId when `streamType` is \"move\").",
+      "type": "string",
+      "format": "uuid"
+    },
+    "hlc": {
+      "description": "Hybrid logical clock timestamp from the writing device: milliseconds since epoch (zero-padded to 15 digits), a colon, then a zero-padded 5-digit logical counter, so plain string comparison sorts the same as (time, counter). Events are ordered by (hlc, deviceId, id); see docs/architecture/domain-model.md.",
+      "type": "string",
+      "pattern": "^[0-9]{15}:[0-9]{5}$"
+    },
+    "deviceId": {
+      "description": "The device that wrote this event.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "event": {
+      "description": "The event payload.",
+      "$ref": "./HomerEvent.schema.json"
+    },
+    "schemaVersion": {
+      "description": "The version of the payload schema `event` was written against. Older versions are upcast on read; see docs/architecture/domain-model.md Versioning.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "actor": {
+      "description": "Who or what caused this event.",
+      "$ref": "../common/Actor.schema.json"
+    },
+    "provenance": {
+      "description": "The audit trail for this event's facts. Never empty: every committed fact traces back to at least one source and extractor.",
+      "type": "array",
+      "items": { "$ref": "../common/Provenance.schema.json" },
+      "minItems": 1
+    },
+    "proposalId": {
+      "description": "The id of the Proposal this event was committed from, when it was AI-sourced. Null when the event was committed directly (for example a user action or a system job) rather than through the proposal/commit-policy path.",
+      "type": ["string", "null"],
+      "format": "uuid"
+    },
+    "causationId": {
+      "description": "The id of the command or event that directly caused this one, for tracing a chronology back one step at a time.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "correlationId": {
+      "description": "The id of the user flow or job this event belongs to, shared by every event that resulted from the same originating action.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "occurredAt": {
+      "description": "When this event happened in the world. For offline move-day captures this is device time, which can be earlier than `recordedAt`.",
+      "type": "string",
+      "format": "date-time"
+    },
+    "recordedAt": {
+      "description": "When the server committed this event, using the server's own clock. Null before the event is committed.",
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "custodyLink": {
+      "description": "Optional continuity check created only when a native custody record is first saved. Older and imported records can be unlinked.",
+      "anyOf": [{ "$ref": "../common/CustodyLink.schema.json" }, { "type": "null" }]
+    }
+  },
+  "required": [
+    "id",
+    "householdId",
+    "streamType",
+    "streamId",
+    "hlc",
+    "deviceId",
+    "event",
+    "schemaVersion",
+    "actor",
+    "provenance",
+    "proposalId",
+    "causationId",
+    "correlationId",
+    "occurredAt",
+    "recordedAt",
+    "custodyLink"
+  ]
+}
